@@ -22,7 +22,7 @@ Versi terbaru: **[v1.0.0](https://github.com/ramsis23/tryout-cat-skd/releases/ta
 |---|---|---|---|
 | 🪟 **Windows 10/11** (64-bit) | [**Installer .exe**](https://github.com/ramsis23/tryout-cat-skd/releases/download/v1.0.0/Simulasi.CAT.SKD_1.0.0_x64-setup.exe) | 4,8 MB | Disarankan |
 | 🪟 Windows (MSI) | [Installer .msi](https://github.com/ramsis23/tryout-cat-skd/releases/download/v1.0.0/Simulasi.CAT.SKD_1.0.0_x64_en-US.msi) | 6,1 MB | Untuk instalasi terkelola |
-| 🍎 **macOS 10.15+** | [**Disk image .dmg**](https://github.com/ramsis23/tryout-cat-skd/releases/download/v1.0.0/Simulasi.CAT.SKD_1.0.0_x64.dmg) | 6,1 MB | Intel. Apple Silicon (M1–M4) lewat Rosetta 2 |
+| 🍎 **macOS 10.15+** | [**Disk image .dmg**](https://github.com/ramsis23/tryout-cat-skd/releases/download/v1.0.0/Simulasi.CAT.SKD_1.0.0_universal.dmg) | 12 MB | Universal: Apple Silicon (M1–M4) & Intel |
 | 🤖 **Android 7.0+** | [**APK**](https://github.com/ramsis23/tryout-cat-skd/releases/download/v1.0.0/Simulasi.CAT.SKD_1.0.0_android.apk) | 29 MB | HP arm64 & armv7 |
 
 Checksum SHA-256: [`SHA256SUMS.txt`](https://github.com/ramsis23/tryout-cat-skd/releases/download/v1.0.0/SHA256SUMS.txt).
@@ -140,7 +140,9 @@ yang memvalidasi setiap soal (kategori, 5 opsi, bobot 0–5, gambar ada) lalu me
 2. Buat dan push tag: `git tag -a v1.0.1 -m "v1.0.1" && git push origin v1.0.1`.
 3. Workflow **Build aplikasi standalone** membuat draft Release berisi installer Windows, dan mengunggah APK Android
    serta DMG macOS sebagai artefak workflow. Lampirkan APK/DMG ke draft tersebut. Runner macOS GitHub kadang tidak
-   tersedia; DMG bisa dibuat di Mac dengan `npm run app:build`.
+   tersedia; DMG universal bisa dibuat di Mac mana pun (Intel atau Apple Silicon) dengan
+   `rustup target add aarch64-apple-darwin x86_64-apple-darwin` lalu
+   `npx tauri build --target universal-apple-darwin --bundles app dmg`.
 4. Tulis catatan rilis, publish, lalu perbarui tautan versi di bagian **Unduh Aplikasi** di atas.
 
 ## Catatan & batasan
