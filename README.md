@@ -8,6 +8,39 @@ Aplikasi tryout SKD CPNS 2026 yang berjalan **sepenuhnya offline** di perangkat:
 - Hasil, ambang batas KepmenPANRB 674/2026, riwayat nilai, pembahasan, dan peringkat antar-akun di perangkat yang sama.
 - Gratis, tanpa iklan, tanpa server: tidak ada pembelian, login online, maupun pengiriman data ke internet.
 
+<p align="center">
+  <a href="https://github.com/ramsis23/tryout-cat-skd/releases/latest"><img alt="Rilis terbaru" src="https://img.shields.io/github/v/release/ramsis23/tryout-cat-skd?label=rilis%20terbaru&color=1e3a8a"></a>
+  <a href="https://github.com/ramsis23/tryout-cat-skd/releases"><img alt="Jumlah unduhan" src="https://img.shields.io/github/downloads/ramsis23/tryout-cat-skd/total?label=diunduh&color=f59e0b"></a>
+</p>
+
+## 📥 Unduh Aplikasi
+
+Versi terbaru: **[v1.0.0](https://github.com/ramsis23/tryout-cat-skd/releases/tag/v1.0.0)**. Semua versi ada di halaman
+[Releases](https://github.com/ramsis23/tryout-cat-skd/releases).
+
+| Perangkat | Unduh | Ukuran | Catatan |
+|---|---|---|---|
+| 🪟 **Windows 10/11** (64-bit) | [**Installer .exe**](https://github.com/ramsis23/tryout-cat-skd/releases/download/v1.0.0/Simulasi.CAT.SKD_1.0.0_x64-setup.exe) | 4,8 MB | Disarankan |
+| 🪟 Windows (MSI) | [Installer .msi](https://github.com/ramsis23/tryout-cat-skd/releases/download/v1.0.0/Simulasi.CAT.SKD_1.0.0_x64_en-US.msi) | 6,1 MB | Untuk instalasi terkelola |
+| 🍎 **macOS 10.15+** | [**Disk image .dmg**](https://github.com/ramsis23/tryout-cat-skd/releases/download/v1.0.0/Simulasi.CAT.SKD_1.0.0_x64.dmg) | 6,1 MB | Intel. Apple Silicon (M1–M4) lewat Rosetta 2 |
+| 🤖 **Android 7.0+** | [**APK**](https://github.com/ramsis23/tryout-cat-skd/releases/download/v1.0.0/Simulasi.CAT.SKD_1.0.0_android.apk) | 29 MB | HP arm64 & armv7 |
+
+Checksum SHA-256: [`SHA256SUMS.txt`](https://github.com/ramsis23/tryout-cat-skd/releases/download/v1.0.0/SHA256SUMS.txt).
+
+<details>
+<summary><b>Muncul peringatan keamanan saat memasang?</b></summary>
+
+Aplikasi belum ditandatangani sertifikat developer berbayar, jadi sistem operasi menampilkan peringatan. Ini normal:
+
+- **Windows:** pada *"Windows protected your PC"*, klik **More info → Run anyway**.
+- **macOS:** seret aplikasi ke folder **Applications**. Pada pembukaan pertama, **klik kanan → Open → Open**. Di macOS 15 ke atas,
+  buka **System Settings → Privacy & Security → Open Anyway**.
+- **Android:** izinkan **"Install unknown apps"** untuk browser atau file manager yang dipakai membuka APK. Jika Play Protect
+  bertanya, pilih **Install anyway**.
+
+Data akun dan nilai disimpan di perangkat masing-masing (SQLite) dan tidak dikirim ke internet.
+</details>
+
 ## ☕ Traktir Kopi
 
 Aplikasi ini dibuat dan dirawat secara mandiri. Kalau bermanfaat untuk persiapan SKD-mu, sisihkan **seikhlasnya**
@@ -100,6 +133,15 @@ Sumber soal ada di `bank-src/`:
 
 Setelah mengubahnya, build ulang aplikasi: `npm run build` otomatis menjalankan `scripts/build-bank.mjs`
 yang memvalidasi setiap soal (kategori, 5 opsi, bobot 0–5, gambar ada) lalu menyalinnya ke `public/`.
+
+## Membuat rilis baru
+
+1. Naikkan versi di `package.json` dan `src-tauri/tauri.conf.json` (keduanya harus sama), lalu commit.
+2. Buat dan push tag: `git tag -a v1.0.1 -m "v1.0.1" && git push origin v1.0.1`.
+3. Workflow **Build aplikasi standalone** membuat draft Release berisi installer Windows, dan mengunggah APK Android
+   serta DMG macOS sebagai artefak workflow. Lampirkan APK/DMG ke draft tersebut. Runner macOS GitHub kadang tidak
+   tersedia; DMG bisa dibuat di Mac dengan `npm run app:build`.
+4. Tulis catatan rilis, publish, lalu perbarui tautan versi di bagian **Unduh Aplikasi** di atas.
 
 ## Catatan & batasan
 
