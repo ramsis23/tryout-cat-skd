@@ -1,0 +1,1031 @@
+{
+  "set": {
+    "slug": "tiu-deret-angka",
+    "title": "TIU Numerik · Deret Angka",
+    "description": "Melihat pola hubungan angka.",
+    "free_count": 5,
+    "sort_order": 10
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TIU",
+      "label": "TIU – Numerik Deret Angka",
+      "question": "Bilangan berikutnya dari deret 6, 18, 15, 27, 24, 36, 33, ... adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "36",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "30",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "42",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "45",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "39",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Polanya bergantian +12 lalu −3. Langkah berikutnya +12: 33 + 12 = 45."
+    },
+    {
+      "number": 2,
+      "category": "TIU",
+      "label": "TIU – Numerik Deret Angka",
+      "question": "Bilangan berikutnya dari deret 9, 28, 65, 126, 217, ... adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "308",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "346",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "343",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "345",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "344",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Setiap suku adalah pangkat tiga bilangan berurutan + 1: $2^3 + 1 = 9$, dan seterusnya. Suku berikutnya $7^3 + 1 = 344$."
+    },
+    {
+      "number": 3,
+      "category": "TIU",
+      "label": "TIU – Numerik Deret Angka",
+      "question": "Bilangan berikutnya dari deret 75, 73, 69, 63, 55, ... adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "65",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "43",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "45",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "41",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "47",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Suku berkurang 2, 4, 6, 8 (selalu bertambah 2). Pengurangan berikutnya 10, sehingga 55 − 10 = 45."
+    },
+    {
+      "number": 4,
+      "category": "TIU",
+      "label": "TIU – Numerik Deret Angka",
+      "question": "Bilangan yang tepat untuk menggantikan tanda tanya pada deret 28, 39, ?, 67, 84 adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "50",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "54",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "52",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "51",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "59",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Setiap suku adalah kuadrat bilangan berurutan + 3: 5² + 3 = 28, 6² + 3 = 39, sehingga suku ketiga 7² + 3 = 52."
+    },
+    {
+      "number": 5,
+      "category": "TIU",
+      "label": "TIU – Numerik Deret Angka",
+      "question": "Bilangan berikutnya dari deret 6, 7, 13, 20, 33, 53, ... adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "73",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "106",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "86",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "84",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "82",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Mulai suku ketiga, setiap suku adalah jumlah dua suku sebelumnya (6 + 7 = 13, dan seterusnya). Suku berikutnya 33 + 53 = 86."
+    },
+    {
+      "number": 6,
+      "category": "TIU",
+      "label": "TIU – Numerik Deret Angka",
+      "question": "Bilangan berikutnya dari deret 9, 6, 14, 12, 19, 24, 24, ... adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "53",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "48",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "50",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "44",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "29",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Deret ini gabungan dua deret yang berselang-seling. Suku ganjil bertambah 5 (9, 14, 19, 24); suku genap dikali 2 (6, 12, 24, ...). Suku berikutnya adalah suku genap: 48."
+    },
+    {
+      "number": 7,
+      "category": "TIU",
+      "label": "TIU – Numerik Deret Angka",
+      "question": "Bilangan berikutnya dari deret 6, 10, 18, 30, 46, ... adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "70",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "66",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "50",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "62",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "58",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Selisih antarsuku: 4, 8, 12, 16 (selalu bertambah 4). Selisih berikutnya 20, sehingga 46 + 20 = 66."
+    },
+    {
+      "number": 8,
+      "category": "TIU",
+      "label": "TIU – Numerik Deret Angka",
+      "question": "Bilangan berikutnya dari deret 7, 16, 34, 70, 142, ... adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "288",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "282",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "284",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "214",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "286",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Setiap suku diperoleh dari suku sebelumnya dikali 2 lalu ditambah 2: 142 × 2 + 2 = 286."
+    },
+    {
+      "number": 9,
+      "category": "TIU",
+      "label": "TIU – Numerik Deret Angka",
+      "question": "Bilangan berikutnya dari deret 3, 4, 8, 9, 18, 19, ... adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "20",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "39",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "37",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "38",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "36",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Polanya bergantian: +1, ×2, +1, ×2, +1. Langkah berikutnya ×2: 19 × 2 = 38."
+    },
+    {
+      "number": 10,
+      "category": "TIU",
+      "label": "TIU – Numerik Deret Angka",
+      "question": "Bilangan berikutnya dari deret 18, 24, 21, 27, 24, 30, 27, ... adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "24",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "36",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "39",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "33",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "30",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Polanya bergantian +6 lalu −3. Langkah berikutnya +6: 27 + 6 = 33."
+    },
+    {
+      "number": 11,
+      "category": "TIU",
+      "label": "TIU – Numerik Deret Angka",
+      "question": "Bilangan berikutnya dari deret 19, 28, 39, 52, 67, ... adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "82",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "81",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "84",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "85",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "86",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Setiap suku adalah kuadrat bilangan berurutan + 3: $4^2 + 3 = 19$, dan seterusnya. Suku berikutnya $9^2 + 3 = 84$."
+    },
+    {
+      "number": 12,
+      "category": "TIU",
+      "label": "TIU – Numerik Deret Angka",
+      "question": "Bilangan berikutnya dari deret 130, 128, 124, 118, 110, ... adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "104",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "100",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "102",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "120",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "98",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Suku berkurang 2, 4, 6, 8 (selalu bertambah 2). Pengurangan berikutnya 10, sehingga 110 − 10 = 100."
+    },
+    {
+      "number": 13,
+      "category": "TIU",
+      "label": "TIU – Numerik Deret Angka",
+      "question": "Bilangan yang tepat untuk menggantikan tanda tanya pada deret 3, 6, ?, 18, 27 adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "15",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "10",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "13",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "14",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "11",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Setiap suku adalah kuadrat bilangan berurutan + 2: 1² + 2 = 3, 2² + 2 = 6, sehingga suku ketiga 3² + 2 = 11."
+    },
+    {
+      "number": 14,
+      "category": "TIU",
+      "label": "TIU – Numerik Deret Angka",
+      "question": "Bilangan berikutnya dari deret 2, 4, 12, 48, 240, ... adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "1.440",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "1.320",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "1.680",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "1.560",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "1.200",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Setiap suku dikali bilangan yang bertambah satu: ×2, ×3, ×4, ×5. Langkah berikutnya ×6: 240 × 6 = 1.440."
+    },
+    {
+      "number": 15,
+      "category": "TIU",
+      "label": "TIU – Numerik Deret Angka",
+      "question": "Bilangan berikutnya dari deret 5, 6, 11, 17, 28, 45, ... adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "71",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "73",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "90",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "75",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "62",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Mulai suku ketiga, setiap suku adalah jumlah dua suku sebelumnya (5 + 6 = 11, dan seterusnya). Suku berikutnya 28 + 45 = 73."
+    },
+    {
+      "number": 16,
+      "category": "TIU",
+      "label": "TIU – Numerik Deret Angka",
+      "question": "Bilangan berikutnya dari deret 2, 2, 5, 7, 8, 12, 11, ... adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "13",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "20",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "17",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "15",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "14",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Deret ini gabungan dua deret yang berselang-seling. Suku ganjil bertambah 3 (2, 5, 8, 11); suku genap bertambah 5 (2, 7, 12, ...). Suku berikutnya adalah suku genap: 17."
+    },
+    {
+      "number": 17,
+      "category": "TIU",
+      "label": "TIU – Numerik Deret Angka",
+      "question": "Bilangan berikutnya dari deret 3, 6, 11, 18, 27, ... adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "38",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "40",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "42",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "36",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "30",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Selisih antarsuku: 3, 5, 7, 9 (selalu bertambah 2). Selisih berikutnya 11, sehingga 27 + 11 = 38."
+    },
+    {
+      "number": 18,
+      "category": "TIU",
+      "label": "TIU – Numerik Deret Angka",
+      "question": "Bilangan berikutnya dari deret 9, 20, 42, 86, 174, ... adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "262",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "350",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "348",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "352",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "346",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Setiap suku diperoleh dari suku sebelumnya dikali 2 lalu ditambah 2: 174 × 2 + 2 = 350."
+    },
+    {
+      "number": 19,
+      "category": "TIU",
+      "label": "TIU – Numerik Deret Angka",
+      "question": "Bilangan berikutnya dari deret 4, 9, 18, 23, 46, 51, ... adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "107",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "56",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "92",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "102",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "100",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Polanya bergantian: +5, ×2, +5, ×2, +5. Langkah berikutnya ×2: 51 × 2 = 102."
+    },
+    {
+      "number": 20,
+      "category": "TIU",
+      "label": "TIU – Numerik Deret Angka",
+      "question": "Bilangan berikutnya dari deret 5, 17, 11, 23, 17, 29, 23, ... adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "35",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "29",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "17",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "47",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "41",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Polanya bergantian +12 lalu −6. Langkah berikutnya +12: 23 + 12 = 35."
+    },
+    {
+      "number": 21,
+      "category": "TIU",
+      "label": "TIU – Numerik Deret Angka",
+      "question": "Bilangan berikutnya dari deret 23, 34, 47, 62, 79, ... adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "102",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "99",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "98",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "96",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "100",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Setiap suku adalah kuadrat bilangan berurutan − 2: $5^2 - 2 = 23$, dan seterusnya. Suku berikutnya $10^2 - 2 = 98$."
+    },
+    {
+      "number": 22,
+      "category": "TIU",
+      "label": "TIU – Numerik Deret Angka",
+      "question": "Bilangan berikutnya dari deret 95, 89, 77, 59, 35, ... adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "5",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "17",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "65",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "23",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "11",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Suku berkurang 6, 12, 18, 24 (selalu bertambah 6). Pengurangan berikutnya 30, sehingga 35 − 30 = 5."
+    },
+    {
+      "number": 23,
+      "category": "TIU",
+      "label": "TIU – Numerik Deret Angka",
+      "question": "Bilangan yang tepat untuk menggantikan tanda tanya pada deret 8, 13, ?, 29, 40 adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "16",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "22",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "19",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "24",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "20",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Setiap suku adalah kuadrat bilangan berurutan + 4: 2² + 4 = 8, 3² + 4 = 13, sehingga suku ketiga 4² + 4 = 20."
+    },
+    {
+      "number": 24,
+      "category": "TIU",
+      "label": "TIU – Numerik Deret Angka",
+      "question": "Bilangan berikutnya dari deret 1, 2, 6, 24, 120, ... adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "720",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "660",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "600",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "780",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "840",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Setiap suku dikali bilangan yang bertambah satu: ×2, ×3, ×4, ×5. Langkah berikutnya ×6: 120 × 6 = 720."
+    },
+    {
+      "number": 25,
+      "category": "TIU",
+      "label": "TIU – Numerik Deret Angka",
+      "question": "Bilangan berikutnya dari deret 5, 3, 8, 11, 19, 30, ... adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "49",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "51",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "60",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "45",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "41",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Mulai suku ketiga, setiap suku adalah jumlah dua suku sebelumnya (5 + 3 = 8, dan seterusnya). Suku berikutnya 19 + 30 = 49."
+    },
+    {
+      "number": 26,
+      "category": "TIU",
+      "label": "TIU – Numerik Deret Angka",
+      "question": "Bilangan berikutnya dari deret 5, 2, 7, 6, 9, 10, 11, ... adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "16",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "12",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "18",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "14",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "13",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Deret ini gabungan dua deret yang berselang-seling. Suku ganjil bertambah 2 (5, 7, 9, 11); suku genap bertambah 4 (2, 6, 10, ...). Suku berikutnya adalah suku genap: 14."
+    },
+    {
+      "number": 27,
+      "category": "TIU",
+      "label": "TIU – Numerik Deret Angka",
+      "question": "Bilangan berikutnya dari deret 3, 7, 12, 18, 25, ... adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "29",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "31",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "32",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "33",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "34",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Selisih antarsuku: 4, 5, 6, 7 (selalu bertambah 1). Selisih berikutnya 8, sehingga 25 + 8 = 33."
+    },
+    {
+      "number": 28,
+      "category": "TIU",
+      "label": "TIU – Numerik Deret Angka",
+      "question": "Bilangan berikutnya dari deret 1, 6, 21, 66, 201, ... adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "609",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "606",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "600",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "336",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "602",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Setiap suku diperoleh dari suku sebelumnya dikali 3 lalu ditambah 3: 201 × 3 + 3 = 606."
+    },
+    {
+      "number": 29,
+      "category": "TIU",
+      "label": "TIU – Numerik Deret Angka",
+      "question": "Bilangan berikutnya dari deret 3, 8, 24, 29, 87, 92, ... adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "281",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "266",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "97",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "273",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "276",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Polanya bergantian: +5, ×3, +5, ×3, +5. Langkah berikutnya ×3: 92 × 3 = 276."
+    },
+    {
+      "number": 30,
+      "category": "TIU",
+      "label": "TIU – Numerik Deret Angka",
+      "question": "Bilangan berikutnya dari deret 7, 16, 14, 23, 21, 30, 28, ... adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "26",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "35",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "30",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "41",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "37",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Polanya bergantian +9 lalu −2. Langkah berikutnya +9: 28 + 9 = 37."
+    }
+  ]
+}

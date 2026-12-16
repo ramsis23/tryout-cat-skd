@@ -1,0 +1,691 @@
+{
+  "set": {
+    "slug": "twk-integritas",
+    "title": "TWK · Integritas",
+    "description": "Keselarasan pikiran, perkataan, dan tindakan berdasarkan kejujuran, tanggung jawab, dan keteguhan moral.",
+    "free_count": 5,
+    "sort_order": 2
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Integritas paling tepat diartikan sebagai ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "kepatuhan mutlak terhadap perintah atasan dalam segala hal",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "keberanian mengambil risiko demi keuntungan pribadi",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "kemampuan menjaga citra diri di hadapan publik",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "keselarasan antara pikiran, perkataan, dan perbuatan yang dilandasi kejujuran dan nilai moral",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "kemampuan menyelesaikan pekerjaan secepat mungkin",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Integritas berarti konsisten antara apa yang dipikirkan, dikatakan, dan dilakukan berdasarkan kejujuran dan tanggung jawab moral, termasuk saat tidak diawasi."
+    },
+    {
+      "number": 2,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Berdasarkan UU Pemberantasan Tindak Pidana Korupsi, penerima gratifikasi yang berhubungan dengan jabatannya wajib melaporkannya kepada KPK paling lambat ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "7 hari kerja sejak gratifikasi diterima",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "14 hari kalender sejak gratifikasi diterima",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "akhir tahun anggaran berjalan",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "60 hari kerja sejak gratifikasi diterima",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "30 hari kerja sejak gratifikasi diterima",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Pasal 12C UU No. 20 Tahun 2001 menetapkan laporan gratifikasi kepada KPK paling lambat 30 hari kerja sejak tanggal gratifikasi diterima."
+    },
+    {
+      "number": 3,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Seorang pegawai bagian pengadaan diminta menilai penawaran dari perusahaan milik adik kandungnya. Tindakan yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menyatakan adanya benturan kepentingan dan mengundurkan diri dari penilaian penawaran itu",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "menyerahkan penilaian kepada adiknya sendiri",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "tetap menilai karena ia yakin dapat bersikap objektif",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "memberi nilai rendah kepada perusahaan adiknya agar terlihat netral",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "meminta adiknya menarik penawaran tanpa memberi tahu atasan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Hubungan keluarga menimbulkan benturan kepentingan. Langkah yang benar adalah mengungkapkannya dan tidak terlibat dalam keputusan agar proses tetap objektif."
+    },
+    {
+      "number": 4,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Nilai-nilai antikorupsi yang disosialisasikan KPK berjumlah sembilan. Kelompok yang seluruhnya termasuk nilai tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "sederhana, kerja keras, ambisius, adil, dan jujur",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "tanggung jawab, loyal kepada atasan, berani, dan hemat",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "peduli, populer, mandiri, adil, dan berani",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "jujur, kaya, pintar, disiplin, dan tanggung jawab",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "jujur, peduli, mandiri, disiplin, dan tanggung jawab",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Sembilan nilai antikorupsi KPK: jujur, peduli, mandiri, disiplin, tanggung jawab, kerja keras, sederhana, berani, dan adil."
+    },
+    {
+      "number": 5,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Akronim nilai dasar ASN \"BerAKHLAK\" terdiri atas ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Berorientasi Prestasi, Akuntabel, Kompeten, Hemat, Loyal, Adil, Kreatif",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Bertanggung jawab, Amanah, Kreatif, Harmonis, Loyal, Aktif, Kompeten",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Berorientasi Pelayanan, Akuntabel, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Berintegritas, Adil, Kompeten, Humanis, Lugas, Aktif, Kolaboratif",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Berorientasi Pelayanan, Amanah, Kreatif, Harmonis, Lugas, Adaptif, Kompeten",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Core values ASN BerAKHLAK adalah Berorientasi Pelayanan, Akuntabel, Kompeten, Harmonis, Loyal, Adaptif, dan Kolaboratif."
+    },
+    {
+      "number": 6,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Rani menemukan kesalahan input data yang ia buat sendiri dalam laporan yang sudah dikirim ke pimpinan. Belum ada yang menyadari kesalahan itu. Sikap yang menunjukkan integritas adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "membiarkannya karena belum ada yang menyadari",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "segera melaporkan kesalahan tersebut dan mengirimkan perbaikan",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "menyalahkan sistem aplikasi sebagai penyebab kesalahan",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "memperbaiki diam-diam di arsip tanpa memberi tahu pimpinan",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "menunggu sampai ada yang menanyakan baru memperbaiki",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Integritas menuntut kejujuran dan tanggung jawab atas kesalahan sendiri, termasuk ketika tidak ada yang mengetahuinya."
+    },
+    {
+      "number": 7,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Pemberian berikut yang paling tepat dikategorikan sebagai gratifikasi yang wajib ditolak atau dilaporkan oleh petugas perizinan adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "diskon yang berlaku untuk seluruh pelanggan sebuah toko",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "hadiah ulang tahun dari orang tua petugas",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "bingkisan dari pemohon izin yang berkasnya sedang diproses petugas tersebut",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "honor resmi sebagai narasumber sesuai ketentuan",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "doorprize dari undian terbuka dalam acara umum",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Pemberian dari pihak yang sedang berurusan dengan jabatan penerima berpotensi memengaruhi keputusan sehingga termasuk gratifikasi yang dilarang."
+    },
+    {
+      "number": 8,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Tindakan pegawai yang melaporkan dugaan penyimpangan di instansinya melalui saluran pengaduan resmi disebut ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "lobbying",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "nepotisme",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "whistleblowing",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "mark up",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "kolusi",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Whistleblowing adalah pelaporan dugaan pelanggaran oleh orang dalam organisasi melalui saluran yang tersedia, dan pelapor perlu dilindungi."
+    },
+    {
+      "number": 9,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Seorang pejabat mengangkat keponakannya sebagai tenaga honorer tanpa seleksi, padahal ada pelamar lain yang lebih memenuhi syarat. Perbuatan tersebut termasuk ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "desentralisasi",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "nepotisme",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "meritokrasi",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "akuntabilitas",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "profesionalisme",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Nepotisme adalah perbuatan menguntungkan keluarga atau kerabat dalam jabatan dan kesempatan kerja dengan mengabaikan prinsip kesetaraan dan kompetensi."
+    },
+    {
+      "number": 10,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Seorang pegawai diminta rekannya menandatangani daftar hadir rapat atas nama rekan tersebut yang tidak hadir. Sikap yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menolak dengan sopan dan menyarankan rekannya menyampaikan izin secara resmi",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "menandatangani karena hanya formalitas",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "menandatangani asalkan rekannya membayar biaya konsumsi",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "menandatangani lalu melaporkannya kepada atasan",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "menyerahkan daftar hadir agar ditandatangani orang lain",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Menandatangani atas nama orang lain adalah pemalsuan kehadiran. Menolak dengan sopan dan mengarahkan ke prosedur izin menjaga integritas sekaligus hubungan kerja."
+    },
+    {
+      "number": 11,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Seorang auditor menerima tawaran liburan gratis dari pihak yang sedang ia periksa. Dampak paling serius jika tawaran itu diterima adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "independensi dan objektivitas hasil pemeriksaan diragukan",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "pemeriksaan selesai lebih cepat dari jadwal",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "biaya perjalanan dinas instansi meningkat",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "auditor menjadi lebih akrab dengan pihak yang diperiksa",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "auditor kehilangan jatah cuti tahunan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Fasilitas dari pihak yang diperiksa menimbulkan konflik kepentingan sehingga hasil audit dapat dianggap tidak objektif."
+    },
+    {
+      "number": 12,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Perilaku berikut yang mencerminkan nilai \"sederhana\" dalam budaya antikorupsi adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "bekerja seadanya agar tidak terlihat menonjol",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "hidup sesuai kemampuan dan tidak memaksakan gaya hidup mewah",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "menolak semua fasilitas resmi kantor",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "tidak mau mengikuti perkembangan teknologi",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "menghindari pergaulan dengan rekan kerja",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Hidup sederhana berarti menyesuaikan gaya hidup dengan kemampuan, sehingga mengurangi dorongan untuk memperoleh penghasilan secara tidak sah."
+    },
+    {
+      "number": 13,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Seorang pegawai menggunakan mobil dinas untuk mengantar keluarganya berlibur di akhir pekan. Perbuatan tersebut merupakan ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "hak pegawai karena mobil itu dipegang olehnya",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "bentuk penghematan anggaran perjalanan",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "pelanggaran ringan yang tidak perlu ditindak",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "penyalahgunaan aset negara untuk kepentingan pribadi",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "pemanfaatan fasilitas yang wajar bagi pegawai",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Aset negara digunakan hanya untuk kepentingan dinas. Memakainya untuk keperluan pribadi adalah penyalahgunaan fasilitas negara."
+    },
+    {
+      "number": 14,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Ketika ditawari \"uang pelicin\" agar berkas sebuah permohonan diproses lebih dahulu, petugas layanan sebaiknya ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "meminta pemohon memberikan uangnya kepada atasan",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "menerima asalkan berkas pemohon lain tidak terlambat",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "menolak dan sengaja memperlambat berkas pemohon itu",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "menerima lalu membagi uangnya dengan rekan sekerja",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "menolak tawaran itu dan memproses berkas sesuai urutan dan standar pelayanan",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Uang pelicin adalah bentuk suap. Petugas wajib menolak dan tetap melayani sesuai standar, tanpa membalas dengan memperlambat layanan."
+    },
+    {
+      "number": 15,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Akuntabilitas dalam penyelenggaraan pemerintahan berarti ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "anggaran dapat digunakan bebas asalkan program berjalan",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "laporan kegiatan cukup disimpan sebagai arsip internal",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "keputusan pimpinan tidak perlu dijelaskan kepada masyarakat",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "pegawai hanya bertanggung jawab kepada atasan langsung",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "setiap kegiatan dan hasilnya dapat dipertanggungjawabkan kepada publik sesuai ketentuan",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Akuntabel berarti mampu mempertanggungjawabkan proses, penggunaan sumber daya, dan hasil kerja secara terbuka sesuai aturan."
+    },
+    {
+      "number": 16,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Dalam ujian sertifikasi, Bayu melihat rekannya menyontek melalui ponsel. Tindakan yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "merekam rekannya lalu menyebarkannya di media sosial",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "menegur rekannya dengan suara keras di tengah ujian",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "membiarkan karena bukan urusannya",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "melaporkan kejadian itu kepada pengawas ujian sesuai prosedur",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "ikut melihat jawaban rekannya agar nilainya tidak tertinggal",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Melapor kepada pengawas menjaga kejujuran ujian tanpa mengganggu peserta lain atau mempermalukan rekan di ruang publik."
+    },
+    {
+      "number": 17,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Pernyataan berikut yang paling tepat tentang hubungan integritas dan kepercayaan publik terhadap instansi pemerintah adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "kepercayaan publik hanya ditentukan oleh kemewahan gedung kantor",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "integritas pegawai menumbuhkan kepercayaan publik terhadap layanan instansi",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "integritas hanya penting bagi pejabat tinggi",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "integritas pegawai tidak berpengaruh selama target tercapai",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "kepercayaan publik dapat dibangun cukup dengan iklan layanan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Publik percaya kepada instansi yang pegawainya jujur, konsisten, dan dapat dipertanggungjawabkan. Integritas berlaku bagi seluruh pegawai."
+    },
+    {
+      "number": 18,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Seorang pegawai ditugasi menyusun laporan capaian kinerja. Target belum tercapai, dan atasannya menyarankan agar angka capaian \"dibulatkan ke atas\". Sikap yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "melaporkan capaian sesuai data dan menyertakan penjelasan kendala serta rencana perbaikan",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "menaikkan angka sesuai saran atasan agar unit terlihat baik",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "mengganti indikator kinerja agar angkanya terlihat tercapai",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "tidak menyusun laporan sampai target tercapai",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "menyerahkan penyusunan laporan kepada rekan lain",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Laporan kinerja harus jujur dan sesuai data. Kendala dijelaskan beserta rencana perbaikan, bukan dengan mengubah angka."
+    },
+    {
+      "number": 19,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Perbuatan yang termasuk kolusi adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "pegawai mengusulkan inovasi bersama komunitas warga",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "instansi menandatangani nota kesepahaman secara terbuka",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "pegawai bekerja sama lintas unit menyelesaikan program prioritas",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "pegawai dan rekanan bersekongkol mengatur pemenang lelang sehingga merugikan negara",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "pemerintah daerah bermitra dengan perguruan tinggi untuk riset",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Kolusi adalah permufakatan atau kerja sama secara melawan hukum antarpenyelenggara negara atau dengan pihak lain yang merugikan orang lain, masyarakat, atau negara."
+    },
+    {
+      "number": 20,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Sebuah kantor memasang daftar tarif dan waktu penyelesaian layanan di ruang tunggu serta di laman resminya. Kebijakan tersebut paling tepat dimaksudkan untuk ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "membatasi jumlah warga yang datang ke kantor",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "menggantikan kewajiban petugas memberi penjelasan",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "mewujudkan transparansi sehingga peluang pungutan liar berkurang",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "mengurangi beban kerja petugas loket",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "menambah dekorasi ruang tunggu kantor",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Keterbukaan informasi tarif dan waktu layanan membuat warga mengetahui haknya, sehingga praktik pungutan liar lebih sulit terjadi."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-slate-100 text-slate-900 antialiased;
+}
+
+/* Konten soal yang dilindungi (ujian, pembahasan, latihan): tidak bisa diseleksi,
+   tekan-lama di ponsel tidak memunculkan menu salin/simpan gambar, gambar tidak bisa diseret. */
+.guarded {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+.guarded img {
+  -webkit-user-drag: none;
+  pointer-events: none;
+}
+
+/* Soal ujian & pembahasan tidak ikut tercetak (Ctrl+P / menu Cetak). */
+@media print {
+  .exam-content,
+  .guarded {
+    display: none !important;
+  }
+  body:has(.guarded)::before {
+    content: "Halaman ini dilindungi dan tidak dapat dicetak.";
+    display: block;
+    padding: 2rem;
+    font-size: 1.25rem;
+  }
+}

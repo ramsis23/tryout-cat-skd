@@ -1,0 +1,1031 @@
+{
+  "set": {
+    "slug": "tiu-soal-cerita",
+    "title": "TIU Numerik · Soal Cerita",
+    "description": "Analisis kuantitatif dari informasi dalam cerita.",
+    "free_count": 5,
+    "sort_order": 12
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Sebuah proyek dapat diselesaikan oleh 11 pekerja dalam 36 hari. Agar proyek selesai dalam 11 hari, banyak pekerja tambahan yang diperlukan adalah ... (kemampuan setiap pekerja sama)",
+      "options": [
+        {
+          "key": "A",
+          "text": "23 orang",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "36 orang",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "4 orang",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "21 orang",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "25 orang",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Perbandingan berbalik nilai: 11 × 36 = n × 11, sehingga n = 36 pekerja. Tambahan pekerja = 36 − 11 = 25 orang."
+    },
+    {
+      "number": 2,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Rata-rata berat badan 7 orang anggota tim adalah 79 kg. Jika satu anggota keluar dari tim, rata-rata berat badan anggota yang tersisa menjadi 76 kg. Berat badan anggota yang keluar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "79 kg",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "94 kg",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "99 kg",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "97 kg",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "118 kg",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Jumlah berat awal = 7 × 79 = 553 kg. Jumlah berat 6 orang tersisa = 6 × 76 = 456 kg. Berat anggota yang keluar = 553 − 456 = 97 kg."
+    },
+    {
+      "number": 3,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Budi berangkat pukul 07.00 dengan sepeda motor berkecepatan tetap 40 km/jam. Wati berangkat dari tempat yang sama pukul 08.00 melalui rute yang sama dengan kecepatan tetap 60 km/jam. Wati akan menyusul Budi pada ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "pukul 10.00",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "pukul 09.00",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "pukul 11.00",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "pukul 10.30",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "pukul 09.30",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Saat Wati berangkat, Budi sudah menempuh 40 × 1 jam = 40 km. Selisih kecepatan 20 km/jam, sehingga waktu menyusul = 40 : 20 = 2 jam (120 menit). Jadi Wati menyusul pukul 10.00."
+    },
+    {
+      "number": 4,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Sebuah sepatu berharga Rp470.000 mendapat diskon 20%, kemudian diberi diskon tambahan 5% dari harga setelah diskon pertama. Harga yang harus dibayar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rp367.200",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Rp368.950",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Rp357.200",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Rp352.500",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Rp376.000",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Setelah diskon pertama: 80% × Rp470.000 = Rp376.000. Setelah diskon kedua: 95% × Rp376.000 = Rp357.200. Diskon bertingkat tidak sama dengan diskon 25% sekaligus (Rp352.500)."
+    },
+    {
+      "number": 5,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Seorang pedagang membeli sebuah barang seharga Rp100.000 dan menjualnya seharga Rp112.000. Persentase keuntungan pedagang tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "10%",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "12%",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "22%",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "17%",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "7%",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Untung = Rp112.000 − Rp100.000 = Rp12.000. Persentase untung dihitung dari harga beli: $\\dfrac{12.000}{100.000} \\times 100\\% = 12\\%$."
+    },
+    {
+      "number": 6,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Yusuf dapat menyelesaikan pengecatan sebuah ruangan dalam 9 hari, sedangkan Eko dapat menyelesaikan pekerjaan yang sama dalam 18 hari. Jika mereka bekerja bersama-sama, pekerjaan tersebut selesai dalam waktu ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "6 hari",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "13 hari",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "9 hari",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "5 hari",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "8 hari",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Dalam sehari mereka menyelesaikan $\\dfrac{1}{9} + \\dfrac{1}{18} = \\dfrac{2}{18} + \\dfrac{1}{18} = \\dfrac{3}{18} = \\dfrac{1}{6}$ bagian pekerjaan. Jadi seluruh pekerjaan selesai dalam 6 hari."
+    },
+    {
+      "number": 7,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Oki menabung Rp5.000.000 di bank dengan bunga tunggal 10% per tahun. Besar tabungan Oki setelah 9 bulan adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rp5.275.000",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Rp5.500.000",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Rp5.375.000",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Rp375.000",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Rp5.750.000",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Bunga 9 bulan = 9/12 × 10% × Rp5.000.000 = Rp375.000. Tabungan akhir = Rp5.000.000 + Rp375.000 = Rp5.375.000."
+    },
+    {
+      "number": 8,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Sebuah mobil menempuh perjalanan dari kota P ke kota Q dengan kecepatan rata-rata 50 km/jam dan kembali dari Q ke P melalui jalan yang sama dengan kecepatan rata-rata 75 km/jam. Kecepatan rata-rata untuk seluruh perjalanan pulang-pergi adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "65 km/jam",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "56 km/jam",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "62 km/jam",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "60 km/jam",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "64 km/jam",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Misalkan jarak P–Q $= s$. Waktu total $= \\dfrac{s}{50} + \\dfrac{s}{75}$. Kecepatan rata-rata $= \\dfrac{2s}{\\text{waktu total}} = \\dfrac{2 \\times 50 \\times 75}{50 + 75} = 60$ km/jam. Bukan rata-rata biasa $\\dfrac{50 + 75}{2}$, karena waktu tempuh kedua arah berbeda."
+    },
+    {
+      "number": 9,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Perbandingan umur Zahra dan Sari saat ini adalah 7 : 3. 5 tahun lagi, perbandingan umur mereka menjadi 2 : 1. Umur Zahra saat ini adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "30 tahun",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "35 tahun",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "37 tahun",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "15 tahun",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "20 tahun",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Misalkan umur sekarang $7k$ dan $3k$. Maka $\\dfrac{7k + 5}{3k + 5} = \\dfrac{2}{1}$, sehingga $1(7k + 5) = 2(3k + 5)$ dan diperoleh $k = 5$. Umur Zahra sekarang $7 \\times 5 = 35$ tahun."
+    },
+    {
+      "number": 10,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Sebuah proyek dapat diselesaikan oleh 9 pekerja dalam 13 hari. Agar proyek selesai dalam 9 hari, banyak pekerja tambahan yang diperlukan adalah ... (kemampuan setiap pekerja sama)",
+      "options": [
+        {
+          "key": "A",
+          "text": "7 orang",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "8 orang",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "13 orang",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "6 orang",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "4 orang",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Perbandingan berbalik nilai: 9 × 13 = n × 9, sehingga n = 13 pekerja. Tambahan pekerja = 13 − 9 = 4 orang."
+    },
+    {
+      "number": 11,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Rata-rata nilai ujian 6 siswa adalah 61. Setelah nilai seorang siswa baru ditambahkan, rata-ratanya menjadi 62. Nilai siswa baru tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "64",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "62",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "74",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "69",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "68",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Jumlah nilai awal = 6 × 61 = 366. Jumlah nilai setelah ditambah = 7 × 62 = 434. Nilai siswa baru = 434 − 366 = 68."
+    },
+    {
+      "number": 12,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Rudi berangkat pukul 08.00 dengan sepeda motor berkecepatan tetap 45 km/jam. Gita berangkat dari tempat yang sama pukul 08.30 melalui rute yang sama dengan kecepatan tetap 75 km/jam. Gita akan menyusul Rudi pada ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "pukul 10.15",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "pukul 08.15",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "pukul 08.45",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "pukul 09.15",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "pukul 09.45",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Saat Gita berangkat, Rudi sudah menempuh 45 × 0,5 jam = 22,5 km. Selisih kecepatan 30 km/jam, sehingga waktu menyusul = 22,5 : 30 = 0,75 jam (45 menit). Jadi Gita menyusul pukul 09.15."
+    },
+    {
+      "number": 13,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Sebuah sepatu berharga Rp550.000 mendapat diskon 20%, kemudian diberi diskon tambahan 20% dari harga setelah diskon pertama. Harga yang harus dibayar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rp407.000",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Rp352.000",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Rp440.000",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Rp330.000",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Rp347.000",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Setelah diskon pertama: 80% × Rp550.000 = Rp440.000. Setelah diskon kedua: 80% × Rp440.000 = Rp352.000. Diskon bertingkat tidak sama dengan diskon 40% sekaligus (Rp330.000)."
+    },
+    {
+      "number": 14,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Seorang pedagang membeli sebuah barang seharga Rp420.000 dan menjualnya seharga Rp470.400. Persentase keuntungan pedagang tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "112%",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "7%",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "17%",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "12%",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "10%",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Untung = Rp470.400 − Rp420.000 = Rp50.400. Persentase untung dihitung dari harga beli: $\\dfrac{50.400}{420.000} \\times 100\\% = 12\\%$."
+    },
+    {
+      "number": 15,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Oki dapat menyelesaikan pengecatan sebuah ruangan dalam 12 hari, sedangkan Dewi dapat menyelesaikan pekerjaan yang sama dalam 4 hari. Jika mereka bekerja bersama-sama, pekerjaan tersebut selesai dalam waktu ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "5 hari",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "8 hari",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "1 hari",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "2 hari",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "3 hari",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Dalam sehari mereka menyelesaikan $\\dfrac{1}{12} + \\dfrac{1}{4} = \\dfrac{1}{12} + \\dfrac{3}{12} = \\dfrac{4}{12} = \\dfrac{1}{3}$ bagian pekerjaan. Jadi seluruh pekerjaan selesai dalam 3 hari."
+    },
+    {
+      "number": 16,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Eko menabung Rp9.000.000 di bank dengan bunga tunggal 12% per tahun. Besar tabungan Eko setelah 3 bulan adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rp9.540.000",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Rp10.080.000",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Rp9.270.000",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Rp9.320.000",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Rp270.000",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Bunga 3 bulan = 3/12 × 12% × Rp9.000.000 = Rp270.000. Tabungan akhir = Rp9.000.000 + Rp270.000 = Rp9.270.000."
+    },
+    {
+      "number": 17,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Sebuah mobil menempuh perjalanan dari kota P ke kota Q dengan kecepatan rata-rata 36 km/jam dan kembali dari Q ke P melalui jalan yang sama dengan kecepatan rata-rata 45 km/jam. Kecepatan rata-rata untuk seluruh perjalanan pulang-pergi adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "40 km/jam",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "44 km/jam",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "36 km/jam",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "38 km/jam",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "41 km/jam",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Misalkan jarak P–Q $= s$. Waktu total $= \\dfrac{s}{36} + \\dfrac{s}{45}$. Kecepatan rata-rata $= \\dfrac{2s}{\\text{waktu total}} = \\dfrac{2 \\times 36 \\times 45}{36 + 45} = 40$ km/jam. Bukan rata-rata biasa $\\dfrac{36 + 45}{2}$, karena waktu tempuh kedua arah berbeda."
+    },
+    {
+      "number": 18,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Perbandingan umur Dewi dan Hana saat ini adalah 7 : 1. 5 tahun lagi, perbandingan umur mereka menjadi 9 : 2. Umur Dewi saat ini adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "44 tahun",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "45 tahun",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "49 tahun",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "7 tahun",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "12 tahun",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Misalkan umur sekarang $7k$ dan $1k$. Maka $\\dfrac{7k + 5}{1k + 5} = \\dfrac{9}{2}$, sehingga $2(7k + 5) = 9(1k + 5)$ dan diperoleh $k = 7$. Umur Dewi sekarang $7 \\times 7 = 49$ tahun."
+    },
+    {
+      "number": 19,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Sebuah proyek dapat diselesaikan oleh 14 pekerja dalam 34 hari. Agar proyek selesai dalam 7 hari, banyak pekerja tambahan yang diperlukan adalah ... (kemampuan setiap pekerja sama)",
+      "options": [
+        {
+          "key": "A",
+          "text": "3 orang",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "54 orang",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "68 orang",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "27 orang",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "52 orang",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Perbandingan berbalik nilai: 14 × 34 = n × 7, sehingga n = 68 pekerja. Tambahan pekerja = 68 − 14 = 54 orang."
+    },
+    {
+      "number": 20,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Rata-rata nilai ujian 8 siswa adalah 53. Setelah nilai seorang siswa baru ditambahkan, rata-ratanya menjadi 51. Nilai siswa baru tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "35",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "33",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "51",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "43",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "31",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Jumlah nilai awal = 8 × 53 = 424. Jumlah nilai setelah ditambah = 9 × 51 = 459. Nilai siswa baru = 459 − 424 = 35."
+    },
+    {
+      "number": 21,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Made berangkat pukul 07.00 dengan sepeda motor berkecepatan tetap 45 km/jam. Fajar berangkat dari tempat yang sama pukul 07.30 melalui rute yang sama dengan kecepatan tetap 75 km/jam. Fajar akan menyusul Made pada ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "pukul 09.15",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "pukul 07.15",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "pukul 08.15",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "pukul 07.45",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "pukul 08.45",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Saat Fajar berangkat, Made sudah menempuh 45 × 0,5 jam = 22,5 km. Selisih kecepatan 30 km/jam, sehingga waktu menyusul = 22,5 : 30 = 0,75 jam (45 menit). Jadi Fajar menyusul pukul 08.15."
+    },
+    {
+      "number": 22,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Sebuah sepatu berharga Rp270.000 mendapat diskon 20%, kemudian diberi diskon tambahan 20% dari harga setelah diskon pertama. Harga yang harus dibayar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rp162.800",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Rp199.800",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Rp216.000",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Rp172.800",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Rp162.000",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Setelah diskon pertama: 80% × Rp270.000 = Rp216.000. Setelah diskon kedua: 80% × Rp216.000 = Rp172.800. Diskon bertingkat tidak sama dengan diskon 40% sekaligus (Rp162.000)."
+    },
+    {
+      "number": 23,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Seorang pedagang membeli sebuah barang seharga Rp280.000 dan menjualnya seharga Rp302.400. Persentase keuntungan pedagang tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "8%",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "108%",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "13%",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "3%",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "18%",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Untung = Rp302.400 − Rp280.000 = Rp22.400. Persentase untung dihitung dari harga beli: $\\dfrac{22.400}{280.000} \\times 100\\% = 8\\%$."
+    },
+    {
+      "number": 24,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Sebuah kotak berisi 3 bola merah, 4 bola biru, dan 2 bola hijau. Dua bola diambil sekaligus secara acak. Peluang terambil keduanya bola merah adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$\\dfrac{1}{4}$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$\\dfrac{1}{3}$",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "$\\dfrac{1}{9}$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$\\dfrac{1}{18}$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "$\\dfrac{1}{12}$",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Banyak cara mengambil 2 bola merah $= C(3,2) = 3$. Banyak cara mengambil 2 bola dari 9 bola $= C(9,2) = 36$. Peluangnya $\\dfrac{3}{36} = \\dfrac{1}{12}$."
+    },
+    {
+      "number": 25,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Rudi dapat menyelesaikan pengecatan sebuah ruangan dalam 20 hari, sedangkan Citra dapat menyelesaikan pekerjaan yang sama dalam 30 hari. Jika mereka bekerja bersama-sama, pekerjaan tersebut selesai dalam waktu ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "13 hari",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "12 hari",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "25 hari",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "10 hari",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "19 hari",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Dalam sehari mereka menyelesaikan $\\dfrac{1}{20} + \\dfrac{1}{30} = \\dfrac{3}{60} + \\dfrac{2}{60} = \\dfrac{5}{60} = \\dfrac{1}{12}$ bagian pekerjaan. Jadi seluruh pekerjaan selesai dalam 12 hari."
+    },
+    {
+      "number": 26,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Made menabung Rp1.000.000 di bank dengan bunga tunggal 6% per tahun. Besar tabungan Made setelah 10 bulan adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rp1.100.000",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Rp1.050.000",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Rp1.060.000",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Rp50.000",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Rp1.000.000",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Bunga 10 bulan = 10/12 × 6% × Rp1.000.000 = Rp50.000. Tabungan akhir = Rp1.000.000 + Rp50.000 = Rp1.050.000."
+    },
+    {
+      "number": 27,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Perbandingan umur Made dan Dewi saat ini adalah 5 : 1. 10 tahun lagi, perbandingan umur mereka menjadi 15 : 7. Umur Made saat ini adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "30 tahun",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "18 tahun",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "14 tahun",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "10 tahun",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "20 tahun",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Misalkan umur sekarang $5k$ dan $1k$. Maka $\\dfrac{5k + 10}{1k + 10} = \\dfrac{15}{7}$, sehingga $7(5k + 10) = 15(1k + 10)$ dan diperoleh $k = 4$. Umur Made sekarang $5 \\times 4 = 20$ tahun."
+    },
+    {
+      "number": 28,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Sebuah proyek dapat diselesaikan oleh 20 pekerja dalam 32 hari. Agar proyek selesai dalam 8 hari, banyak pekerja tambahan yang diperlukan adalah ... (kemampuan setiap pekerja sama)",
+      "options": [
+        {
+          "key": "A",
+          "text": "24 orang",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "6 orang",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "80 orang",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "60 orang",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "62 orang",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Perbandingan berbalik nilai: 20 × 32 = n × 8, sehingga n = 80 pekerja. Tambahan pekerja = 80 − 20 = 60 orang."
+    },
+    {
+      "number": 29,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Rata-rata berat badan 6 orang anggota tim adalah 56 kg. Jika satu anggota keluar dari tim, rata-rata berat badan anggota yang tersisa menjadi 55 kg. Berat badan anggota yang keluar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "56 kg",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "60 kg",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "61 kg",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "63 kg",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "67 kg",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Jumlah berat awal = 6 × 56 = 336 kg. Jumlah berat 5 orang tersisa = 5 × 55 = 275 kg. Berat anggota yang keluar = 336 − 275 = 61 kg."
+    },
+    {
+      "number": 30,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Fajar berangkat pukul 08.00 dengan sepeda motor berkecepatan tetap 50 km/jam. Andi berangkat dari tempat yang sama pukul 08.30 melalui rute yang sama dengan kecepatan tetap 60 km/jam. Andi akan menyusul Fajar pada ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "pukul 11.00",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "pukul 12.00",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "pukul 10.30",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "pukul 10.00",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "pukul 11.30",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Saat Andi berangkat, Fajar sudah menempuh 50 × 0,5 jam = 25 km. Selisih kecepatan 10 km/jam, sehingga waktu menyusul = 25 : 10 = 2,5 jam (150 menit). Jadi Andi menyusul pukul 11.00."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "cat-skd-standalone",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "bank": "node scripts/build-bank.mjs",
+    "bank:sync": "node scripts/sync-bank.mjs",
+    "dev": "npm run bank && next dev",
+    "build": "npm run bank && next build",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "tauri": "tauri",
+    "app:dev": "tauri dev",
+    "app:build": "tauri build",
+    "android:init": "tauri android init",
+    "android:dev": "tauri android dev",
+    "android:build": "tauri android build --apk"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.13.0",
+    "@tauri-apps/plugin-opener": "~2.7.3",
+    "@tauri-apps/plugin-sql": "~2.6.0",
+    "katex": "^0.19.1",
+    "lucide-react": "^1.91.0",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "sql.js": "^1.17.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@tauri-apps/cli": "^2.13.1",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/sql.js": "^1.4.11",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  }
+}

@@ -1,0 +1,691 @@
+{
+  "set": {
+    "slug": "twk-empat-konsensus",
+    "title": "TWK · Empat Konsensus Kebangsaan",
+    "description": "Pancasila, UUD NRI 1945, NKRI, dan Bhinneka Tunggal Ika sebagai landasan hidup berbangsa dan bernegara.",
+    "free_count": 5,
+    "sort_order": 4
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Empat konsensus kebangsaan dalam KepmenPANRB Nomor 674 Tahun 2026 terdiri atas ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "UUD NRI 1945, wawasan nusantara, NKRI, dan otonomi daerah",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Pancasila, UUD NRI 1945, Proklamasi, dan Sumpah Pemuda",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Pancasila, Garuda Pancasila, bendera Merah Putih, dan Indonesia Raya",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Pancasila, UUD NRI 1945, NKRI, dan Bhinneka Tunggal Ika",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Pancasila, Sumpah Pemuda, NKRI, dan Bhinneka Tunggal Ika",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Materi TWK menyebut empat konsensus kebangsaan: Pancasila, Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Negara Kesatuan Republik Indonesia, dan Bhinneka Tunggal Ika."
+    },
+    {
+      "number": 2,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Pancasila ditetapkan sebagai dasar negara bersamaan dengan pengesahan UUD 1945 oleh PPKI pada tanggal ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "22 Juni 1945",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "17 Agustus 1945",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "29 Mei 1945",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "1 Juni 1945",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "18 Agustus 1945",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. PPKI mengesahkan UUD 1945, yang dalam Pembukaannya memuat rumusan Pancasila, pada sidang 18 Agustus 1945. Tanggal 1 Juni 1945 diperingati sebagai Hari Lahir Pancasila."
+    },
+    {
+      "number": 3,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Perubahan rumusan sila pertama dari Piagam Jakarta menjadi \"Ketuhanan Yang Maha Esa\" menunjukkan sikap para pendiri bangsa yang ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menolak peran agama dalam kehidupan bernegara",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "mengutamakan kepentingan golongan mayoritas",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "mengikuti tekanan pemerintah pendudukan Jepang",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "ingin mempercepat pembubaran PPKI",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "mengutamakan persatuan dan kesatuan bangsa di atas kepentingan golongan",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Perubahan itu diterima demi menjaga persatuan seluruh bangsa Indonesia yang majemuk, tanpa menghilangkan nilai ketuhanan."
+    },
+    {
+      "number": 4,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Bunyi Pasal 1 ayat (1) UUD NRI 1945 adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bentuk negara kesatuan tidak dapat dilakukan perubahan.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Negara Indonesia adalah negara hukum.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Negara Indonesia adalah negara kepulauan yang berciri nusantara.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Negara Indonesia ialah Negara Kesatuan, yang berbentuk Republik.",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Pasal 1 ayat (1): bentuk negara kesatuan dan bentuk pemerintahan republik. Ayat (2) tentang kedaulatan rakyat, ayat (3) tentang negara hukum."
+    },
+    {
+      "number": 5,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Ketentuan UUD NRI 1945 yang menyatakan bahwa khusus mengenai bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan terdapat dalam ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pasal 1 ayat (1)",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Pasal 37 ayat (5)",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Pasal 36A",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Pasal 25A",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Pasal 18 ayat (1)",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Pasal 37 ayat (5) UUD NRI 1945 menegaskan bentuk NKRI tidak dapat diubah melalui perubahan undang-undang dasar."
+    },
+    {
+      "number": 6,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Kebijakan pemerintah daerah berikut yang sesuai dengan prinsip Negara Kesatuan Republik Indonesia adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "membentuk angkatan bersenjata daerah",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "menerbitkan mata uang khusus yang berlaku di daerahnya",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "menyelenggarakan otonomi daerah dalam kerangka peraturan perundang-undangan nasional",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "menetapkan peraturan daerah yang mengesampingkan undang-undang",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "membuat perjanjian internasional atas nama daerah tanpa pemerintah pusat",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Pasal 18 UUD NRI 1945 mengatur otonomi daerah dalam kerangka NKRI. Moneter, pertahanan, dan politik luar negeri adalah urusan pemerintah pusat, dan perda tidak boleh bertentangan dengan undang-undang."
+    },
+    {
+      "number": 7,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Pada perisai Garuda Pancasila, sila \"Kemanusiaan yang adil dan beradab\" dilambangkan dengan ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "kepala banteng",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "bintang",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "rantai",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "padi dan kapas",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "pohon beringin",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Bintang = sila ke-1, rantai = sila ke-2, pohon beringin = sila ke-3, kepala banteng = sila ke-4, padi dan kapas = sila ke-5."
+    },
+    {
+      "number": 8,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Bagian Pembukaan UUD NRI 1945 yang memuat tujuan negara dan rumusan dasar negara Pancasila adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "alinea pertama",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "alinea keempat",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "alinea kedua",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "bagian penjelasan",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "alinea ketiga",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Alinea keempat memuat tujuan negara (melindungi segenap bangsa, memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, ikut melaksanakan ketertiban dunia) dan rumusan Pancasila."
+    },
+    {
+      "number": 9,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Menurut UU Nomor 12 Tahun 2011 tentang Pembentukan Peraturan Perundang-undangan, jenis peraturan yang kedudukannya tepat berada di bawah undang-undang/Perppu adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "peraturan pemerintah",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "peraturan menteri",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "peraturan presiden",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "ketetapan MPR",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "peraturan daerah provinsi",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Hierarki Pasal 7 ayat (1): UUD NRI 1945, Ketetapan MPR, UU/Perppu, Peraturan Pemerintah, Peraturan Presiden, Perda Provinsi, dan Perda Kabupaten/Kota."
+    },
+    {
+      "number": 10,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Kedudukan Pancasila dalam sistem hukum nasional menurut UU Nomor 12 Tahun 2011 adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "pedoman yang hanya berlaku bagi pejabat negara",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "peraturan yang setingkat dengan undang-undang",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "hukum adat yang diakui negara",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "sumber segala sumber hukum negara",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "salah satu jenis peraturan perundang-undangan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Pasal 2 UU No. 12 Tahun 2011 menyatakan Pancasila merupakan sumber segala sumber hukum negara."
+    },
+    {
+      "number": 11,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "UUD 1945 mengalami perubahan (amandemen) sebanyak ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "satu kali, pada tahun 2002",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "dua kali, pada tahun 1999 dan 2000",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "empat kali, pada tahun 1999 sampai 2002",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "tiga kali, pada tahun 1998 sampai 2000",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "lima kali, pada tahun 1999 sampai 2004",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. MPR melakukan empat kali perubahan UUD 1945 dalam Sidang Umum/Tahunan 1999, 2000, 2001, dan 2002."
+    },
+    {
+      "number": 12,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Salah satu kesepakatan dasar MPR dalam melakukan perubahan UUD 1945 adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menyusun konstitusi baru untuk menggantikan UUD 1945",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "menghapus seluruh ketentuan tentang hak asasi manusia",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "mengubah bentuk negara kesatuan menjadi negara serikat",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "tidak mengubah Pembukaan UUD 1945",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "mengganti sistem pemerintahan presidensial menjadi parlementer",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Kesepakatan dasar MPR: tidak mengubah Pembukaan, tetap mempertahankan NKRI, mempertegas sistem presidensial, meniadakan Penjelasan dengan memasukkan hal normatifnya ke pasal-pasal, dan melakukan perubahan dengan cara adendum."
+    },
+    {
+      "number": 13,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Penerapan nilai sila keempat Pancasila dalam rapat kantor ditunjukkan dengan sikap ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menunda keputusan sampai semua peserta setuju tanpa diskusi",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "memaksakan pendapat pimpinan kepada seluruh peserta",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "memutuskan berdasarkan suara peserta yang paling senior",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "mengutamakan musyawarah dan menerima keputusan bersama dengan lapang dada",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "meninggalkan rapat bila usulannya ditolak",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Sila keempat menekankan musyawarah untuk mufakat dan penghormatan terhadap keputusan bersama."
+    },
+    {
+      "number": 14,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Pasal 18 ayat (1) UUD NRI 1945 mengatur bahwa Negara Kesatuan Republik Indonesia dibagi atas ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "negara-negara bagian yang memiliki konstitusi sendiri",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "daerah-daerah provinsi, dan daerah provinsi itu dibagi atas kabupaten dan kota",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "daerah otonom yang berdaulat penuh",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "wilayah adat yang dipimpin kepala suku",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "daerah administratif yang tidak memiliki pemerintahan sendiri",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Pembagian wilayah dalam NKRI berbentuk provinsi, kabupaten, dan kota yang mempunyai pemerintahan daerah, bukan negara bagian."
+    },
+    {
+      "number": 15,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Sikap yang paling mencerminkan semangat Bhinneka Tunggal Ika di lingkungan kerja adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "bekerja sama dengan rekan dari latar belakang suku dan agama yang berbeda secara setara",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "menghindari rekan yang memiliki kebiasaan berbeda",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "membatasi perayaan hari besar keagamaan tertentu",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "membentuk kelompok kerja berdasarkan kesamaan daerah asal",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "memaksakan budaya daerah sendiri kepada rekan lain",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Bhinneka Tunggal Ika berarti berbeda-beda tetapi tetap satu: menghargai keberagaman dan bekerja sama tanpa diskriminasi."
+    },
+    {
+      "number": 16,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Lambang negara Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika diatur dalam UUD NRI 1945 pasal ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "37",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "36B",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "36",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "35",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "36A",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Pasal 35 tentang bendera, Pasal 36 tentang bahasa, Pasal 36A tentang lambang negara, dan Pasal 36B tentang lagu kebangsaan."
+    },
+    {
+      "number": 17,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Panitia Sembilan yang merumuskan Piagam Jakarta pada 22 Juni 1945 diketuai oleh ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "dr. Radjiman Wedyodiningrat",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Drs. Mohammad Hatta",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Ir. Soekarno",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "K.H. Wachid Hasjim",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Mr. Achmad Soebardjo",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Panitia Sembilan diketuai Ir. Soekarno dan menghasilkan rumusan dasar negara dalam Piagam Jakarta."
+    },
+    {
+      "number": 18,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Pasal 1 ayat (3) UUD NRI 1945 menyatakan Indonesia adalah negara hukum. Implikasi yang paling tepat dari ketentuan itu adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "setiap tindakan penyelenggara negara dan warga negara harus berdasarkan hukum",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "aparat boleh bertindak di luar hukum demi ketertiban",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "peradilan berada di bawah kendali pemerintah",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "hukum hanya berlaku bagi masyarakat biasa",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "presiden berwenang membuat hukum tanpa persetujuan DPR",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Negara hukum menuntut supremasi hukum, persamaan di depan hukum, dan pembatasan kekuasaan oleh hukum."
+    },
+    {
+      "number": 19,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Sikap yang mencerminkan pengamalan sila kelima Pancasila adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "memeluk agama sesuai keyakinan masing-masing",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "tidak menggunakan hak milik untuk merugikan kepentingan umum",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "mengakui persamaan derajat setiap manusia",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "bangga sebagai bangsa Indonesia",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "mengutamakan musyawarah dalam mengambil keputusan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Sila kelima tentang keadilan sosial, antara lain tidak menggunakan hak milik untuk hal yang merugikan kepentingan umum. Pilihan lain berkaitan dengan sila pertama, keempat, ketiga, dan kedua."
+    },
+    {
+      "number": 20,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Pembukaan UUD 1945 tidak dapat diubah oleh MPR karena ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "memuat dasar negara dan tujuan negara yang menjadi pokok kaidah negara yang fundamental",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "disusun oleh BPUPKI tanpa persetujuan rakyat",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "hanya berlaku pada masa awal kemerdekaan",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "telah diganti oleh batang tubuh hasil amandemen",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "tidak memiliki kekuatan hukum mengikat",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Pembukaan UUD 1945 memuat Pancasila dan cita-cita negara sehingga MPR sepakat tidak mengubahnya; perubahan hanya dilakukan pada pasal-pasal."
+    }
+  ]
+}

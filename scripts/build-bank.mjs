@@ -1,0 +1,127 @@
+// Membundel bank soal (bank-src/*.json) ke public/bank/ agar aplikasi
+// standalone bisa berjalan tanpa server. Jalankan otomatis lewat `npm run bank`
+// (dipanggil oleh `npm run dev` dan `npm run build`).
+//
+//   public/bank/index.json              daftar paket tryout (tanpa soal)
+//   public/bank/paket/<id>.json         satu paket lengkap: soal, bobot opsi, pembahasan
+//   public/bank/latihan/index.json      daftar set latihan intensif
+//   public/bank/latihan/<slug>.json     satu set latihan lengkap
+//
+// Gambar figural (/soal/figural/...) disalin dari bank-src/soal.
+// Pemelihara monorepo: perbarui bank-src/ dengan `npm run bank:sync`.
+import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
+import { dirname, join, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const here = dirname(fileURLToPath(import.meta.url));
+const root = resolve(here, "..");
+const src = join(root, "bank-src");
+const out = join(root, "public", "bank");
+
+const readJSON = (f) => JSON.parse(readFileSync(f, "utf8"));
+const writeJSON = (f, v) => writeFileSync(f, JSON.stringify(v));
+
+const CATEGORIES = new Set(["TWK", "TIU", "TKP"]);
+
+function validateQuestion(q, where) {
+  const fail = (m) => {
+    throw new Error(`${where} soal ${q?.number}: ${m}`);
+  };
+  if (!Number.isInteger(q.number) || q.number < 1) fail("nomor tidak valid");
+  if (!CATEGORIES.has(q.category)) fail(`kategori ${q.category} tidak dikenal`);
+  if (!Array.isArray(q.options) || q.options.length !== 5) fail("harus 5 opsi");
+  for (const o of q.options) {
+    if (!/^[A-E]$/.test(o.key)) fail(`kunci opsi ${o.key} tidak valid`);
+    if (!Number.isInteger(o.score) || o.score < 0 || o.score > 5) fail(`bobot opsi ${o.key} tidak valid`);
+    if (o.image_url && !existsSync(join(root, "public", o.image_url))) fail(`gambar ${o.image_url} tidak ada`);
+  }
+  if (q.image_url && !existsSync(join(root, "public", q.image_url))) fail(`gambar ${q.image_url} tidak ada`);
+}
+
+function cleanQuestion(q) {
+  return {
+    number: q.number,
+    category: q.category,
+    ...(q.label ? { label: q.label } : {}),
+    question: q.question,
+    image_url: q.image_url || null,
+    options: q.options.map((o) => ({
+      key: o.key,
+      text: o.text ?? "",
+      score: o.score,
+      ...(o.image_url ? { image_url: o.image_url } : {}),
+    })),
+    explanation: q.explanation ?? "",
+  };
+}
+
+// 1) Gambar figural
+const imgSrc = join(src, "soal");
+if (existsSync(imgSrc)) cpSync(imgSrc, join(root, "public", "soal"), { recursive: true });
+
+// SQLite WASM untuk mode browser (npm run dev tanpa Tauri).
+// Bundler bisa memilih build "browser" sql.js, jadi kedua varian .wasm disalin.
+for (const f of ["sql-wasm.wasm", "sql-wasm-browser.wasm"]) {
+  const wasm = join(root, "node_modules", "sql.js", "dist", f);
+  if (!existsSync(wasm)) continue;
+  mkdirSync(join(root, "public", "sqljs"), { recursive: true });
+  cpSync(wasm, join(root, "public", "sqljs", f));
+}
+
+rmSync(out, { recursive: true, force: true });
+mkdirSync(join(out, "paket"), { recursive: true });
+mkdirSync(join(out, "latihan"), { recursive: true });
+
+// 2) Paket tryout
+const paketFiles = [
+  join(src, "sample_paket_1.json"),
+  ...readdirSync(join(src, "paket"))
+    .filter((f) => f.endsWith(".json"))
+    .sort()
+    .map((f) => join(src, "paket", f)),
+];
+const packages = [];
+for (const f of paketFiles) {
+  const d = readJSON(f);
+  const p = d.package;
+  if (!p?.id || !Array.isArray(d.questions)) throw new Error(`${f}: format paket tidak valid`);
+  if (p.is_active === false) continue;
+  d.questions.forEach((q) => validateQuestion(q, p.title));
+  const questions = d.questions.map(cleanQuestion).sort((a, b) => a.number - b.number);
+  const info = {
+    id: p.id.toLowerCase(),
+    title: p.title,
+    description: p.description ?? null,
+    duration_seconds: p.duration_seconds,
+    question_count: questions.length,
+    sort_order: p.sort_order ?? packages.length + 1,
+  };
+  packages.push(info);
+  writeJSON(join(out, "paket", `${info.id}.json`), { package: info, questions });
+}
+packages.sort((a, b) => a.sort_order - b.sort_order);
+writeJSON(join(out, "index.json"), { packages });
+
+// 3) Latihan intensif
+const sets = [];
+for (const f of readdirSync(join(src, "latihan")).filter((x) => x.endsWith(".json")).sort()) {
+  const d = readJSON(join(src, "latihan", f));
+  const s = d.set;
+  if (!s?.slug || !Array.isArray(d.questions)) throw new Error(`${f}: format set latihan tidak valid`);
+  d.questions.forEach((q) => validateQuestion(q, s.title));
+  const questions = d.questions.map(cleanQuestion).sort((a, b) => a.number - b.number);
+  const info = {
+    slug: s.slug,
+    category: questions[0]?.category ?? s.slug.slice(0, 3).toUpperCase(),
+    title: s.title,
+    description: s.description ?? null,
+    total: questions.length,
+    sort_order: s.sort_order ?? sets.length + 1,
+  };
+  sets.push(info);
+  writeJSON(join(out, "latihan", `${info.slug}.json`), { set: info, questions });
+}
+sets.sort((a, b) => a.sort_order - b.sort_order);
+writeJSON(join(out, "latihan", "index.json"), { sets });
+
+console.log(`bank soal: ${packages.length} paket, ${sets.length} set latihan → public/bank`);

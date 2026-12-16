@@ -1,0 +1,691 @@
+{
+  "set": {
+    "slug": "tiu-silogisme",
+    "title": "TIU Verbal · Silogisme",
+    "description": "Bernalar deduktif dari premis-premis untuk menarik satu kesimpulan yang pasti benar.",
+    "free_count": 5,
+    "sort_order": 6
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Semua pegawai bagian keuangan mengikuti pelatihan aplikasi anggaran.\nPremis 2: Semua peserta pelatihan aplikasi anggaran mendapat akun sistem keuangan.\n\nKesimpulan yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Semua yang mendapat akun sistem keuangan adalah pegawai bagian keuangan.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Tidak ada pegawai bagian keuangan yang mendapat akun sistem keuangan.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Semua peserta pelatihan adalah pegawai bagian keuangan.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Sebagian peserta pelatihan bukan pegawai bagian keuangan.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Semua pegawai bagian keuangan mendapat akun sistem keuangan.",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Pegawai keuangan ⊂ peserta pelatihan ⊂ pemilik akun, sehingga semua pegawai keuangan mendapat akun. Kebalikannya tidak dapat dipastikan."
+    },
+    {
+      "number": 2,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Tidak ada kendaraan dinas yang boleh dipakai untuk keperluan pribadi.\nPremis 2: Semua mobil di garasi kantor adalah kendaraan dinas.\n\nKesimpulan yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sebagian mobil di garasi kantor boleh dipakai untuk keperluan pribadi.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Semua kendaraan yang tidak boleh dipakai untuk keperluan pribadi berada di garasi kantor.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Tidak ada mobil di garasi kantor yang boleh dipakai untuk keperluan pribadi.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Sebagian kendaraan dinas berada di luar garasi kantor.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Semua kendaraan dinas berada di garasi kantor.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Mobil di garasi kantor termasuk kendaraan dinas, dan tidak ada kendaraan dinas yang boleh dipakai untuk keperluan pribadi."
+    },
+    {
+      "number": 3,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Sebagian peserta seminar adalah guru SD Harapan.\nPremis 2: Semua guru SD Harapan telah mengikuti pelatihan literasi.\n\nKesimpulan yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sebagian peserta seminar telah mengikuti pelatihan literasi.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Tidak ada peserta seminar yang mengikuti pelatihan literasi.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Semua peserta seminar telah mengikuti pelatihan literasi.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Sebagian peserta seminar belum mengikuti pelatihan literasi.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Semua yang mengikuti pelatihan literasi adalah peserta seminar.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Peserta yang merupakan guru SD Harapan pasti telah mengikuti pelatihan literasi, sehingga sebagian peserta seminar telah mengikutinya. Peserta lainnya tidak diketahui."
+    },
+    {
+      "number": 4,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Jika hujan turun lebih dari dua jam, saluran di Jalan Melati meluap.\nPremis 2: Siang ini hujan turun selama tiga jam.\n\nKesimpulan yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Saluran di Jalan Melati tidak meluap siang ini.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Saluran di Jalan Melati meluap siang ini.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Jalan Melati ditutup untuk kendaraan siang ini.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Semua saluran di kota meluap siang ini.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Hujan akan turun lagi nanti malam.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Modus ponens: syarat \"hujan lebih dari dua jam\" terpenuhi (tiga jam), maka saluran di Jalan Melati meluap."
+    },
+    {
+      "number": 5,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Jika anggaran disetujui bulan ini, pembangunan gedung dimulai bulan depan.\nPremis 2: Pembangunan gedung tidak dimulai bulan depan.\n\nKesimpulan yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Anggaran akan disetujui bulan depan.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Anggaran disetujui bulan ini.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Pembangunan gedung dibatalkan.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Anggaran tidak disetujui bulan ini.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Pembangunan gedung dimulai bulan ini.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Modus tollens: jika p → q dan q salah, maka p salah. Jadi anggaran tidak disetujui bulan ini."
+    },
+    {
+      "number": 6,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Jika pegawai mengikuti latsar, ia memahami nilai dasar ASN.\nPremis 2: Jika pegawai memahami nilai dasar ASN, ia dapat menerapkannya dalam pelayanan.\n\nKesimpulan yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Jika pegawai tidak mengikuti latsar, ia tidak memahami nilai dasar ASN.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Semua pegawai mengikuti latsar.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Jika pegawai dapat menerapkan nilai dasar ASN, ia pasti mengikuti latsar.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Jika pegawai mengikuti latsar, ia dapat menerapkan nilai dasar ASN dalam pelayanan.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Pegawai yang memahami nilai dasar ASN pasti mengikuti latsar.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Silogisme hipotetis: p → q dan q → r menghasilkan p → r."
+    },
+    {
+      "number": 7,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Rapat evaluasi dipimpin oleh kepala bidang atau sekretaris.\nPremis 2: Kepala bidang tidak memimpin rapat evaluasi karena dinas luar.\n\nKesimpulan yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rapat evaluasi dipimpin bersama oleh kepala bidang dan sekretaris.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Rapat evaluasi dipimpin oleh sekretaris.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Rapat evaluasi dipimpin oleh kepala bidang.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Sekretaris juga sedang dinas luar.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Rapat evaluasi dibatalkan.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Silogisme disjungtif: salah satu pilihan (kepala bidang) tidak terjadi, maka pilihan lainnya (sekretaris) pasti terjadi."
+    },
+    {
+      "number": 8,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Semua peserta seleksi yang lulus tes tertulis mengikuti wawancara.\nPremis 2: Dimas adalah peserta seleksi yang tidak mengikuti wawancara.\n\nKesimpulan yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dimas akan mengikuti wawancara susulan.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Dimas tidak mengikuti tes tertulis.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Semua peserta yang tidak mengikuti wawancara tidak hadir tes tertulis.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Dimas lulus tes tertulis.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Dimas tidak lulus tes tertulis.",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Jika Dimas lulus tes tertulis, ia pasti mengikuti wawancara. Karena ia tidak mengikuti wawancara, Dimas tidak lulus tes tertulis. Apakah ia hadir dalam tes tidak dapat dipastikan."
+    },
+    {
+      "number": 9,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Semua pemohon yang berkasnya lengkap mendapat nomor antrean.\nPremis 2: Tidak ada pemohon yang mendapat nomor antrean dilayani tanpa antre.\n\nKesimpulan yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pemohon yang berkasnya tidak lengkap dilayani tanpa antre.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Tidak ada pemohon berkas lengkap yang dilayani tanpa antre.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Sebagian pemohon berkas lengkap dilayani tanpa antre.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Semua pemohon yang mendapat nomor antrean berkasnya lengkap.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Semua pemohon yang dilayani tanpa antre berkasnya lengkap.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Pemohon berkas lengkap pasti mendapat nomor antrean, dan semua yang mendapat nomor antrean harus antre."
+    },
+    {
+      "number": 10,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Semua anggota tim inovasi menguasai analisis data.\nPremis 2: Sebagian pegawai baru adalah anggota tim inovasi.\n\nKesimpulan yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sebagian pegawai baru menguasai analisis data.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Sebagian pegawai baru tidak menguasai analisis data.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Semua pegawai baru menguasai analisis data.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Tidak ada pegawai lama yang menguasai analisis data.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Semua yang menguasai analisis data adalah anggota tim inovasi.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Pegawai baru yang menjadi anggota tim inovasi pasti menguasai analisis data, sehingga sebagian pegawai baru menguasainya."
+    },
+    {
+      "number": 11,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Jika cuaca cerah dan peralatan siap, upacara dilaksanakan di lapangan.\nPremis 2: Hari ini cuaca cerah, tetapi upacara tidak dilaksanakan di lapangan.\n\nKesimpulan yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cuaca hari ini tidak cerah.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Peralatan upacara hari ini tidak siap.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Peralatan upacara hari ini siap.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Upacara hari ini dibatalkan.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Upacara hari ini dilaksanakan di aula.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Karena upacara tidak di lapangan, syarat \"cerah dan peralatan siap\" tidak terpenuhi. Cuaca cerah, maka yang tidak terpenuhi adalah kesiapan peralatan. Tempat upacara pengganti tidak dapat dipastikan."
+    },
+    {
+      "number": 12,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Hanya pegawai yang memiliki sertifikat K3 yang mengoperasikan derek di proyek ini.\nPremis 2: Andi mengoperasikan derek di proyek ini.\n\nKesimpulan yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Andi memiliki sertifikat K3.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Andi adalah satu-satunya operator derek.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Semua pemilik sertifikat K3 mengoperasikan derek.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Andi tidak memiliki sertifikat K3.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Andi baru saja memperoleh sertifikat K3.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. \"Hanya A yang B\" berarti setiap yang B pasti A. Andi mengoperasikan derek, maka Andi memiliki sertifikat K3."
+    },
+    {
+      "number": 13,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Jika jalan desa diperbaiki, hasil panen lebih mudah diangkut.\nPremis 2: Jika hasil panen lebih mudah diangkut, harga jual di tingkat petani naik.\nPremis 3: Harga jual di tingkat petani tidak naik.\n\nKesimpulan yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Jalan desa tidak diperbaiki.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Petani menjual hasil panen ke kota.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Harga jual akan naik tahun depan.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Hasil panen tahun ini menurun.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Jalan desa diperbaiki.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Premis 1 dan 2 menghasilkan: jika jalan diperbaiki, harga naik. Harga tidak naik, maka (modus tollens) jalan desa tidak diperbaiki."
+    },
+    {
+      "number": 14,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Setiap berkas yang masuk diproses di loket A atau loket B.\nPremis 2: Berkas milik Tika tidak diproses di loket A.\n\nKesimpulan yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Loket A sedang tutup.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Berkas milik Tika diproses di loket A dan B.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Berkas milik Tika ditolak.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Berkas milik Tika belum diproses.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Berkas milik Tika diproses di loket B.",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Setiap berkas diproses di salah satu dari dua loket. Bila tidak di loket A, pasti di loket B."
+    },
+    {
+      "number": 15,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Tidak ada pegawai yang terlambat lebih dari tiga kali dalam sebulan mendapat penghargaan disiplin.\nPremis 2: Rina mendapat penghargaan disiplin bulan ini.\n\nKesimpulan yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rina terlambat tepat tiga kali bulan ini.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Rina tidak pernah terlambat bulan ini.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Rina tidak terlambat lebih dari tiga kali bulan ini.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Semua pegawai yang tidak terlambat mendapat penghargaan disiplin.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Rina terlambat lebih dari tiga kali bulan ini.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Penerima penghargaan pasti bukan pegawai yang terlambat lebih dari tiga kali. Apakah Rina pernah terlambat sama sekali tidak dapat dipastikan."
+    },
+    {
+      "number": 16,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Semua produk UMKM binaan dinas telah bersertifikat halal.\nPremis 2: Sebagian produk di pameran ini tidak bersertifikat halal.\n\nKesimpulan yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Semua produk di pameran ini bukan produk UMKM binaan dinas.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Semua produk bersertifikat halal adalah produk UMKM binaan dinas.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Sebagian produk di pameran ini bukan produk UMKM binaan dinas.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Tidak ada produk UMKM binaan dinas di pameran ini.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Sebagian produk UMKM binaan dinas tidak bersertifikat halal.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Produk yang tidak bersertifikat halal pasti bukan produk UMKM binaan dinas. Karena sebagian produk pameran tidak bersertifikat halal, sebagian produk pameran bukan produk binaan."
+    },
+    {
+      "number": 17,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Lampu indikator menyala jika dan hanya jika server sedang aktif.\nPremis 2: Lampu indikator tidak menyala.\n\nKesimpulan yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Server sedang diperbaiki.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Listrik di ruang server padam.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Server sedang aktif.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Server sedang tidak aktif.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Lampu indikator rusak.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Biimplikasi: lampu menyala ⇔ server aktif. Lampu tidak menyala, maka server tidak aktif. Penyebabnya tidak dapat dipastikan."
+    },
+    {
+      "number": 18,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Jika Budi lulus seleksi administrasi, ia mengikuti SKD.\nPremis 2: Jika Budi mengikuti SKD, ia harus membawa kartu peserta.\nPremis 3: Budi lulus seleksi administrasi.\n\nKesimpulan yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Budi mengikuti seleksi kompetensi bidang.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Budi tidak mengikuti SKD.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Budi lulus SKD.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Budi tidak perlu membawa kartu peserta.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Budi harus membawa kartu peserta.",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Budi lulus seleksi administrasi → mengikuti SKD → harus membawa kartu peserta. Hasil SKD tidak dapat dipastikan."
+    },
+    {
+      "number": 19,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Semua sekolah di Kecamatan P memiliki perpustakaan.\nPremis 2: Sebagian sekolah yang memiliki perpustakaan menyediakan buku digital.\nPremis 3: SD Mekar berada di Kecamatan P.\n\nKesimpulan yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Semua sekolah di Kecamatan P menyediakan buku digital.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "SD Mekar tidak menyediakan buku digital.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "SD Mekar tidak memiliki perpustakaan.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "SD Mekar memiliki perpustakaan.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "SD Mekar menyediakan buku digital.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Dari premis 1 dan 3, SD Mekar pasti memiliki perpustakaan. Premis 2 hanya menyebut \"sebagian\", sehingga ketersediaan buku digital di SD Mekar tidak dapat dipastikan."
+    },
+    {
+      "number": 20,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Semua pegawai yang bertugas pada hari libur mendapat uang lembur.\nPremis 2: Semua pegawai yang mendapat uang lembur wajib mengisi laporan kegiatan.\nPremis 3: Sari bertugas pada hari Minggu yang merupakan hari libur.\n\nKesimpulan yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sari bertugas setiap hari libur.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Semua pegawai yang mengisi laporan kegiatan bertugas pada hari libur.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Sari wajib mengisi laporan kegiatan.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Sari tidak mendapat uang lembur.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Sari tidak wajib mengisi laporan kegiatan.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Sari bertugas pada hari libur → mendapat uang lembur → wajib mengisi laporan kegiatan."
+    }
+  ]
+}

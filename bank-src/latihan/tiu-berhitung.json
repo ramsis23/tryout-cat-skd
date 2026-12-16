@@ -1,0 +1,1031 @@
+{
+  "set": {
+    "slug": "tiu-berhitung",
+    "title": "TIU Numerik · Berhitung",
+    "description": "Kemampuan hitung sederhana.",
+    "free_count": 5,
+    "sort_order": 9
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Nilai dari $\\dfrac{1}{2}$ dari $25\\%$ dari $144$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "14",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "22",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "72",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "36",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "18",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. $25\\%$ dari $144$ adalah $36$. Lalu $\\dfrac{1}{2} \\times 36 = 18$."
+    },
+    {
+      "number": 2,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $3{,}5 \\times 4{,}4 - 0{,}75$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "16,15",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "153,25",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "14,65",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "14,75",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "14,55",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. $3{,}5 \\times 4{,}4 = 15{,}4$, lalu $15{,}4 - 0{,}75 = 14{,}65$."
+    },
+    {
+      "number": 3,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $\\left(\\dfrac{5}{8} + \\dfrac{1}{4}\\right) : \\dfrac{7}{10}$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$\\dfrac{5}{4}$",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "$\\dfrac{17}{12}$",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "$\\dfrac{4}{5}$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$\\dfrac{5}{7}$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "$\\dfrac{49}{80}$",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Samakan penyebut: $\\dfrac{5}{8} + \\dfrac{1}{4} = \\dfrac{7}{8}$. Membagi dengan $\\dfrac{7}{10}$ sama dengan mengalikan kebalikannya: $\\dfrac{7}{8} \\times \\dfrac{10}{7} = \\dfrac{5}{4}$."
+    },
+    {
+      "number": 4,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $-14 + 25 : (-5) \\times 3 - (-7)$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$-12$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$-36$",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "$-19$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$8$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "$-22$",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Kerjakan pembagian dan perkalian lebih dahulu dari kiri: $25 : (-5) = -5$, lalu $-5 \\times 3 = -15$. Kemudian $-14 + (-15) - (-7) = -14 - 15 + 7 = -22$."
+    },
+    {
+      "number": 5,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $0{,}375 \\times 64 + \\dfrac{3}{4} \\times 24$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "60",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "32",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "45",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "42",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "258",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. $0{,}375 = \\dfrac{3}{8}$, sehingga $0{,}375 \\times 64 = 24$. Lalu $\\dfrac{3}{4} \\times 24 = 18$. Jumlahnya $24 + 18 = 42$."
+    },
+    {
+      "number": 6,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $\\dfrac{3^{5} \\times 3^{3}}{9^{3}}$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "12",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "9",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "3",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "243",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "6",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. $9^{3} = (3^2)^{3} = 3^{6}$. Dengan sifat $a^m \\times a^n = a^{m+n}$ dan $a^m : a^n = a^{m-n}$: $3^{5 + 3 - 6} = 3^{2} = 9$."
+    },
+    {
+      "number": 7,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $40\\% \\times 260 + 0{,}5 \\times 42$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "83",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "146",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "125",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "121",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "1.061",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. $40\\% \\times 260 = 104$ dan $0{,}5 \\times 42 = 21$, sehingga $104 + 21 = 125$."
+    },
+    {
+      "number": 8,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $\\sqrt{1.849} + 4^{3}$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "109",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "117",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "55",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "107",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "111",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. $\\sqrt{1.849} = 43$ karena $43^2 = 1.849$, dan $4^{3} = 64$. Jadi $43 + 64 = 107$."
+    },
+    {
+      "number": 9,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Nilai dari $\\dfrac{1}{2}$ dari $60\\%$ dari $180$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "54",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "64",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "108",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "90",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "44",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. $60\\%$ dari $180$ adalah $108$. Lalu $\\dfrac{1}{2} \\times 108 = 54$."
+    },
+    {
+      "number": 10,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $3{,}5 \\times 3{,}2 - 0{,}25$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "11,45",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "11,05",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "10,85",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "111,75",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "10,95",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. $3{,}5 \\times 3{,}2 = 11{,}2$, lalu $11{,}2 - 0{,}25 = 10{,}95$."
+    },
+    {
+      "number": 11,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $\\left(\\dfrac{3}{4} + \\dfrac{1}{2}\\right) : \\dfrac{5}{4}$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$\\dfrac{7}{6}$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$\\dfrac{5}{6}$",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "$1$",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "$\\dfrac{8}{15}$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "$\\dfrac{25}{16}$",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Samakan penyebut: $\\dfrac{3}{4} + \\dfrac{1}{2} = \\dfrac{5}{4}$. Membagi dengan $\\dfrac{5}{4}$ sama dengan mengalikan kebalikannya: $\\dfrac{5}{4} \\times \\dfrac{4}{5} = 1$."
+    },
+    {
+      "number": 12,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $-5 + 35 : (-7) \\times 5 - (-7)$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$-3$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$-23$",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "$27$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$-37$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "$-29$",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Kerjakan pembagian dan perkalian lebih dahulu dari kiri: $35 : (-7) = -5$, lalu $-5 \\times 5 = -25$. Kemudian $-5 + (-25) - (-7) = -5 - 25 + 7 = -23$."
+    },
+    {
+      "number": 13,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $0{,}6 \\times 70 + \\dfrac{3}{4} \\times 12$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "51",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "60",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "46",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "54",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "429",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. $0{,}6 = \\dfrac{3}{5}$, sehingga $0{,}6 \\times 70 = 42$. Lalu $\\dfrac{3}{4} \\times 12 = 9$. Jumlahnya $42 + 9 = 51$."
+    },
+    {
+      "number": 14,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $\\dfrac{2^{6} \\times 2^{6}}{4^{3}}$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "64",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "512",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "128",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "62",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "12",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. $4^{3} = (2^2)^{3} = 2^{6}$. Dengan sifat $a^m \\times a^n = a^{m+n}$ dan $a^m : a^n = a^{m-n}$: $2^{6 + 6 - 6} = 2^{6} = 64$."
+    },
+    {
+      "number": 15,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $15\\% \\times 160 + 0{,}75 \\times 72$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "70",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "132",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "294",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "96",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "78",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. $15\\% \\times 160 = 24$ dan $0{,}75 \\times 72 = 54$, sehingga $24 + 54 = 78$."
+    },
+    {
+      "number": 16,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $\\sqrt{961} + 2^{3}$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "39",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "41",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "49",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "37",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "35",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. $\\sqrt{961} = 31$ karena $31^2 = 961$, dan $2^{3} = 8$. Jadi $31 + 8 = 39$."
+    },
+    {
+      "number": 17,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Nilai dari $\\dfrac{1}{2}$ dari $40\\%$ dari $100$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "18",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "40",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "20",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "50",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "22",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. $40\\%$ dari $100$ adalah $40$. Lalu $\\dfrac{1}{2} \\times 40 = 20$."
+    },
+    {
+      "number": 18,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $0{,}25 \\times 1{,}2 - 0{,}25$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,55",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "0,25",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "0,05",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "2,75",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "0,15",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. $0{,}25 \\times 1{,}2 = 0{,}3$, lalu $0{,}3 - 0{,}25 = 0{,}05$."
+    },
+    {
+      "number": 19,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $\\left(\\dfrac{3}{4} + \\dfrac{1}{3}\\right) : \\dfrac{13}{6}$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$\\dfrac{169}{72}$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$\\dfrac{24}{91}$",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "$2$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$\\dfrac{1}{2}$",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "$\\dfrac{2}{3}$",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Samakan penyebut: $\\dfrac{3}{4} + \\dfrac{1}{3} = \\dfrac{13}{12}$. Membagi dengan $\\dfrac{13}{6}$ sama dengan mengalikan kebalikannya: $\\dfrac{13}{12} \\times \\dfrac{6}{13} = \\dfrac{1}{2}$."
+    },
+    {
+      "number": 20,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $-10 + 6 : (-3) \\times 2 - (-5)$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$-19$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$-7$",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "$-9$",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "$-1$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "$-15$",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Kerjakan pembagian dan perkalian lebih dahulu dari kiri: $6 : (-3) = -2$, lalu $-2 \\times 2 = -4$. Kemudian $-10 + (-4) - (-5) = -10 - 4 + 5 = -9$."
+    },
+    {
+      "number": 21,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $0{,}375 \\times 80 + \\dfrac{2}{3} \\times 24$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "62",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "46",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "40",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "316",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "42",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. $0{,}375 = \\dfrac{3}{8}$, sehingga $0{,}375 \\times 80 = 30$. Lalu $\\dfrac{2}{3} \\times 24 = 16$. Jumlahnya $30 + 16 = 46$."
+    },
+    {
+      "number": 22,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $\\dfrac{2^{8} \\times 2^{6}}{4^{5}}$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "512",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "8",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "32",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "16",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "12",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. $4^{5} = (2^2)^{5} = 2^{10}$. Dengan sifat $a^m \\times a^n = a^{m+n}$ dan $a^m : a^n = a^{m-n}$: $2^{8 + 6 - 10} = 2^{4} = 16$."
+    },
+    {
+      "number": 23,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $75\\% \\times 400 + 0{,}25 \\times 44$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "344",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "311",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "307",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "322",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "289",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. $75\\% \\times 400 = 300$ dan $0{,}25 \\times 44 = 11$, sehingga $300 + 11 = 311$."
+    },
+    {
+      "number": 24,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $\\sqrt{3.481} + 3^{4}$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "142",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "144",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "138",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "150",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "140",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. $\\sqrt{3.481} = 59$ karena $59^2 = 3.481$, dan $3^{4} = 81$. Jadi $59 + 81 = 140$."
+    },
+    {
+      "number": 25,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Nilai dari $\\dfrac{1}{3}$ dari $40\\%$ dari $120$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "14",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "16",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "40",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "32",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "48",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. $40\\%$ dari $120$ adalah $48$. Lalu $\\dfrac{1}{3} \\times 48 = 16$."
+    },
+    {
+      "number": 26,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $2{,}5 \\times 0{,}8 - 1{,}5$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "0,5",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "0,6",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "18,5",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "0,4",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "3,5",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. $2{,}5 \\times 0{,}8 = 2$, lalu $2 - 1{,}5 = 0{,}5$."
+    },
+    {
+      "number": 27,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $\\left(\\dfrac{3}{8} + \\dfrac{2}{3}\\right) : \\dfrac{25}{12}$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$\\dfrac{2}{3}$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$2$",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "$\\dfrac{12}{55}$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$\\dfrac{625}{288}$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "$\\dfrac{1}{2}$",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Samakan penyebut: $\\dfrac{3}{8} + \\dfrac{2}{3} = \\dfrac{25}{24}$. Membagi dengan $\\dfrac{25}{12}$ sama dengan mengalikan kebalikannya: $\\dfrac{25}{24} \\times \\dfrac{12}{25} = \\dfrac{1}{2}$."
+    },
+    {
+      "number": 28,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $-7 + 8 : (-2) \\times 4 - (-10)$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$19$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$-16$",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "$-1$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$-13$",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "$-33$",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Kerjakan pembagian dan perkalian lebih dahulu dari kiri: $8 : (-2) = -4$, lalu $-4 \\times 4 = -16$. Kemudian $-7 + (-16) - (-10) = -7 - 16 + 10 = -13$."
+    },
+    {
+      "number": 29,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $0{,}25 \\times 44 + \\dfrac{2}{9} \\times 45$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "120",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "21",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "33",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "31",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "15",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. $0{,}25 = \\dfrac{1}{4}$, sehingga $0{,}25 \\times 44 = 11$. Lalu $\\dfrac{2}{9} \\times 45 = 10$. Jumlahnya $11 + 10 = 21$."
+    },
+    {
+      "number": 30,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $\\dfrac{2^{7} \\times 2^{4}}{4^{4}}$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "4",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "16",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "128",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "8",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "10",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. $4^{4} = (2^2)^{4} = 2^{8}$. Dengan sifat $a^m \\times a^n = a^{m+n}$ dan $a^m : a^n = a^{m-n}$: $2^{7 + 4 - 8} = 2^{3} = 8$."
+    }
+  ]
+}

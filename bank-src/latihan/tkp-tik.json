@@ -1,0 +1,691 @@
+{
+  "set": {
+    "slug": "tkp-tik",
+    "title": "TKP · Adaptasi Teknologi Informasi dan Komunikasi",
+    "description": "Menyesuaikan diri dan memanfaatkan TIK secara bijak serta etis.",
+    "free_count": 5,
+    "sort_order": 19
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Instansi Anda mulai menerapkan aplikasi persuratan elektronik, padahal Anda terbiasa dengan surat kertas. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "meminta rekan mengerjakan surat elektronik untuk Anda",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "menggunakan aplikasi hanya bila diwajibkan atasan",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "mengikuti pelatihan aplikasi yang diadakan instansi",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "tetap memakai surat kertas karena lebih nyaman",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "mempelajari aplikasi itu dengan sungguh-sungguh dan membantu rekan yang masih kesulitan",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Adaptasi terhadap TIK ditunjukkan dengan kemauan belajar dan membantu orang lain beradaptasi. Urutan skor: E (5), C (4), B (3), A (2), D (1)."
+    },
+    {
+      "number": 2,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Anda menerima surel yang mengaku berasal dari bagian TI dan meminta Anda memasukkan kata sandi melalui tautan. Tindakan Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menanyakan kepada rekan apakah mereka menerima surel yang sama",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "memasukkan kata sandi karena surel tampak resmi",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "mengabaikan surel itu dan menghapusnya",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "membuka tautan untuk melihat isinya tanpa memasukkan kata sandi",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "tidak membuka tautan, memverifikasi ke bagian TI melalui kanal resmi, dan melaporkan surel itu sebagai dugaan phishing",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Waspada terhadap phishing, memverifikasi melalui kanal resmi, dan melapor membantu melindungi seluruh organisasi. Urutan skor: E (5), C (4), A (3), D (2), B (1)."
+    },
+    {
+      "number": 3,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Rekan kerja meminjam akun aplikasi kepegawaian Anda karena akunnya sedang bermasalah. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "memberikan kata sandi akun Anda kepadanya",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "menolak meminjamkan akun dan membantunya menghubungi admin sistem untuk memulihkan akunnya",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "meminjamkan akun lalu mengganti kata sandi setelahnya",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "menolak dan menyarankannya melapor ke admin sistem",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "meminjamkan akun dengan syarat Anda mendampinginya",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Akun bersifat pribadi dan menjadi dasar pertanggungjawaban. Membantu memulihkan akun rekan adalah solusi yang aman. Urutan skor: B (5), D (4), E (3), C (2), A (1)."
+    },
+    {
+      "number": 4,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Anda menemukan berita di media sosial tentang kebijakan instansi yang belum pernah diumumkan secara resmi. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "memeriksa kebenarannya melalui sumber resmi dan tidak menyebarkannya sebelum terverifikasi",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "menyebarkannya ke grup publik dengan komentar Anda",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "menanyakan kebenaran berita itu kepada atasan",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "mendiamkan berita itu",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "membagikannya ke grup kantor agar rekan waspada",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Literasi digital berarti memverifikasi informasi sebelum mempercayai atau menyebarkannya. Urutan skor: A (5), C (4), D (3), E (2), B (1)."
+    },
+    {
+      "number": 5,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Pimpinan meminta Anda menyiapkan rapat daring dengan peserta dari berbagai daerah. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mengusulkan agar rapat dilakukan tatap muka saja",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "menyiapkan platform dan mengirim tautan kepada peserta",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "meminta rekan yang lebih paham teknologi menyiapkannya",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "menolak karena tidak terbiasa dengan rapat daring",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "menyiapkan platform, mengirim tautan dan panduan, serta melakukan uji coba sebelum rapat",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Persiapan teknis yang matang dan panduan bagi peserta memastikan rapat daring berjalan lancar. Urutan skor: E (5), B (4), C (3), A (2), D (1)."
+    },
+    {
+      "number": 6,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Anda diminta mengunggah data penerima bantuan ke laman publik. Data itu memuat NIK dan alamat lengkap warga. Tindakan Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mengonsultasikan kepada atasan tentang data yang boleh dipublikasikan",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "mengunggah data apa adanya karena diminta atasan",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "membagikan data itu di grup media sosial agar cepat diketahui warga",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "menyamarkan data pribadi sesuai ketentuan perlindungan data sebelum diunggah dan berkonsultasi dengan atasan",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "mengunggah data tetapi menyembunyikan tautannya",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Data pribadi seperti NIK wajib dilindungi. Publikasi harus menyamarkan data sensitif sesuai ketentuan. Urutan skor: D (5), A (4), B (3), E (2), C (1)."
+    },
+    {
+      "number": 7,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Komputer kantor Anda menampilkan pesan bahwa data telah dienkripsi dan meminta tebusan. Tindakan Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mematikan komputer dan melapor kepada atasan",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "memutus koneksi jaringan komputer itu dan segera melapor kepada tim keamanan TI",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "mencoba memulihkan data sendiri dengan aplikasi dari internet",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "mengabaikan pesan itu dan tetap bekerja",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "membayar tebusan agar data cepat kembali",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Insiden ransomware harus diisolasi dan dilaporkan segera agar tidak menyebar ke komputer lain. Urutan skor: B (5), A (4), C (3), E (2), D (1)."
+    },
+    {
+      "number": 8,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Instansi menyediakan aplikasi kolaborasi dokumen daring, tetapi sebagian rekan masih saling mengirim berkas melalui surel sehingga versi dokumen membingungkan. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menyimpan semua versi dokumen di komputer Anda",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "tidak peduli dengan kebingungan versi dokumen",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "mengikuti kebiasaan rekan agar tidak berbeda",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "mengusulkan penggunaan aplikasi kolaborasi secara konsisten dan membantu rekan memahaminya",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "memakai aplikasi kolaborasi untuk pekerjaan Anda sendiri",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Pemanfaatan teknologi secara konsisten meningkatkan efisiensi kerja tim. Urutan skor: D (5), E (4), C (3), A (2), B (1)."
+    },
+    {
+      "number": 9,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Anda menggunakan Wi-Fi publik di bandara saat perlu mengakses sistem kantor. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mengakses sistem sebentar saja untuk mengurangi risiko",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "menggunakan VPN kantor atau koneksi data pribadi yang aman sebelum mengakses sistem",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "mengakses sistem karena Wi-Fi bandara dianggap aman",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "menyimpan kata sandi di perangkat publik agar mudah masuk",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "menunda akses sampai mendapatkan jaringan yang aman",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Jaringan publik rentan disadap. Akses sistem kantor harus melalui jalur aman. Urutan skor: B (5), E (4), A (3), C (2), D (1)."
+    },
+    {
+      "number": 10,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Unit Anda masih mengolah data secara manual dan sering terjadi kesalahan input. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menunggu instansi menyediakan aplikasi baru",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "menganggap kesalahan input sebagai hal yang wajar",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "mengusulkan pemanfaatan aplikasi pengolah data dengan validasi otomatis dan menyiapkan uji cobanya",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "memeriksa ulang data secara manual lebih teliti",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "membuat templat lembar kerja agar input lebih seragam",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Pemanfaatan TIK untuk mengurangi kesalahan dan meningkatkan efisiensi menunjukkan adaptasi yang proaktif. Urutan skor: C (5), E (4), D (3), A (2), B (1)."
+    },
+    {
+      "number": 11,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Anda diminta mengelola akun media sosial resmi instansi. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menyusun konten yang informatif dan akurat, merespons warga dengan santun, dan menjaga etika komunikasi",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "membiarkan akun tidak aktif",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "mengunggah konten hanya bila ada kegiatan besar",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "menggunakan akun resmi untuk menanggapi isu pribadi",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "mengunggah informasi resmi secara rutin",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Pengelolaan media sosial instansi menuntut konten yang akurat, responsif, dan beretika. Urutan skor: A (5), E (4), C (3), D (2), B (1)."
+    },
+    {
+      "number": 12,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Rekan Anda menyimpan kata sandi berbagai aplikasi kantor pada kertas yang ditempel di monitor. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "memanfaatkan kata sandi itu ketika akun Anda bermasalah",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "melaporkannya kepada atasan tanpa berbicara dengannya",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "mengingatkannya tentang risiko keamanan dan menyarankan penggunaan pengelola kata sandi yang aman",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "membiarkannya karena itu urusan pribadinya",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "menyarankannya menyimpan kertas itu di laci",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Mengingatkan rekan tentang keamanan informasi melindungi data instansi. Urutan skor: C (5), E (4), B (3), D (2), A (1)."
+    },
+    {
+      "number": 13,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Instansi Anda menerapkan tanda tangan elektronik tersertifikasi. Pimpinan masih ragu menggunakannya. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menjelaskan manfaat dan keamanannya secara ringkas serta mendampingi pimpinan saat mencobanya",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "menunggu pimpinan mempelajarinya sendiri",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "membiarkan pimpinan tetap menggunakan tanda tangan basah selamanya",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "menyiapkan surat versi kertas dan elektronik sekaligus",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "menyiapkan panduan singkat penggunaan tanda tangan elektronik",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Membantu orang lain beradaptasi dengan teknologi baru mempercepat transformasi digital. Urutan skor: A (5), E (4), D (3), B (2), C (1)."
+    },
+    {
+      "number": 14,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Anda menemukan celah keamanan pada aplikasi layanan instansi yang memungkinkan data warga terlihat oleh orang lain. Tindakan Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "memberi tahu rekan-rekan tentang celah itu",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "mengunggah temuan itu ke media sosial agar viral",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "segera melaporkan celah itu kepada pengelola aplikasi melalui kanal resmi tanpa menyebarkannya",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "mencoba memperbaiki celah itu sendiri",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "memberi tahu atasan tentang temuan itu",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Celah keamanan harus dilaporkan secara bertanggung jawab agar dapat segera ditutup tanpa membahayakan data warga. Urutan skor: C (5), E (4), D (3), A (2), B (1)."
+    },
+    {
+      "number": 15,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Pelatihan daring wajib diikuti semua pegawai, tetapi koneksi internet di kantor cabang Anda sering terputus. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mencari solusi seperti mengunduh materi saat koneksi stabil dan menyampaikan kendala kepada penyelenggara",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "mengikuti pelatihan seadanya sesuai kondisi koneksi",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "meminta rekan mengerjakan tugas pelatihan atas nama Anda",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "tidak mengikuti pelatihan dengan alasan koneksi",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "menyampaikan kendala koneksi kepada penyelenggara dan meminta jadwal alternatif",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Adaptasi berarti mencari cara agar tetap dapat belajar meskipun ada kendala teknis. Urutan skor: A (5), E (4), B (3), C (2), D (1)."
+    },
+    {
+      "number": 16,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Warga mengeluh aplikasi layanan instansi sulit digunakan. Sebagai pegawai yang menangani aplikasi tersebut, Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mengabaikan keluhan karena aplikasi sudah berjalan",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "meminta warga membaca panduan yang sudah ada",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "menganggap warga belum terbiasa dengan teknologi",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "membuat video panduan penggunaan aplikasi",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "mengumpulkan masukan pengguna, menganalisis bagian yang menyulitkan, dan mengusulkan perbaikan tampilan",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Aplikasi layanan harus berpusat pada pengguna. Masukan warga menjadi dasar perbaikan. Urutan skor: E (5), D (4), B (3), C (2), A (1)."
+    },
+    {
+      "number": 17,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Anda menerima pesan berantai di grup keluarga yang berisi kabar tentang program bantuan pemerintah dengan tautan pendaftaran mencurigakan. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mencoba membuka tautan untuk memastikan",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "meneruskan pesan itu ke grup lain",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "mengingatkan anggota keluarga bahwa informasi itu belum terverifikasi dan menunjukkan kanal resmi pemerintah",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "tidak membuka tautan dan mengabaikan pesan itu",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "menanyakan kepada keluarga siapa yang pertama mengirim pesan",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Literasi digital mencakup melindungi orang terdekat dari penipuan daring dengan mengarahkan ke sumber resmi. Urutan skor: C (5), D (4), E (3), A (2), B (1)."
+    },
+    {
+      "number": 18,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Instansi Anda akan mengganti aplikasi lama dengan aplikasi baru yang belum sempurna. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menolak menggunakan aplikasi baru",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "menggunakan aplikasi baru sesuai panduan",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "mengeluhkan aplikasi baru kepada rekan-rekan",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "menggunakan aplikasi baru, mencatat kendala yang ditemukan, dan melaporkannya untuk perbaikan",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "menggunakan aplikasi lama selama masih bisa diakses",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Pengguna yang adaptif ikut menyempurnakan sistem dengan memberikan umpan balik yang konstruktif. Urutan skor: D (5), B (4), E (3), C (2), A (1)."
+    },
+    {
+      "number": 19,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Anda diminta menyimpan cadangan data penting unit kerja. Tindakan Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menyimpan cadangan di flashdisk yang dipakai bersama",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "menyimpan cadangan secara berkala di media yang aman dan terenkripsi sesuai kebijakan instansi",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "menyimpan cadangan di penyimpanan awan resmi instansi",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "menyimpan cadangan di laptop pribadi Anda",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "tidak membuat cadangan karena data jarang hilang",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Pencadangan berkala yang aman dan sesuai kebijakan melindungi data dari kehilangan atau kebocoran. Urutan skor: B (5), C (4), D (3), A (2), E (1)."
+    },
+    {
+      "number": 20,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Rekan senior Anda kesulitan memakai aplikasi presensi daring dan merasa malu bertanya. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menyarankannya bertanya kepada bagian TI",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "membiarkannya karena bukan tugas Anda",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "membantunya melakukan presensi setiap hari",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "menawarkan bantuan dengan sopan dan mengajarinya langkah demi langkah sampai ia mampu sendiri",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "membuat catatan langkah penggunaan aplikasi untuknya",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Membantu rekan beradaptasi dengan teknologi secara santun menciptakan lingkungan kerja yang suportif. Urutan skor: D (5), E (4), C (3), A (2), B (1)."
+    }
+  ]
+}
