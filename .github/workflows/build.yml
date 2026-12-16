@@ -92,13 +92,15 @@ jobs:
 
       - name: Build APK
         env:
-          NDK_HOME: ${{ env.ANDROID_HOME }}/ndk/27.1.12297006
           # Opsional: keystore rilis (base64) & sandinya. Tanpa ini APK rilis ditandatangani
           # kunci debug (tetap bisa dipasang, tapi tidak bisa diunggah ke Play Store).
           ANDROID_KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
           ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
         run: |
+          # ANDROID_HOME berasal dari image runner (bukan konteks env workflow), jadi set di shell.
+          export NDK_HOME="$ANDROID_HOME/ndk/27.1.12297006"
+          test -d "$NDK_HOME" || { echo "NDK tidak ditemukan di $NDK_HOME"; exit 1; }
           if [ ! -d src-tauri/gen/android ]; then npx tauri android init --ci; fi
           if [ -n "$ANDROID_KEYSTORE_B64" ]; then
             echo "$ANDROID_KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/release.jks"
