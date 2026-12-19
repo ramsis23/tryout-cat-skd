@@ -7,7 +7,7 @@ Aplikasi tryout SKD CPNS 2026 yang berjalan **sepenuhnya offline** di perangkat:
   semua terbuka dan boleh dikerjakan ulang tanpa batas.
 - **Soal model 2026**: TKP & TWK berbasis kasus dengan bacaan panjang dan pilihan jawaban yang panjangnya setara
   (jawaban terbaik tidak bisa ditebak dari pilihan terpanjang), TIU perbandingan kuantitatif tiga data, deret
-  bertingkat, analitis "pernyataan pasti benar", dan figural dua aturan untuk tingkat Tinggi.
+  angka bentuk tabel (suku ke-n, X → Y, antarkolom, kisi 3 × 3), analitis "pernyataan pasti benar", dan figural dua aturan untuk tingkat Tinggi.
 - **Belajar**: Latihan Intensif 21 materi × 3 tingkat (15/20/25 soal per set) dengan penilaian & pembahasan seketika.
 - Hasil, ambang batas KepmenPANRB 674/2026, riwayat nilai, pembahasan, dan peringkat antar-akun di perangkat yang sama.
 - **Pembaruan dari dalam aplikasi** (mulai v1.1.0): Windows & macOS mengunduh, memverifikasi tanda tangan, dan memasang
@@ -22,17 +22,17 @@ Aplikasi tryout SKD CPNS 2026 yang berjalan **sepenuhnya offline** di perangkat:
 
 ## 📥 Unduh Aplikasi
 
-Versi terbaru: **[v1.0.0](https://github.com/ramsis23/tryout-cat-skd/releases/tag/v1.0.0)**. Semua versi ada di halaman
+Versi terbaru: **[v1.1.0](https://github.com/ramsis23/tryout-cat-skd/releases/tag/v1.1.0)**. Semua versi ada di halaman
 [Releases](https://github.com/ramsis23/tryout-cat-skd/releases).
 
 | Perangkat | Unduh | Ukuran | Catatan |
 |---|---|---|---|
-| 🪟 **Windows 10/11** (64-bit) | [**Installer .exe**](https://github.com/ramsis23/tryout-cat-skd/releases/download/v1.0.0/Simulasi.CAT.SKD_1.0.0_x64-setup.exe) | 4,8 MB | Disarankan |
-| 🪟 Windows (MSI) | [Installer .msi](https://github.com/ramsis23/tryout-cat-skd/releases/download/v1.0.0/Simulasi.CAT.SKD_1.0.0_x64_en-US.msi) | 6,1 MB | Untuk instalasi terkelola |
-| 🍎 **macOS 10.15+** | [**Disk image .dmg**](https://github.com/ramsis23/tryout-cat-skd/releases/download/v1.0.0/Simulasi.CAT.SKD_1.0.0_universal.dmg) | 12 MB | Universal: Apple Silicon (M1–M4) & Intel |
-| 🤖 **Android 7.0+** | [**APK**](https://github.com/ramsis23/tryout-cat-skd/releases/download/v1.0.0/Simulasi.CAT.SKD_1.0.0_android.apk) | 29 MB | HP arm64 & armv7 |
+| 🪟 **Windows 10/11** (64-bit) | [**Installer .exe**](https://github.com/ramsis23/tryout-cat-skd/releases/download/v1.1.0/Simulasi.CAT.SKD_1.1.0_x64-setup.exe) | 7,1 MB | Disarankan |
+| 🪟 Windows (MSI) | [Installer .msi](https://github.com/ramsis23/tryout-cat-skd/releases/download/v1.1.0/Simulasi.CAT.SKD_1.1.0_x64_en-US.msi) | 8,8 MB | Untuk instalasi terkelola |
+| 🍎 **macOS 10.15+** | [**Disk image .dmg**](https://github.com/ramsis23/tryout-cat-skd/releases/download/v1.1.0/Simulasi.CAT.SKD_1.1.0_universal.dmg) | 18 MB | Universal: Apple Silicon (M1–M4) & Intel |
+| 🤖 **Android 7.0+** | [**APK**](https://github.com/ramsis23/tryout-cat-skd/releases/download/v1.1.0/Simulasi.CAT.SKD_1.1.0_android.apk) | 32 MB | HP arm64 & armv7 |
 
-Checksum SHA-256: [`SHA256SUMS.txt`](https://github.com/ramsis23/tryout-cat-skd/releases/download/v1.0.0/SHA256SUMS.txt).
+Checksum SHA-256: [`SHA256SUMS.txt`](https://github.com/ramsis23/tryout-cat-skd/releases/download/v1.1.0/SHA256SUMS.txt).
 
 <details>
 <summary><b>Muncul peringatan keamanan saat memasang?</b></summary>
@@ -172,3 +172,5 @@ di `src-tauri/tauri.conf.json` (`plugins.updater.pubkey`). Kunci privat sengaja 
 - Menghapus aplikasi (atau data aplikasi di Android) menghapus seluruh akun dan nilai.
 - Memperbarui dari v1.0.0 ke v1.1.0 mengosongkan riwayat tryout dan progres latihan, karena seluruh paket soal diganti
   (11 paket × 3 tingkat). Akun lokal tetap ada.
+- Android: APK v1.0.0 ditandatangani kunci berbeda, jadi hapus (uninstall) v1.0.0 sekali sebelum memasang v1.1.0.
+  Versi berikutnya bisa dipasang langsung di atas v1.1.0.
