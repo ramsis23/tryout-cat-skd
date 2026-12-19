@@ -12,79 +12,45 @@
       "number": 1,
       "category": "TIU",
       "label": "TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 2, 5, 14, 41, 122, ... adalah ...",
+      "question": "Dari tabel di bawah ini:\n$$\\def\\arraystretch{1.6}\\begin{array}{|c|c|c|c|c|c|}\\hline \\; \\textbf{n}\\; & \\; 1\\; & \\; 2\\; & \\; 3\\; & \\; 4\\; & \\; 5\\; \\\\ \\hline \\; \\textbf{Nilai}\\; & \\; 15\\; & \\; 20\\; & \\; 25\\; & \\; 30\\; & \\; ?\\; \\\\ \\hline \\end{array}$$\nNilai yang tepat untuk menggantikan tanda tanya (?) adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "363",
-          "score": 0
-        },
-        {
-          "key": "B",
-          "text": "365",
+          "text": "35",
           "score": 5
         },
         {
+          "key": "B",
+          "text": "30",
+          "score": 0
+        },
+        {
           "key": "C",
-          "text": "366",
+          "text": "40",
           "score": 0
         },
         {
           "key": "D",
-          "text": "203",
+          "text": "34",
           "score": 0
         },
         {
           "key": "E",
-          "text": "364",
+          "text": "25",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: B. Setiap suku diperoleh dari suku sebelumnya dikali 3 lalu dikurangi 1: 122 × 3 − 1 = 365."
+      "explanation": "Jawaban benar: A. Nilai selalu bertambah 5 dari satu suku ke suku berikutnya, sehingga nilai untuk n = 5 adalah 30 + 5 = 35."
     },
     {
       "number": 2,
       "category": "TIU",
       "label": "TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 19, 31, 27, 39, 35, 47, 43, ... adalah ...",
+      "question": "Dari tabel di bawah ini:\n$$\\def\\arraystretch{1.6}\\begin{array}{|c|c|c|c|c|c|}\\hline \\; \\textbf{n}\\; & \\; 1\\; & \\; 2\\; & \\; 3\\; & \\; 4\\; & \\; 5\\; \\\\ \\hline \\; \\textbf{Nilai}\\; & \\; 4\\; & \\; 7\\; & \\; 12\\; & \\; 19\\; & \\; ?\\; \\\\ \\hline \\end{array}$$\nNilai yang tepat untuk menggantikan tanda tanya (?) adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "63",
-          "score": 0
-        },
-        {
-          "key": "B",
-          "text": "51",
-          "score": 0
-        },
-        {
-          "key": "C",
-          "text": "55",
-          "score": 5
-        },
-        {
-          "key": "D",
-          "text": "47",
-          "score": 0
-        },
-        {
-          "key": "E",
-          "text": "39",
-          "score": 0
-        }
-      ],
-      "explanation": "Jawaban benar: C. Polanya bergantian +12 lalu −4. Langkah berikutnya +12: 43 + 12 = 55."
-    },
-    {
-      "number": 3,
-      "category": "TIU",
-      "label": "TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 65, 62, 56, 47, 35, ... adalah ...",
-      "options": [
-        {
-          "key": "A",
-          "text": "50",
+          "text": "32",
           "score": 0
         },
         {
@@ -99,405 +65,439 @@
         },
         {
           "key": "D",
-          "text": "20",
-          "score": 5
+          "text": "33",
+          "score": 0
         },
         {
           "key": "E",
-          "text": "17",
+          "text": "28",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Nilai setiap kolom mengikuti n² + 3 (selisih antarsuku bertambah 2). Untuk n = 5 nilainya 28."
+    },
+    {
+      "number": 3,
+      "category": "TIU",
+      "label": "TIU – Numerik Deret Angka",
+      "question": "Perhatikan tabel berikut!\n$$\\def\\arraystretch{1.6}\\begin{array}{|c|c|c|c|c|c|}\\hline \\; \\textbf{n}\\; & \\; 1\\; & \\; 2\\; & \\; 3\\; & \\; 4\\; & \\; 5\\; \\\\ \\hline \\; \\boldsymbol{U_n}\\; & \\; 6\\; & \\; 10\\; & \\; 14\\; & \\; 18\\; & \\; 22\\; \\\\ \\hline \\end{array}$$\nNilai suku ke-26 adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "106",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "112",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "110",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "98",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "104",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: D. Suku berkurang 3, 6, 9, 12 (selalu bertambah 3). Pengurangan berikutnya 15, sehingga 35 − 15 = 20."
+      "explanation": "Jawaban benar: A. Beda antarsuku 4, sehingga $U_n = 6 + (n-1) \\times 4 = 4n + 2$. Suku ke-26: $4 \\times 26 + 2 = 106$."
     },
     {
       "number": 4,
       "category": "TIU",
       "label": "TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 20, 29, 40, 53, 68, ... adalah ...",
+      "question": "Dari tabel di bawah ini:\n$$\\def\\arraystretch{1.6}\\large\\begin{array}{|c|c|c|}\\hline \\quad \\textbf{A}\\quad & \\quad \\textbf{B}\\quad & \\quad \\textbf{C}\\quad \\\\ \\hline \\quad 8\\quad & \\quad 10\\quad & \\quad 18\\quad \\\\ \\hline \\quad 7\\quad & \\quad 12\\quad & \\quad 19\\quad \\\\ \\hline \\quad 6\\quad & \\quad 7\\quad & \\quad 13\\quad \\\\ \\hline \\quad 4\\quad & \\quad 6\\quad & \\quad 10\\quad \\\\ \\hline \\quad 2\\quad & \\quad 12\\quad & \\quad ?\\quad \\\\ \\hline \\end{array}$$\nNilai yang tepat untuk menggantikan tanda tanya (?) adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "87",
+          "text": "25",
           "score": 0
         },
         {
           "key": "B",
-          "text": "85",
-          "score": 5
-        },
-        {
-          "key": "C",
-          "text": "86",
+          "text": "16",
           "score": 0
         },
         {
+          "key": "C",
+          "text": "14",
+          "score": 5
+        },
+        {
           "key": "D",
-          "text": "81",
+          "text": "15",
           "score": 0
         },
         {
           "key": "E",
-          "text": "83",
+          "text": "24",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: B. Setiap suku adalah kuadrat bilangan berurutan + 4: $4^2 + 4 = 20$, dan seterusnya. Suku berikutnya $9^2 + 4 = 85$."
+      "explanation": "Jawaban benar: C. Pada setiap baris berlaku C = A + B. Contoh baris pertama: A = 8 dan B = 10 menghasilkan C = 18. Baris terakhir: A = 2 dan B = 12, sehingga C = 14."
     },
     {
       "number": 5,
       "category": "TIU",
       "label": "TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 3, 7, 13, 21, 31, ... adalah ...",
+      "question": "Perhatikan tabel berikut!\n$$\\def\\arraystretch{1.6}\\large\\begin{array}{|c|c|}\\hline \\quad \\textbf{X}\\quad & \\quad \\textbf{Y}\\quad \\\\ \\hline \\quad 3\\quad & \\quad 12\\quad \\\\ \\hline \\quad 4\\quad & \\quad 15\\quad \\\\ \\hline \\quad 5\\quad & \\quad 18\\quad \\\\ \\hline \\quad 6\\quad & \\quad 21\\quad \\\\ \\hline \\quad 7\\quad & \\quad ?\\quad \\\\ \\hline \\end{array}$$\nNilai yang tepat untuk menggantikan tanda tanya (?) adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "35",
+          "text": "22",
           "score": 0
         },
         {
           "key": "B",
-          "text": "47",
+          "text": "21",
           "score": 0
         },
         {
           "key": "C",
-          "text": "43",
-          "score": 5
+          "text": "18",
+          "score": 0
         },
         {
           "key": "D",
-          "text": "45",
+          "text": "25",
           "score": 0
         },
         {
           "key": "E",
-          "text": "41",
-          "score": 0
+          "text": "24",
+          "score": 5
         }
       ],
-      "explanation": "Jawaban benar: C. Selisih antarsuku: 4, 6, 8, 10 (selalu bertambah 2). Selisih berikutnya 12, sehingga 31 + 12 = 43."
+      "explanation": "Jawaban benar: E. Setiap nilai Y = 3 × X + 3. Untuk X = 7: 3 × 7 + 3 = 24."
     },
     {
       "number": 6,
       "category": "TIU",
       "label": "TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 7, 17, 37, 77, 157, ... adalah ...",
+      "question": "Dari tabel di bawah ini:\n$$\\def\\arraystretch{1.6}\\begin{array}{|c|c|c|c|c|c|}\\hline \\; \\textbf{n}\\; & \\; 1\\; & \\; 2\\; & \\; 3\\; & \\; 4\\; & \\; 5\\; \\\\ \\hline \\; \\textbf{Nilai}\\; & \\; 6\\; & \\; 11\\; & \\; 16\\; & \\; 21\\; & \\; ?\\; \\\\ \\hline \\end{array}$$\nNilai yang tepat untuk menggantikan tanda tanya (?) adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "317",
-          "score": 5
+          "text": "25",
+          "score": 0
         },
         {
           "key": "B",
-          "text": "237",
+          "text": "31",
           "score": 0
         },
         {
           "key": "C",
-          "text": "321",
+          "text": "16",
           "score": 0
         },
         {
           "key": "D",
-          "text": "314",
+          "text": "36",
           "score": 0
         },
         {
           "key": "E",
-          "text": "311",
-          "score": 0
+          "text": "26",
+          "score": 5
         }
       ],
-      "explanation": "Jawaban benar: A. Setiap suku diperoleh dari suku sebelumnya dikali 2 lalu ditambah 3: 157 × 2 + 3 = 317."
+      "explanation": "Jawaban benar: E. Nilai selalu bertambah 5 dari satu suku ke suku berikutnya, sehingga nilai untuk n = 5 adalah 21 + 5 = 26."
     },
     {
       "number": 7,
       "category": "TIU",
       "label": "TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 15, 23, 17, 25, 19, 27, 21, ... adalah ...",
+      "question": "Perhatikan tabel berikut!\n$$\\def\\arraystretch{1.6}\\begin{array}{|c|c|c|c|c|c|}\\hline \\; \\textbf{n}\\; & \\; 1\\; & \\; 2\\; & \\; 3\\; & \\; 4\\; & \\; 5\\; \\\\ \\hline \\; \\boldsymbol{U_n}\\; & \\; 3\\; & \\; 9\\; & \\; 15\\; & \\; 21\\; & \\; 27\\; \\\\ \\hline \\end{array}$$\nNilai suku ke-24 adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "27",
+          "text": "129",
           "score": 0
         },
         {
           "key": "B",
-          "text": "15",
+          "text": "147",
           "score": 0
         },
         {
           "key": "C",
-          "text": "29",
-          "score": 5
+          "text": "144",
+          "score": 0
         },
         {
           "key": "D",
-          "text": "41",
-          "score": 0
+          "text": "141",
+          "score": 5
         },
         {
           "key": "E",
-          "text": "23",
+          "text": "135",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: C. Polanya bergantian +8 lalu −6. Langkah berikutnya +8: 21 + 8 = 29."
+      "explanation": "Jawaban benar: D. Beda antarsuku 6, sehingga $U_n = 3 + (n-1) \\times 6 = 6n - 3$. Suku ke-24: $6 \\times 24 - 3 = 141$."
     },
     {
       "number": 8,
       "category": "TIU",
       "label": "TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 130, 126, 118, 106, 90, ... adalah ...",
+      "question": "Perhatikan tabel berikut!\n$$\\def\\arraystretch{1.6}\\large\\begin{array}{|c|c|c|}\\hline \\quad \\textbf{A}\\quad & \\quad \\textbf{B}\\quad & \\quad \\textbf{C}\\quad \\\\ \\hline \\quad 5\\quad & \\quad 6\\quad & \\quad 30\\quad \\\\ \\hline \\quad 8\\quad & \\quad 2\\quad & \\quad 16\\quad \\\\ \\hline \\quad 6\\quad & \\quad 10\\quad & \\quad 60\\quad \\\\ \\hline \\quad 11\\quad & \\quad 9\\quad & \\quad 99\\quad \\\\ \\hline \\quad 12\\quad & \\quad 11\\quad & \\quad ?\\quad \\\\ \\hline \\end{array}$$\nNilai yang tepat untuk menggantikan tanda tanya (?) adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "78",
+          "text": "23",
           "score": 0
         },
         {
           "key": "B",
-          "text": "66",
-          "score": 0
+          "text": "132",
+          "score": 5
         },
         {
           "key": "C",
-          "text": "74",
+          "text": "35",
           "score": 0
         },
         {
           "key": "D",
-          "text": "70",
-          "score": 5
+          "text": "110",
+          "score": 0
         },
         {
           "key": "E",
-          "text": "110",
+          "text": "133",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: D. Suku berkurang 4, 8, 12, 16 (selalu bertambah 4). Pengurangan berikutnya 20, sehingga 90 − 20 = 70."
+      "explanation": "Jawaban benar: B. Pada setiap baris berlaku C = A × B. Contoh baris pertama: A = 5 dan B = 6 menghasilkan C = 30. Baris terakhir: A = 12 dan B = 11, sehingga C = 132."
     },
     {
       "number": 9,
       "category": "TIU",
       "label": "TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 5, 12, 31, 68, 129, ... adalah ...",
+      "question": "Perhatikan tabel berikut!\n$$\\def\\arraystretch{1.6}\\large\\begin{array}{|c|c|}\\hline \\quad \\textbf{X}\\quad & \\quad \\textbf{Y}\\quad \\\\ \\hline \\quad 3\\quad & \\quad 7\\quad \\\\ \\hline \\quad 4\\quad & \\quad 9\\quad \\\\ \\hline \\quad 5\\quad & \\quad 11\\quad \\\\ \\hline \\quad 6\\quad & \\quad 13\\quad \\\\ \\hline \\quad 7\\quad & \\quad ?\\quad \\\\ \\hline \\end{array}$$\nNilai yang tepat untuk menggantikan tanda tanya (?) adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "224",
+          "text": "14",
           "score": 0
         },
         {
           "key": "B",
-          "text": "221",
-          "score": 0
+          "text": "15",
+          "score": 5
         },
         {
           "key": "C",
-          "text": "190",
+          "text": "19",
           "score": 0
         },
         {
           "key": "D",
-          "text": "216",
+          "text": "17",
           "score": 0
         },
         {
           "key": "E",
-          "text": "220",
-          "score": 5
+          "text": "16",
+          "score": 0
         }
       ],
-      "explanation": "Jawaban benar: E. Setiap suku adalah pangkat tiga bilangan berurutan + 4: $1^3 + 4 = 5$, dan seterusnya. Suku berikutnya $6^3 + 4 = 220$."
+      "explanation": "Jawaban benar: B. Setiap nilai Y = 2 × X + 1. Untuk X = 7: 2 × 7 + 1 = 15."
     },
     {
       "number": 10,
       "category": "TIU",
       "label": "TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 8, 13, 21, 32, 46, ... adalah ...",
+      "question": "Dari tabel di bawah ini:\n$$\\def\\arraystretch{1.6}\\begin{array}{|c|c|c|c|c|c|}\\hline \\; \\textbf{n}\\; & \\; 1\\; & \\; 2\\; & \\; 3\\; & \\; 4\\; & \\; 5\\; \\\\ \\hline \\; \\textbf{Nilai}\\; & \\; 15\\; & \\; 22\\; & \\; 29\\; & \\; 36\\; & \\; ?\\; \\\\ \\hline \\end{array}$$\nNilai yang tepat untuk menggantikan tanda tanya (?) adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "51",
+          "text": "36",
           "score": 0
         },
         {
           "key": "B",
-          "text": "66",
+          "text": "50",
           "score": 0
         },
         {
           "key": "C",
-          "text": "60",
-          "score": 0
-        },
-        {
-          "key": "D",
           "text": "57",
           "score": 0
         },
         {
-          "key": "E",
-          "text": "63",
+          "key": "D",
+          "text": "43",
           "score": 5
+        },
+        {
+          "key": "E",
+          "text": "42",
+          "score": 0
         }
       ],
-      "explanation": "Jawaban benar: E. Selisih antarsuku: 5, 8, 11, 14 (selalu bertambah 3). Selisih berikutnya 17, sehingga 46 + 17 = 63."
+      "explanation": "Jawaban benar: D. Nilai selalu bertambah 7 dari satu suku ke suku berikutnya, sehingga nilai untuk n = 5 adalah 36 + 7 = 43."
     },
     {
       "number": 11,
       "category": "TIU",
       "label": "TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 4, 5, 7, 11, 19, ... adalah ...",
+      "question": "Dari tabel di bawah ini:\n$$\\def\\arraystretch{1.6}\\begin{array}{|c|c|c|c|c|c|}\\hline \\; \\textbf{n}\\; & \\; 1\\; & \\; 2\\; & \\; 3\\; & \\; 4\\; & \\; 5\\; \\\\ \\hline \\; \\textbf{Nilai}\\; & \\; 0\\; & \\; 3\\; & \\; 8\\; & \\; 15\\; & \\; ?\\; \\\\ \\hline \\end{array}$$\nNilai yang tepat untuk menggantikan tanda tanya (?) adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "35",
-          "score": 5
+          "text": "26",
+          "score": 0
         },
         {
           "key": "B",
-          "text": "33",
+          "text": "29",
           "score": 0
         },
         {
           "key": "C",
-          "text": "27",
-          "score": 0
+          "text": "24",
+          "score": 5
         },
         {
           "key": "D",
-          "text": "41",
+          "text": "22",
           "score": 0
         },
         {
           "key": "E",
-          "text": "38",
+          "text": "19",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: A. Setiap suku diperoleh dari suku sebelumnya dikali 2 lalu dikurangi 3: 19 × 2 − 3 = 35."
+      "explanation": "Jawaban benar: C. Nilai setiap kolom mengikuti n² - 1 (selisih antarsuku bertambah 2). Untuk n = 5 nilainya 24."
     },
     {
       "number": 12,
       "category": "TIU",
       "label": "TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 18, 29, 23, 34, 28, 39, 33, ... adalah ...",
+      "question": "Dari tabel di bawah ini:\n$$\\def\\arraystretch{1.6}\\begin{array}{|c|c|c|c|c|c|}\\hline \\; \\textbf{n}\\; & \\; 1\\; & \\; 2\\; & \\; 3\\; & \\; 4\\; & \\; 5\\; \\\\ \\hline \\; \\boldsymbol{U_n}\\; & \\; 6\\; & \\; 9\\; & \\; 12\\; & \\; 15\\; & \\; 18\\; \\\\ \\hline \\end{array}$$\nNilai suku ke-20 adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "39",
+          "text": "66",
           "score": 0
         },
         {
           "key": "B",
-          "text": "32",
+          "text": "60",
           "score": 0
         },
         {
           "key": "C",
-          "text": "38",
+          "text": "69",
           "score": 0
         },
         {
           "key": "D",
-          "text": "44",
+          "text": "63",
           "score": 5
         },
         {
           "key": "E",
-          "text": "27",
+          "text": "57",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: D. Polanya bergantian +11 lalu −6. Langkah berikutnya +11: 33 + 11 = 44."
+      "explanation": "Jawaban benar: D. Beda antarsuku 3, sehingga $U_n = 6 + (n-1) \\times 3 = 3n + 3$. Suku ke-20: $3 \\times 20 + 3 = 63$."
     },
     {
       "number": 13,
       "category": "TIU",
       "label": "TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 110, 107, 101, 92, 80, ... adalah ...",
+      "question": "Dari tabel di bawah ini:\n$$\\def\\arraystretch{1.6}\\large\\begin{array}{|c|c|c|}\\hline \\quad \\textbf{A}\\quad & \\quad \\textbf{B}\\quad & \\quad \\textbf{C}\\quad \\\\ \\hline \\quad 2\\quad & \\quad 5\\quad & \\quad 11\\quad \\\\ \\hline \\quad 6\\quad & \\quad 2\\quad & \\quad 13\\quad \\\\ \\hline \\quad 10\\quad & \\quad 4\\quad & \\quad 41\\quad \\\\ \\hline \\quad 12\\quad & \\quad 10\\quad & \\quad 121\\quad \\\\ \\hline \\quad 3\\quad & \\quad 5\\quad & \\quad ?\\quad \\\\ \\hline \\end{array}$$\nNilai yang tepat untuk menggantikan tanda tanya (?) adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "68",
+          "text": "8",
           "score": 0
         },
         {
           "key": "B",
-          "text": "65",
-          "score": 5
-        },
-        {
-          "key": "C",
-          "text": "95",
+          "text": "11",
           "score": 0
         },
         {
+          "key": "C",
+          "text": "16",
+          "score": 5
+        },
+        {
           "key": "D",
-          "text": "62",
+          "text": "18",
           "score": 0
         },
         {
           "key": "E",
-          "text": "71",
+          "text": "15",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: B. Suku berkurang 3, 6, 9, 12 (selalu bertambah 3). Pengurangan berikutnya 15, sehingga 80 − 15 = 65."
+      "explanation": "Jawaban benar: C. Pada setiap baris berlaku C = A × B + 1. Contoh baris pertama: A = 2 dan B = 5 menghasilkan C = 11. Baris terakhir: A = 3 dan B = 5, sehingga C = 16."
     },
     {
       "number": 14,
       "category": "TIU",
       "label": "TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 21, 30, 41, 54, 69, ... adalah ...",
+      "question": "Perhatikan tabel berikut!\n$$\\def\\arraystretch{1.6}\\large\\begin{array}{|c|c|}\\hline \\quad \\textbf{X}\\quad & \\quad \\textbf{Y}\\quad \\\\ \\hline \\quad 1\\quad & \\quad 3\\quad \\\\ \\hline \\quad 3\\quad & \\quad 9\\quad \\\\ \\hline \\quad 5\\quad & \\quad 15\\quad \\\\ \\hline \\quad 7\\quad & \\quad 21\\quad \\\\ \\hline \\quad 9\\quad & \\quad ?\\quad \\\\ \\hline \\end{array}$$\nNilai yang tepat untuk menggantikan tanda tanya (?) adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "84",
+          "text": "22",
           "score": 0
         },
         {
           "key": "B",
-          "text": "90",
-          "score": 0
+          "text": "27",
+          "score": 5
         },
         {
           "key": "C",
-          "text": "87",
+          "text": "29",
           "score": 0
         },
         {
           "key": "D",
-          "text": "81",
+          "text": "21",
           "score": 0
         },
         {
           "key": "E",
-          "text": "86",
-          "score": 5
+          "text": "33",
+          "score": 0
         }
       ],
-      "explanation": "Jawaban benar: E. Setiap suku adalah kuadrat bilangan berurutan + 5: $4^2 + 5 = 21$, dan seterusnya. Suku berikutnya $9^2 + 5 = 86$."
+      "explanation": "Jawaban benar: B. Setiap nilai Y = 3 × X. Untuk X = 9: 3 × 9 = 27."
     },
     {
       "number": 15,
       "category": "TIU",
       "label": "TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 4, 7, 11, 16, 22, ... adalah ...",
+      "question": "Dari tabel di bawah ini:\n$$\\def\\arraystretch{1.6}\\begin{array}{|c|c|c|c|c|c|}\\hline \\; \\textbf{n}\\; & \\; 1\\; & \\; 2\\; & \\; 3\\; & \\; 4\\; & \\; 5\\; \\\\ \\hline \\; \\textbf{Nilai}\\; & \\; 13\\; & \\; 19\\; & \\; 25\\; & \\; 31\\; & \\; ?\\; \\\\ \\hline \\end{array}$$\nNilai yang tepat untuk menggantikan tanda tanya (?) adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "29",
+          "text": "37",
           "score": 5
         },
         {
           "key": "B",
-          "text": "30",
+          "text": "49",
           "score": 0
         },
         {
@@ -507,16 +507,16 @@
         },
         {
           "key": "D",
-          "text": "31",
+          "text": "43",
           "score": 0
         },
         {
           "key": "E",
-          "text": "28",
+          "text": "36",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: A. Selisih antarsuku: 3, 4, 5, 6 (selalu bertambah 1). Selisih berikutnya 7, sehingga 22 + 7 = 29."
+      "explanation": "Jawaban benar: A. Nilai selalu bertambah 6 dari satu suku ke suku berikutnya, sehingga nilai untuk n = 5 adalah 31 + 6 = 37."
     }
   ]
 }

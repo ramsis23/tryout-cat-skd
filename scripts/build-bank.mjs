@@ -12,6 +12,7 @@
 //
 // Gambar figural (/soal/figural/...) disalin dari bank-src/soal.
 // Pemelihara monorepo: perbarui bank-src/ dengan `npm run bank:sync`.
+import { createHash } from "node:crypto";
 import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -25,6 +26,23 @@ const readJSON = (f) => JSON.parse(readFileSync(f, "utf8"));
 const writeJSON = (f, v) => writeFileSync(f, JSON.stringify(v));
 
 const CATEGORIES = new Set(["TWK", "TIU", "TKP"]);
+
+// Hash isi bank-src: ditempel sebagai ?v=<hash> pada URL bank & gambar agar WebView
+// tidak memakai salinan lama dari cache setelah aplikasi diperbarui (path berkas tetap).
+function hashDir(dir) {
+  const h = createHash("sha256");
+  const walk = (d) => {
+    for (const name of readdirSync(d, { withFileTypes: true }).sort((a, b) => a.name.localeCompare(b.name))) {
+      const f = join(d, name.name);
+      if (name.isDirectory()) walk(f);
+      else h.update(f.slice(src.length)).update(readFileSync(f));
+    }
+  };
+  walk(dir);
+  return h.digest("hex").slice(0, 12);
+}
+const BANK_VERSION = hashDir(src);
+const versioned = (url) => (url ? `${url}?v=${BANK_VERSION}` : url);
 
 function validateQuestion(q, where) {
   const fail = (m) => {
@@ -47,12 +65,12 @@ function cleanQuestion(q) {
     category: q.category,
     ...(q.label ? { label: q.label } : {}),
     question: q.question,
-    image_url: q.image_url || null,
+    image_url: versioned(q.image_url) || null,
     options: q.options.map((o) => ({
       key: o.key,
       text: o.text ?? "",
       score: o.score,
-      ...(o.image_url ? { image_url: o.image_url } : {}),
+      ...(o.image_url ? { image_url: versioned(o.image_url) } : {}),
     })),
     explanation: q.explanation ?? "",
   };
@@ -137,4 +155,9 @@ for (const { level, file } of levelFiles("latihan")) {
 sets.sort((a, b) => a.sort_order - b.sort_order);
 writeJSON(join(out, "latihan", "index.json"), { sets });
 
-console.log(`bank soal: ${packages.length} paket, ${sets.length} set latihan → public/bank`);
+// Konstanta versi untuk frontend (di-commit; hanya ditulis ulang bila bank berubah).
+const versionFile = join(root, "src", "lib", "local", "bank-version.ts");
+const versionSrc = `// Dibuat otomatis oleh scripts/build-bank.mjs — jangan diubah manual.\nexport const BANK_VERSION = "${BANK_VERSION}";\n`;
+if (!existsSync(versionFile) || readFileSync(versionFile, "utf8") !== versionSrc) writeFileSync(versionFile, versionSrc);
+
+console.log(`bank soal: ${packages.length} paket, ${sets.length} set latihan (versi ${BANK_VERSION}) → public/bank`);

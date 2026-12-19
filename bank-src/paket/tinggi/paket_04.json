@@ -1579,137 +1579,137 @@
       "number": 47,
       "category": "TIU",
       "label": "Model soal SKD 2024 · TIU – Numerik Deret Angka",
-      "question": "Bilangan yang tepat untuk menggantikan tanda tanya pada deret 28, 39, ?, 67, 84 adalah ...",
+      "question": "Perhatikan tabel berikut!\n$$\\def\\arraystretch{1.6}\\large\\begin{array}{|c|c|c|}\\hline \\quad x\\quad & \\quad 37\\quad & \\quad 2\\quad \\\\ \\hline \\quad 36\\quad & \\quad 17\\quad & \\quad 22\\quad \\\\ \\hline \\quad 30\\quad & \\quad 31\\quad & \\quad 14\\quad \\\\ \\hline \\end{array}$$\nAngka yang tepat untuk mengganti x adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "56",
+          "text": "33",
           "score": 0
         },
         {
           "key": "B",
-          "text": "52",
+          "text": "36",
           "score": 5
         },
         {
           "key": "C",
-          "text": "51",
+          "text": "40",
           "score": 0
         },
         {
           "key": "D",
-          "text": "59",
+          "text": "30",
           "score": 0
         },
         {
           "key": "E",
-          "text": "54",
+          "text": "39",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: B. Setiap suku adalah kuadrat bilangan berurutan + 3: 5² + 3 = 28, 6² + 3 = 39, sehingga suku ketiga 7² + 3 = 52."
+      "explanation": "Jawaban benar: B. Jumlah setiap baris selalu 75 (mis. 36 + 17 + 22). Dengan aturan itu, x = 36."
     },
     {
       "number": 48,
       "category": "TIU",
       "label": "Model soal SKD 2025 · TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 6, 24, 60, 120, 210, ... adalah ...",
+      "question": "Perhatikan tabel berikut.\n$$\\def\\arraystretch{1.6}\\large\\begin{array}{|c|c|}\\hline \\quad \\textbf{X}\\quad & \\quad \\textbf{Y}\\quad \\\\ \\hline \\quad 1\\quad & \\quad 7\\quad \\\\ \\hline \\quad 2\\quad & \\quad 25\\quad \\\\ \\hline \\quad 3\\quad & \\quad 79\\quad \\\\ \\hline \\quad 4\\quad & \\quad 241\\quad \\\\ \\hline \\quad 6\\quad & \\quad ?\\quad \\\\ \\hline \\end{array}$$\nNilai yang tepat untuk menggantikan tanda tanya (?) adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "348",
+          "text": "1.967",
           "score": 0
         },
         {
           "key": "B",
-          "text": "300",
+          "text": "2.188",
           "score": 0
         },
         {
           "key": "C",
-          "text": "504",
+          "text": "1.454",
           "score": 0
         },
         {
           "key": "D",
-          "text": "336",
+          "text": "2.185",
           "score": 5
         },
         {
           "key": "E",
-          "text": "216",
+          "text": "727",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: D. Setiap suku adalah hasil kali tiga bilangan berurutan: 1 × 2 × 3 = 6, dan seterusnya. Suku berikutnya 6 × 7 × 8 = 336."
+      "explanation": "Jawaban benar: D. Setiap nilai Y = $3 \\times 3^X - 2$ (cek X = 1: Y = 7). Untuk X = 6: $Y = 3 \\times 3^6 - 2 = 2185$."
     },
     {
       "number": 49,
       "category": "TIU",
       "label": "Model soal SKD 2020 · TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 4, 6, 12, 30, 84, ... adalah ...",
+      "question": "Perhatikan tabel berikut!\n$$\\def\\arraystretch{1.6}\\begin{array}{|c|c|c|c|c|c|}\\hline \\; \\textbf{n}\\; & \\; 1\\; & \\; 2\\; & \\; 3\\; & \\; 4\\; & \\; 5\\; \\\\ \\hline \\; \\boldsymbol{U_n}\\; & \\; 7\\; & \\; 10\\; & \\; 15\\; & \\; 22\\; & \\; 31\\; \\\\ \\hline \\end{array}$$\nNilai suku ke-24 adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "192",
+          "text": "535",
           "score": 0
         },
         {
           "key": "B",
-          "text": "246",
+          "text": "582",
           "score": 5
         },
         {
           "key": "C",
-          "text": "252",
+          "text": "631",
           "score": 0
         },
         {
           "key": "D",
-          "text": "138",
+          "text": "202",
           "score": 0
         },
         {
           "key": "E",
-          "text": "234",
+          "text": "534",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: B. Selisih antarsuku: 2, 6, 18, 54, yaitu selalu dikali 3. Selisih berikutnya 162, sehingga 84 + 162 = 246."
+      "explanation": "Jawaban benar: B. Selisih pertama 3, 5, 7, 9 dan selisih kedua selalu 2, sehingga suku ke-n berbentuk n² + bn + c. Dari $U_1 = 7$ dan $U_2 = 10$ diperoleh suku ke-n = n² + 6. Maka $U_{24} = 582$."
     },
     {
       "number": 50,
       "category": "TIU",
       "label": "Model soal SKD 2021 · TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 6, 2, 70, 9, 4, 64, 12, 8, ... adalah ...",
+      "question": "Perhatikan tabel berikut.\n$$\\def\\arraystretch{1.6}\\large\\begin{array}{|c|c|c|}\\hline \\quad \\textbf{A}\\quad & \\quad \\textbf{B}\\quad & \\quad \\textbf{C}\\quad \\\\ \\hline \\quad 8\\quad & \\quad 3\\quad & \\quad 55\\quad \\\\ \\hline \\quad 6\\quad & \\quad 5\\quad & \\quad 11\\quad \\\\ \\hline \\quad 11\\quad & \\quad 4\\quad & \\quad 105\\quad \\\\ \\hline \\quad 10\\quad & \\quad 4\\quad & \\quad 84\\quad \\\\ \\hline \\quad 4\\quad & \\quad ?\\quad & \\quad 7\\quad \\\\ \\hline \\end{array}$$\nNilai yang tepat untuk menggantikan tanda tanya (?) adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "58",
+          "text": "3",
           "score": 5
         },
         {
           "key": "B",
-          "text": "64",
+          "text": "1",
           "score": 0
         },
         {
           "key": "C",
-          "text": "15",
+          "text": "2",
           "score": 0
         },
         {
           "key": "D",
-          "text": "52",
+          "text": "5",
           "score": 0
         },
         {
           "key": "E",
-          "text": "16",
+          "text": "4",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: A. Deret ini gabungan tiga deret yang berselang: suku ke-1, 4, 7 (+3), suku ke-2, 5, 8 (×2), dan suku ke-3, 6, 9 (−6). Suku berikutnya adalah suku ke-9 pada deret ketiga: 64 − 6 = 58."
+      "explanation": "Jawaban benar: A. Pada setiap baris berlaku C = (A − B) × (A + B). Contoh baris pertama: A = 8 dan B = 3 menghasilkan C = 55. Pada baris terakhir C = 7, sehingga B yang memenuhi adalah 3."
     },
     {
       "number": 51,

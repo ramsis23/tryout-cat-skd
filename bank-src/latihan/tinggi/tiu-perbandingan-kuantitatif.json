@@ -123,26 +123,26 @@
         },
         {
           "key": "B",
-          "text": "$Q < P < R$",
-          "score": 0
-        },
-        {
-          "key": "C",
-          "text": "$P < R < Q$",
-          "score": 0
-        },
-        {
-          "key": "D",
           "text": "$P < Q < R$",
           "score": 0
         },
         {
-          "key": "E",
+          "key": "C",
           "text": "$R < P < Q$",
           "score": 5
+        },
+        {
+          "key": "D",
+          "text": "$P < R < Q$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "$Q < P < R$",
+          "score": 0
         }
       ],
-      "explanation": "Jawaban benar: E. $P = 0{,}375 \\times 224 = 84$, $Q = \\dfrac{66 + 87 + 117}{3} = 90$, $R = 5 \\times 16 = 80$. Jadi R < P < Q."
+      "explanation": "Jawaban benar: C. $P = 0{,}375 \\times 224 = 84$, $Q = \\dfrac{66 + 87 + 117}{3} = 90$, $R = 5 \\times 16 = 80$. Jadi R < P < Q."
     },
     {
       "number": 5,
@@ -288,13 +288,13 @@
       "options": [
         {
           "key": "A",
-          "text": "$Q < R < P$",
-          "score": 0
+          "text": "$P < R < Q$",
+          "score": 5
         },
         {
           "key": "B",
-          "text": "$P < R < Q$",
-          "score": 5
+          "text": "$R < Q < P$",
+          "score": 0
         },
         {
           "key": "C",
@@ -303,7 +303,7 @@
         },
         {
           "key": "D",
-          "text": "$R < Q < P$",
+          "text": "$Q < R < P$",
           "score": 0
         },
         {
@@ -312,7 +312,7 @@
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: B. $P = \\dfrac{69 + 85 + 140}{3} = 98$, $Q = 2^{7} = 128$, $R = \\dfrac{4}{9} \\times 234 = 104$. Jadi P < R < Q."
+      "explanation": "Jawaban benar: A. $P = \\dfrac{69 + 85 + 140}{3} = 98$, $Q = 2^{7} = 128$, $R = \\dfrac{4}{9} \\times 234 = 104$. Jadi P < R < Q."
     },
     {
       "number": 10,
@@ -458,31 +458,31 @@
       "options": [
         {
           "key": "A",
-          "text": "$R < Q < P$",
-          "score": 5
-        },
-        {
-          "key": "B",
           "text": "$Q < R < P$",
           "score": 0
         },
         {
-          "key": "C",
+          "key": "B",
           "text": "$P < R < Q$",
           "score": 0
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "$R < P < Q$",
           "score": 0
         },
         {
-          "key": "E",
+          "key": "D",
           "text": "$P < Q < R$",
           "score": 0
+        },
+        {
+          "key": "E",
+          "text": "$R < Q < P$",
+          "score": 5
         }
       ],
-      "explanation": "Jawaban benar: A. $P = 64\\% \\times 420 = 268{,}8$, $Q = 4^{4} = 256$, $R = \\dfrac{7}{9} \\times 315 = 245$. Jadi R < Q < P."
+      "explanation": "Jawaban benar: E. $P = 64\\% \\times 420 = 268{,}8$, $Q = 4^{4} = 256$, $R = \\dfrac{7}{9} \\times 315 = 245$. Jadi R < Q < P."
     },
     {
       "number": 15,
@@ -628,34 +628,68 @@
       "options": [
         {
           "key": "A",
-          "text": "$R < Q < P$",
-          "score": 0
-        },
-        {
-          "key": "B",
-          "text": "$P < R < Q$",
-          "score": 0
-        },
-        {
-          "key": "C",
           "text": "$R < P < Q$",
           "score": 0
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "$P < Q < R$",
           "score": 5
         },
         {
-          "key": "E",
+          "key": "C",
           "text": "$Q < R < P$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$R < Q < P$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "$P < R < Q$",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: D. $P = 2^{7} = 128$, $Q = 45\\% \\times 340 = 153$, $R = 0{,}6 \\times 270 = 162$. Jadi P < Q < R."
+      "explanation": "Jawaban benar: B. $P = 2^{7} = 128$, $Q = 45\\% \\times 340 = 153$, $R = 0{,}6 \\times 270 = 162$. Jadi P < Q < R."
     },
     {
       "number": 20,
+      "category": "TIU",
+      "label": "TIU – Numerik Perbandingan Kuantitatif",
+      "question": "$x$ = luas lingkaran berjari-jari 7 cm $\\left(\\pi = \\dfrac{22}{7}\\right)$\n$y$ = luas persegi dengan panjang sisi 12 cm\n\nHubungan yang tepat antara $x$ dan $y$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$x > y$",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "$x < y$",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "$x = y$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$x = 2y$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Hubungan $x$ dan $y$ tidak dapat ditentukan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. $x = \\dfrac{22}{7} \\times 7^2 = 154$ cm² dan $y = 12^2 = 144$ cm², sehingga $x > y$."
+    },
+    {
+      "number": 21,
       "category": "TIU",
       "label": "TIU – Numerik Perbandingan Kuantitatif",
       "question": "$x$ = waktu (menit) untuk menempuh 40 km dengan kecepatan tetap 40 km/jam\n$y$ = waktu (menit) untuk menempuh 45 km dengan kecepatan tetap 45 km/jam\n\nHubungan yang tepat antara $x$ dan $y$ adalah ...",
@@ -689,7 +723,7 @@
       "explanation": "Jawaban benar: C. $x = \\dfrac{40}{40} \\times 60 = 60$ menit dan $y = \\dfrac{45}{45} \\times 60 = 60$ menit, sehingga $x = y$."
     },
     {
-      "number": 21,
+      "number": 22,
       "category": "TIU",
       "label": "TIU – Numerik Perbandingan Kuantitatif",
       "question": "$3x + 2y = 20$\n$4x - 2y = -6$\n\nHubungan yang tepat antara $x$ dan $y$ adalah ...",
@@ -723,7 +757,7 @@
       "explanation": "Jawaban benar: B. Selesaikan kedua persamaan (eliminasi/substitusi): $x = 2$ dan $y = 7$. Periksa: $3(2) + 2(7) = 20$ dan $4(2) - 2(7) = -6$. Jadi $x < y$."
     },
     {
-      "number": 22,
+      "number": 23,
       "category": "TIU",
       "label": "TIU – Numerik Perbandingan Kuantitatif",
       "question": "$x$ adalah bilangan bulat yang memenuhi $2x + 9 > 21$ dan $4x - 5 \\le 23$\n$y = 6$\n\nHubungan yang tepat antara $x$ dan $y$ adalah ...",
@@ -757,7 +791,7 @@
       "explanation": "Jawaban benar: A. $2x + 9 > 21 \\Rightarrow x > 6$ dan $4x - 5 \\le 23 \\Rightarrow x \\le 7$, jadi $x \\in \\{7\\}$. Semua nilai $x$ lebih besar dari $y = 6$, sehingga $x > y$."
     },
     {
-      "number": 23,
+      "number": 24,
       "category": "TIU",
       "label": "TIU – Numerik Perbandingan Kuantitatif",
       "question": "Diketahui:\n$P = 5\\sqrt{529}$\n$Q = $ rata-rata dari 104, 125, dan 89\n$R = \\dfrac{3}{7}$ dari 245\n\nHubungan yang tepat antara P, Q, dan R adalah ...",
@@ -769,29 +803,29 @@
         },
         {
           "key": "B",
-          "text": "$Q < R < P$",
+          "text": "$Q < P < R$",
           "score": 0
         },
         {
           "key": "C",
+          "text": "$Q < R < P$",
+          "score": 0
+        },
+        {
+          "key": "D",
           "text": "$R < Q < P$",
           "score": 5
         },
         {
-          "key": "D",
-          "text": "$P < Q < R$",
-          "score": 0
-        },
-        {
           "key": "E",
-          "text": "$Q < P < R$",
+          "text": "$P < Q < R$",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: C. $P = 5 \\times 23 = 115$, $Q = \\dfrac{104 + 125 + 89}{3} = 106$, $R = \\dfrac{3}{7} \\times 245 = 105$. Jadi R < Q < P."
+      "explanation": "Jawaban benar: D. $P = 5 \\times 23 = 115$, $Q = \\dfrac{104 + 125 + 89}{3} = 106$, $R = \\dfrac{3}{7} \\times 245 = 105$. Jadi R < Q < P."
     },
     {
-      "number": 24,
+      "number": 25,
       "category": "TIU",
       "label": "TIU – Numerik Perbandingan Kuantitatif",
       "question": "$x$ = luas lingkaran berjari-jari 21 cm $\\left(\\pi = \\dfrac{22}{7}\\right)$\n$y$ = luas persegi dengan panjang sisi 37 cm\n\nHubungan yang tepat antara $x$ dan $y$ adalah ...",
@@ -823,40 +857,6 @@
         }
       ],
       "explanation": "Jawaban benar: A. $x = \\dfrac{22}{7} \\times 21^2 = 1.386$ cm² dan $y = 37^2 = 1.369$ cm², sehingga $x > y$."
-    },
-    {
-      "number": 25,
-      "category": "TIU",
-      "label": "TIU – Numerik Perbandingan Kuantitatif",
-      "question": "$x$ = waktu (menit) untuk menempuh 126 km dengan kecepatan tetap 72 km/jam\n$y$ = waktu (menit) untuk menempuh 90 km dengan kecepatan tetap 50 km/jam\n\nHubungan yang tepat antara $x$ dan $y$ adalah ...",
-      "options": [
-        {
-          "key": "A",
-          "text": "$x > y$",
-          "score": 0
-        },
-        {
-          "key": "B",
-          "text": "$x < y$",
-          "score": 5
-        },
-        {
-          "key": "C",
-          "text": "$x = y$",
-          "score": 0
-        },
-        {
-          "key": "D",
-          "text": "$x = 2y$",
-          "score": 0
-        },
-        {
-          "key": "E",
-          "text": "Hubungan $x$ dan $y$ tidak dapat ditentukan",
-          "score": 0
-        }
-      ],
-      "explanation": "Jawaban benar: B. $x = \\dfrac{126}{72} \\times 60 = 105$ menit dan $y = \\dfrac{90}{50} \\times 60 = 108$ menit, sehingga $x < y$."
     }
   ]
 }

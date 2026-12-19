@@ -1579,137 +1579,137 @@
       "number": 47,
       "category": "TIU",
       "label": "Model soal SKD 2025 · TIU – Numerik Deret Angka",
-      "question": "Bilangan yang tepat untuk menggantikan tanda tanya pada deret 28, 39, ?, 67, 84 adalah ...",
+      "question": "Perhatikan tabel berikut!\n$$\\def\\arraystretch{1.6}\\large\\begin{array}{|c|c|}\\hline \\quad \\textbf{X}\\quad & \\quad \\textbf{Y}\\quad \\\\ \\hline \\quad 3\\quad & \\quad 22\\quad \\\\ \\hline \\quad 4\\quad & \\quad 36\\quad \\\\ \\hline \\quad 5\\quad & \\quad 54\\quad \\\\ \\hline \\quad 6\\quad & \\quad 76\\quad \\\\ \\hline \\quad 7\\quad & \\quad ?\\quad \\\\ \\hline \\end{array}$$\nNilai yang tepat untuk menggantikan tanda tanya (?) adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "54",
+          "text": "98",
           "score": 0
         },
         {
           "key": "B",
-          "text": "51",
+          "text": "109",
           "score": 0
         },
         {
           "key": "C",
-          "text": "50",
+          "text": "106",
           "score": 0
         },
         {
           "key": "D",
-          "text": "59",
+          "text": "95",
           "score": 0
         },
         {
           "key": "E",
-          "text": "52",
+          "text": "102",
           "score": 5
         }
       ],
-      "explanation": "Jawaban benar: E. Setiap suku adalah kuadrat bilangan berurutan + 3: 5² + 3 = 28, 6² + 3 = 39, sehingga suku ketiga 7² + 3 = 52."
+      "explanation": "Jawaban benar: E. Setiap nilai Y = 2X² + 4. Contoh X = 3 menghasilkan 22. Untuk X = 7 diperoleh Y = 102."
     },
     {
       "number": 48,
       "category": "TIU",
       "label": "Model soal SKD 2024 · TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 4, 2, 8, 7, 12, 12, 16, ... adalah ...",
+      "question": "Dari tabel di bawah ini:\n$$\\def\\arraystretch{1.6}\\begin{array}{|c|c|c|c|c|c|}\\hline \\; \\textbf{n}\\; & \\; 1\\; & \\; 2\\; & \\; 3\\; & \\; 4\\; & \\; 5\\; \\\\ \\hline \\; \\boldsymbol{U_n}\\; & \\; 2\\; & \\; 5\\; & \\; 8\\; & \\; 11\\; & \\; 14\\; \\\\ \\hline \\end{array}$$\nNilai suku ke-26 adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "17",
+          "text": "77",
           "score": 5
         },
         {
           "key": "B",
-          "text": "20",
+          "text": "80",
           "score": 0
         },
         {
           "key": "C",
-          "text": "15",
+          "text": "74",
           "score": 0
         },
         {
           "key": "D",
-          "text": "16",
+          "text": "78",
           "score": 0
         },
         {
           "key": "E",
-          "text": "21",
+          "text": "79",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: A. Deret ini gabungan dua deret yang berselang-seling. Suku ganjil bertambah 4 (4, 8, 12, 16); suku genap bertambah 5 (2, 7, 12, ...). Suku berikutnya adalah suku genap: 17."
+      "explanation": "Jawaban benar: A. Beda antarsuku 3, sehingga $U_n = 2 + (n-1) \\times 3 = 3n - 1$. Suku ke-26: $3 \\times 26 - 1 = 77$."
     },
     {
       "number": 49,
       "category": "TIU",
       "label": "Model soal SKD 2021 · TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 3, 6, 18, 21, 63, 66, ... adalah ...",
+      "question": "Perhatikan tabel berikut!\n$$\\def\\arraystretch{1.6}\\large\\begin{array}{|c|c|}\\hline \\quad \\textbf{Suku ke-}\\quad & \\quad \\textbf{Nilai}\\quad \\\\ \\hline \\quad 11\\quad & \\quad 75\\quad \\\\ \\hline \\quad 17\\quad & \\quad 117\\quad \\\\ \\hline \\quad 22\\quad & \\quad 152\\quad \\\\ \\hline \\quad 23\\quad & \\quad 159\\quad \\\\ \\hline \\quad 74\\quad & \\quad P\\quad \\\\ \\hline \\end{array}$$\nNilai P adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "69",
+          "text": "518",
           "score": 0
         },
         {
           "key": "B",
-          "text": "195",
+          "text": "509",
           "score": 0
         },
         {
           "key": "C",
-          "text": "204",
+          "text": "488",
           "score": 0
         },
         {
           "key": "D",
-          "text": "198",
+          "text": "516",
           "score": 5
         },
         {
           "key": "E",
-          "text": "201",
+          "text": "523",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: D. Polanya bergantian: +3, ×3, +3, ×3, +3. Langkah berikutnya ×3: 66 × 3 = 198."
+      "explanation": "Jawaban benar: D. Dari suku ke-11 ke suku ke-17 nilainya naik 42 dalam 6 langkah, jadi beda per suku = 7. Rumusnya $U_n = 7n - 2$ (cek: $U_{22} = 152$). Maka $P = U_{74} = 7 \\times 74 - 2 = 516$."
     },
     {
       "number": 50,
       "category": "TIU",
       "label": "Model soal SKD 2020 · TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 1, 6, 7, 13, 20, 33, ... adalah ...",
+      "question": "Perhatikan tabel berikut!\n$$\\def\\arraystretch{1.6}\\large\\begin{array}{|c|c|c|}\\hline \\quad 26\\quad & \\quad x\\quad & \\quad 51\\quad \\\\ \\hline \\quad 11\\quad & \\quad 30\\quad & \\quad 41\\quad \\\\ \\hline \\quad 40\\quad & \\quad 34\\quad & \\quad 74\\quad \\\\ \\hline \\end{array}$$\nAngka yang tepat untuk mengganti x adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "46",
+          "text": "77",
           "score": 0
         },
         {
           "key": "B",
-          "text": "55",
+          "text": "31",
           "score": 0
         },
         {
           "key": "C",
-          "text": "53",
+          "text": "25",
           "score": 5
         },
         {
           "key": "D",
-          "text": "66",
+          "text": "29",
           "score": 0
         },
         {
           "key": "E",
-          "text": "57",
+          "text": "28",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: C. Mulai suku ketiga, setiap suku adalah jumlah dua suku sebelumnya (1 + 6 = 7, dan seterusnya). Suku berikutnya 20 + 33 = 53."
+      "explanation": "Jawaban benar: C. Pada setiap baris, kolom ketiga = kolom pertama + kolom kedua (mis. 11 + 30 = 41). Dengan aturan itu, x = 25."
     },
     {
       "number": 51,

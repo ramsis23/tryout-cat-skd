@@ -1579,137 +1579,137 @@
       "number": 47,
       "category": "TIU",
       "label": "Model soal SKD 2025 · TIU – Numerik Deret Angka",
-      "question": "Bilangan yang tepat untuk menggantikan tanda tanya pada deret 13, 20, ?, 40, 53 adalah ...",
+      "question": "Perhatikan tabel berikut!\n$$\\def\\arraystretch{1.6}\\large\\begin{array}{|c|c|c|}\\hline \\quad \\textbf{A}\\quad & \\quad \\textbf{B}\\quad & \\quad \\textbf{C}\\quad \\\\ \\hline \\quad 7\\quad & \\quad 11\\quad & \\quad 76\\quad \\\\ \\hline \\quad 6\\quad & \\quad 5\\quad & \\quad 29\\quad \\\\ \\hline \\quad 3\\quad & \\quad 11\\quad & \\quad 32\\quad \\\\ \\hline \\quad 12\\quad & \\quad 9\\quad & \\quad 107\\quad \\\\ \\hline \\quad 9\\quad & \\quad 8\\quad & \\quad ?\\quad \\\\ \\hline \\end{array}$$\nNilai yang tepat untuk menggantikan tanda tanya (?) adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "31",
-          "score": 0
-        },
-        {
-          "key": "B",
-          "text": "27",
-          "score": 0
-        },
-        {
-          "key": "C",
-          "text": "28",
-          "score": 0
-        },
-        {
-          "key": "D",
           "text": "34",
           "score": 0
         },
         {
+          "key": "B",
+          "text": "81",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "19",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "64",
+          "score": 0
+        },
+        {
           "key": "E",
-          "text": "29",
+          "text": "71",
           "score": 5
         }
       ],
-      "explanation": "Jawaban benar: E. Setiap suku adalah kuadrat bilangan berurutan + 4: 3² + 4 = 13, 4² + 4 = 20, sehingga suku ketiga 5² + 4 = 29."
+      "explanation": "Jawaban benar: E. Pada setiap baris berlaku C = A × B − 1. Contoh baris pertama: A = 7 dan B = 11 menghasilkan C = 76. Baris terakhir: A = 9 dan B = 8, sehingga C = 71."
     },
     {
       "number": 48,
       "category": "TIU",
       "label": "Model soal SKD 2024 · TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 6, 5, 8, 10, 10, 20, 12, ... adalah ...",
+      "question": "Perhatikan tabel berikut!\n$$\\def\\arraystretch{1.6}\\large\\begin{array}{|c|c|c|}\\hline \\quad 34\\quad & \\quad 39\\quad & \\quad 44\\quad \\\\ \\hline \\quad 37\\quad & \\quad 47\\quad & \\quad x\\quad \\\\ \\hline \\quad 4\\quad & \\quad 6\\quad & \\quad 8\\quad \\\\ \\hline \\end{array}$$\nAngka yang tepat untuk mengganti x adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "14",
+          "text": "61",
           "score": 0
         },
         {
           "key": "B",
-          "text": "42",
+          "text": "60",
           "score": 0
         },
         {
           "key": "C",
-          "text": "40",
+          "text": "57",
           "score": 5
         },
         {
           "key": "D",
-          "text": "22",
+          "text": "84",
           "score": 0
         },
         {
           "key": "E",
-          "text": "38",
+          "text": "51",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: C. Deret ini gabungan dua deret yang berselang-seling. Suku ganjil bertambah 2 (6, 8, 10, 12); suku genap dikali 2 (5, 10, 20, ...). Suku berikutnya adalah suku genap: 40."
+      "explanation": "Jawaban benar: C. Pada setiap baris, kolom tengah adalah rata-rata kolom pertama dan ketiga (mis. (4 + 8) : 2 = 6). Dengan aturan itu, x = 57."
     },
     {
       "number": 49,
       "category": "TIU",
       "label": "Model soal SKD 2021 · TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 12, 17, 24, 35, 48, 65, ... adalah ...",
+      "question": "Dari tabel di bawah ini:\n$$\\def\\arraystretch{1.6}\\begin{array}{|c|c|c|c|c|c|c|}\\hline \\; \\textbf{n}\\; & \\; 1\\; & \\; 2\\; & \\; 3\\; & \\; 4\\; & \\; 5\\; & \\; 6\\; \\\\ \\hline \\; \\textbf{Nilai}\\; & \\; 10\\; & \\; 18\\; & \\; 30\\; & \\; 46\\; & \\; 66\\; & \\; ?\\; \\\\ \\hline \\end{array}$$\nNilai yang tepat untuk menggantikan tanda tanya (?) adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "83",
+          "text": "86",
           "score": 0
         },
         {
           "key": "B",
-          "text": "85",
+          "text": "94",
           "score": 0
         },
         {
           "key": "C",
-          "text": "88",
+          "text": "82",
           "score": 0
         },
         {
           "key": "D",
-          "text": "84",
+          "text": "90",
           "score": 5
         },
         {
           "key": "E",
-          "text": "82",
+          "text": "98",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: D. Selisih antarsuku adalah bilangan prima berurutan: 5, 7, 11, 13, 17. Selisih berikutnya 19, sehingga 65 + 19 = 84."
+      "explanation": "Jawaban benar: D. Selisih antarsuku: 8, 12, 16, 20, selalu bertambah 4. Selisih berikutnya 24, sehingga nilai n = 6 adalah 66 + 24 = 90."
     },
     {
       "number": 50,
       "category": "TIU",
       "label": "Model soal SKD 2020 · TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 1, 2, 6, 24, 120, ... adalah ...",
+      "question": "Perhatikan tabel berikut!\n$$\\def\\arraystretch{1.6}\\large\\begin{array}{|c|c|}\\hline \\quad \\textbf{Suku ke-}\\quad & \\quad \\textbf{Nilai}\\quad \\\\ \\hline \\quad 12\\quad & \\quad 49\\quad \\\\ \\hline \\quad 21\\quad & \\quad 85\\quad \\\\ \\hline \\quad 23\\quad & \\quad 93\\quad \\\\ \\hline \\quad 24\\quad & \\quad 97\\quad \\\\ \\hline \\quad 51\\quad & \\quad P\\quad \\\\ \\hline \\end{array}$$\nNilai P adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "720",
+          "text": "205",
           "score": 5
         },
         {
           "key": "B",
-          "text": "660",
+          "text": "204",
           "score": 0
         },
         {
           "key": "C",
-          "text": "600",
+          "text": "201",
           "score": 0
         },
         {
           "key": "D",
-          "text": "780",
+          "text": "221",
           "score": 0
         },
         {
           "key": "E",
-          "text": "840",
+          "text": "209",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: A. Setiap suku dikali bilangan yang bertambah satu: ×2, ×3, ×4, ×5. Langkah berikutnya ×6: 120 × 6 = 720."
+      "explanation": "Jawaban benar: A. Dari suku ke-12 ke suku ke-21 nilainya naik 36 dalam 9 langkah, jadi beda per suku = 4. Rumusnya $U_n = 4n + 1$ (cek: $U_{23} = 93$). Maka $P = U_{51} = 4 \\times 51 + 1 = 205$."
     },
     {
       "number": 51,

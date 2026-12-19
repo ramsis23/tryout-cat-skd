@@ -1579,137 +1579,137 @@
       "number": 47,
       "category": "TIU",
       "label": "Model soal SKD 2024 · TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 27, 30, 35, 42, 53, 66, ... adalah ...",
+      "question": "Perhatikan tabel berikut.\n$$\\def\\arraystretch{1.6}\\large\\begin{array}{|c|c|}\\hline \\quad \\textbf{Suku ke-}\\quad & \\quad \\textbf{Nilai}\\quad \\\\ \\hline \\quad 15\\quad & \\quad 103\\quad \\\\ \\hline \\quad 16\\quad & \\quad 110\\quad \\\\ \\hline \\quad 21\\quad & \\quad 145\\quad \\\\ \\hline \\quad 23\\quad & \\quad 159\\quad \\\\ \\hline \\quad 54\\quad & \\quad P\\quad \\\\ \\hline \\end{array}$$\nNilai P adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "82",
+          "text": "369",
           "score": 0
         },
         {
           "key": "B",
-          "text": "81",
+          "text": "378",
           "score": 0
         },
         {
           "key": "C",
-          "text": "83",
+          "text": "376",
           "score": 5
         },
         {
           "key": "D",
-          "text": "79",
+          "text": "404",
           "score": 0
         },
         {
           "key": "E",
-          "text": "84",
+          "text": "383",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: C. Selisih antarsuku adalah bilangan prima berurutan: 3, 5, 7, 11, 13. Selisih berikutnya 17, sehingga 66 + 17 = 83."
+      "explanation": "Jawaban benar: C. Dari suku ke-15 ke suku ke-16 nilainya naik 7 dalam 1 langkah, jadi beda per suku = 7. Rumusnya $U_n = 7n - 2$ (cek: $U_{21} = 145$). Maka $P = U_{54} = 7 \\times 54 - 2 = 376$."
     },
     {
       "number": 48,
       "category": "TIU",
       "label": "Model soal SKD 2025 · TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 2, 4, 12, 48, 240, ... adalah ...",
+      "question": "Perhatikan tabel berikut!\n$$\\def\\arraystretch{1.6}\\large\\begin{array}{|c|c|c|}\\hline \\quad 16\\quad & \\quad 16\\quad & \\quad 32\\quad \\\\ \\hline \\quad 11\\quad & \\quad x\\quad & \\quad 19\\quad \\\\ \\hline \\quad 28\\quad & \\quad 37\\quad & \\quad 65\\quad \\\\ \\hline \\end{array}$$\nAngka yang tepat untuk mengganti x adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "1.440",
+          "text": "8",
           "score": 5
         },
         {
           "key": "B",
-          "text": "1.680",
+          "text": "30",
           "score": 0
         },
         {
           "key": "C",
-          "text": "1.560",
+          "text": "2",
           "score": 0
         },
         {
           "key": "D",
-          "text": "1.200",
+          "text": "15",
           "score": 0
         },
         {
           "key": "E",
-          "text": "1.320",
+          "text": "14",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: A. Setiap suku dikali bilangan yang bertambah satu: ×2, ×3, ×4, ×5. Langkah berikutnya ×6: 240 × 6 = 1.440."
+      "explanation": "Jawaban benar: A. Pada setiap baris, kolom ketiga = kolom pertama + kolom kedua (mis. 28 + 37 = 65). Dengan aturan itu, x = 8."
     },
     {
       "number": 49,
       "category": "TIU",
       "label": "Model soal SKD 2020 · TIU – Numerik Deret Angka",
-      "question": "Bilangan yang tepat untuk menggantikan tanda tanya pada deret 37, 50, ?, 82, 101 adalah ...",
+      "question": "Perhatikan tabel berikut!\n$$\\def\\arraystretch{1.6}\\begin{array}{|c|c|c|c|c|c|c|}\\hline \\; \\textbf{n}\\; & \\; 1\\; & \\; 2\\; & \\; 3\\; & \\; 4\\; & \\; 5\\; & \\; 6\\; \\\\ \\hline \\; \\textbf{Nilai}\\; & \\; 4\\; & \\; 5\\; & \\; 8\\; & \\; 13\\; & \\; 20\\; & \\; ?\\; \\\\ \\hline \\end{array}$$\nNilai yang tepat untuk menggantikan tanda tanya (?) adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "69",
+          "text": "25",
           "score": 0
         },
         {
           "key": "B",
-          "text": "73",
+          "text": "31",
           "score": 0
         },
         {
           "key": "C",
-          "text": "67",
+          "text": "33",
           "score": 0
         },
         {
           "key": "D",
-          "text": "64",
+          "text": "27",
           "score": 0
         },
         {
           "key": "E",
-          "text": "65",
+          "text": "29",
           "score": 5
         }
       ],
-      "explanation": "Jawaban benar: E. Setiap suku adalah kuadrat bilangan berurutan + 1: 6² + 1 = 37, 7² + 1 = 50, sehingga suku ketiga 8² + 1 = 65."
+      "explanation": "Jawaban benar: E. Selisih antarsuku: 1, 3, 5, 7, selalu bertambah 2. Selisih berikutnya 9, sehingga nilai n = 6 adalah 20 + 9 = 29."
     },
     {
       "number": 50,
       "category": "TIU",
       "label": "Model soal SKD 2021 · TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 2, 6, 6, 12, 10, 24, 14, ... adalah ...",
+      "question": "Perhatikan tabel berikut!\n$$\\def\\arraystretch{1.6}\\begin{array}{|c|c|c|c|c|c|}\\hline \\; \\textbf{n}\\; & \\; 1\\; & \\; 2\\; & \\; 3\\; & \\; 4\\; & \\; 5\\; \\\\ \\hline \\; \\boldsymbol{U_n}\\; & \\; 5\\; & \\; 11\\; & \\; 17\\; & \\; 23\\; & \\; 29\\; \\\\ \\hline \\end{array}$$\nNilai suku ke-15 adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "28",
+          "text": "95",
           "score": 0
         },
         {
           "key": "B",
-          "text": "48",
+          "text": "89",
           "score": 5
         },
         {
           "key": "C",
-          "text": "52",
+          "text": "90",
           "score": 0
         },
         {
           "key": "D",
-          "text": "18",
+          "text": "94",
           "score": 0
         },
         {
           "key": "E",
-          "text": "50",
+          "text": "83",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: B. Deret ini gabungan dua deret yang berselang-seling. Suku ganjil bertambah 4 (2, 6, 10, 14); suku genap dikali 2 (6, 12, 24, ...). Suku berikutnya adalah suku genap: 48."
+      "explanation": "Jawaban benar: B. Beda antarsuku 6, sehingga $U_n = 5 + (n-1) \\times 6 = 6n - 1$. Suku ke-15: $6 \\times 15 - 1 = 89$."
     },
     {
       "number": 51,

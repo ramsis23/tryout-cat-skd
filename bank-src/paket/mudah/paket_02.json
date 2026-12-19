@@ -19,22 +19,22 @@
       "options": [
         {
           "key": "A",
+          "text": "Sunario Sastrowardoyo",
+          "score": 0
+        },
+        {
+          "key": "B",
           "text": "Mohammad Tabrani",
           "score": 5
         },
         {
-          "key": "B",
+          "key": "C",
           "text": "Mohammad Yamin",
           "score": 0
         },
         {
-          "key": "C",
-          "text": "Soegondo Djojopoespito",
-          "score": 0
-        },
-        {
           "key": "D",
-          "text": "Sunario Sastrowardoyo",
+          "text": "Soegondo Djojopoespito",
           "score": 0
         },
         {
@@ -43,7 +43,7 @@
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: A. Kongres Pemuda I (30 April–2 Mei 1926) diketuai Mohammad Tabrani. Soegondo Djojopoespito adalah ketua Kongres Pemuda II (1928) yang menghasilkan Sumpah Pemuda."
+      "explanation": "Jawaban benar: B. Kongres Pemuda I (30 April–2 Mei 1926) diketuai Mohammad Tabrani. Soegondo Djojopoespito adalah ketua Kongres Pemuda II (1928) yang menghasilkan Sumpah Pemuda."
     },
     {
       "number": 2,
@@ -53,17 +53,17 @@
       "options": [
         {
           "key": "A",
-          "text": "lebar laut teritorial Indonesia cukup 3 mil yang diukur dari garis pantai setiap pulau",
+          "text": "setiap pulau besar memiliki laut teritorial sendiri yang terpisah satu sama lain",
           "score": 0
         },
         {
           "key": "B",
-          "text": "perairan di antara pulau-pulau Indonesia merupakan satu kesatuan wilayah",
-          "score": 5
+          "text": "Indonesia melepaskan klaim atas perairan di antara pulau-pulau besar kepada dunia",
+          "score": 0
         },
         {
           "key": "C",
-          "text": "Indonesia melepaskan klaim atas perairan di antara pulau-pulau besar kepada dunia",
+          "text": "lebar laut teritorial Indonesia cukup 3 mil yang diukur dari garis pantai setiap pulau",
           "score": 0
         },
         {
@@ -73,11 +73,11 @@
         },
         {
           "key": "E",
-          "text": "setiap pulau besar memiliki laut teritorial sendiri yang terpisah satu sama lain",
-          "score": 0
+          "text": "perairan di antara pulau-pulau Indonesia merupakan satu kesatuan wilayah",
+          "score": 5
         }
       ],
-      "explanation": "Jawaban benar: B. Deklarasi Djuanda mengganti aturan kolonial (laut teritorial 3 mil per pulau) dengan prinsip negara kepulauan: perairan di antara pulau menjadi satu kesatuan wilayah. Prinsip ini kemudian diakui dunia dalam UNCLOS 1982."
+      "explanation": "Jawaban benar: E. Deklarasi Djuanda mengganti aturan kolonial (laut teritorial 3 mil per pulau) dengan prinsip negara kepulauan: perairan di antara pulau menjadi satu kesatuan wilayah. Prinsip ini kemudian diakui dunia dalam UNCLOS 1982."
     },
     {
       "number": 3,
@@ -87,12 +87,12 @@
       "options": [
         {
           "key": "A",
-          "text": "Melarang warga bertransaksi sama sekali sampai tersedia layanan penukaran rupiah",
-          "score": 0
+          "text": "Mendorong kemudahan akses rupiah sambil menyosialisasikan kewajiban memakainya",
+          "score": 5
         },
         {
           "key": "B",
-          "text": "Membiarkan kebiasaan itu karena sudah berlangsung lama dan memudahkan warga setempat",
+          "text": "Menyarankan warga berbelanja ke negara tetangga agar tidak perlu menukar uang",
           "score": 0
         },
         {
@@ -102,16 +102,16 @@
         },
         {
           "key": "D",
-          "text": "Mendorong kemudahan akses rupiah sambil menyosialisasikan kewajiban memakainya",
-          "score": 5
+          "text": "Melarang warga bertransaksi sama sekali sampai tersedia layanan penukaran rupiah",
+          "score": 0
         },
         {
           "key": "E",
-          "text": "Menyarankan warga berbelanja ke negara tetangga agar tidak perlu menukar uang",
+          "text": "Membiarkan kebiasaan itu karena sudah berlangsung lama dan memudahkan warga setempat",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: D. Penggunaan rupiah wajib dalam transaksi di wilayah NKRI (UU No. 7 Tahun 2011 tentang Mata Uang) dan merupakan simbol kedaulatan. Sikap nasionalis yang solutif mengatasi akar masalahnya, yaitu sulitnya akses rupiah, sekaligus mengedukasi warga, bukan sekadar membiarkan atau menghukum."
+      "explanation": "Jawaban benar: A. Penggunaan rupiah wajib dalam transaksi di wilayah NKRI (UU No. 7 Tahun 2011 tentang Mata Uang) dan merupakan simbol kedaulatan. Sikap nasionalis yang solutif mengatasi akar masalahnya, yaitu sulitnya akses rupiah, sekaligus mengedukasi warga, bukan sekadar membiarkan atau menghukum."
     },
     {
       "number": 4,
@@ -121,7 +121,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Mengagumi budaya asing secara berlebihan dan meninggalkan budaya sendiri",
+          "text": "Menganggap bangsa sendiri paling unggul sehingga bangsa lain pantas direndahkan",
           "score": 0
         },
         {
@@ -131,17 +131,17 @@
         },
         {
           "key": "C",
-          "text": "Mengutamakan kepentingan suku sendiri di atas kepentingan bangsa dan negara",
+          "text": "Mengagumi budaya asing secara berlebihan dan meninggalkan budaya sendiri",
           "score": 0
         },
         {
           "key": "D",
-          "text": "Menolak seluruh produk dan pengetahuan dari luar negeri tanpa pertimbangan",
+          "text": "Mengutamakan kepentingan suku sendiri di atas kepentingan bangsa dan negara",
           "score": 0
         },
         {
           "key": "E",
-          "text": "Menganggap bangsa sendiri paling unggul sehingga bangsa lain pantas direndahkan",
+          "text": "Menolak seluruh produk dan pengetahuan dari luar negeri tanpa pertimbangan",
           "score": 0
         }
       ],
@@ -155,23 +155,23 @@
       "options": [
         {
           "key": "A",
-          "text": "Sarekat Islam",
-          "score": 0
-        },
-        {
-          "key": "B",
-          "text": "Perhimpunan Indonesia",
-          "score": 0
-        },
-        {
-          "key": "C",
           "text": "Budi Utomo",
           "score": 0
         },
         {
-          "key": "D",
+          "key": "B",
+          "text": "Sarekat Islam",
+          "score": 0
+        },
+        {
+          "key": "C",
           "text": "Indische Partij",
           "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Perhimpunan Indonesia",
+          "score": 0
         },
         {
           "key": "E",
@@ -179,7 +179,7 @@
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: D. Indische Partij didirikan 25 Desember 1912 oleh E.F.E. Douwes Dekker, Tjipto Mangoenkoesoemo, dan Soewardi Soerjaningrat (Ki Hajar Dewantara). Budi Utomo (1908) awalnya bergerak di bidang sosial-budaya dan pendidikan."
+      "explanation": "Jawaban benar: C. Indische Partij didirikan 25 Desember 1912 oleh E.F.E. Douwes Dekker, Tjipto Mangoenkoesoemo, dan Soewardi Soerjaningrat (Ki Hajar Dewantara). Budi Utomo (1908) awalnya bergerak di bidang sosial-budaya dan pendidikan."
     },
     {
       "number": 6,
@@ -189,13 +189,13 @@
       "options": [
         {
           "key": "A",
-          "text": "Wilayah Republik Indonesia dibatasi oleh garis demarkasi Van Mook",
+          "text": "Pemerintahan Republik Indonesia dikembalikan dari pengasingan ke Yogyakarta",
           "score": 0
         },
         {
           "key": "B",
-          "text": "Belanda menyerahkan kedaulatan kepada Republik Indonesia Serikat",
-          "score": 5
+          "text": "Wilayah Republik Indonesia dibatasi oleh garis demarkasi Van Mook",
+          "score": 0
         },
         {
           "key": "C",
@@ -204,16 +204,16 @@
         },
         {
           "key": "D",
-          "text": "Dibentuknya Pemerintah Darurat Republik Indonesia di Sumatra Barat",
-          "score": 0
+          "text": "Belanda menyerahkan kedaulatan kepada Republik Indonesia Serikat",
+          "score": 5
         },
         {
           "key": "E",
-          "text": "Pemerintahan Republik Indonesia dikembalikan dari pengasingan ke Yogyakarta",
+          "text": "Dibentuknya Pemerintah Darurat Republik Indonesia di Sumatra Barat",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: B. KMB (23 Agustus–2 November 1949) menghasilkan penyerahan kedaulatan dari Belanda kepada RIS yang dilaksanakan 27 Desember 1949. Pengakuan de facto atas Jawa, Madura, dan Sumatra adalah hasil Linggarjati; garis Van Mook berkaitan dengan Renville; kembalinya pemerintahan ke Yogyakarta berkaitan dengan Roem–Royen."
+      "explanation": "Jawaban benar: D. KMB (23 Agustus–2 November 1949) menghasilkan penyerahan kedaulatan dari Belanda kepada RIS yang dilaksanakan 27 Desember 1949. Pengakuan de facto atas Jawa, Madura, dan Sumatra adalah hasil Linggarjati; garis Van Mook berkaitan dengan Renville; kembalinya pemerintahan ke Yogyakarta berkaitan dengan Roem–Royen."
     },
     {
       "number": 7,
@@ -223,31 +223,31 @@
       "options": [
         {
           "key": "A",
-          "text": "loyal",
-          "score": 0
-        },
-        {
-          "key": "B",
-          "text": "cerdas",
-          "score": 0
-        },
-        {
-          "key": "C",
           "text": "adil",
           "score": 5
         },
         {
-          "key": "D",
+          "key": "B",
+          "text": "santun",
+          "score": 0
+        },
+        {
+          "key": "C",
           "text": "patuh",
           "score": 0
         },
         {
+          "key": "D",
+          "text": "cerdas",
+          "score": 0
+        },
+        {
           "key": "E",
-          "text": "santun",
+          "text": "loyal",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: C. Sembilan nilai antikorupsi KPK: jujur, peduli, mandiri, disiplin, tanggung jawab, kerja keras, sederhana, berani, dan adil."
+      "explanation": "Jawaban benar: A. Sembilan nilai antikorupsi KPK: jujur, peduli, mandiri, disiplin, tanggung jawab, kerja keras, sederhana, berani, dan adil."
     },
     {
       "number": 8,
@@ -257,8 +257,8 @@
       "options": [
         {
           "key": "A",
-          "text": "Mengembalikan kelebihan itu kepada bagian keuangan sesuai prosedur",
-          "score": 5
+          "text": "Menunggu sampai ada pemeriksaan dari inspektorat, baru mengembalikannya",
+          "score": 0
         },
         {
           "key": "B",
@@ -267,8 +267,8 @@
         },
         {
           "key": "C",
-          "text": "Menggunakan kelebihan itu untuk keperluan kantor tanpa melapor",
-          "score": 0
+          "text": "Mengembalikan kelebihan itu kepada bagian keuangan sesuai prosedur",
+          "score": 5
         },
         {
           "key": "D",
@@ -277,11 +277,11 @@
         },
         {
           "key": "E",
-          "text": "Menunggu sampai ada pemeriksaan dari inspektorat, baru mengembalikannya",
+          "text": "Menggunakan kelebihan itu untuk keperluan kantor tanpa melapor",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: A. Menerima uang negara yang bukan haknya, meskipun karena kesalahan pihak lain, tetap merugikan negara. Integritas ditunjukkan dengan proaktif melapor dan mengembalikan, bukan menunggu ketahuan."
+      "explanation": "Jawaban benar: C. Menerima uang negara yang bukan haknya, meskipun karena kesalahan pihak lain, tetap merugikan negara. Integritas ditunjukkan dengan proaktif melapor dan mengembalikan, bukan menunggu ketahuan."
     },
     {
       "number": 9,
@@ -291,31 +291,31 @@
       "options": [
         {
           "key": "A",
-          "text": "Mengundurkan diri dari seluruh tugas seleksi tanpa memberi alasan apa pun",
-          "score": 0
-        },
-        {
-          "key": "B",
-          "text": "Memberi nilai lebih rendah kepada keponakan Anda agar tidak dituduh berpihak",
-          "score": 0
-        },
-        {
-          "key": "C",
-          "text": "Tetap mewawancarai keponakan Anda dengan objektif tanpa perlu memberi tahu siapa pun",
-          "score": 0
-        },
-        {
-          "key": "D",
           "text": "Meminta keponakan Anda menarik lamarannya agar tidak menimbulkan masalah",
           "score": 0
         },
         {
-          "key": "E",
+          "key": "B",
+          "text": "Tetap mewawancarai keponakan Anda dengan objektif tanpa perlu memberi tahu siapa pun",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Mengundurkan diri dari seluruh tugas seleksi tanpa memberi alasan apa pun",
+          "score": 0
+        },
+        {
+          "key": "D",
           "text": "Melapor ke panitia soal hubungan itu dan tidak ikut menilai pelamar tersebut",
           "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Memberi nilai lebih rendah kepada keponakan Anda agar tidak dituduh berpihak",
+          "score": 0
         }
       ],
-      "explanation": "Jawaban benar: E. Ini situasi konflik kepentingan. Langkah yang tepat adalah mengungkapkannya (disclosure) dan menghindari keterlibatan dalam keputusan terkait, sehingga seleksi tetap adil tanpa merugikan hak pelamar."
+      "explanation": "Jawaban benar: D. Ini situasi konflik kepentingan. Langkah yang tepat adalah mengungkapkannya (disclosure) dan menghindari keterlibatan dalam keputusan terkait, sehingga seleksi tetap adil tanpa merugikan hak pelamar."
     },
     {
       "number": 10,
@@ -325,7 +325,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Badan Pemeriksa Keuangan",
+          "text": "Ombudsman Republik Indonesia",
           "score": 0
         },
         {
@@ -335,17 +335,17 @@
         },
         {
           "key": "C",
-          "text": "Ombudsman Republik Indonesia",
-          "score": 0
-        },
-        {
-          "key": "D",
           "text": "Pusat Pelaporan dan Analisis Transaksi Keuangan",
           "score": 0
         },
         {
-          "key": "E",
+          "key": "D",
           "text": "Kejaksaan Agung Republik Indonesia",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Badan Pemeriksa Keuangan",
           "score": 0
         }
       ],
@@ -359,7 +359,7 @@
       "options": [
         {
           "key": "A",
-          "text": "integritas cukup ditunjukkan pada tugas utama, bukan pada tugas tambahan",
+          "text": "ia hanya melanggar etika ringan yang tidak berkaitan dengan integritas",
           "score": 0
         },
         {
@@ -369,17 +369,17 @@
         },
         {
           "key": "C",
-          "text": "ia hanya melanggar etika ringan yang tidak berkaitan dengan integritas",
-          "score": 0
-        },
-        {
-          "key": "D",
           "text": "ia sudah berintegritas karena tetap menolak pungutan liar saat bertugas di loket",
           "score": 0
         },
         {
-          "key": "E",
+          "key": "D",
           "text": "tindakannya wajar karena kegiatan di luar kantor tidak terikat aturan kepegawaian",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "integritas cukup ditunjukkan pada tugas utama, bukan pada tugas tambahan",
           "score": 0
         }
       ],
@@ -393,31 +393,31 @@
       "options": [
         {
           "key": "A",
-          "text": "nepotisme",
-          "score": 5
-        },
-        {
-          "key": "B",
-          "text": "pungutan liar",
-          "score": 0
-        },
-        {
-          "key": "C",
-          "text": "kolusi",
-          "score": 0
-        },
-        {
-          "key": "D",
           "text": "korupsi",
           "score": 0
         },
         {
-          "key": "E",
+          "key": "B",
+          "text": "kolusi",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "pungutan liar",
+          "score": 0
+        },
+        {
+          "key": "D",
           "text": "gratifikasi",
           "score": 0
+        },
+        {
+          "key": "E",
+          "text": "nepotisme",
+          "score": 5
         }
       ],
-      "explanation": "Jawaban benar: A. UU No. 28 Tahun 1999 membedakan korupsi, kolusi (permufakatan melawan hukum antar-penyelenggara negara atau dengan pihak lain), dan nepotisme (menguntungkan keluarga atau kroni)."
+      "explanation": "Jawaban benar: E. UU No. 28 Tahun 1999 membedakan korupsi, kolusi (permufakatan melawan hukum antar-penyelenggara negara atau dengan pihak lain), dan nepotisme (menguntungkan keluarga atau kroni)."
     },
     {
       "number": 13,
@@ -427,13 +427,13 @@
       "options": [
         {
           "key": "A",
-          "text": "komponen pendukung",
-          "score": 5
+          "text": "rakyat terlatih",
+          "score": 0
         },
         {
           "key": "B",
-          "text": "komponen utama",
-          "score": 0
+          "text": "komponen pendukung",
+          "score": 5
         },
         {
           "key": "C",
@@ -442,16 +442,16 @@
         },
         {
           "key": "D",
-          "text": "rakyat terlatih",
+          "text": "sistem pertahanan semesta",
           "score": 0
         },
         {
           "key": "E",
-          "text": "sistem pertahanan semesta",
+          "text": "komponen utama",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: A. UU No. 23 Tahun 2019 membagi komponen pertahanan menjadi komponen utama (TNI), komponen cadangan (disiapkan untuk memperbesar dan memperkuat komponen utama), dan komponen pendukung (meningkatkan kekuatan dan kemampuan komponen utama dan cadangan)."
+      "explanation": "Jawaban benar: B. UU No. 23 Tahun 2019 membagi komponen pertahanan menjadi komponen utama (TNI), komponen cadangan (disiapkan untuk memperbesar dan memperkuat komponen utama), dan komponen pendukung (meningkatkan kekuatan dan kemampuan komponen utama dan cadangan)."
     },
     {
       "number": 14,
@@ -461,31 +461,31 @@
       "options": [
         {
           "key": "A",
-          "text": "alat negara",
-          "score": 0
-        },
-        {
-          "key": "B",
-          "text": "kekuatan utama",
-          "score": 0
-        },
-        {
-          "key": "C",
-          "text": "kekuatan cadangan tetap",
-          "score": 0
-        },
-        {
-          "key": "D",
           "text": "kekuatan pendukung",
           "score": 5
         },
         {
-          "key": "E",
+          "key": "B",
           "text": "komponen utama",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "alat negara",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "kekuatan utama",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "kekuatan cadangan tetap",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: D. Pasal 30 ayat (2): usaha pertahanan dan keamanan negara dilaksanakan melalui sistem pertahanan dan keamanan rakyat semesta oleh TNI dan Polri sebagai kekuatan utama, dan rakyat sebagai kekuatan pendukung."
+      "explanation": "Jawaban benar: A. Pasal 30 ayat (2): usaha pertahanan dan keamanan negara dilaksanakan melalui sistem pertahanan dan keamanan rakyat semesta oleh TNI dan Polri sebagai kekuatan utama, dan rakyat sebagai kekuatan pendukung."
     },
     {
       "number": 15,
@@ -505,7 +505,7 @@
         },
         {
           "key": "C",
-          "text": "ancaman militer berupa pemberontakan bersenjata",
+          "text": "ancaman nonmiliter di bidang ekonomi",
           "score": 0
         },
         {
@@ -515,7 +515,7 @@
         },
         {
           "key": "E",
-          "text": "ancaman nonmiliter di bidang ekonomi",
+          "text": "ancaman militer berupa pemberontakan bersenjata",
           "score": 0
         }
       ],
@@ -529,31 +529,31 @@
       "options": [
         {
           "key": "A",
-          "text": "Memasang bendera Merah Putih di meja kerja selama bulan Agustus",
+          "text": "Membagikan ulang berita bertema patriotik di media sosial tanpa memeriksa sumbernya",
           "score": 0
         },
         {
           "key": "B",
-          "text": "Mengikuti latihan baris-berbaris setiap akhir pekan di lingkungan rumah",
+          "text": "Memasang bendera Merah Putih di meja kerja selama bulan Agustus",
           "score": 0
         },
         {
           "key": "C",
-          "text": "Mengikuti seluruh lomba dalam rangka peringatan hari kemerdekaan",
-          "score": 0
-        },
-        {
-          "key": "D",
           "text": "Mengamankan sistem informasi instansi dan melaporkan insiden siber",
           "score": 5
         },
         {
+          "key": "D",
+          "text": "Mengikuti seluruh lomba dalam rangka peringatan hari kemerdekaan",
+          "score": 0
+        },
+        {
           "key": "E",
-          "text": "Membagikan ulang berita bertema patriotik di media sosial tanpa memeriksa sumbernya",
+          "text": "Mengikuti latihan baris-berbaris setiap akhir pekan di lingkungan rumah",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: D. Pengabdian sesuai profesi berarti menjalankan keahlian dalam pekerjaan untuk melindungi kepentingan negara. Bagi pranata komputer, menjaga keamanan data dan sistem negara adalah bentuk nyata bela negara."
+      "explanation": "Jawaban benar: C. Pengabdian sesuai profesi berarti menjalankan keahlian dalam pekerjaan untuk melindungi kepentingan negara. Bagi pranata komputer, menjaga keamanan data dan sistem negara adalah bentuk nyata bela negara."
     },
     {
       "number": 17,
@@ -563,31 +563,31 @@
       "options": [
         {
           "key": "A",
-          "text": "Pengabdian sebagai prajurit TNI secara sukarela atau wajib",
-          "score": 0
-        },
-        {
-          "key": "B",
-          "text": "Pengabdian sesuai dengan profesi",
-          "score": 0
-        },
-        {
-          "key": "C",
-          "text": "Pendidikan kewarganegaraan",
-          "score": 0
-        },
-        {
-          "key": "D",
           "text": "Pelatihan dasar kemiliteran secara wajib",
           "score": 0
         },
         {
-          "key": "E",
+          "key": "B",
           "text": "Keanggotaan dalam organisasi kemasyarakatan",
           "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Pengabdian sesuai dengan profesi",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Pendidikan kewarganegaraan",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Pengabdian sebagai prajurit TNI secara sukarela atau wajib",
+          "score": 0
         }
       ],
-      "explanation": "Jawaban benar: E. UU No. 3 Tahun 2002 Pasal 9 ayat (2) menyebut keikutsertaan warga negara dalam bela negara diselenggarakan melalui pendidikan kewarganegaraan, pelatihan dasar kemiliteran, pengabdian sebagai prajurit TNI, dan pengabdian sesuai dengan profesi."
+      "explanation": "Jawaban benar: B. UU No. 3 Tahun 2002 Pasal 9 ayat (2) menyebut keikutsertaan warga negara dalam bela negara diselenggarakan melalui pendidikan kewarganegaraan, pelatihan dasar kemiliteran, pengabdian sebagai prajurit TNI, dan pengabdian sesuai dengan profesi."
     },
     {
       "number": 18,
@@ -597,31 +597,31 @@
       "options": [
         {
           "key": "A",
-          "text": "geopolitik Indonesia",
-          "score": 0
-        },
-        {
-          "key": "B",
-          "text": "politik luar negeri bebas aktif",
-          "score": 0
-        },
-        {
-          "key": "C",
           "text": "wawasan nusantara",
           "score": 0
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "sistem pertahanan semesta",
           "score": 0
         },
         {
-          "key": "E",
+          "key": "C",
           "text": "ketahanan nasional",
           "score": 5
+        },
+        {
+          "key": "D",
+          "text": "politik luar negeri bebas aktif",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "geopolitik Indonesia",
+          "score": 0
         }
       ],
-      "explanation": "Jawaban benar: E. Ketahanan nasional adalah kondisi dinamis bangsa yang mencerminkan keuletan dan ketangguhan menghadapi ancaman (ATHG). Wawasan nusantara adalah cara pandang bangsa tentang diri dan lingkungannya."
+      "explanation": "Jawaban benar: C. Ketahanan nasional adalah kondisi dinamis bangsa yang mencerminkan keuletan dan ketangguhan menghadapi ancaman (ATHG). Wawasan nusantara adalah cara pandang bangsa tentang diri dan lingkungannya."
     },
     {
       "number": 19,
@@ -631,7 +631,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Dewan Perwakilan Rakyat",
+          "text": "Komisi Pemilihan Umum",
           "score": 0
         },
         {
@@ -651,7 +651,7 @@
         },
         {
           "key": "E",
-          "text": "Komisi Pemilihan Umum",
+          "text": "Dewan Perwakilan Rakyat",
           "score": 0
         }
       ],
@@ -665,12 +665,12 @@
       "options": [
         {
           "key": "A",
-          "text": "langsung, umum, bebas, terbuka, jujur, dan adil setiap lima tahun sekali",
+          "text": "bertahap, umum, bebas, rahasia, jujur, dan adil setiap lima tahun sekali",
           "score": 0
         },
         {
           "key": "B",
-          "text": "langsung, umum, bebas, rahasia, jujur, dan adil setiap empat tahun sekali",
+          "text": "langsung, umum, bebas, terbuka, jujur, dan adil setiap lima tahun sekali",
           "score": 0
         },
         {
@@ -680,12 +680,12 @@
         },
         {
           "key": "D",
-          "text": "bertahap, umum, bebas, rahasia, jujur, dan adil setiap lima tahun sekali",
+          "text": "langsung, umum, bebas, dan rahasia setiap lima tahun sekali",
           "score": 0
         },
         {
           "key": "E",
-          "text": "langsung, umum, bebas, dan rahasia setiap lima tahun sekali",
+          "text": "langsung, umum, bebas, rahasia, jujur, dan adil setiap empat tahun sekali",
           "score": 0
         }
       ],
@@ -704,26 +704,26 @@
         },
         {
           "key": "B",
-          "text": "kemerdekaan adalah hak segala bangsa dan penjajahan harus dihapuskan",
-          "score": 5
-        },
-        {
-          "key": "C",
           "text": "kemerdekaan Indonesia tercapai atas berkat rahmat Allah Yang Maha Kuasa",
           "score": 0
         },
         {
-          "key": "D",
-          "text": "dasar negara Pancasila sebagai landasan penyelenggaraan negara",
+          "key": "C",
+          "text": "perjuangan pergerakan kemerdekaan telah sampai pada saat yang berbahagia",
           "score": 0
         },
         {
+          "key": "D",
+          "text": "kemerdekaan adalah hak segala bangsa dan penjajahan harus dihapuskan",
+          "score": 5
+        },
+        {
           "key": "E",
-          "text": "perjuangan pergerakan kemerdekaan telah sampai pada saat yang berbahagia",
+          "text": "dasar negara Pancasila sebagai landasan penyelenggaraan negara",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: B. Alinea I memuat dalil objektif bahwa penjajahan tidak sesuai dengan perikemanusiaan dan perikeadilan. Alinea II tentang perjuangan pergerakan, alinea III tentang motivasi spiritual, dan alinea IV tentang tujuan serta dasar negara."
+      "explanation": "Jawaban benar: D. Alinea I memuat dalil objektif bahwa penjajahan tidak sesuai dengan perikemanusiaan dan perikeadilan. Alinea II tentang perjuangan pergerakan, alinea III tentang motivasi spiritual, dan alinea IV tentang tujuan serta dasar negara."
     },
     {
       "number": 22,
@@ -733,31 +733,31 @@
       "options": [
         {
           "key": "A",
-          "text": "daerah-daerah provinsi yang dibagi atas kabupaten dan kota",
-          "score": 5
+          "text": "kabupaten dan kota yang langsung bertanggung jawab kepada presiden",
+          "score": 0
         },
         {
           "key": "B",
-          "text": "negara-negara bagian yang memiliki konstitusi masing-masing",
-          "score": 0
-        },
-        {
-          "key": "C",
-          "text": "wilayah adat yang dipimpin oleh kepala adat masing-masing",
-          "score": 0
-        },
-        {
-          "key": "D",
           "text": "daerah otonom yang kedudukannya sejajar dengan pemerintah pusat",
           "score": 0
         },
         {
+          "key": "C",
+          "text": "daerah-daerah provinsi yang dibagi atas kabupaten dan kota",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "wilayah adat yang dipimpin oleh kepala adat masing-masing",
+          "score": 0
+        },
+        {
           "key": "E",
-          "text": "kabupaten dan kota yang langsung bertanggung jawab kepada presiden",
+          "text": "negara-negara bagian yang memiliki konstitusi masing-masing",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: A. Pasal 18 ayat (1) menegaskan bentuk negara kesatuan: NKRI dibagi atas provinsi, dan provinsi dibagi atas kabupaten dan kota yang masing-masing memiliki pemerintahan daerah."
+      "explanation": "Jawaban benar: C. Pasal 18 ayat (1) menegaskan bentuk negara kesatuan: NKRI dibagi atas provinsi, dan provinsi dibagi atas kabupaten dan kota yang masing-masing memiliki pemerintahan daerah."
     },
     {
       "number": 23,
@@ -772,26 +772,26 @@
         },
         {
           "key": "B",
-          "text": "kelima",
-          "score": 0
-        },
-        {
-          "key": "C",
-          "text": "keempat",
-          "score": 5
-        },
-        {
-          "key": "D",
           "text": "pertama",
           "score": 0
         },
         {
-          "key": "E",
+          "key": "C",
+          "text": "kelima",
+          "score": 0
+        },
+        {
+          "key": "D",
           "text": "kedua",
           "score": 0
+        },
+        {
+          "key": "E",
+          "text": "keempat",
+          "score": 5
         }
       ],
-      "explanation": "Jawaban benar: C. Menerima dan melaksanakan hasil musyawarah dengan iktikad baik merupakan pengamalan sila keempat, Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan."
+      "explanation": "Jawaban benar: E. Menerima dan melaksanakan hasil musyawarah dengan iktikad baik merupakan pengamalan sila keempat, Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan."
     },
     {
       "number": 24,
@@ -801,13 +801,13 @@
       "options": [
         {
           "key": "A",
-          "text": "padi dan kapas",
+          "text": "kepala banteng",
           "score": 0
         },
         {
           "key": "B",
-          "text": "pohon beringin",
-          "score": 5
+          "text": "bintang emas",
+          "score": 0
         },
         {
           "key": "C",
@@ -816,16 +816,16 @@
         },
         {
           "key": "D",
-          "text": "kepala banteng",
-          "score": 0
+          "text": "pohon beringin",
+          "score": 5
         },
         {
           "key": "E",
-          "text": "bintang emas",
+          "text": "padi dan kapas",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: B. Lambang pada perisai: bintang (sila pertama), rantai (sila kedua), pohon beringin (sila ketiga, Persatuan Indonesia), kepala banteng (sila keempat), serta padi dan kapas (sila kelima). Beringin yang akarnya menjalar melambangkan persatuan bangsa yang beragam."
+      "explanation": "Jawaban benar: D. Lambang pada perisai: bintang (sila pertama), rantai (sila kedua), pohon beringin (sila ketiga, Persatuan Indonesia), kepala banteng (sila keempat), serta padi dan kapas (sila kelima). Beringin yang akarnya menjalar melambangkan persatuan bangsa yang beragam."
     },
     {
       "number": 25,
@@ -835,31 +835,31 @@
       "options": [
         {
           "key": "A",
-          "text": "analisis, risiko, praktik, kwalitas",
+          "text": "analisis, risiko, praktek, kualitas",
           "score": 0
         },
         {
           "key": "B",
-          "text": "analisis, risiko, praktik, kualitas",
-          "score": 5
-        },
-        {
-          "key": "C",
-          "text": "analisis, resiko, praktik, kualitas",
-          "score": 0
-        },
-        {
-          "key": "D",
           "text": "analisa, risiko, praktik, kualitas",
           "score": 0
         },
         {
+          "key": "C",
+          "text": "analisis, risiko, praktik, kualitas",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "analisis, resiko, praktik, kualitas",
+          "score": 0
+        },
+        {
           "key": "E",
-          "text": "analisis, risiko, praktek, kualitas",
+          "text": "analisis, risiko, praktik, kwalitas",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: B. Bentuk baku menurut KBBI: analisis (bukan analisa), risiko (bukan resiko), praktik (bukan praktek), dan kualitas (bukan kwalitas)."
+      "explanation": "Jawaban benar: C. Bentuk baku menurut KBBI: analisis (bukan analisa), risiko (bukan resiko), praktik (bukan praktek), dan kualitas (bukan kwalitas)."
     },
     {
       "number": 26,
@@ -869,31 +869,31 @@
       "options": [
         {
           "key": "A",
-          "text": "Kepada seluruh pegawai diwajibkan mengikuti apel pagi.",
-          "score": 0
-        },
-        {
-          "key": "B",
           "text": "Sejak dari pukul tujuh seluruh pegawai mengikuti apel pagi.",
           "score": 0
         },
         {
-          "key": "C",
-          "text": "Apel pagi itu membahas tentang kedisiplinan seluruh pegawai.",
-          "score": 0
-        },
-        {
-          "key": "D",
+          "key": "B",
           "text": "Para pegawai-pegawai diwajibkan mengikuti apel pagi.",
           "score": 0
         },
         {
-          "key": "E",
+          "key": "C",
+          "text": "Kepada seluruh pegawai diwajibkan mengikuti apel pagi.",
+          "score": 0
+        },
+        {
+          "key": "D",
           "text": "Seluruh pegawai wajib mengikuti apel pagi.",
           "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Apel pagi itu membahas tentang kedisiplinan seluruh pegawai.",
+          "score": 0
         }
       ],
-      "explanation": "Jawaban benar: E. \"Para pegawai-pegawai\" berlebihan (penanda jamak ganda), \"kepada\" di awal kalimat membuat subjek kabur, \"sejak dari\" bermakna ganda, dan \"membahas tentang\" tidak tepat karena \"membahas\" langsung diikuti objek."
+      "explanation": "Jawaban benar: D. \"Para pegawai-pegawai\" berlebihan (penanda jamak ganda), \"kepada\" di awal kalimat membuat subjek kabur, \"sejak dari\" bermakna ganda, dan \"membahas tentang\" tidak tepat karena \"membahas\" langsung diikuti objek."
     },
     {
       "number": 27,
@@ -903,31 +903,31 @@
       "options": [
         {
           "key": "A",
-          "text": "Para tamu menunggu diluar ruang rapat.",
-          "score": 0
-        },
-        {
-          "key": "B",
-          "text": "Pegawai baru itu ditempatkan diseksi pelayanan.",
-          "score": 0
-        },
-        {
-          "key": "C",
           "text": "Kegiatan itu dilaksanakan dibalai desa.",
           "score": 0
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "Laporan itu dikirimkan ke kantor pusat kemarin.",
           "score": 5
         },
         {
-          "key": "E",
+          "key": "C",
+          "text": "Para tamu menunggu diluar ruang rapat.",
+          "score": 0
+        },
+        {
+          "key": "D",
           "text": "Dokumen itu di tandatangani oleh kepala dinas.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Pegawai baru itu ditempatkan diseksi pelayanan.",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: D. Awalan di- ditulis serangkai dengan kata dasarnya (dikirimkan, ditandatangani), sedangkan kata depan di ditulis terpisah dari kata yang mengikutinya (di seksi, di luar, di balai)."
+      "explanation": "Jawaban benar: B. Awalan di- ditulis serangkai dengan kata dasarnya (dikirimkan, ditandatangani), sedangkan kata depan di ditulis terpisah dari kata yang mengikutinya (di seksi, di luar, di balai)."
     },
     {
       "number": 28,
@@ -937,12 +937,12 @@
       "options": [
         {
           "key": "A",
-          "text": "Kedua instansi bekerjasama dan menandatangani nota kesepahaman.",
+          "text": "Setiap pegawai harus bertanggungjawab atas tugasnya.",
           "score": 0
         },
         {
           "key": "B",
-          "text": "Kedua instansi bekerja sama dan menanda tangani nota kesepahaman.",
+          "text": "Kedua instansi bekerjasama dan menandatangani nota kesepahaman.",
           "score": 0
         },
         {
@@ -957,7 +957,7 @@
         },
         {
           "key": "E",
-          "text": "Setiap pegawai harus bertanggungjawab atas tugasnya.",
+          "text": "Kedua instansi bekerja sama dan menanda tangani nota kesepahaman.",
           "score": 0
         }
       ],
@@ -971,12 +971,12 @@
       "options": [
         {
           "key": "A",
-          "text": "Aplikasi kependudukan hanya digunakan untuk perubahan data.",
+          "text": "Status permohonan dapat dipantau melalui telepon genggam.",
           "score": 0
         },
         {
           "key": "B",
-          "text": "Warga tidak perlu lagi datang ke kantor kependudukan untuk mengurus data.",
+          "text": "Aplikasi kependudukan hanya digunakan untuk perubahan data.",
           "score": 0
         },
         {
@@ -986,12 +986,12 @@
         },
         {
           "key": "D",
-          "text": "Dokumen kependudukan kini dapat dicetak sendiri dengan kertas biasa.",
+          "text": "Warga tidak perlu lagi datang ke kantor kependudukan untuk mengurus data.",
           "score": 0
         },
         {
           "key": "E",
-          "text": "Status permohonan dapat dipantau melalui telepon genggam.",
+          "text": "Dokumen kependudukan kini dapat dicetak sendiri dengan kertas biasa.",
           "score": 0
         }
       ],
@@ -1005,17 +1005,17 @@
       "options": [
         {
           "key": "A",
-          "text": "Saya ingin hadir tetapi hari ini ada rapat mendadak.",
+          "text": "Apel pagi dipindahkan ke aula, karena hujan deras.",
           "score": 0
         },
         {
           "key": "B",
-          "text": "Petugas memeriksa, berkas para pelamar dengan teliti.",
+          "text": "Saya ingin hadir tetapi hari ini ada rapat mendadak.",
           "score": 0
         },
         {
           "key": "C",
-          "text": "Oleh karena itu kita harus menghemat anggaran.",
+          "text": "Petugas memeriksa, berkas para pelamar dengan teliti.",
           "score": 0
         },
         {
@@ -1025,7 +1025,7 @@
         },
         {
           "key": "E",
-          "text": "Apel pagi dipindahkan ke aula, karena hujan deras.",
+          "text": "Oleh karena itu kita harus menghemat anggaran.",
           "score": 0
         }
       ],
@@ -1039,23 +1039,23 @@
       "options": [
         {
           "key": "A",
+          "text": "Arsip surat keputusan tahun 2010 didigitalkan.",
+          "score": 5
+        },
+        {
+          "key": "B",
           "text": "Arsip surat keputusan tahun 2010 tidak didigitalkan.",
           "score": 0
         },
         {
-          "key": "B",
+          "key": "C",
           "text": "Arsip surat keputusan tahun 2010 belum dipindahkan ke depo arsip.",
           "score": 0
         },
         {
-          "key": "C",
+          "key": "D",
           "text": "Semua arsip yang didigitalkan berumur lebih dari sepuluh tahun.",
           "score": 0
-        },
-        {
-          "key": "D",
-          "text": "Arsip surat keputusan tahun 2010 didigitalkan.",
-          "score": 5
         },
         {
           "key": "E",
@@ -1063,7 +1063,7 @@
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: D. Arsip SK 2010 berumur lebih dari sepuluh tahun sehingga dipindahkan ke depo arsip (premis 1), dan semua arsip di depo arsip didigitalkan (premis 2). Jadi arsip tersebut didigitalkan."
+      "explanation": "Jawaban benar: A. Arsip SK 2010 berumur lebih dari sepuluh tahun sehingga dipindahkan ke depo arsip (premis 1), dan semua arsip di depo arsip didigitalkan (premis 2). Jadi arsip tersebut didigitalkan."
     },
     {
       "number": 32,
@@ -1073,31 +1073,31 @@
       "options": [
         {
           "key": "A",
-          "text": "Konsumsi dipesan untuk rapat daring.",
+          "text": "Rapat koordinasi dilaksanakan di aula.",
           "score": 0
         },
         {
           "key": "B",
-          "text": "Rapat koordinasi dilaksanakan secara daring.",
-          "score": 5
-        },
-        {
-          "key": "C",
-          "text": "Rapat dilaksanakan di aula dan secara daring.",
+          "text": "Konsumsi dipesan untuk rapat daring.",
           "score": 0
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Rapat koordinasi dibatalkan.",
           "score": 0
         },
         {
+          "key": "D",
+          "text": "Rapat koordinasi dilaksanakan secara daring.",
+          "score": 5
+        },
+        {
           "key": "E",
-          "text": "Rapat koordinasi dilaksanakan di aula.",
+          "text": "Rapat dilaksanakan di aula dan secara daring.",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: B. Dari premis 2 dan 3 (modus tollens), rapat tidak dilaksanakan di aula. Karena rapat dilaksanakan di aula atau daring (premis 1), rapat pasti dilaksanakan secara daring."
+      "explanation": "Jawaban benar: D. Dari premis 2 dan 3 (modus tollens), rapat tidak dilaksanakan di aula. Karena rapat dilaksanakan di aula atau daring (premis 1), rapat pasti dilaksanakan secara daring."
     },
     {
       "number": 33,
@@ -1107,22 +1107,22 @@
       "options": [
         {
           "key": "A",
-          "text": "Rani bukan pelamar.",
-          "score": 0
-        },
-        {
-          "key": "B",
-          "text": "Sebagian pelamar tidak mengikuti SKD.",
-          "score": 0
-        },
-        {
-          "key": "C",
           "text": "Rani tidak lulus seleksi administrasi.",
           "score": 5
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "Rani akan mengikuti SKD pada periode berikutnya.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Sebagian pelamar tidak mengikuti SKD.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Rani bukan pelamar.",
           "score": 0
         },
         {
@@ -1131,7 +1131,7 @@
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: C. Semua yang lulus administrasi pasti mengikuti SKD. Karena Rani tidak mengikuti SKD, Rani pasti tidak termasuk kelompok yang lulus administrasi (modus tollens)."
+      "explanation": "Jawaban benar: A. Semua yang lulus administrasi pasti mengikuti SKD. Karena Rani tidak mengikuti SKD, Rani pasti tidak termasuk kelompok yang lulus administrasi (modus tollens)."
     },
     {
       "number": 34,
@@ -1141,31 +1141,31 @@
       "options": [
         {
           "key": "A",
-          "text": "Dina boleh menjadi fasilitator setelah mendapat sertifikat.",
+          "text": "Dina mendapat sertifikat.",
           "score": 0
         },
         {
           "key": "B",
-          "text": "Dina tidak lulus pelatihan.",
-          "score": 5
-        },
-        {
-          "key": "C",
-          "text": "Dina tidak mengikuti pelatihan sama sekali.",
-          "score": 0
-        },
-        {
-          "key": "D",
           "text": "Dina lulus pelatihan tetapi tidak mendapat sertifikat.",
           "score": 0
         },
         {
-          "key": "E",
-          "text": "Dina mendapat sertifikat.",
+          "key": "C",
+          "text": "Dina boleh menjadi fasilitator setelah mendapat sertifikat.",
           "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Dina tidak mengikuti pelatihan sama sekali.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Dina tidak lulus pelatihan.",
+          "score": 5
         }
       ],
-      "explanation": "Jawaban benar: B. Premis 1 dan 2 menghasilkan \"jika lulus pelatihan, maka boleh menjadi fasilitator\". Karena Dina tidak boleh menjadi fasilitator, Dina tidak lulus pelatihan. Tidak dapat dipastikan apakah Dina mengikuti pelatihan atau tidak."
+      "explanation": "Jawaban benar: E. Premis 1 dan 2 menghasilkan \"jika lulus pelatihan, maka boleh menjadi fasilitator\". Karena Dina tidak boleh menjadi fasilitator, Dina tidak lulus pelatihan. Tidak dapat dipastikan apakah Dina mengikuti pelatihan atau tidak."
     },
     {
       "number": 35,
@@ -1175,18 +1175,18 @@
       "options": [
         {
           "key": "A",
-          "text": "Jumlah pegawai loket Kantor Kecamatan A ditambah dua orang pada bulan yang sama.",
+          "text": "Sistem antrean daring sudah lama diterapkan di kantor-kantor pelayanan kota besar.",
           "score": 0
         },
         {
           "key": "B",
-          "text": "Keluhan warga tentang kebersihan ruang tunggu kantor kecamatan juga ikut menurun.",
-          "score": 0
+          "text": "Kecamatan lain yang belum memakai antrean daring tidak mengalami penurunan keluhan.",
+          "score": 5
         },
         {
           "key": "C",
-          "text": "Kecamatan lain yang belum memakai antrean daring tidak mengalami penurunan keluhan.",
-          "score": 5
+          "text": "Keluhan warga tentang kebersihan ruang tunggu kantor kecamatan juga ikut menurun.",
+          "score": 0
         },
         {
           "key": "D",
@@ -1195,11 +1195,11 @@
         },
         {
           "key": "E",
-          "text": "Sistem antrean daring sudah lama diterapkan di kantor-kantor pelayanan kota besar.",
+          "text": "Jumlah pegawai loket Kantor Kecamatan A ditambah dua orang pada bulan yang sama.",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: C. Pembanding yang tidak menerapkan antrean daring dan tidak mengalami penurunan memperkuat dugaan sebab-akibat. Penambahan pegawai loket justru memunculkan penyebab lain sehingga memperlemah kesimpulan."
+      "explanation": "Jawaban benar: B. Pembanding yang tidak menerapkan antrean daring dan tidak mengalami penurunan memperkuat dugaan sebab-akibat. Penambahan pegawai loket justru memunculkan penyebab lain sehingga memperlemah kesimpulan."
     },
     {
       "number": 36,
@@ -1209,7 +1209,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Kehadiran pelatihan daring selalu menurun dari satu angkatan ke angkatan berikutnya.",
+          "text": "Pelatihan daring tidak efektif bila diselenggarakan pada jadwal siang hari.",
           "score": 0
         },
         {
@@ -1219,21 +1219,21 @@
         },
         {
           "key": "C",
-          "text": "Pelatihan daring tidak efektif bila diselenggarakan pada jadwal siang hari.",
+          "text": "Kehadiran pelatihan daring selalu menurun dari satu angkatan ke angkatan berikutnya.",
           "score": 0
         },
         {
           "key": "D",
-          "text": "Angkatan berjadwal pagi memiliki kehadiran lebih tinggi daripada angkatan siang.",
-          "score": 5
+          "text": "Jadwal pagi pasti menyebabkan kehadiran peserta pelatihan selalu di atas 90%.",
+          "score": 0
         },
         {
           "key": "E",
-          "text": "Jadwal pagi pasti menyebabkan kehadiran peserta pelatihan selalu di atas 90%.",
-          "score": 0
+          "text": "Angkatan berjadwal pagi memiliki kehadiran lebih tinggi daripada angkatan siang.",
+          "score": 5
         }
       ],
-      "explanation": "Jawaban benar: D. Simpulan yang sah hanya menggambarkan pola yang tampak pada data. Pilihan lain melampaui data, misalnya menyebut hubungan pasti, menilai disiplin, atau menilai efektivitas yang tidak diukur."
+      "explanation": "Jawaban benar: E. Simpulan yang sah hanya menggambarkan pola yang tampak pada data. Pilihan lain melampaui data, misalnya menyebut hubungan pasti, menilai disiplin, atau menilai efektivitas yang tidak diukur."
     },
     {
       "number": 37,
@@ -1243,31 +1243,31 @@
       "options": [
         {
           "key": "A",
-          "text": "Varietas X hanya dapat ditanam di Desa A, B, dan C karena kondisi tanahnya cocok.",
+          "text": "Varietas X pasti meningkatkan hasil panen di semua daerah di Indonesia.",
           "score": 0
         },
         {
           "key": "B",
-          "text": "Varietas padi lain tidak mungkin meningkatkan hasil panen di ketiga desa tersebut.",
-          "score": 0
-        },
-        {
-          "key": "C",
-          "text": "Varietas X cenderung menaikkan hasil panen pada lahan dengan kondisi serupa.",
-          "score": 5
-        },
-        {
-          "key": "D",
           "text": "Hasil panen naik semata-mata karena petani di ketiga desa bekerja lebih keras.",
           "score": 0
         },
         {
+          "key": "C",
+          "text": "Varietas padi lain tidak mungkin meningkatkan hasil panen di ketiga desa tersebut.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Varietas X cenderung menaikkan hasil panen pada lahan dengan kondisi serupa.",
+          "score": 5
+        },
+        {
           "key": "E",
-          "text": "Varietas X pasti meningkatkan hasil panen di semua daerah di Indonesia.",
+          "text": "Varietas X hanya dapat ditanam di Desa A, B, dan C karena kondisi tanahnya cocok.",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: C. Generalisasi yang baik dibatasi pada kondisi yang serupa dengan data. Klaim \"pasti\" dan \"semua daerah\" melampaui bukti, sedangkan pilihan lain tidak didukung data."
+      "explanation": "Jawaban benar: D. Generalisasi yang baik dibatasi pada kondisi yang serupa dengan data. Klaim \"pasti\" dan \"semua daerah\" melampaui bukti, sedangkan pilihan lain tidak didukung data."
     },
     {
       "number": 38,
@@ -1277,17 +1277,17 @@
       "options": [
         {
           "key": "A",
-          "text": "sekitar 15.000 orang",
-          "score": 0
-        },
-        {
-          "key": "B",
           "text": "sekitar 33.000 orang",
           "score": 0
         },
         {
+          "key": "B",
+          "text": "sekitar 15.000 orang",
+          "score": 0
+        },
+        {
           "key": "C",
-          "text": "sekitar 16.500 orang",
+          "text": "sekitar 24.000 orang",
           "score": 0
         },
         {
@@ -1297,7 +1297,7 @@
         },
         {
           "key": "E",
-          "text": "sekitar 24.000 orang",
+          "text": "sekitar 16.500 orang",
           "score": 0
         }
       ],
@@ -1311,31 +1311,31 @@
       "options": [
         {
           "key": "A",
-          "text": "Semua sumur di kota tersebut tercemar.",
-          "score": 0
-        },
-        {
-          "key": "B",
-          "text": "Diare disebabkan oleh perubahan cuaca semata.",
-          "score": 0
-        },
-        {
-          "key": "C",
           "text": "Air PDAM menyebabkan diare.",
           "score": 0
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "Warga yang sakit kurang berolahraga.",
           "score": 0
         },
         {
-          "key": "E",
+          "key": "C",
+          "text": "Semua sumur di kota tersebut tercemar.",
+          "score": 0
+        },
+        {
+          "key": "D",
           "text": "Air sumur umum tersebut kemungkinan tercemar.",
           "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Diare disebabkan oleh perubahan cuaca semata.",
+          "score": 0
         }
       ],
-      "explanation": "Jawaban benar: E. Faktor yang hanya dimiliki kelompok yang sakit adalah sumber air yang sama, sehingga penjelasan paling mungkin adalah air sumur tersebut tercemar. Generalisasi ke semua sumur di kota tidak didukung data."
+      "explanation": "Jawaban benar: D. Faktor yang hanya dimiliki kelompok yang sakit adalah sumber air yang sama, sehingga penjelasan paling mungkin adalah air sumur tersebut tercemar. Generalisasi ke semua sumur di kota tidak didukung data."
     },
     {
       "number": 40,
@@ -1447,31 +1447,31 @@
       "options": [
         {
           "key": "A",
-          "text": "24",
-          "score": 0
-        },
-        {
-          "key": "B",
-          "text": "80",
-          "score": 0
-        },
-        {
-          "key": "C",
           "text": "50",
           "score": 0
         },
         {
+          "key": "B",
+          "text": "20",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "24",
+          "score": 0
+        },
+        {
           "key": "D",
-          "text": "40",
+          "text": "80",
           "score": 0
         },
         {
           "key": "E",
-          "text": "20",
-          "score": 5
+          "text": "40",
+          "score": 0
         }
       ],
-      "explanation": "Jawaban benar: E. $25\\%$ dari $200$ adalah $50$. Lalu $\\dfrac{2}{5} \\times 50 = 20$."
+      "explanation": "Jawaban benar: B. $25\\%$ dari $200$ adalah $50$. Lalu $\\dfrac{2}{5} \\times 50 = 20$."
     },
     {
       "number": 44,
@@ -1481,31 +1481,31 @@
       "options": [
         {
           "key": "A",
-          "text": "21",
-          "score": 0
-        },
-        {
-          "key": "B",
-          "text": "24",
-          "score": 0
-        },
-        {
-          "key": "C",
           "text": "30",
           "score": 5
         },
         {
+          "key": "B",
+          "text": "165",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "21",
+          "score": 0
+        },
+        {
           "key": "D",
-          "text": "45",
+          "text": "24",
           "score": 0
         },
         {
           "key": "E",
-          "text": "165",
+          "text": "45",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: C. $0{,}6 = \\dfrac{3}{5}$, sehingga $0{,}6 \\times 25 = 15$. Lalu $\\dfrac{3}{4} \\times 20 = 15$. Jumlahnya $15 + 15 = 30$."
+      "explanation": "Jawaban benar: A. $0{,}6 = \\dfrac{3}{5}$, sehingga $0{,}6 \\times 25 = 15$. Lalu $\\dfrac{3}{4} \\times 20 = 15$. Jumlahnya $15 + 15 = 30$."
     },
     {
       "number": 45,
@@ -1515,8 +1515,8 @@
       "options": [
         {
           "key": "A",
-          "text": "$-21$",
-          "score": 5
+          "text": "$-13$",
+          "score": 0
         },
         {
           "key": "B",
@@ -1525,21 +1525,21 @@
         },
         {
           "key": "C",
-          "text": "$-13$",
+          "text": "$-15$",
           "score": 0
         },
         {
           "key": "D",
-          "text": "$11$",
-          "score": 0
+          "text": "$-21$",
+          "score": 5
         },
         {
           "key": "E",
-          "text": "$-15$",
+          "text": "$11$",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: A. Kerjakan pembagian dan perkalian lebih dahulu dari kiri: $40 : (-5) = -8$, lalu $-8 \\times 2 = -16$. Kemudian $-8 + (-16) - (-3) = -8 - 16 + 3 = -21$."
+      "explanation": "Jawaban benar: D. Kerjakan pembagian dan perkalian lebih dahulu dari kiri: $40 : (-5) = -8$, lalu $-8 \\times 2 = -16$. Kemudian $-8 + (-16) - (-3) = -8 - 16 + 3 = -21$."
     },
     {
       "number": 46,
@@ -1549,7 +1549,7 @@
       "options": [
         {
           "key": "A",
-          "text": "731",
+          "text": "127",
           "score": 0
         },
         {
@@ -1559,80 +1559,114 @@
         },
         {
           "key": "C",
-          "text": "83",
-          "score": 5
+          "text": "731",
+          "score": 0
         },
         {
           "key": "D",
-          "text": "127",
+          "text": "87",
           "score": 0
         },
         {
           "key": "E",
-          "text": "87",
-          "score": 0
+          "text": "83",
+          "score": 5
         }
       ],
-      "explanation": "Jawaban benar: C. $20\\% \\times 360 = 72$ dan $0{,}2 \\times 55 = 11$, sehingga $72 + 11 = 83$."
+      "explanation": "Jawaban benar: E. $20\\% \\times 360 = 72$ dan $0{,}2 \\times 55 = 11$, sehingga $72 + 11 = 83$."
     },
     {
       "number": 47,
       "category": "TIU",
       "label": "Model soal SKD 2024 · TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 10, 20, 18, 28, 26, 36, 34, ... adalah ...",
+      "question": "Dari tabel di bawah ini:\n$$\\def\\arraystretch{1.6}\\begin{array}{|c|c|c|c|c|c|}\\hline \\; \\textbf{n}\\; & \\; 1\\; & \\; 2\\; & \\; 3\\; & \\; 4\\; & \\; 5\\; \\\\ \\hline \\; \\textbf{Nilai}\\; & \\; 5\\; & \\; 8\\; & \\; 13\\; & \\; 20\\; & \\; ?\\; \\\\ \\hline \\end{array}$$\nNilai yang tepat untuk menggantikan tanda tanya (?) adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "36",
+          "text": "31",
           "score": 0
         },
         {
           "key": "B",
-          "text": "44",
-          "score": 5
+          "text": "34",
+          "score": 0
         },
         {
           "key": "C",
-          "text": "46",
+          "text": "27",
           "score": 0
         },
         {
           "key": "D",
-          "text": "42",
+          "text": "24",
           "score": 0
         },
         {
           "key": "E",
-          "text": "32",
-          "score": 0
+          "text": "29",
+          "score": 5
         }
       ],
-      "explanation": "Jawaban benar: B. Polanya bergantian +10 lalu −2. Langkah berikutnya +10: 34 + 10 = 44."
+      "explanation": "Jawaban benar: E. Nilai setiap kolom mengikuti n² + 4 (selisih antarsuku bertambah 2). Untuk n = 5 nilainya 29."
     },
     {
       "number": 48,
       "category": "TIU",
       "label": "Model soal SKD 2025 · TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 125, 118, 104, 83, 55, ... adalah ...",
+      "question": "Perhatikan tabel berikut!\n$$\\def\\arraystretch{1.6}\\begin{array}{|c|c|c|c|c|c|}\\hline \\; \\textbf{n}\\; & \\; 1\\; & \\; 2\\; & \\; 3\\; & \\; 4\\; & \\; 5\\; \\\\ \\hline \\; \\boldsymbol{U_n}\\; & \\; 11\\; & \\; 18\\; & \\; 25\\; & \\; 32\\; & \\; 39\\; \\\\ \\hline \\end{array}$$\nNilai suku ke-26 adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "20",
+          "text": "186",
           "score": 5
         },
         {
           "key": "B",
-          "text": "13",
+          "text": "182",
           "score": 0
         },
         {
           "key": "C",
-          "text": "90",
+          "text": "197",
           "score": 0
         },
         {
           "key": "D",
-          "text": "6",
+          "text": "193",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "200",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Beda antarsuku 7, sehingga $U_n = 11 + (n-1) \\times 7 = 7n + 4$. Suku ke-26: $7 \\times 26 + 4 = 186$."
+    },
+    {
+      "number": 49,
+      "category": "TIU",
+      "label": "Model soal SKD 2020 · TIU – Numerik Deret Angka",
+      "question": "Dari tabel di bawah ini:\n$$\\def\\arraystretch{1.6}\\begin{array}{|c|c|c|c|c|c|}\\hline \\; \\textbf{n}\\; & \\; 1\\; & \\; 2\\; & \\; 3\\; & \\; 4\\; & \\; 5\\; \\\\ \\hline \\; \\textbf{Nilai}\\; & \\; 9\\; & \\; 18\\; & \\; 27\\; & \\; 36\\; & \\; ?\\; \\\\ \\hline \\end{array}$$\nNilai yang tepat untuk menggantikan tanda tanya (?) adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "45",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "44",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "63",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "54",
           "score": 0
         },
         {
@@ -1641,86 +1675,52 @@
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: A. Suku berkurang 7, 14, 21, 28 (selalu bertambah 7). Pengurangan berikutnya 35, sehingga 55 − 35 = 20."
-    },
-    {
-      "number": 49,
-      "category": "TIU",
-      "label": "Model soal SKD 2020 · TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 8, 15, 29, 57, 113, ... adalah ...",
-      "options": [
-        {
-          "key": "A",
-          "text": "226",
-          "score": 0
-        },
-        {
-          "key": "B",
-          "text": "221",
-          "score": 0
-        },
-        {
-          "key": "C",
-          "text": "224",
-          "score": 0
-        },
-        {
-          "key": "D",
-          "text": "169",
-          "score": 0
-        },
-        {
-          "key": "E",
-          "text": "225",
-          "score": 5
-        }
-      ],
-      "explanation": "Jawaban benar: E. Setiap suku diperoleh dari suku sebelumnya dikali 2 lalu dikurangi 1: 113 × 2 − 1 = 225."
+      "explanation": "Jawaban benar: A. Nilai selalu bertambah 9 dari satu suku ke suku berikutnya, sehingga nilai untuk n = 5 adalah 36 + 9 = 45."
     },
     {
       "number": 50,
       "category": "TIU",
       "label": "Model soal SKD 2021 · TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 9, 28, 65, 126, 217, ... adalah ...",
+      "question": "Perhatikan tabel berikut!\n$$\\def\\arraystretch{1.6}\\large\\begin{array}{|c|c|c|}\\hline \\quad \\textbf{A}\\quad & \\quad \\textbf{B}\\quad & \\quad \\textbf{C}\\quad \\\\ \\hline \\quad 6\\quad & \\quad 3\\quad & \\quad 15\\quad \\\\ \\hline \\quad 8\\quad & \\quad 7\\quad & \\quad 23\\quad \\\\ \\hline \\quad 12\\quad & \\quad 9\\quad & \\quad 33\\quad \\\\ \\hline \\quad 10\\quad & \\quad 11\\quad & \\quad 31\\quad \\\\ \\hline \\quad 3\\quad & \\quad 5\\quad & \\quad ?\\quad \\\\ \\hline \\end{array}$$\nNilai yang tepat untuk menggantikan tanda tanya (?) adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "346",
+          "text": "9",
           "score": 0
         },
         {
           "key": "B",
-          "text": "345",
+          "text": "16",
           "score": 0
         },
         {
           "key": "C",
-          "text": "344",
-          "score": 5
+          "text": "15",
+          "score": 0
         },
         {
           "key": "D",
-          "text": "343",
+          "text": "8",
           "score": 0
         },
         {
           "key": "E",
-          "text": "308",
-          "score": 0
+          "text": "11",
+          "score": 5
         }
       ],
-      "explanation": "Jawaban benar: C. Setiap suku adalah pangkat tiga bilangan berurutan + 1: $2^3 + 1 = 9$, dan seterusnya. Suku berikutnya $7^3 + 1 = 344$."
+      "explanation": "Jawaban benar: E. Pada setiap baris berlaku C = 2 × A + B. Contoh baris pertama: A = 6 dan B = 3 menghasilkan C = 15. Baris terakhir: A = 3 dan B = 5, sehingga C = 11."
     },
     {
       "number": 51,
       "category": "TIU",
       "label": "Model soal SKD 2024 · TIU – Numerik Perbandingan Kuantitatif",
-      "question": "$x$ = banyak menit dalam 2,5 jam\n$y$ = banyak detik dalam 2,5 menit\n\nHubungan yang tepat antara $x$ dan $y$ adalah ...",
+      "question": "$x = \\dfrac{2}{7}$\n$y = \\dfrac{3}{12}$\n\nHubungan yang tepat antara $x$ dan $y$ adalah ...",
       "options": [
         {
           "key": "A",
           "text": "$x > y$",
-          "score": 0
+          "score": 5
         },
         {
           "key": "B",
@@ -1730,7 +1730,7 @@
         {
           "key": "C",
           "text": "$x = y$",
-          "score": 5
+          "score": 0
         },
         {
           "key": "D",
@@ -1743,13 +1743,13 @@
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: C. $x = 2{,}5 \\times 60 = 150$ menit dan $y = 2{,}5 \\times 60 = 150$ detik. Yang dibandingkan adalah bilangannya, sehingga $x = y$."
+      "explanation": "Jawaban benar: A. Kali silang: $2 \\times 12 = 24$ dan $3 \\times 7 = 21$. Karena $24 > 21$, maka $x > y$."
     },
     {
       "number": 52,
       "category": "TIU",
       "label": "Model soal SKD 2024 · TIU – Numerik Perbandingan Kuantitatif",
-      "question": "$x$ = harga barang Rp420.000 setelah diskon 10% lalu diskon lagi 10%\n$y$ = harga barang Rp420.000 setelah diskon 20%\n\nHubungan yang tepat antara $x$ dan $y$ adalah ...",
+      "question": "$x$ = harga barang Rp450.000 setelah diskon 30% lalu diskon lagi 10%\n$y$ = harga barang Rp450.000 setelah diskon 40%\n\nHubungan yang tepat antara $x$ dan $y$ adalah ...",
       "options": [
         {
           "key": "A",
@@ -1777,13 +1777,13 @@
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: A. x = 90% × 90% × Rp420.000 = Rp340.200, sedangkan y = 80% × Rp420.000 = Rp336.000. Diskon kedua dihitung dari harga yang sudah turun sehingga potongannya lebih kecil; jadi $x > y$."
+      "explanation": "Jawaban benar: A. x = 70% × 90% × Rp450.000 = Rp283.500, sedangkan y = 60% × Rp450.000 = Rp270.000. Diskon kedua dihitung dari harga yang sudah turun sehingga potongannya lebih kecil; jadi $x > y$."
     },
     {
       "number": 53,
       "category": "TIU",
       "label": "Model soal SKD 2020 · TIU – Numerik Perbandingan Kuantitatif",
-      "question": "$x = 75\\%$ dari 300\n$y = 75\\%$ dari 120\n\nHubungan yang tepat antara $x$ dan $y$ adalah ...",
+      "question": "$x$ = banyak menit dalam 3,5 jam\n$y$ = banyak detik dalam 2,25 menit\n\nHubungan yang tepat antara $x$ dan $y$ adalah ...",
       "options": [
         {
           "key": "A",
@@ -1811,143 +1811,143 @@
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: A. $x = \\dfrac{75}{100} \\times 300 = 225$ dan $y = \\dfrac{75}{100} \\times 120 = 90$, sehingga $x > y$."
+      "explanation": "Jawaban benar: A. $x = 3{,}5 \\times 60 = 210$ menit dan $y = 2{,}25 \\times 60 = 135$ detik. Yang dibandingkan adalah bilangannya, sehingga $x > y$."
     },
     {
       "number": 54,
       "category": "TIU",
       "label": "Model soal SKD 2023 · TIU – Numerik Soal Cerita",
-      "question": "Budi menabung Rp1.500.000 di bank dengan bunga tunggal 10% per tahun. Besar tabungan Budi setelah 9 bulan adalah ...",
+      "question": "Sebuah sepatu berharga Rp710.000 mendapat diskon 40%, kemudian diberi diskon tambahan 5% dari harga setelah diskon pertama. Harga yang harus dibayar adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "Rp1.612.500",
-          "score": 5
-        },
-        {
-          "key": "B",
-          "text": "Rp1.562.500",
+          "text": "Rp414.700",
           "score": 0
         },
         {
+          "key": "B",
+          "text": "Rp404.700",
+          "score": 5
+        },
+        {
           "key": "C",
-          "text": "Rp1.650.000",
+          "text": "Rp390.500",
           "score": 0
         },
         {
           "key": "D",
-          "text": "Rp1.725.000",
+          "text": "Rp426.000",
           "score": 0
         },
         {
           "key": "E",
-          "text": "Rp112.500",
+          "text": "Rp422.450",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: A. Bunga 9 bulan = 9/12 × 10% × Rp1.500.000 = Rp112.500. Tabungan akhir = Rp1.500.000 + Rp112.500 = Rp1.612.500."
+      "explanation": "Jawaban benar: B. Setelah diskon pertama: 60% × Rp710.000 = Rp426.000. Setelah diskon kedua: 95% × Rp426.000 = Rp404.700. Diskon bertingkat tidak sama dengan diskon 45% sekaligus (Rp390.500)."
     },
     {
       "number": 55,
       "category": "TIU",
       "label": "Model soal SKD 2024 · TIU – Numerik Soal Cerita",
-      "question": "Sebuah proyek dapat diselesaikan oleh 15 pekerja dalam 24 hari. Agar proyek selesai dalam 10 hari, banyak pekerja tambahan yang diperlukan adalah ... (kemampuan setiap pekerja sama)",
+      "question": "Seorang pedagang membeli sebuah barang seharga Rp100.000 dan menjualnya seharga Rp140.000. Persentase keuntungan pedagang tersebut adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "7 orang",
+          "text": "28%",
           "score": 0
         },
         {
           "key": "B",
-          "text": "36 orang",
+          "text": "50%",
           "score": 0
         },
         {
           "key": "C",
-          "text": "21 orang",
-          "score": 5
+          "text": "45%",
+          "score": 0
         },
         {
           "key": "D",
-          "text": "14 orang",
+          "text": "35%",
           "score": 0
         },
         {
           "key": "E",
-          "text": "25 orang",
-          "score": 0
+          "text": "40%",
+          "score": 5
         }
       ],
-      "explanation": "Jawaban benar: C. Perbandingan berbalik nilai: 15 × 24 = n × 10, sehingga n = 36 pekerja. Tambahan pekerja = 36 − 15 = 21 orang."
+      "explanation": "Jawaban benar: E. Untung = Rp140.000 − Rp100.000 = Rp40.000. Persentase untung dihitung dari harga beli: $\\dfrac{40.000}{100.000} \\times 100\\% = 40\\%$."
     },
     {
       "number": 56,
       "category": "TIU",
       "label": "Model soal SKD 2025 · TIU – Numerik Soal Cerita",
-      "question": "Seorang pedagang membeli sebuah barang seharga Rp100.000 dan menjualnya seharga Rp112.000. Persentase keuntungan pedagang tersebut adalah ...",
+      "question": "Kiki menabung Rp4.500.000 di bank dengan bunga tunggal 8% per tahun. Besar tabungan Kiki setelah 4 bulan adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "10%",
+          "text": "Rp4.860.000",
           "score": 0
         },
         {
           "key": "B",
-          "text": "17%",
+          "text": "Rp120.000",
           "score": 0
         },
         {
           "key": "C",
-          "text": "7%",
-          "score": 0
-        },
-        {
-          "key": "D",
-          "text": "12%",
+          "text": "Rp4.620.000",
           "score": 5
         },
         {
+          "key": "D",
+          "text": "Rp4.570.000",
+          "score": 0
+        },
+        {
           "key": "E",
-          "text": "22%",
+          "text": "Rp4.740.000",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: D. Untung = Rp112.000 − Rp100.000 = Rp12.000. Persentase untung dihitung dari harga beli: $\\dfrac{12.000}{100.000} \\times 100\\% = 12\\%$."
+      "explanation": "Jawaban benar: C. Bunga 4 bulan = 4/12 × 8% × Rp4.500.000 = Rp120.000. Tabungan akhir = Rp4.500.000 + Rp120.000 = Rp4.620.000."
     },
     {
       "number": 57,
       "category": "TIU",
       "label": "Model soal SKD 2020 · TIU – Numerik Soal Cerita",
-      "question": "Sebuah sepatu berharga Rp350.000 mendapat diskon 40%, kemudian diberi diskon tambahan 5% dari harga setelah diskon pertama. Harga yang harus dibayar adalah ...",
+      "question": "Rata-rata nilai ujian 7 siswa adalah 64. Setelah nilai seorang siswa baru ditambahkan, rata-ratanya menjadi 63. Nilai siswa baru tersebut adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "Rp208.250",
+          "text": "54",
           "score": 0
         },
         {
           "key": "B",
-          "text": "Rp204.500",
-          "score": 0
+          "text": "56",
+          "score": 5
         },
         {
           "key": "C",
-          "text": "Rp210.000",
+          "text": "52",
           "score": 0
         },
         {
           "key": "D",
-          "text": "Rp192.500",
+          "text": "63",
           "score": 0
         },
         {
           "key": "E",
-          "text": "Rp199.500",
-          "score": 5
+          "text": "55",
+          "score": 0
         }
       ],
-      "explanation": "Jawaban benar: E. Setelah diskon pertama: 60% × Rp350.000 = Rp210.000. Setelah diskon kedua: 95% × Rp210.000 = Rp199.500. Diskon bertingkat tidak sama dengan diskon 45% sekaligus (Rp192.500)."
+      "explanation": "Jawaban benar: B. Jumlah nilai awal = 7 × 64 = 448. Jumlah nilai setelah ditambah = 8 × 63 = 504. Nilai siswa baru = 504 − 448 = 56."
     },
     {
       "number": 58,
@@ -1959,7 +1959,7 @@
         {
           "key": "A",
           "text": "",
-          "score": 0,
+          "score": 5,
           "image_url": "/soal/figural/mudah-p02/58-a.svg"
         },
         {
@@ -1983,11 +1983,11 @@
         {
           "key": "E",
           "text": "",
-          "score": 5,
+          "score": 0,
           "image_url": "/soal/figural/mudah-p02/58-e.svg"
         }
       ],
-      "explanation": "Jawaban benar: E. Anak panah berputar 135° searah jarum jam pada setiap langkah. Gambar keempat menghadap ke kiri, sehingga gambar berikutnya menghadap ke kanan atas."
+      "explanation": "Jawaban benar: A. Banyak garis tegak bertambah 2 (1, 3, 5, 7). Gambar berikutnya berisi 9 garis."
     },
     {
       "number": 59,
@@ -1999,7 +1999,7 @@
         {
           "key": "A",
           "text": "",
-          "score": 0,
+          "score": 5,
           "image_url": "/soal/figural/mudah-p02/59-a.svg"
         },
         {
@@ -2023,11 +2023,11 @@
         {
           "key": "E",
           "text": "",
-          "score": 5,
+          "score": 0,
           "image_url": "/soal/figural/mudah-p02/59-e.svg"
         }
       ],
-      "explanation": "Jawaban benar: E. Banyak sisi bangun bertambah satu pada setiap langkah (3, 4, 5, 6), dan warnanya berselang-seling. Bangun berikutnya bersisi 7 dan berwarna hitam."
+      "explanation": "Jawaban benar: A. Pada setiap langkah lingkaran hitam bertambah 1 dan lingkaran putih berkurang 1. Gambar berikutnya berisi 6 lingkaran hitam dan 2 lingkaran putih."
     },
     {
       "number": 60,
@@ -2039,13 +2039,13 @@
         {
           "key": "A",
           "text": "",
-          "score": 5,
+          "score": 0,
           "image_url": "/soal/figural/mudah-p02/60-a.svg"
         },
         {
           "key": "B",
           "text": "",
-          "score": 0,
+          "score": 5,
           "image_url": "/soal/figural/mudah-p02/60-b.svg"
         },
         {
@@ -2067,7 +2067,7 @@
           "image_url": "/soal/figural/mudah-p02/60-e.svg"
         }
       ],
-      "explanation": "Jawaban benar: A. Banyak garis tegak bertambah 2 (2, 4, 6, 8). Gambar berikutnya berisi 10 garis."
+      "explanation": "Jawaban benar: B. Banyak sisi bangun bertambah satu pada setiap langkah (3, 4, 5, 6), dan warnanya berselang-seling. Bangun berikutnya bersisi 7 dan berwarna putih."
     },
     {
       "number": 61,
@@ -2079,7 +2079,7 @@
         {
           "key": "A",
           "text": "",
-          "score": 5,
+          "score": 0,
           "image_url": "/soal/figural/mudah-p02/61-a.svg"
         },
         {
@@ -2103,11 +2103,11 @@
         {
           "key": "E",
           "text": "",
-          "score": 0,
+          "score": 5,
           "image_url": "/soal/figural/mudah-p02/61-e.svg"
         }
       ],
-      "explanation": "Jawaban benar: A. Bentuknya tetap, warnanya berubah dari hitam menjadi putih (belah ketupat hitam → belah ketupat putih). Jadi segitiga hitam menjadi segitiga putih."
+      "explanation": "Jawaban benar: E. Banyak sisi bangun bertambah 2 (segi-4 → segi-6). Jadi segi-5 menjadi segi-7 dengan warna yang sama."
     },
     {
       "number": 62,
@@ -2125,13 +2125,13 @@
         {
           "key": "B",
           "text": "",
-          "score": 5,
+          "score": 0,
           "image_url": "/soal/figural/mudah-p02/62-b.svg"
         },
         {
           "key": "C",
           "text": "",
-          "score": 0,
+          "score": 5,
           "image_url": "/soal/figural/mudah-p02/62-c.svg"
         },
         {
@@ -2147,93 +2147,18 @@
           "image_url": "/soal/figural/mudah-p02/62-e.svg"
         }
       ],
-      "explanation": "Jawaban benar: B. Banyak bintang menjadi dua kali lipat (3 → 6). Jadi 2 bintang menjadi 4 bintang."
+      "explanation": "Jawaban benar: C. Gambar kedua adalah gambar pertama yang diputar 90° berlawanan arah jarum jam. Anak panah ketiga yang menghadap ke bawah juga diputar 90° berlawanan arah jarum jam sehingga menghadap ke kanan."
     },
     {
       "number": 63,
       "category": "TIU",
       "label": "Model soal SKD 2024 · TIU – Figural Penalaran Matriks",
-      "question": "[Figural – penalaran matriks] Perhatikan matriks bilangan pada gambar. Bilangan yang tepat untuk menggantikan tanda tanya adalah ...",
+      "question": "[Figural – penalaran matriks] Perhatikan banyak bintang pada matriks gambar berikut. Banyak bintang yang tepat untuk menggantikan tanda tanya adalah ...",
       "image_url": "/soal/figural/mudah-p02/63-soal.svg",
       "options": [
         {
           "key": "A",
-          "text": "70",
-          "score": 0
-        },
-        {
-          "key": "B",
-          "text": "28",
-          "score": 0
-        },
-        {
-          "key": "C",
-          "text": "17",
-          "score": 0
-        },
-        {
-          "key": "D",
-          "text": "13",
-          "score": 5
-        },
-        {
-          "key": "E",
-          "text": "15",
-          "score": 0
-        }
-      ],
-      "explanation": "Jawaban benar: D. Pada matriks ini setiap baris membentuk deret dengan selisih tetap. Baris ketiga: 7 dan 10, sehingga bilangan yang hilang adalah 13."
-    },
-    {
-      "number": 64,
-      "category": "TIU",
-      "label": "Model soal SKD 2022 · TIU – Figural Penalaran Matriks",
-      "question": "[Figural – penalaran matriks] Perhatikan matriks gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
-      "image_url": "/soal/figural/mudah-p02/64-soal.svg",
-      "options": [
-        {
-          "key": "A",
-          "text": "",
-          "score": 5,
-          "image_url": "/soal/figural/mudah-p02/64-a.svg"
-        },
-        {
-          "key": "B",
-          "text": "",
-          "score": 0,
-          "image_url": "/soal/figural/mudah-p02/64-b.svg"
-        },
-        {
-          "key": "C",
-          "text": "",
-          "score": 0,
-          "image_url": "/soal/figural/mudah-p02/64-c.svg"
-        },
-        {
-          "key": "D",
-          "text": "",
-          "score": 0,
-          "image_url": "/soal/figural/mudah-p02/64-d.svg"
-        },
-        {
-          "key": "E",
-          "text": "",
-          "score": 0,
-          "image_url": "/soal/figural/mudah-p02/64-e.svg"
-        }
-      ],
-      "explanation": "Jawaban benar: A. Pada setiap baris, banyak garis di kolom ketiga sama dengan jumlah garis di dua kolom sebelumnya. Baris ketiga: 3 + 5 = 8 garis."
-    },
-    {
-      "number": 65,
-      "category": "TIU",
-      "label": "Model soal SKD 2023 · TIU – Figural Penalaran Matriks",
-      "question": "[Figural – penalaran matriks] Perhatikan banyak bintang pada matriks gambar berikut. Banyak bintang yang tepat untuk menggantikan tanda tanya adalah ...",
-      "image_url": "/soal/figural/mudah-p02/65-soal.svg",
-      "options": [
-        {
-          "key": "A",
-          "text": "10",
+          "text": "11",
           "score": 0
         },
         {
@@ -2243,8 +2168,8 @@
         },
         {
           "key": "C",
-          "text": "11",
-          "score": 0
+          "text": "9",
+          "score": 5
         },
         {
           "key": "D",
@@ -2253,11 +2178,86 @@
         },
         {
           "key": "E",
-          "text": "9",
-          "score": 5
+          "text": "10",
+          "score": 0
         }
       ],
-      "explanation": "Jawaban benar: E. Setiap baris berpola n, 2n, 3n. Baris ketiga: 3 dan 6 bintang, sehingga kolom ketiga berisi 9 bintang."
+      "explanation": "Jawaban benar: C. Setiap baris berpola n, 2n, 3n. Baris ketiga: 3 dan 6 bintang, sehingga kolom ketiga berisi 9 bintang."
+    },
+    {
+      "number": 64,
+      "category": "TIU",
+      "label": "Model soal SKD 2022 · TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks bilangan pada gambar. Bilangan yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/mudah-p02/64-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "125",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "30",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "69",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "123",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "127",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Pada matriks ini setiap baris berpola n, n², n³. Baris ketiga: 5 dan 25, sehingga bilangan yang hilang adalah 125."
+    },
+    {
+      "number": 65,
+      "category": "TIU",
+      "label": "Model soal SKD 2023 · TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/mudah-p02/65-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/mudah-p02/65-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/mudah-p02/65-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/mudah-p02/65-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/mudah-p02/65-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/mudah-p02/65-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: E. Pada setiap baris, banyak garis di kolom ketiga sama dengan jumlah garis di dua kolom sebelumnya. Baris ketiga: 2 + 5 = 7 garis."
     },
     {
       "number": 66,
@@ -2277,8 +2277,8 @@
         },
         {
           "key": "C",
-          "text": "Meminta petani itu kembali lain hari dengan membawa fotokopi yang tertinggal",
-          "score": 3
+          "text": "Memberi daftar tertulis dokumen yang kurang agar kedatangan berikutnya tidak sia-sia",
+          "score": 4
         },
         {
           "key": "D",
@@ -2287,11 +2287,11 @@
         },
         {
           "key": "E",
-          "text": "Memberi daftar tertulis dokumen yang kurang agar kedatangan berikutnya tidak sia-sia",
-          "score": 4
+          "text": "Meminta petani itu kembali lain hari dengan membawa fotokopi yang tertinggal",
+          "score": 3
         }
       ],
-      "explanation": "Aspek: Pelayanan Publik. Pelayanan prima mencari jalan keluar dalam batas aturan agar warga dari daerah jauh tidak dirugikan, misalnya menerima dokumen susulan secara daring. Menolak tanpa penjelasan mengabaikan hak warga atas informasi. Urutan skor: B (5), E (4), C (3), D (2), A (1)."
+      "explanation": "Aspek: Pelayanan Publik. Pelayanan prima mencari jalan keluar dalam batas aturan agar warga dari daerah jauh tidak dirugikan, misalnya menerima dokumen susulan secara daring. Menolak tanpa penjelasan mengabaikan hak warga atas informasi. Urutan skor: B (5), C (4), E (3), D (2), A (1)."
     },
     {
       "number": 67,
@@ -2301,23 +2301,23 @@
       "options": [
         {
           "key": "A",
-          "text": "Menjelaskan kembali dengan sabar sesuai urutan prosedur yang berlaku",
-          "score": 4
-        },
-        {
-          "key": "B",
           "text": "Meminta ibu itu bertanya kepada petugas lain yang sedang tidak melayani",
           "score": 2
         },
         {
+          "key": "B",
+          "text": "Menjelaskan kembali dengan sabar sesuai urutan prosedur yang berlaku",
+          "score": 4
+        },
+        {
           "key": "C",
-          "text": "Menjelaskan ulang dengan contoh sederhana lalu memastikan ia sudah paham",
-          "score": 5
+          "text": "Menegur ibu itu agar lebih memperhatikan penjelasan yang sudah diberikan",
+          "score": 1
         },
         {
           "key": "D",
-          "text": "Menegur ibu itu agar lebih memperhatikan penjelasan yang sudah diberikan",
-          "score": 1
+          "text": "Menjelaskan ulang dengan contoh sederhana lalu memastikan ia sudah paham",
+          "score": 5
         },
         {
           "key": "E",
@@ -2325,7 +2325,7 @@
           "score": 3
         }
       ],
-      "explanation": "Aspek: Pelayanan Publik. Petugas layanan perlu sabar dan menyesuaikan cara berkomunikasi dengan kebutuhan warga sampai pesan benar-benar dipahami. Menegur warga karena belum paham merendahkan martabatnya. Urutan skor: C (5), A (4), E (3), B (2), D (1)."
+      "explanation": "Aspek: Pelayanan Publik. Petugas layanan perlu sabar dan menyesuaikan cara berkomunikasi dengan kebutuhan warga sampai pesan benar-benar dipahami. Menegur warga karena belum paham merendahkan martabatnya. Urutan skor: D (5), B (4), E (3), A (2), C (1)."
     },
     {
       "number": 68,
@@ -2335,18 +2335,18 @@
       "options": [
         {
           "key": "A",
+          "text": "Memproses berkas itu lebih dahulu sambil meminta imbalan dari pemiliknya",
+          "score": 1
+        },
+        {
+          "key": "B",
           "text": "Memproses berkas itu lebih dahulu karena permintaan datang dari atasan",
           "score": 2
         },
         {
-          "key": "B",
+          "key": "C",
           "text": "Menjelaskan dengan sopan bahwa semua berkas diproses sesuai urutan masuk",
           "score": 5
-        },
-        {
-          "key": "C",
-          "text": "Memproses berkas itu lebih dahulu sambil meminta imbalan dari pemiliknya",
-          "score": 1
         },
         {
           "key": "D",
@@ -2359,7 +2359,7 @@
           "score": 3
         }
       ],
-      "explanation": "Aspek: Pelayanan Publik. Pelayanan publik harus adil dan tidak diskriminatif. Menjelaskan dengan sopan bahwa semua berkas diproses sesuai urutan menjaga keadilan sekaligus hubungan baik dengan atasan. Urutan skor: B (5), D (4), E (3), A (2), C (1)."
+      "explanation": "Aspek: Pelayanan Publik. Pelayanan publik harus adil dan tidak diskriminatif. Menjelaskan dengan sopan bahwa semua berkas diproses sesuai urutan menjaga keadilan sekaligus hubungan baik dengan atasan. Urutan skor: C (5), D (4), E (3), B (2), A (1)."
     },
     {
       "number": 69,
@@ -2369,18 +2369,18 @@
       "options": [
         {
           "key": "A",
+          "text": "Meneruskan hasil survei kepada atasan tanpa catatan atau usulan apa pun",
+          "score": 3
+        },
+        {
+          "key": "B",
           "text": "Mengusulkan agar standar biaya dipasang jelas di loket dan laman instansi",
           "score": 5
         },
         {
-          "key": "B",
-          "text": "Menganggap keluhan itu wajar karena warga jarang membaca pengumuman",
-          "score": 2
-        },
-        {
           "key": "C",
-          "text": "Meneruskan hasil survei kepada atasan tanpa catatan atau usulan apa pun",
-          "score": 3
+          "text": "Menjelaskan rincian biaya resmi kepada setiap warga yang datang bertanya",
+          "score": 4
         },
         {
           "key": "D",
@@ -2389,11 +2389,11 @@
         },
         {
           "key": "E",
-          "text": "Menjelaskan rincian biaya resmi kepada setiap warga yang datang bertanya",
-          "score": 4
+          "text": "Menganggap keluhan itu wajar karena warga jarang membaca pengumuman",
+          "score": 2
         }
       ],
-      "explanation": "Aspek: Pelayanan Publik. Keterbukaan informasi biaya melalui standar pelayanan yang dipajang mencegah kebingungan sekaligus pungutan liar. Menjelaskan satu per satu membantu, tetapi tidak menyelesaikan akar masalahnya. Urutan skor: A (5), E (4), C (3), B (2), D (1)."
+      "explanation": "Aspek: Pelayanan Publik. Keterbukaan informasi biaya melalui standar pelayanan yang dipajang mencegah kebingungan sekaligus pungutan liar. Menjelaskan satu per satu membantu, tetapi tidak menyelesaikan akar masalahnya. Urutan skor: B (5), C (4), A (3), E (2), D (1)."
     },
     {
       "number": 70,
@@ -2403,13 +2403,13 @@
       "options": [
         {
           "key": "A",
-          "text": "Meminta petugas keamanan mengantarkannya ke loket yang sedang kosong",
-          "score": 3
+          "text": "Mendampinginya dan membacakan formulir sesuai keterangan yang ia sampaikan",
+          "score": 5
         },
         {
           "key": "B",
-          "text": "Mendampinginya dan membacakan formulir sesuai keterangan yang ia sampaikan",
-          "score": 5
+          "text": "Mempersilakannya langsung ke loket prioritas agar segera mendapat giliran",
+          "score": 4
         },
         {
           "key": "C",
@@ -2418,16 +2418,16 @@
         },
         {
           "key": "D",
-          "text": "Melayaninya seperti pemohon lain tanpa memberikan bantuan tambahan apa pun",
-          "score": 1
+          "text": "Meminta petugas keamanan mengantarkannya ke loket yang sedang kosong",
+          "score": 3
         },
         {
           "key": "E",
-          "text": "Mempersilakannya langsung ke loket prioritas agar segera mendapat giliran",
-          "score": 4
+          "text": "Melayaninya seperti pemohon lain tanpa memberikan bantuan tambahan apa pun",
+          "score": 1
         }
       ],
-      "explanation": "Aspek: Pelayanan Publik. Pelayanan publik wajib memberikan perlakuan khusus dan aksesibilitas bagi penyandang disabilitas. Mendampingi dan membacakan formulir memastikan haknya terpenuhi tanpa harus kembali lagi. Urutan skor: B (5), E (4), A (3), C (2), D (1)."
+      "explanation": "Aspek: Pelayanan Publik. Pelayanan publik wajib memberikan perlakuan khusus dan aksesibilitas bagi penyandang disabilitas. Mendampingi dan membacakan formulir memastikan haknya terpenuhi tanpa harus kembali lagi. Urutan skor: A (5), B (4), D (3), C (2), E (1)."
     },
     {
       "number": 71,
@@ -2442,8 +2442,8 @@
         },
         {
           "key": "B",
-          "text": "Menyarankannya datang lagi esok pagi ketika loket belum terlalu ramai",
-          "score": 2
+          "text": "Memintanya menunggu sampai jam istirahat selesai sesuai jadwal di loket",
+          "score": 3
         },
         {
           "key": "C",
@@ -2452,8 +2452,8 @@
         },
         {
           "key": "D",
-          "text": "Memintanya menunggu sampai jam istirahat selesai sesuai jadwal di loket",
-          "score": 3
+          "text": "Menyarankannya datang lagi esok pagi ketika loket belum terlalu ramai",
+          "score": 2
         },
         {
           "key": "E",
@@ -2461,7 +2461,7 @@
           "score": 1
         }
       ],
-      "explanation": "Aspek: Pelayanan Publik. Mengutamakan kebutuhan warga yang waktunya terbatas, dengan mengatur ulang waktu istirahat, mencerminkan semangat melayani. Mengabaikan warga hanya karena tanda istirahat bertentangan dengan pelayanan prima. Urutan skor: C (5), A (4), D (3), B (2), E (1)."
+      "explanation": "Aspek: Pelayanan Publik. Mengutamakan kebutuhan warga yang waktunya terbatas, dengan mengatur ulang waktu istirahat, mencerminkan semangat melayani. Mengabaikan warga hanya karena tanda istirahat bertentangan dengan pelayanan prima. Urutan skor: C (5), A (4), B (3), D (2), E (1)."
     },
     {
       "number": 72,
@@ -2471,31 +2471,31 @@
       "options": [
         {
           "key": "A",
-          "text": "Menghubungi warga itu untuk meminta maaf dan menuntaskan layanannya",
-          "score": 4
-        },
-        {
-          "key": "B",
-          "text": "Membalas unggahan itu dari akun pribadi untuk membela unit Anda",
-          "score": 2
-        },
-        {
-          "key": "C",
           "text": "Menelusuri penyebab antrean dan menyiapkan perbaikan layanan",
           "score": 5
         },
         {
+          "key": "B",
+          "text": "Menghubungi warga itu dan memintanya menghapus video yang diunggah",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "Membalas unggahan itu dari akun pribadi untuk membela unit Anda",
+          "score": 2
+        },
+        {
           "key": "D",
-          "text": "Menunggu arahan resmi dari bagian humas sebelum melakukan apa pun",
-          "score": 3
+          "text": "Menghubungi warga itu untuk meminta maaf dan menuntaskan layanannya",
+          "score": 4
         },
         {
           "key": "E",
-          "text": "Menghubungi warga itu dan memintanya menghapus video yang diunggah",
-          "score": 1
+          "text": "Menunggu arahan resmi dari bagian humas sebelum melakukan apa pun",
+          "score": 3
         }
       ],
-      "explanation": "Aspek: Pelayanan Publik. Keluhan publik ditangani dengan mencari penyebab masalah dan memperbaiki layanan agar tidak terulang. Meminta warga menghapus unggahan justru menutupi masalah dan merusak kepercayaan publik. Urutan skor: C (5), A (4), D (3), B (2), E (1)."
+      "explanation": "Aspek: Pelayanan Publik. Keluhan publik ditangani dengan mencari penyebab masalah dan memperbaiki layanan agar tidak terulang. Meminta warga menghapus unggahan justru menutupi masalah dan merusak kepercayaan publik. Urutan skor: A (5), D (4), E (3), C (2), B (1)."
     },
     {
       "number": 73,
@@ -2505,23 +2505,23 @@
       "options": [
         {
           "key": "A",
-          "text": "Mengusulkan agar formulir disederhanakan dan diberi petunjuk",
-          "score": 5
+          "text": "Membantu warga yang salah mengisi formulir satu per satu di loket",
+          "score": 3
         },
         {
           "key": "B",
-          "text": "Menolak formulir yang salah isi tanpa menjelaskan bagian yang keliru",
-          "score": 1
-        },
-        {
-          "key": "C",
           "text": "Menyediakan contoh formulir yang sudah diisi di meja layanan",
           "score": 4
         },
         {
+          "key": "C",
+          "text": "Menolak formulir yang salah isi tanpa menjelaskan bagian yang keliru",
+          "score": 1
+        },
+        {
           "key": "D",
-          "text": "Membantu warga yang salah mengisi formulir satu per satu di loket",
-          "score": 3
+          "text": "Mengusulkan agar formulir disederhanakan dan diberi petunjuk",
+          "score": 5
         },
         {
           "key": "E",
@@ -2529,7 +2529,7 @@
           "score": 2
         }
       ],
-      "explanation": "Aspek: Pelayanan Publik. Perbaikan pelayanan yang baik menyelesaikan akar masalah, yaitu formulir yang terlalu rumit, sehingga layanan menjadi lebih mudah bagi semua warga. Urutan skor: A (5), C (4), D (3), E (2), B (1)."
+      "explanation": "Aspek: Pelayanan Publik. Perbaikan pelayanan yang baik menyelesaikan akar masalah, yaitu formulir yang terlalu rumit, sehingga layanan menjadi lebih mudah bagi semua warga. Urutan skor: D (5), B (4), A (3), E (2), C (1)."
     },
     {
       "number": 74,
@@ -2554,16 +2554,16 @@
         },
         {
           "key": "D",
-          "text": "Menyusun laporan hanya dengan data yang tersedia di unit Anda sendiri",
-          "score": 3
+          "text": "Mengirim surat resmi kepada dinas tersebut untuk meminta data yang diperlukan",
+          "score": 4
         },
         {
           "key": "E",
-          "text": "Mengirim surat resmi kepada dinas tersebut untuk meminta data yang diperlukan",
-          "score": 4
+          "text": "Menyusun laporan hanya dengan data yang tersedia di unit Anda sendiri",
+          "score": 3
         }
       ],
-      "explanation": "Aspek: Jejaring Kerja. Jejaring kerja yang baik ditunjukkan dengan inisiatif berkomunikasi melalui jalur resmi lain ketika satu jalur buntu. Menyalahkan mitra tanpa upaya menunjukkan sikap yang tidak kooperatif. Urutan skor: A (5), E (4), D (3), C (2), B (1)."
+      "explanation": "Aspek: Jejaring Kerja. Jejaring kerja yang baik ditunjukkan dengan inisiatif berkomunikasi melalui jalur resmi lain ketika satu jalur buntu. Menyalahkan mitra tanpa upaya menunjukkan sikap yang tidak kooperatif. Urutan skor: A (5), D (4), E (3), C (2), B (1)."
     },
     {
       "number": 75,
@@ -2573,31 +2573,31 @@
       "options": [
         {
           "key": "A",
-          "text": "Membatalkan kegiatan unit Anda tanpa membicarakannya dengan siapa pun",
-          "score": 1
-        },
-        {
-          "key": "B",
-          "text": "Berkoordinasi agar jadwal kedua kegiatan tidak jatuh pada hari yang sama",
-          "score": 4
-        },
-        {
-          "key": "C",
-          "text": "Meminta bidang lain menunda kegiatannya karena unit Anda merencanakan lebih dulu",
-          "score": 2
-        },
-        {
-          "key": "D",
           "text": "Tetap melaksanakan kegiatan unit Anda sesuai rencana awal yang telah dibuat",
           "score": 3
         },
         {
-          "key": "E",
+          "key": "B",
+          "text": "Membatalkan kegiatan unit Anda tanpa membicarakannya dengan siapa pun",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "Berkoordinasi agar jadwal kedua kegiatan tidak jatuh pada hari yang sama",
+          "score": 4
+        },
+        {
+          "key": "D",
           "text": "Mengusulkan agar kedua sosialisasi digabung supaya lebih hemat dan efektif",
           "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Meminta bidang lain menunda kegiatannya karena unit Anda merencanakan lebih dulu",
+          "score": 2
         }
       ],
-      "explanation": "Aspek: Jejaring Kerja. Sinergi antarunit menghemat sumber daya dan tidak membuat warga dikumpulkan berulang kali. Membatalkan kegiatan tanpa membicarakannya tidak menyelesaikan masalah. Urutan skor: E (5), B (4), D (3), C (2), A (1)."
+      "explanation": "Aspek: Jejaring Kerja. Sinergi antarunit menghemat sumber daya dan tidak membuat warga dikumpulkan berulang kali. Membatalkan kegiatan tanpa membicarakannya tidak menyelesaikan masalah. Urutan skor: D (5), C (4), A (3), E (2), B (1)."
     },
     {
       "number": 76,
@@ -2607,13 +2607,13 @@
       "options": [
         {
           "key": "A",
-          "text": "Membagikan sebagian bahan saja yang menurut Anda paling penting",
-          "score": 3
+          "text": "Membagikan bahan tersebut dengan mencantumkan nama Anda sebagai penyusunnya",
+          "score": 4
         },
         {
           "key": "B",
-          "text": "Membagikan bahan tersebut dengan mencantumkan nama Anda sebagai penyusunnya",
-          "score": 4
+          "text": "Memintanya menyusun bahan sendiri karena kegiatan sudah selesai",
+          "score": 2
         },
         {
           "key": "C",
@@ -2622,16 +2622,16 @@
         },
         {
           "key": "D",
-          "text": "Membagikannya setelah memastikan tidak ada data yang dikecualikan",
-          "score": 5
+          "text": "Membagikan sebagian bahan saja yang menurut Anda paling penting",
+          "score": 3
         },
         {
           "key": "E",
-          "text": "Memintanya menyusun bahan sendiri karena kegiatan sudah selesai",
-          "score": 2
+          "text": "Membagikannya setelah memastikan tidak ada data yang dikecualikan",
+          "score": 5
         }
       ],
-      "explanation": "Aspek: Jejaring Kerja. Berbagi pengetahuan memperkuat kerja sama antarinstansi, dengan tetap menjaga kerahasiaan informasi yang memang dikecualikan. Urutan skor: D (5), B (4), A (3), E (2), C (1)."
+      "explanation": "Aspek: Jejaring Kerja. Berbagi pengetahuan memperkuat kerja sama antarinstansi, dengan tetap menjaga kerahasiaan informasi yang memang dikecualikan. Urutan skor: E (5), A (4), D (3), B (2), C (1)."
     },
     {
       "number": 77,
@@ -2641,8 +2641,8 @@
       "options": [
         {
           "key": "A",
-          "text": "Meninggalkan rapat karena suasananya sudah tidak kondusif lagi",
-          "score": 1
+          "text": "Mendukung pendapat instansi yang pejabatnya paling senior di rapat itu",
+          "score": 2
         },
         {
           "key": "B",
@@ -2651,8 +2651,8 @@
         },
         {
           "key": "C",
-          "text": "Mendukung pendapat instansi yang pejabatnya paling senior di rapat itu",
-          "score": 2
+          "text": "Meninggalkan rapat karena suasananya sudah tidak kondusif lagi",
+          "score": 1
         },
         {
           "key": "D",
@@ -2665,7 +2665,7 @@
           "score": 5
         }
       ],
-      "explanation": "Aspek: Jejaring Kerja. Anggota tim yang baik membantu mencari titik temu yang objektif, misalnya berdasarkan pembagian kewenangan dalam peraturan. Mendukung pihak yang paling senior tidak menyelesaikan perbedaan secara adil. Urutan skor: E (5), D (4), B (3), C (2), A (1)."
+      "explanation": "Aspek: Jejaring Kerja. Anggota tim yang baik membantu mencari titik temu yang objektif, misalnya berdasarkan pembagian kewenangan dalam peraturan. Mendukung pihak yang paling senior tidak menyelesaikan perbedaan secara adil. Urutan skor: E (5), D (4), B (3), A (2), C (1)."
     },
     {
       "number": 78,
@@ -2675,31 +2675,31 @@
       "options": [
         {
           "key": "A",
-          "text": "Memakai materi pelatihan tahun lalu sebagai dasar program yang baru",
-          "score": 3
+          "text": "Menyebarkan kuesioner daring kepada pelaku usaha mikro di kabupaten",
+          "score": 4
         },
         {
           "key": "B",
-          "text": "Menyerahkan seluruh isi program kepada atasan tanpa usulan apa pun",
-          "score": 1
-        },
-        {
-          "key": "C",
-          "text": "Merancang materi berdasarkan pengalaman pribadi Anda berjualan daring",
-          "score": 2
-        },
-        {
-          "key": "D",
           "text": "Mengundang perwakilan pelaku usaha untuk menggali kebutuhan mereka",
           "score": 5
         },
         {
+          "key": "C",
+          "text": "Memakai materi pelatihan tahun lalu sebagai dasar program yang baru",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Merancang materi berdasarkan pengalaman pribadi Anda berjualan daring",
+          "score": 2
+        },
+        {
           "key": "E",
-          "text": "Menyebarkan kuesioner daring kepada pelaku usaha mikro di kabupaten",
-          "score": 4
+          "text": "Menyerahkan seluruh isi program kepada atasan tanpa usulan apa pun",
+          "score": 1
         }
       ],
-      "explanation": "Aspek: Jejaring Kerja. Melibatkan pemangku kepentingan secara langsung menghasilkan program yang sesuai kebutuhan dan membangun kepercayaan. Kuesioner membantu, tetapi diskusi langsung menggali kebutuhan lebih dalam. Urutan skor: D (5), E (4), A (3), C (2), B (1)."
+      "explanation": "Aspek: Jejaring Kerja. Melibatkan pemangku kepentingan secara langsung menghasilkan program yang sesuai kebutuhan dan membangun kepercayaan. Kuesioner membantu, tetapi diskusi langsung menggali kebutuhan lebih dalam. Urutan skor: B (5), A (4), C (3), D (2), E (1)."
     },
     {
       "number": 79,
@@ -2709,31 +2709,31 @@
       "options": [
         {
           "key": "A",
-          "text": "Menunggu anggota lain memulai perkenalan karena Anda belum mengenal siapa pun",
-          "score": 2
+          "text": "Bekerja sendiri sesuai tugas tanpa perlu mengenal anggota yang lain",
+          "score": 1
         },
         {
           "key": "B",
-          "text": "Memperkenalkan diri dan menunjukkan kesiapan bekerja sama dengan tim",
-          "score": 4
-        },
-        {
-          "key": "C",
           "text": "Mempelajari dokumen proyek sebelum mulai berinteraksi dengan anggota lain",
           "score": 3
         },
         {
+          "key": "C",
+          "text": "Menunggu anggota lain memulai perkenalan karena Anda belum mengenal siapa pun",
+          "score": 2
+        },
+        {
           "key": "D",
-          "text": "Mengusulkan perkenalan singkat dan kesepakatan cara berkomunikasi tim",
-          "score": 5
+          "text": "Memperkenalkan diri dan menunjukkan kesiapan bekerja sama dengan tim",
+          "score": 4
         },
         {
           "key": "E",
-          "text": "Bekerja sendiri sesuai tugas tanpa perlu mengenal anggota yang lain",
-          "score": 1
+          "text": "Mengusulkan perkenalan singkat dan kesepakatan cara berkomunikasi tim",
+          "score": 5
         }
       ],
-      "explanation": "Aspek: Jejaring Kerja. Membangun hubungan dan kesepakatan kerja sejak awal mempercepat terbentuknya tim yang solid. Bekerja sendiri tanpa mengenal anggota lain menghambat kerja sama. Urutan skor: D (5), B (4), C (3), A (2), E (1)."
+      "explanation": "Aspek: Jejaring Kerja. Membangun hubungan dan kesepakatan kerja sejak awal mempercepat terbentuknya tim yang solid. Bekerja sendiri tanpa mengenal anggota lain menghambat kerja sama. Urutan skor: E (5), D (4), B (3), C (2), A (1)."
     },
     {
       "number": 80,
@@ -2743,18 +2743,18 @@
       "options": [
         {
           "key": "A",
+          "text": "Meminta atasan menolak penunjukan sebagai tuan rumah pertemuan itu",
+          "score": 1
+        },
+        {
+          "key": "B",
           "text": "Membentuk tim panitia lintas bagian dan membagi tugas dengan jelas",
           "score": 4
         },
         {
-          "key": "B",
-          "text": "Mengusulkan agar seluruh acara diserahkan kepada pihak ketiga saja",
-          "score": 2
-        },
-        {
           "key": "C",
-          "text": "Meminta atasan menolak penunjukan sebagai tuan rumah pertemuan itu",
-          "score": 1
+          "text": "Mengerjakan persiapan semampunya sesuai pengalaman yang sudah ada",
+          "score": 3
         },
         {
           "key": "D",
@@ -2763,11 +2763,11 @@
         },
         {
           "key": "E",
-          "text": "Mengerjakan persiapan semampunya sesuai pengalaman yang sudah ada",
-          "score": 3
+          "text": "Mengusulkan agar seluruh acara diserahkan kepada pihak ketiga saja",
+          "score": 2
         }
       ],
-      "explanation": "Aspek: Jejaring Kerja. Memanfaatkan jejaring untuk belajar dari pengalaman pihak lain merupakan cara efektif menghadapi tugas baru yang besar. Meminta penunjukan ditolak menunjukkan sikap menghindari tantangan. Urutan skor: D (5), A (4), E (3), B (2), C (1)."
+      "explanation": "Aspek: Jejaring Kerja. Memanfaatkan jejaring untuk belajar dari pengalaman pihak lain merupakan cara efektif menghadapi tugas baru yang besar. Meminta penunjukan ditolak menunjukkan sikap menghindari tantangan. Urutan skor: D (5), B (4), C (3), E (2), A (1)."
     },
     {
       "number": 81,
@@ -2777,18 +2777,18 @@
       "options": [
         {
           "key": "A",
-          "text": "Meminta izin kepada pemangku adat sebelum program mulai dijalankan",
-          "score": 4
+          "text": "Menganggap tradisi musyawarah adat itu sebagai penghambat program",
+          "score": 1
         },
         {
           "key": "B",
-          "text": "Mengikuti musyawarah adat untuk menjelaskan program dan menyerap masukan",
-          "score": 5
+          "text": "Menjalankan program sambil sesekali berkonsultasi dengan tokoh adat",
+          "score": 3
         },
         {
           "key": "C",
-          "text": "Menganggap tradisi musyawarah adat itu sebagai penghambat program",
-          "score": 1
+          "text": "Mengikuti musyawarah adat untuk menjelaskan program dan menyerap masukan",
+          "score": 5
         },
         {
           "key": "D",
@@ -2797,11 +2797,11 @@
         },
         {
           "key": "E",
-          "text": "Menjalankan program sambil sesekali berkonsultasi dengan tokoh adat",
-          "score": 3
+          "text": "Meminta izin kepada pemangku adat sebelum program mulai dijalankan",
+          "score": 4
         }
       ],
-      "explanation": "Aspek: Sosial Budaya. Kepekaan sosial budaya berarti menghargai kearifan lokal dan menjadikannya sarana agar program diterima masyarakat. Menganggap tradisi sebagai penghambat menunjukkan sikap tidak menghargai budaya setempat. Urutan skor: B (5), A (4), E (3), D (2), C (1)."
+      "explanation": "Aspek: Sosial Budaya. Kepekaan sosial budaya berarti menghargai kearifan lokal dan menjadikannya sarana agar program diterima masyarakat. Menganggap tradisi sebagai penghambat menunjukkan sikap tidak menghargai budaya setempat. Urutan skor: C (5), E (4), B (3), D (2), A (1)."
     },
     {
       "number": 82,
@@ -2811,13 +2811,13 @@
       "options": [
         {
           "key": "A",
-          "text": "Mengusulkan agar jadwal rapat berikutnya tidak bertepatan dengan jam makan",
-          "score": 4
+          "text": "Mengusulkan agar makanan dikemas untuk dibawa pulang oleh semua peserta",
+          "score": 5
         },
         {
           "key": "B",
-          "text": "Makan di luar ruang rapat agar tidak mengganggu rekan yang sedang berpuasa",
-          "score": 3
+          "text": "Mengusulkan agar jadwal rapat berikutnya tidak bertepatan dengan jam makan",
+          "score": 4
         },
         {
           "key": "C",
@@ -2831,11 +2831,11 @@
         },
         {
           "key": "E",
-          "text": "Mengusulkan agar makanan dikemas untuk dibawa pulang oleh semua peserta",
-          "score": 5
+          "text": "Makan di luar ruang rapat agar tidak mengganggu rekan yang sedang berpuasa",
+          "score": 3
         }
       ],
-      "explanation": "Aspek: Sosial Budaya. Toleransi diwujudkan dengan mencari pengaturan yang menghormati semua pihak tanpa membuat siapa pun tersisih. Meminta rekan yang berpuasa tidak ikut rapat justru menyisihkan mereka. Urutan skor: E (5), A (4), B (3), D (2), C (1)."
+      "explanation": "Aspek: Sosial Budaya. Toleransi diwujudkan dengan mencari pengaturan yang menghormati semua pihak tanpa membuat siapa pun tersisih. Meminta rekan yang berpuasa tidak ikut rapat justru menyisihkan mereka. Urutan skor: A (5), B (4), E (3), D (2), C (1)."
     },
     {
       "number": 83,
@@ -2855,8 +2855,8 @@
         },
         {
           "key": "C",
-          "text": "Mengajak rekan-rekan memakai bahasa Indonesia saat bekerja bersama",
-          "score": 5
+          "text": "Menyarankan rekan baru itu segera belajar bahasa daerah setempat",
+          "score": 3
         },
         {
           "key": "D",
@@ -2865,11 +2865,11 @@
         },
         {
           "key": "E",
-          "text": "Menyarankan rekan baru itu segera belajar bahasa daerah setempat",
-          "score": 3
+          "text": "Mengajak rekan-rekan memakai bahasa Indonesia saat bekerja bersama",
+          "score": 5
         }
       ],
-      "explanation": "Aspek: Sosial Budaya. Di lingkungan kerja yang beragam, penggunaan bahasa Indonesia sebagai bahasa bersama mencegah ada rekan yang merasa terasing. Menertawakan kesalahpahaman rekan merendahkannya. Urutan skor: C (5), B (4), E (3), D (2), A (1)."
+      "explanation": "Aspek: Sosial Budaya. Di lingkungan kerja yang beragam, penggunaan bahasa Indonesia sebagai bahasa bersama mencegah ada rekan yang merasa terasing. Menertawakan kesalahpahaman rekan merendahkannya. Urutan skor: E (5), B (4), C (3), D (2), A (1)."
     },
     {
       "number": 84,
@@ -2879,8 +2879,8 @@
       "options": [
         {
           "key": "A",
-          "text": "Menganggap kepercayaan warga itu sebagai hambatan pembangunan",
-          "score": 1
+          "text": "Memfasilitasi dialog warga, tokoh adat, dan pelaksana proyek",
+          "score": 5
         },
         {
           "key": "B",
@@ -2889,13 +2889,13 @@
         },
         {
           "key": "C",
-          "text": "Memfasilitasi dialog warga, tokoh adat, dan pelaksana proyek",
-          "score": 5
+          "text": "Menjelaskan manfaat pos kesehatan kepada warga yang menolak",
+          "score": 4
         },
         {
           "key": "D",
-          "text": "Menjelaskan manfaat pos kesehatan kepada warga yang menolak",
-          "score": 4
+          "text": "Menganggap kepercayaan warga itu sebagai hambatan pembangunan",
+          "score": 1
         },
         {
           "key": "E",
@@ -2903,7 +2903,7 @@
           "score": 3
         }
       ],
-      "explanation": "Aspek: Sosial Budaya. Penyelesaian berbasis dialog menghormati nilai budaya masyarakat sekaligus menjaga tujuan pembangunan. Memaksakan pembangunan hanya karena izin sudah terbit berisiko memicu konflik. Urutan skor: C (5), D (4), E (3), B (2), A (1)."
+      "explanation": "Aspek: Sosial Budaya. Penyelesaian berbasis dialog menghormati nilai budaya masyarakat sekaligus menjaga tujuan pembangunan. Memaksakan pembangunan hanya karena izin sudah terbit berisiko memicu konflik. Urutan skor: A (5), C (4), E (3), B (2), D (1)."
     },
     {
       "number": 85,
@@ -2913,31 +2913,31 @@
       "options": [
         {
           "key": "A",
+          "text": "Tidak hadir karena tidak memahami tata cara adat tersebut",
+          "score": 2
+        },
+        {
+          "key": "B",
           "text": "Tidak hadir dan tidak memberi kabar apa pun kepada rekan tersebut",
           "score": 1
         },
         {
-          "key": "B",
-          "text": "Hadir memenuhi undangan dan memberikan ucapan selamat kepada mempelai",
-          "score": 4
-        },
-        {
           "key": "C",
-          "text": "Menitipkan hadiah melalui rekan lain yang kebetulan akan hadir",
-          "score": 3
-        },
-        {
-          "key": "D",
           "text": "Hadir dan menyesuaikan diri dengan tata cara adat tuan rumah",
           "score": 5
         },
         {
+          "key": "D",
+          "text": "Menitipkan hadiah melalui rekan lain yang kebetulan akan hadir",
+          "score": 3
+        },
+        {
           "key": "E",
-          "text": "Tidak hadir karena tidak memahami tata cara adat tersebut",
-          "score": 2
+          "text": "Hadir memenuhi undangan dan memberikan ucapan selamat kepada mempelai",
+          "score": 4
         }
       ],
-      "explanation": "Aspek: Sosial Budaya. Menghargai keberagaman ditunjukkan dengan kehadiran dan kesediaan menyesuaikan diri dengan adat orang lain. Tidak hadir tanpa kabar mengabaikan hubungan baik dengan rekan. Urutan skor: D (5), B (4), C (3), E (2), A (1)."
+      "explanation": "Aspek: Sosial Budaya. Menghargai keberagaman ditunjukkan dengan kehadiran dan kesediaan menyesuaikan diri dengan adat orang lain. Tidak hadir tanpa kabar mengabaikan hubungan baik dengan rekan. Urutan skor: C (5), E (4), D (3), A (2), B (1)."
     },
     {
       "number": 86,
@@ -2947,31 +2947,31 @@
       "options": [
         {
           "key": "A",
-          "text": "Membicarakan kebiasaan buruk kelompok lain kepada tetangga sekitar",
-          "score": 1
+          "text": "Bergaul akrab dengan warga dari kedua kelompok dalam keseharian",
+          "score": 4
         },
         {
           "key": "B",
-          "text": "Bergaul hanya dengan kelompok yang berasal dari daerah yang sama",
-          "score": 2
-        },
-        {
-          "key": "C",
-          "text": "Mengusulkan kegiatan bersama seperti kerja bakti untuk kedua kelompok",
-          "score": 5
-        },
-        {
-          "key": "D",
           "text": "Bersikap netral dan tidak ikut campur dalam urusan antarkelompok",
           "score": 3
         },
         {
+          "key": "C",
+          "text": "Membicarakan kebiasaan buruk kelompok lain kepada tetangga sekitar",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Mengusulkan kegiatan bersama seperti kerja bakti untuk kedua kelompok",
+          "score": 5
+        },
+        {
           "key": "E",
-          "text": "Bergaul akrab dengan warga dari kedua kelompok dalam keseharian",
-          "score": 4
+          "text": "Bergaul hanya dengan kelompok yang berasal dari daerah yang sama",
+          "score": 2
         }
       ],
-      "explanation": "Aspek: Sosial Budaya. Kegiatan bersama adalah cara efektif membangun kohesi sosial di masyarakat yang majemuk. Membicarakan keburukan kelompok lain memperuncing salah paham. Urutan skor: C (5), E (4), D (3), B (2), A (1)."
+      "explanation": "Aspek: Sosial Budaya. Kegiatan bersama adalah cara efektif membangun kohesi sosial di masyarakat yang majemuk. Membicarakan keburukan kelompok lain memperuncing salah paham. Urutan skor: D (5), A (4), B (3), E (2), C (1)."
     },
     {
       "number": 87,
@@ -2981,18 +2981,18 @@
       "options": [
         {
           "key": "A",
-          "text": "Meminta peserta membiarkannya selesai bicara lalu menimbang isinya",
-          "score": 5
+          "text": "Mengikuti saja pendapat mayoritas peserta agar rapat dapat cepat selesai",
+          "score": 3
         },
         {
           "key": "B",
-          "text": "Meminta rekan itu menyesuaikan diri dengan pendapat mayoritas",
-          "score": 1
+          "text": "Menganggap pendapatnya kurang relevan dengan topik yang dibahas",
+          "score": 2
         },
         {
           "key": "C",
-          "text": "Menganggap pendapatnya kurang relevan dengan topik yang dibahas",
-          "score": 2
+          "text": "Meminta peserta membiarkannya selesai bicara lalu menimbang isinya",
+          "score": 5
         },
         {
           "key": "D",
@@ -3001,11 +3001,11 @@
         },
         {
           "key": "E",
-          "text": "Mengikuti saja pendapat mayoritas peserta agar rapat dapat cepat selesai",
-          "score": 3
+          "text": "Meminta rekan itu menyesuaikan diri dengan pendapat mayoritas",
+          "score": 1
         }
       ],
-      "explanation": "Aspek: Sosial Budaya. Keberagaman perspektif adalah kekayaan; pendapat dinilai dari isinya, bukan dari latar belakang orang yang menyampaikannya. Memaksa rekan mengikuti mayoritas mengabaikan hak berpendapat. Urutan skor: A (5), D (4), E (3), C (2), B (1)."
+      "explanation": "Aspek: Sosial Budaya. Keberagaman perspektif adalah kekayaan; pendapat dinilai dari isinya, bukan dari latar belakang orang yang menyampaikannya. Memaksa rekan mengikuti mayoritas mengabaikan hak berpendapat. Urutan skor: C (5), D (4), A (3), B (2), E (1)."
     },
     {
       "number": 88,
@@ -3015,31 +3015,31 @@
       "options": [
         {
           "key": "A",
-          "text": "Menyerahkan pemilihan menu kepada penyedia jasa tanpa arahan",
-          "score": 1
-        },
-        {
-          "key": "B",
-          "text": "Memilih menu yang paling disukai oleh anggota panitia",
-          "score": 2
-        },
-        {
-          "key": "C",
           "text": "Menanyakan pantangan peserta lalu menyediakan menu yang sesuai",
           "score": 5
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "Menyediakan menu yang halal dan menghindari bahan yang memicu alergi",
           "score": 4
         },
         {
-          "key": "E",
+          "key": "C",
+          "text": "Memilih menu yang paling disukai oleh anggota panitia",
+          "score": 2
+        },
+        {
+          "key": "D",
           "text": "Memilih menu yang umum dikonsumsi oleh kebanyakan orang",
           "score": 3
+        },
+        {
+          "key": "E",
+          "text": "Menyerahkan pemilihan menu kepada penyedia jasa tanpa arahan",
+          "score": 1
         }
       ],
-      "explanation": "Aspek: Sosial Budaya. Kepekaan terhadap keberagaman ditunjukkan dengan memastikan semua peserta dapat menikmati konsumsi tanpa melanggar keyakinan atau membahayakan kesehatannya. Urutan skor: C (5), D (4), E (3), B (2), A (1)."
+      "explanation": "Aspek: Sosial Budaya. Kepekaan terhadap keberagaman ditunjukkan dengan memastikan semua peserta dapat menikmati konsumsi tanpa melanggar keyakinan atau membahayakan kesehatannya. Urutan skor: A (5), B (4), D (3), C (2), E (1)."
     },
     {
       "number": 89,
@@ -3049,8 +3049,8 @@
       "options": [
         {
           "key": "A",
-          "text": "Menjelaskan manfaat dan keamanan tanda tangan elektronik kepada mereka",
-          "score": 4
+          "text": "Membiarkan mereka tetap memakai tanda tangan basah seperti biasa",
+          "score": 2
         },
         {
           "key": "B",
@@ -3064,16 +3064,16 @@
         },
         {
           "key": "D",
-          "text": "Mendampingi mereka mencoba langsung dengan contoh dokumen latihan",
-          "score": 5
+          "text": "Menjelaskan manfaat dan keamanan tanda tangan elektronik kepada mereka",
+          "score": 4
         },
         {
           "key": "E",
-          "text": "Membiarkan mereka tetap memakai tanda tangan basah seperti biasa",
-          "score": 2
+          "text": "Mendampingi mereka mencoba langsung dengan contoh dokumen latihan",
+          "score": 5
         }
       ],
-      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Adopsi teknologi berhasil bila disertai pendampingan yang sabar dan praktis, terutama bagi rekan yang belum terbiasa. Melaporkan rekan tanpa membantu tidak menyelesaikan masalah. Urutan skor: D (5), A (4), B (3), E (2), C (1)."
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Adopsi teknologi berhasil bila disertai pendampingan yang sabar dan praktis, terutama bagi rekan yang belum terbiasa. Melaporkan rekan tanpa membantu tidak menyelesaikan masalah. Urutan skor: E (5), D (4), B (3), A (2), C (1)."
     },
     {
       "number": 90,
@@ -3083,8 +3083,8 @@
       "options": [
         {
           "key": "A",
-          "text": "Mengirim data itu karena permintaan datang dari kepala dinas",
-          "score": 2
+          "text": "Menahan diri untuk tidak membalas sebelum memastikan kebenarannya",
+          "score": 4
         },
         {
           "key": "B",
@@ -3103,11 +3103,11 @@
         },
         {
           "key": "E",
-          "text": "Menahan diri untuk tidak membalas sebelum memastikan kebenarannya",
-          "score": 4
+          "text": "Mengirim data itu karena permintaan datang dari kepala dinas",
+          "score": 2
         }
       ],
-      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Permintaan data melalui alamat pribadi dengan nada mendesak adalah ciri penipuan. Verifikasi melalui saluran resmi melindungi data pegawai dari kebocoran. Urutan skor: D (5), E (4), B (3), A (2), C (1)."
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Permintaan data melalui alamat pribadi dengan nada mendesak adalah ciri penipuan. Verifikasi melalui saluran resmi melindungi data pegawai dari kebocoran. Urutan skor: D (5), A (4), B (3), E (2), C (1)."
     },
     {
       "number": 91,
@@ -3117,18 +3117,18 @@
       "options": [
         {
           "key": "A",
-          "text": "Membuat daftar map fisik yang lebih rapi dan mudah dicari",
-          "score": 3
-        },
-        {
-          "key": "B",
           "text": "Tetap memakai map fisik karena seluruh pegawai sudah terbiasa",
           "score": 2
         },
         {
+          "key": "B",
+          "text": "Mengusulkan pemakaian aplikasi arsip digital dengan klasifikasi yang baku",
+          "score": 5
+        },
+        {
           "key": "C",
-          "text": "Menyerahkan seluruh urusan arsip kepada petugas arsip tanpa masukan",
-          "score": 1
+          "text": "Membuat daftar map fisik yang lebih rapi dan mudah dicari",
+          "score": 3
         },
         {
           "key": "D",
@@ -3137,11 +3137,11 @@
         },
         {
           "key": "E",
-          "text": "Mengusulkan pemakaian aplikasi arsip digital dengan klasifikasi yang baku",
-          "score": 5
+          "text": "Menyerahkan seluruh urusan arsip kepada petugas arsip tanpa masukan",
+          "score": 1
         }
       ],
-      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Pemanfaatan TIK yang terencana dan terstandar meningkatkan efisiensi kerja seluruh unit. Memindai sebagian dokumen membantu, tetapi belum menata arsip secara menyeluruh. Urutan skor: E (5), D (4), A (3), B (2), C (1)."
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Pemanfaatan TIK yang terencana dan terstandar meningkatkan efisiensi kerja seluruh unit. Memindai sebagian dokumen membantu, tetapi belum menata arsip secara menyeluruh. Urutan skor: B (5), D (4), C (3), A (2), E (1)."
     },
     {
       "number": 92,
@@ -3156,18 +3156,18 @@
         },
         {
           "key": "B",
-          "text": "Mengingatkan risikonya dan membantu menyimpan sandi dengan aman",
-          "score": 5
-        },
-        {
-          "key": "C",
           "text": "Melaporkan kebiasaan rekan itu kepada pengelola TI tanpa memberitahunya",
           "score": 3
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Memakai akun rekan itu ketika akun Anda sendiri sedang bermasalah",
           "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Mengingatkan risikonya dan membantu menyimpan sandi dengan aman",
+          "score": 5
         },
         {
           "key": "E",
@@ -3175,7 +3175,7 @@
           "score": 4
         }
       ],
-      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Keamanan informasi adalah tanggung jawab bersama; mengingatkan sambil memberi cara yang praktis adalah respons terbaik. Memakai akun orang lain melanggar prinsip keamanan. Urutan skor: B (5), E (4), C (3), A (2), D (1)."
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Keamanan informasi adalah tanggung jawab bersama; mengingatkan sambil memberi cara yang praktis adalah respons terbaik. Memakai akun orang lain melanggar prinsip keamanan. Urutan skor: D (5), E (4), B (3), A (2), C (1)."
     },
     {
       "number": 93,
@@ -3185,13 +3185,13 @@
       "options": [
         {
           "key": "A",
-          "text": "Menyatukan dan memeriksa data, lalu menyajikannya dalam grafik",
-          "score": 5
+          "text": "Meminta penundaan penyajian karena data dari bidang lain belum rapi",
+          "score": 1
         },
         {
           "key": "B",
-          "text": "Meminta penundaan penyajian karena data dari bidang lain belum rapi",
-          "score": 1
+          "text": "Menyatukan dan memeriksa data, lalu menyajikannya dalam grafik",
+          "score": 5
         },
         {
           "key": "C",
@@ -3209,7 +3209,7 @@
           "score": 3
         }
       ],
-      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Kemampuan mengolah, memeriksa, dan memvisualisasikan data membantu pimpinan mengambil keputusan dengan cepat dan tepat. Urutan skor: A (5), D (4), E (3), C (2), B (1)."
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Kemampuan mengolah, memeriksa, dan memvisualisasikan data membantu pimpinan mengambil keputusan dengan cepat dan tepat. Urutan skor: B (5), D (4), E (3), C (2), A (1)."
     },
     {
       "number": 94,
@@ -3219,13 +3219,13 @@
       "options": [
         {
           "key": "A",
-          "text": "Menyampaikan klarifikasi di grup beserta tautan sumber resmi",
-          "score": 5
+          "text": "Bertanya di grup siapa orang yang pertama kali menyebarkan pesan itu",
+          "score": 2
         },
         {
           "key": "B",
-          "text": "Tidak menanggapi pesan tersebut agar tidak terlibat urusan grup",
-          "score": 3
+          "text": "Menyampaikan klarifikasi di grup beserta tautan sumber resmi",
+          "score": 5
         },
         {
           "key": "C",
@@ -3234,16 +3234,16 @@
         },
         {
           "key": "D",
-          "text": "Meneruskan pesan itu ke grup lain agar lebih banyak orang mengetahuinya",
-          "score": 1
+          "text": "Tidak menanggapi pesan tersebut agar tidak terlibat urusan grup",
+          "score": 3
         },
         {
           "key": "E",
-          "text": "Bertanya di grup siapa orang yang pertama kali menyebarkan pesan itu",
-          "score": 2
+          "text": "Meneruskan pesan itu ke grup lain agar lebih banyak orang mengetahuinya",
+          "score": 1
         }
       ],
-      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Melawan hoaks dilakukan dengan memeriksa sumber resmi lalu meluruskan informasi secara santun beserta buktinya. Meneruskan pesan berantai berarti ikut menyebarkan hoaks. Urutan skor: A (5), C (4), B (3), E (2), D (1)."
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Melawan hoaks dilakukan dengan memeriksa sumber resmi lalu meluruskan informasi secara santun beserta buktinya. Meneruskan pesan berantai berarti ikut menyebarkan hoaks. Urutan skor: B (5), C (4), D (3), A (2), E (1)."
     },
     {
       "number": 95,
@@ -3263,21 +3263,21 @@
         },
         {
           "key": "C",
-          "text": "Menyarankan warga datang langsung ke kantor untuk mengurus izin",
-          "score": 2
-        },
-        {
-          "key": "D",
           "text": "Menganggap gangguan itu bukan urusan unit layanan tempat Anda bekerja",
           "score": 1
         },
         {
-          "key": "E",
+          "key": "D",
           "text": "Meminta warga mencoba mengakses aplikasi di luar jam sibuk",
           "score": 3
+        },
+        {
+          "key": "E",
+          "text": "Menyarankan warga datang langsung ke kantor untuk mengurus izin",
+          "score": 2
         }
       ],
-      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Laporan yang jelas tentang pola gangguan membantu tim pengelola memperbaiki sistem dengan cepat. Menganggap gangguan bukan urusan unit sendiri bertentangan dengan tanggung jawab pelayanan. Urutan skor: B (5), A (4), E (3), C (2), D (1)."
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Laporan yang jelas tentang pola gangguan membantu tim pengelola memperbaiki sistem dengan cepat. Menganggap gangguan bukan urusan unit sendiri bertentangan dengan tanggung jawab pelayanan. Urutan skor: B (5), A (4), D (3), E (2), C (1)."
     },
     {
       "number": 96,
@@ -3287,31 +3287,31 @@
       "options": [
         {
           "key": "A",
-          "text": "Mengerjakan tugas yang lebih mudah dan menunda tugas yang lain",
-          "score": 1
-        },
-        {
-          "key": "B",
-          "text": "Meminta rekan mengerjakan laporan rutin bulanan milik Anda",
-          "score": 2
-        },
-        {
-          "key": "C",
           "text": "Menyelesaikan tugas baru lebih dulu karena diberikan oleh atasan",
           "score": 3
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "Mengerjakan keduanya sekaligus dengan menambah jam kerja setiap hari",
           "score": 4
         },
         {
-          "key": "E",
+          "key": "C",
           "text": "Menyusun prioritas lalu mengomunikasikan jadwal penyelesaiannya",
           "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Meminta rekan mengerjakan laporan rutin bulanan milik Anda",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengerjakan tugas yang lebih mudah dan menunda tugas yang lain",
+          "score": 1
         }
       ],
-      "explanation": "Aspek: Profesionalisme. Profesionalisme meliputi kemampuan mengelola prioritas dan berkomunikasi terbuka dengan atasan. Menunda tugas tanpa pertimbangan dapat merugikan unit kerja. Urutan skor: E (5), D (4), C (3), B (2), A (1)."
+      "explanation": "Aspek: Profesionalisme. Profesionalisme meliputi kemampuan mengelola prioritas dan berkomunikasi terbuka dengan atasan. Menunda tugas tanpa pertimbangan dapat merugikan unit kerja. Urutan skor: C (5), B (4), A (3), D (2), E (1)."
     },
     {
       "number": 97,
@@ -3321,31 +3321,31 @@
       "options": [
         {
           "key": "A",
-          "text": "Merasa dipermalukan dan menolak memperbaiki laporan tersebut",
-          "score": 1
-        },
-        {
-          "key": "B",
-          "text": "Membantah koreksi itu di depan rekan-rekan agar nama Anda bersih",
-          "score": 2
-        },
-        {
-          "key": "C",
           "text": "Diam saja dan memperbaiki laporan seperlunya tanpa bertanya lagi",
           "score": 3
         },
         {
+          "key": "B",
+          "text": "Memperbaiki laporan, lalu membahas poin yang keliru secara pribadi",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Merasa dipermalukan dan menolak memperbaiki laporan tersebut",
+          "score": 1
+        },
+        {
           "key": "D",
-          "text": "Menerima koreksi itu dan segera memperbaiki laporan sesuai arahan",
-          "score": 4
+          "text": "Membantah koreksi itu di depan rekan-rekan agar nama Anda bersih",
+          "score": 2
         },
         {
           "key": "E",
-          "text": "Memperbaiki laporan, lalu membahas poin yang keliru secara pribadi",
-          "score": 5
+          "text": "Menerima koreksi itu dan segera memperbaiki laporan sesuai arahan",
+          "score": 4
         }
       ],
-      "explanation": "Aspek: Profesionalisme. Sikap profesional berfokus pada perbaikan hasil kerja dan menyampaikan perbedaan pendapat pada waktu dan tempat yang tepat. Menolak memperbaiki laporan karena tersinggung tidak profesional. Urutan skor: E (5), D (4), C (3), B (2), A (1)."
+      "explanation": "Aspek: Profesionalisme. Sikap profesional berfokus pada perbaikan hasil kerja dan menyampaikan perbedaan pendapat pada waktu dan tempat yang tepat. Menolak memperbaiki laporan karena tersinggung tidak profesional. Urutan skor: B (5), E (4), A (3), D (2), C (1)."
     },
     {
       "number": 98,
@@ -3360,26 +3360,26 @@
         },
         {
           "key": "B",
-          "text": "Mengirimkan laporan perbaikan langsung kepada instansi provinsi",
-          "score": 4
+          "text": "Memperbaiki data hanya pada arsip unit Anda sendiri",
+          "score": 2
         },
         {
           "key": "C",
-          "text": "Memberi tahu atasan lalu menunggu arahan tanpa langkah lain",
-          "score": 3
-        },
-        {
-          "key": "D",
           "text": "Memberi tahu atasan dan provinsi lalu mengirim laporan perbaikan",
           "score": 5
         },
         {
+          "key": "D",
+          "text": "Memberi tahu atasan lalu menunggu arahan tanpa langkah lain",
+          "score": 3
+        },
+        {
           "key": "E",
-          "text": "Memperbaiki data hanya pada arsip unit Anda sendiri",
-          "score": 2
+          "text": "Mengirimkan laporan perbaikan langsung kepada instansi provinsi",
+          "score": 4
         }
       ],
-      "explanation": "Aspek: Profesionalisme. Mengakui dan memperbaiki kesalahan secara terbuka kepada semua pihak terkait adalah wujud akuntabilitas. Membiarkan kekeliruan karena belum ketahuan bertentangan dengan integritas. Urutan skor: D (5), B (4), C (3), E (2), A (1)."
+      "explanation": "Aspek: Profesionalisme. Mengakui dan memperbaiki kesalahan secara terbuka kepada semua pihak terkait adalah wujud akuntabilitas. Membiarkan kekeliruan karena belum ketahuan bertentangan dengan integritas. Urutan skor: C (5), E (4), D (3), B (2), A (1)."
     },
     {
       "number": 99,
@@ -3389,8 +3389,8 @@
       "options": [
         {
           "key": "A",
-          "text": "Mengikuti pelatihan dengan sungguh-sungguh lalu berbagi materi di unit",
-          "score": 5
+          "text": "Mengikuti pelatihan hanya untuk memperoleh sertifikatnya saja",
+          "score": 2
         },
         {
           "key": "B",
@@ -3399,21 +3399,21 @@
         },
         {
           "key": "C",
-          "text": "Mengikuti pelatihan hanya untuk memperoleh sertifikatnya saja",
-          "score": 2
+          "text": "Mengikuti pelatihan bila pada malam itu tidak ada kegiatan pribadi",
+          "score": 3
         },
         {
           "key": "D",
-          "text": "Mengikuti pelatihan dan menerapkan hasilnya dalam pekerjaan Anda",
-          "score": 4
+          "text": "Mengikuti pelatihan dengan sungguh-sungguh lalu berbagi materi di unit",
+          "score": 5
         },
         {
           "key": "E",
-          "text": "Mengikuti pelatihan bila pada malam itu tidak ada kegiatan pribadi",
-          "score": 3
+          "text": "Mengikuti pelatihan dan menerapkan hasilnya dalam pekerjaan Anda",
+          "score": 4
         }
       ],
-      "explanation": "Aspek: Profesionalisme. Pengembangan kompetensi berkelanjutan adalah bagian dari profesionalisme ASN, dan hasilnya lebih bermakna bila dibagikan kepada rekan satu unit. Urutan skor: A (5), D (4), E (3), C (2), B (1)."
+      "explanation": "Aspek: Profesionalisme. Pengembangan kompetensi berkelanjutan adalah bagian dari profesionalisme ASN, dan hasilnya lebih bermakna bila dibagikan kepada rekan satu unit. Urutan skor: D (5), E (4), C (3), A (2), B (1)."
     },
     {
       "number": 100,
@@ -3428,26 +3428,26 @@
         },
         {
           "key": "B",
+          "text": "Menolak dengan sopan karena pekerjaan Anda sendiri masih banyak",
+          "score": 4
+        },
+        {
+          "key": "C",
           "text": "Selalu menerima titipannya agar hubungan kerja tetap terjaga baik",
           "score": 2
         },
         {
-          "key": "C",
+          "key": "D",
           "text": "Mengadukan rekan itu kepada atasan tanpa membicarakannya terlebih dahulu",
           "score": 1
         },
         {
-          "key": "D",
+          "key": "E",
           "text": "Menjelaskan dengan baik bahwa Anda perlu fokus pada tenggat sendiri",
           "score": 5
-        },
-        {
-          "key": "E",
-          "text": "Menolak dengan sopan karena pekerjaan Anda sendiri masih banyak",
-          "score": 4
         }
       ],
-      "explanation": "Aspek: Profesionalisme. Profesional berarti bertanggung jawab atas tugas sendiri dan berkomunikasi secara asertif tanpa merusak hubungan kerja. Mengadukan rekan tanpa membicarakannya lebih dahulu merusak kepercayaan. Urutan skor: D (5), E (4), A (3), B (2), C (1)."
+      "explanation": "Aspek: Profesionalisme. Profesional berarti bertanggung jawab atas tugas sendiri dan berkomunikasi secara asertif tanpa merusak hubungan kerja. Mengadukan rekan tanpa membicarakannya lebih dahulu merusak kepercayaan. Urutan skor: E (5), B (4), A (3), C (2), D (1)."
     },
     {
       "number": 101,
@@ -3457,31 +3457,31 @@
       "options": [
         {
           "key": "A",
-          "text": "Meminta dikembalikan ke bagian keuangan yang sudah Anda kuasai",
-          "score": 2
+          "text": "Bekerja seadanya karena merasa tidak cocok dengan tugas baru",
+          "score": 1
         },
         {
           "key": "B",
-          "text": "Mengerjakan tugas hanya sebatas arahan atasan tanpa belajar lebih jauh",
-          "score": 3
-        },
-        {
-          "key": "C",
           "text": "Mempelajari alur aduan dan meminta bimbingan rekan berpengalaman",
           "score": 5
         },
         {
+          "key": "C",
+          "text": "Mengerjakan tugas hanya sebatas arahan atasan tanpa belajar lebih jauh",
+          "score": 3
+        },
+        {
           "key": "D",
-          "text": "Mempelajari tugas baru sambil menyesuaikan diri dengan lingkungan unit",
-          "score": 4
+          "text": "Meminta dikembalikan ke bagian keuangan yang sudah Anda kuasai",
+          "score": 2
         },
         {
           "key": "E",
-          "text": "Bekerja seadanya karena merasa tidak cocok dengan tugas baru",
-          "score": 1
+          "text": "Mempelajari tugas baru sambil menyesuaikan diri dengan lingkungan unit",
+          "score": 4
         }
       ],
-      "explanation": "Aspek: Profesionalisme. Kemampuan beradaptasi dan kemauan belajar adalah ciri profesional yang siap ditempatkan di mana saja. Bekerja seadanya merugikan warga yang mengadu. Urutan skor: C (5), D (4), B (3), A (2), E (1)."
+      "explanation": "Aspek: Profesionalisme. Kemampuan beradaptasi dan kemauan belajar adalah ciri profesional yang siap ditempatkan di mana saja. Bekerja seadanya merugikan warga yang mengadu. Urutan skor: B (5), E (4), C (3), D (2), A (1)."
     },
     {
       "number": 102,
@@ -3491,31 +3491,31 @@
       "options": [
         {
           "key": "A",
-          "text": "Meminta rekanan mengganti barang sebelum berita acara dibuat",
-          "score": 3
-        },
-        {
-          "key": "B",
           "text": "Menolak bonus itu dan menuliskan kondisi barang apa adanya",
           "score": 5
         },
         {
-          "key": "C",
-          "text": "Menerima bonus dan menyatakan barang sesuai spesifikasi kontrak",
-          "score": 1
-        },
-        {
-          "key": "D",
+          "key": "B",
           "text": "Menunda pembuatan berita acara sampai rekanan memberi penjelasan",
           "score": 2
         },
         {
-          "key": "E",
+          "key": "C",
           "text": "Menolak bonus lalu menunda berita acara sampai atasan memutuskan",
           "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Meminta rekanan mengganti barang sebelum berita acara dibuat",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "Menerima bonus dan menyatakan barang sesuai spesifikasi kontrak",
+          "score": 1
         }
       ],
-      "explanation": "Aspek: Profesionalisme. Profesionalisme menuntut hasil pemeriksaan yang jujur dan objektif. Menolak bonus dan menuliskan kondisi barang apa adanya melindungi keuangan negara dan mutu sarana sekolah. Urutan skor: B (5), E (4), A (3), D (2), C (1)."
+      "explanation": "Aspek: Profesionalisme. Profesionalisme menuntut hasil pemeriksaan yang jujur dan objektif. Menolak bonus dan menuliskan kondisi barang apa adanya melindungi keuangan negara dan mutu sarana sekolah. Urutan skor: A (5), C (4), D (3), B (2), E (1)."
     },
     {
       "number": 103,
@@ -3525,31 +3525,31 @@
       "options": [
         {
           "key": "A",
-          "text": "Menyerahkan bahan lalu menunggu tugas berikutnya dari atasan",
-          "score": 3
+          "text": "Menyerahkan bahan yang sudah diperiksa lalu membantu bagian rekan",
+          "score": 5
         },
         {
           "key": "B",
-          "text": "Memakai sisa waktu untuk urusan pribadi di luar kantor",
-          "score": 1
-        },
-        {
-          "key": "C",
           "text": "Menyimpan bahan dan baru menyerahkannya tepat pada hari tenggat",
           "score": 2
         },
         {
+          "key": "C",
+          "text": "Menyerahkan bahan lalu menunggu tugas berikutnya dari atasan",
+          "score": 3
+        },
+        {
           "key": "D",
-          "text": "Memeriksa ulang bahan Anda sebelum menyerahkannya kepada atasan",
-          "score": 4
+          "text": "Memakai sisa waktu untuk urusan pribadi di luar kantor",
+          "score": 1
         },
         {
           "key": "E",
-          "text": "Menyerahkan bahan yang sudah diperiksa lalu membantu bagian rekan",
-          "score": 5
+          "text": "Memeriksa ulang bahan Anda sebelum menyerahkannya kepada atasan",
+          "score": 4
         }
       ],
-      "explanation": "Aspek: Profesionalisme. Profesional memastikan mutu hasil kerja dan memanfaatkan waktu secara produktif bagi kepentingan tim. Memakai sisa jam kerja untuk urusan pribadi tidak sesuai dengan disiplin ASN. Urutan skor: E (5), D (4), A (3), C (2), B (1)."
+      "explanation": "Aspek: Profesionalisme. Profesional memastikan mutu hasil kerja dan memanfaatkan waktu secara produktif bagi kepentingan tim. Memakai sisa jam kerja untuk urusan pribadi tidak sesuai dengan disiplin ASN. Urutan skor: A (5), E (4), C (3), B (2), D (1)."
     },
     {
       "number": 104,
@@ -3559,31 +3559,31 @@
       "options": [
         {
           "key": "A",
-          "text": "Mengikuti kajian itu karena tidak enak menolak ajakan rekan",
-          "score": 1
-        },
-        {
-          "key": "B",
-          "text": "Menolak tegas dan melaporkannya kepada pihak berwenang di instansi",
-          "score": 5
-        },
-        {
-          "key": "C",
-          "text": "Menolak ajakan itu dengan alasan sedang tidak memiliki waktu luang untuk ikut",
-          "score": 3
-        },
-        {
-          "key": "D",
           "text": "Mengikuti kajian sekali saja untuk mengetahui isi materinya",
           "score": 2
         },
         {
-          "key": "E",
+          "key": "B",
+          "text": "Menolak ajakan itu dengan alasan sedang tidak memiliki waktu luang untuk ikut",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Menolak tegas dan melaporkannya kepada pihak berwenang di instansi",
+          "score": 5
+        },
+        {
+          "key": "D",
           "text": "Menolak ajakan tersebut dengan tegas dan menjauhi kajian itu",
           "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Mengikuti kajian itu karena tidak enak menolak ajakan rekan",
+          "score": 1
         }
       ],
-      "explanation": "Aspek: Anti-Radikalisme. Ajakan menggunakan kekerasan terhadap negara adalah ciri radikalisme. Menolak dan melaporkannya kepada pihak berwenang mencegah paham itu menyebar di lingkungan kerja. Urutan skor: B (5), E (4), C (3), D (2), A (1)."
+      "explanation": "Aspek: Anti-Radikalisme. Ajakan menggunakan kekerasan terhadap negara adalah ciri radikalisme. Menolak dan melaporkannya kepada pihak berwenang mencegah paham itu menyebar di lingkungan kerja. Urutan skor: C (5), D (4), B (3), A (2), E (1)."
     },
     {
       "number": 105,
@@ -3598,13 +3598,13 @@
         },
         {
           "key": "B",
-          "text": "Membagikan konten itu untuk menunjukkan bahayanya kepada teman-teman",
-          "score": 1
+          "text": "Membalas konten tersebut dengan komentar bernada kasar",
+          "score": 2
         },
         {
           "key": "C",
-          "text": "Membalas konten tersebut dengan komentar bernada kasar",
-          "score": 2
+          "text": "Membagikan konten itu untuk menunjukkan bahayanya kepada teman-teman",
+          "score": 1
         },
         {
           "key": "D",
@@ -3617,7 +3617,7 @@
           "score": 5
         }
       ],
-      "explanation": "Aspek: Anti-Radikalisme. Konten kebencian dan ajakan persekusi perlu dilaporkan melalui kanal resmi agar dapat ditindak. Membagikannya, apa pun niatnya, justru memperluas penyebarannya. Urutan skor: E (5), D (4), A (3), C (2), B (1)."
+      "explanation": "Aspek: Anti-Radikalisme. Konten kebencian dan ajakan persekusi perlu dilaporkan melalui kanal resmi agar dapat ditindak. Membagikannya, apa pun niatnya, justru memperluas penyebarannya. Urutan skor: E (5), D (4), A (3), B (2), C (1)."
     },
     {
       "number": 106,
@@ -3627,18 +3627,18 @@
       "options": [
         {
           "key": "A",
-          "text": "Menanggapi dengan argumen santun tentang Pancasila sebagai dasar negara",
-          "score": 5
+          "text": "Menyampaikan ketidaksetujuan Anda secara singkat tanpa memberikan penjelasan apa pun",
+          "score": 4
         },
         {
           "key": "B",
-          "text": "Mengalihkan pembicaraan ke topik lain agar diskusi tidak memanas",
-          "score": 3
+          "text": "Diam saja karena menghargai kebebasan setiap orang untuk berpendapat",
+          "score": 2
         },
         {
           "key": "C",
-          "text": "Menyampaikan ketidaksetujuan Anda secara singkat tanpa memberikan penjelasan apa pun",
-          "score": 4
+          "text": "Mengalihkan pembicaraan ke topik lain agar diskusi tidak memanas",
+          "score": 3
         },
         {
           "key": "D",
@@ -3647,11 +3647,11 @@
         },
         {
           "key": "E",
-          "text": "Diam saja karena menghargai kebebasan setiap orang untuk berpendapat",
-          "score": 2
+          "text": "Menanggapi dengan argumen santun tentang Pancasila sebagai dasar negara",
+          "score": 5
         }
       ],
-      "explanation": "Aspek: Anti-Radikalisme. ASN wajib setia kepada Pancasila. Pandangan yang ingin mengganti dasar negara perlu diluruskan dengan dialog dan argumen yang santun, apalagi bila mulai memengaruhi rekan lain. Urutan skor: A (5), C (4), B (3), E (2), D (1)."
+      "explanation": "Aspek: Anti-Radikalisme. ASN wajib setia kepada Pancasila. Pandangan yang ingin mengganti dasar negara perlu diluruskan dengan dialog dan argumen yang santun, apalagi bila mulai memengaruhi rekan lain. Urutan skor: E (5), A (4), C (3), B (2), D (1)."
     },
     {
       "number": 107,
@@ -3661,18 +3661,18 @@
       "options": [
         {
           "key": "A",
+          "text": "Mengajaknya berdialog dan melibatkan keluarga untuk mendampinginya",
+          "score": 5
+        },
+        {
+          "key": "B",
           "text": "Menasihatinya tentang pentingnya toleransi dan cinta tanah air",
           "score": 4
         },
         {
-          "key": "B",
+          "key": "C",
           "text": "Membiarkannya karena keyakinan adalah pilihan pribadi setiap orang",
           "score": 1
-        },
-        {
-          "key": "C",
-          "text": "Mengajaknya berdialog dan melibatkan keluarga untuk mendampinginya",
-          "score": 5
         },
         {
           "key": "D",
@@ -3685,7 +3685,7 @@
           "score": 2
         }
       ],
-      "explanation": "Aspek: Anti-Radikalisme. Pencegahan radikalisme dimulai dari keluarga melalui dialog dan pendampingan yang sabar, bukan kemarahan atau pembiaran. Urutan skor: C (5), A (4), D (3), E (2), B (1)."
+      "explanation": "Aspek: Anti-Radikalisme. Pencegahan radikalisme dimulai dari keluarga melalui dialog dan pendampingan yang sabar, bukan kemarahan atau pembiaran. Urutan skor: A (5), B (4), D (3), E (2), C (1)."
     },
     {
       "number": 108,
@@ -3695,31 +3695,31 @@
       "options": [
         {
           "key": "A",
-          "text": "Menganjurkan para pemuda mendaftar karena beasiswanya menarik",
-          "score": 1
+          "text": "Mencari informasi lebih lanjut tentang lembaga itu di internet",
+          "score": 3
         },
         {
           "key": "B",
-          "text": "Memperingatkan warga dan melaporkan kegiatan itu kepada aparat",
-          "score": 5
-        },
-        {
-          "key": "C",
-          "text": "Membiarkan para pemuda memutuskan sendiri apakah akan mendaftar",
-          "score": 2
-        },
-        {
-          "key": "D",
           "text": "Mengingatkan para pemuda di lingkungan Anda agar tidak mendaftar",
           "score": 4
         },
         {
+          "key": "C",
+          "text": "Menganjurkan para pemuda mendaftar karena beasiswanya menarik",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Membiarkan para pemuda memutuskan sendiri apakah akan mendaftar",
+          "score": 2
+        },
+        {
           "key": "E",
-          "text": "Mencari informasi lebih lanjut tentang lembaga itu di internet",
-          "score": 3
+          "text": "Memperingatkan warga dan melaporkan kegiatan itu kepada aparat",
+          "score": 5
         }
       ],
-      "explanation": "Aspek: Anti-Radikalisme. Rekrutmen kelompok radikal sering memakai iming-iming bantuan. Kewaspadaan bersama dan pelaporan dini kepada aparat melindungi generasi muda. Urutan skor: B (5), D (4), E (3), C (2), A (1)."
+      "explanation": "Aspek: Anti-Radikalisme. Rekrutmen kelompok radikal sering memakai iming-iming bantuan. Kewaspadaan bersama dan pelaporan dini kepada aparat melindungi generasi muda. Urutan skor: E (5), B (4), A (3), D (2), C (1)."
     },
     {
       "number": 109,
@@ -3729,31 +3729,31 @@
       "options": [
         {
           "key": "A",
-          "text": "Menyebarkan rekaman ceramah itu agar lebih banyak orang mendengarnya",
-          "score": 1
-        },
-        {
-          "key": "B",
-          "text": "Tidak lagi menghadiri ceramah dari penceramah tersebut",
-          "score": 3
-        },
-        {
-          "key": "C",
           "text": "Mendengarkan saja tanpa melakukan apa pun setelah ceramah selesai",
           "score": 2
         },
         {
-          "key": "D",
+          "key": "B",
           "text": "Berdiskusi dengan jemaah lain agar mereka tidak terpengaruh isi ceramah",
           "score": 4
         },
         {
-          "key": "E",
+          "key": "C",
           "text": "Menyampaikan keberatan kepada pengurus tempat ibadah dengan santun",
           "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Menyebarkan rekaman ceramah itu agar lebih banyak orang mendengarnya",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Tidak lagi menghadiri ceramah dari penceramah tersebut",
+          "score": 3
         }
       ],
-      "explanation": "Aspek: Anti-Radikalisme. Tempat ibadah perlu dijaga dari penyebaran paham anti-Pancasila. Melibatkan pengurus agar penceramah dipilih secara selektif adalah langkah yang tepat dan santun. Urutan skor: E (5), D (4), B (3), C (2), A (1)."
+      "explanation": "Aspek: Anti-Radikalisme. Tempat ibadah perlu dijaga dari penyebaran paham anti-Pancasila. Melibatkan pengurus agar penceramah dipilih secara selektif adalah langkah yang tepat dan santun. Urutan skor: C (5), B (4), E (3), A (2), D (1)."
     },
     {
       "number": 110,
@@ -3763,31 +3763,31 @@
       "options": [
         {
           "key": "A",
-          "text": "Menolak dan melaporkan kecurigaan itu kepada aparat keamanan",
-          "score": 5
-        },
-        {
-          "key": "B",
-          "text": "Menanyakan isi kardus itu terlebih dahulu sebelum memutuskan",
-          "score": 3
-        },
-        {
-          "key": "C",
           "text": "Menyimpan kardus itu sementara sambil terus mengawasinya",
           "score": 2
         },
         {
+          "key": "B",
+          "text": "Menolak permintaan itu dan tidak lagi berhubungan dengannya",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Menanyakan isi kardus itu terlebih dahulu sebelum memutuskan",
+          "score": 3
+        },
+        {
           "key": "D",
-          "text": "Menyimpan kardus itu karena merasa tidak enak kepada kenalan",
-          "score": 1
+          "text": "Menolak dan melaporkan kecurigaan itu kepada aparat keamanan",
+          "score": 5
         },
         {
           "key": "E",
-          "text": "Menolak permintaan itu dan tidak lagi berhubungan dengannya",
-          "score": 4
+          "text": "Menyimpan kardus itu karena merasa tidak enak kepada kenalan",
+          "score": 1
         }
       ],
-      "explanation": "Aspek: Anti-Radikalisme. Kecurigaan terhadap aktivitas yang berpotensi terorisme sebaiknya dilaporkan kepada aparat agar dapat ditangani dengan tepat dan aman. Urutan skor: A (5), E (4), B (3), C (2), D (1)."
+      "explanation": "Aspek: Anti-Radikalisme. Kecurigaan terhadap aktivitas yang berpotensi terorisme sebaiknya dilaporkan kepada aparat agar dapat ditangani dengan tepat dan aman. Urutan skor: D (5), B (4), C (3), A (2), E (1)."
     }
   ]
 }

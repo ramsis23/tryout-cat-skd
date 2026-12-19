@@ -1579,45 +1579,45 @@
       "number": 47,
       "category": "TIU",
       "label": "Model soal SKD 2020 · TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 1, 3, 5, 9, 17, 31, 57, ... adalah ...",
+      "question": "Perhatikan tabel berikut!\n$$\\def\\arraystretch{1.6}\\large\\begin{array}{|c|c|c|}\\hline \\quad 23\\quad & \\quad 17\\quad & \\quad 46\\quad \\\\ \\hline \\quad 27\\quad & \\quad 22\\quad & \\quad 37\\quad \\\\ \\hline \\quad x\\quad & \\quad 47\\quad & \\quad 3\\quad \\\\ \\hline \\end{array}$$\nAngka yang tepat untuk mengganti x adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "114",
+          "text": "46",
           "score": 0
         },
         {
           "key": "B",
-          "text": "97",
+          "text": "32",
           "score": 0
         },
         {
           "key": "C",
-          "text": "105",
+          "text": "36",
           "score": 5
         },
         {
           "key": "D",
-          "text": "102",
+          "text": "39",
           "score": 0
         },
         {
           "key": "E",
-          "text": "88",
+          "text": "50",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: C. Mulai suku keempat, setiap suku adalah jumlah tiga suku sebelumnya. Suku berikutnya: 17 + 31 + 57 = 105."
+      "explanation": "Jawaban benar: C. Jumlah setiap baris dan setiap kolom sama, yaitu 86 (mis. baris 1: 23 + 17 + 46). Pada baris yang memuat x, dua sel lainnya berjumlah 50, sehingga x = 86 − 50 = 36."
     },
     {
       "number": 48,
       "category": "TIU",
       "label": "Model soal SKD 2021 · TIU – Numerik Deret Angka",
-      "question": "Bilangan yang tepat untuk menggantikan tanda tanya pada deret 5, 8, ?, 20, 29 adalah ...",
+      "question": "Perhatikan tabel berikut.\n$$\\def\\arraystretch{1.6}\\large\\begin{array}{|c|c|c|}\\hline \\quad 20\\quad & \\quad 28\\quad & \\quad 23\\quad \\\\ \\hline \\quad 21\\quad & \\quad 6\\quad & \\quad 44\\quad \\\\ \\hline \\quad 23\\quad & \\quad 25\\quad & \\quad x\\quad \\\\ \\hline \\end{array}$$\nAngka yang tepat untuk mengganti x adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "13",
+          "text": "23",
           "score": 5
         },
         {
@@ -1627,89 +1627,89 @@
         },
         {
           "key": "C",
-          "text": "12",
+          "text": "27",
           "score": 0
         },
         {
           "key": "D",
-          "text": "16",
+          "text": "29",
           "score": 0
         },
         {
           "key": "E",
-          "text": "15",
+          "text": "48",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: A. Setiap suku adalah kuadrat bilangan berurutan + 4: 1² + 4 = 5, 2² + 4 = 8, sehingga suku ketiga 3² + 4 = 13."
+      "explanation": "Jawaban benar: A. Jumlah setiap baris selalu 71 (mis. 20 + 28 + 23). Dengan aturan itu, x = 23."
     },
     {
       "number": 49,
       "category": "TIU",
       "label": "Model soal SKD 2024 · TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 26, 31, 38, 49, 62, 79, ... adalah ...",
+      "question": "Perhatikan tabel berikut!\n$$\\def\\arraystretch{1.6}\\large\\begin{array}{|c|c|c|}\\hline \\quad \\textbf{X}\\quad & \\quad \\textbf{Y}\\quad & \\quad \\textbf{Z}\\quad \\\\ \\hline \\quad 3\\quad & \\quad 9\\quad & \\quad 90\\quad \\\\ \\hline \\quad 7\\quad & \\quad 2\\quad & \\quad 53\\quad \\\\ \\hline \\quad 4\\quad & \\quad 5\\quad & \\quad 41\\quad \\\\ \\hline \\quad 5\\quad & \\quad 1\\quad & \\quad 26\\quad \\\\ \\hline \\quad 5\\quad & \\quad 1\\quad & \\quad ?\\quad \\\\ \\hline \\end{array}$$\nNilai yang tepat untuk menggantikan tanda tanya (?) adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "99",
+          "text": "24",
           "score": 0
         },
         {
           "key": "B",
-          "text": "102",
+          "text": "22",
           "score": 0
         },
         {
           "key": "C",
-          "text": "98",
+          "text": "26",
           "score": 5
         },
         {
           "key": "D",
-          "text": "94",
+          "text": "31",
           "score": 0
         },
         {
           "key": "E",
-          "text": "97",
+          "text": "9",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: C. Selisih antarsuku adalah bilangan prima berurutan: 5, 7, 11, 13, 17. Selisih berikutnya 19, sehingga 79 + 19 = 98."
+      "explanation": "Jawaban benar: C. Setiap baris memenuhi Z = X² + Y² (cek baris pertama: X = 3, Y = 9 → Z = 90). Baris terakhir: X = 5, Y = 1, sehingga Z = 26."
     },
     {
       "number": 50,
       "category": "TIU",
       "label": "Model soal SKD 2025 · TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 24, 60, 120, 210, 336, ... adalah ...",
+      "question": "Dari tabel di bawah ini:\n$$\\def\\arraystretch{1.6}\\large\\begin{array}{|c|c|}\\hline \\quad \\textbf{X}\\quad & \\quad \\textbf{Y}\\quad \\\\ \\hline \\quad 1\\quad & \\quad 7\\quad \\\\ \\hline \\quad 3\\quad & \\quad 13\\quad \\\\ \\hline \\quad 4\\quad & \\quad 21\\quad \\\\ \\hline \\quad 5\\quad & \\quad 37\\quad \\\\ \\hline \\quad 7\\quad & \\quad ?\\quad \\\\ \\hline \\end{array}$$\nNilai yang tepat untuk menggantikan tanda tanya (?) adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "720",
+          "text": "69",
           "score": 0
         },
         {
           "key": "B",
-          "text": "343",
+          "text": "129",
           "score": 0
         },
         {
           "key": "C",
-          "text": "504",
+          "text": "133",
           "score": 5
         },
         {
           "key": "D",
-          "text": "492",
+          "text": "159",
           "score": 0
         },
         {
           "key": "E",
-          "text": "462",
+          "text": "19",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: C. Setiap suku adalah hasil kali tiga bilangan berurutan: 2 × 3 × 4 = 24, dan seterusnya. Suku berikutnya 7 × 8 × 9 = 504."
+      "explanation": "Jawaban benar: C. Setiap nilai Y = $2^X + 5$ (cek X = 1: Y = 7). Untuk X = 7: $Y = 2^7 + 5 = 133$."
     },
     {
       "number": 51,

@@ -186,8 +186,8 @@
       "options": [
         {
           "key": "A",
-          "text": "$P < R < Q$",
-          "score": 0
+          "text": "$R < Q < P$",
+          "score": 5
         },
         {
           "key": "B",
@@ -196,12 +196,12 @@
         },
         {
           "key": "C",
-          "text": "$R < Q < P$",
-          "score": 5
+          "text": "$R < P < Q$",
+          "score": 0
         },
         {
           "key": "D",
-          "text": "$R < P < Q$",
+          "text": "$P < R < Q$",
           "score": 0
         },
         {
@@ -210,7 +210,7 @@
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: C. $P = 64\\% \\times 60 = 38{,}4$, $Q = 2^{5} = 32$, $R = \\dfrac{1}{8} \\times 248 = 31$. Jadi R < Q < P."
+      "explanation": "Jawaban benar: A. $P = 64\\% \\times 60 = 38{,}4$, $Q = 2^{5} = 32$, $R = \\dfrac{1}{8} \\times 248 = 31$. Jadi R < Q < P."
     },
     {
       "number": 7,
@@ -390,31 +390,31 @@
       "options": [
         {
           "key": "A",
-          "text": "$R < P < Q$",
+          "text": "$R < Q < P$",
           "score": 0
         },
         {
           "key": "B",
-          "text": "$Q < P < R$",
-          "score": 5
-        },
-        {
-          "key": "C",
-          "text": "$P < R < Q$",
-          "score": 0
-        },
-        {
-          "key": "D",
           "text": "$P < Q < R$",
           "score": 0
         },
         {
+          "key": "C",
+          "text": "$Q < P < R$",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "$R < P < Q$",
+          "score": 0
+        },
+        {
           "key": "E",
-          "text": "$R < Q < P$",
+          "text": "$P < R < Q$",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: B. $P = 3 \\times 19 = 57$, $Q = 0{,}2 \\times 265 = 53$, $R = \\dfrac{78 + 106 + 23}{3} = 69$. Jadi Q < P < R."
+      "explanation": "Jawaban benar: C. $P = 3 \\times 19 = 57$, $Q = 0{,}2 \\times 265 = 53$, $R = \\dfrac{78 + 106 + 23}{3} = 69$. Jadi Q < P < R."
     },
     {
       "number": 13,
@@ -522,40 +522,6 @@
       "number": 16,
       "category": "TIU",
       "label": "TIU – Numerik Perbandingan Kuantitatif",
-      "question": "$x$ = keliling lingkaran berjari-jari 21 cm $\\left(\\pi = \\dfrac{22}{7}\\right)$\n$y$ = keliling persegi dengan panjang sisi 32 cm\n\nHubungan yang tepat antara $x$ dan $y$ adalah ...",
-      "options": [
-        {
-          "key": "A",
-          "text": "$x > y$",
-          "score": 5
-        },
-        {
-          "key": "B",
-          "text": "$x < y$",
-          "score": 0
-        },
-        {
-          "key": "C",
-          "text": "$x = y$",
-          "score": 0
-        },
-        {
-          "key": "D",
-          "text": "$x = 2y$",
-          "score": 0
-        },
-        {
-          "key": "E",
-          "text": "Hubungan $x$ dan $y$ tidak dapat ditentukan",
-          "score": 0
-        }
-      ],
-      "explanation": "Jawaban benar: A. $x = 2 \\times \\dfrac{22}{7} \\times 21 = 132$ cm dan $y = 4 \\times 32 = 128$ cm, sehingga $x > y$."
-    },
-    {
-      "number": 17,
-      "category": "TIU",
-      "label": "TIU – Numerik Perbandingan Kuantitatif",
       "question": "$x$ adalah bilangan bulat yang memenuhi $4x + 8 > 44$ dan $2x - 6 \\le 18$\n$y = 13$\n\nHubungan yang tepat antara $x$ dan $y$ adalah ...",
       "options": [
         {
@@ -587,7 +553,7 @@
       "explanation": "Jawaban benar: B. $4x + 8 > 44 \\Rightarrow x > 9$ dan $2x - 6 \\le 18 \\Rightarrow x \\le 12$, jadi $x \\in \\{10, 11, 12\\}$. Semua nilai $x$ lebih kecil dari $y = 13$, sehingga $x < y$."
     },
     {
-      "number": 18,
+      "number": 17,
       "category": "TIU",
       "label": "TIU – Numerik Perbandingan Kuantitatif",
       "question": "$x = (0{,}3)^2$\n$y = \\sqrt{0{,}64}$\n\nHubungan yang tepat antara $x$ dan $y$ adalah ...",
@@ -621,41 +587,41 @@
       "explanation": "Jawaban benar: B. $x = 0{,}3 \\times 0{,}3 = 0{,}09$ dan $y = 0{,}8$ karena $(0{,}8)^2 = 0{,}64$. Jadi $x < y$."
     },
     {
-      "number": 19,
+      "number": 18,
       "category": "TIU",
       "label": "TIU – Numerik Perbandingan Kuantitatif",
       "question": "Diketahui:\n$P = 3\\sqrt{625}$\n$Q = $ rata-rata dari 109, 72, dan 41\n$R = 3^{4}$\n\nHubungan yang tepat antara P, Q, dan R adalah ...",
       "options": [
         {
           "key": "A",
+          "text": "$Q < R < P$",
+          "score": 0
+        },
+        {
+          "key": "B",
           "text": "$Q < P < R$",
           "score": 5
         },
         {
-          "key": "B",
-          "text": "$P < R < Q$",
-          "score": 0
-        },
-        {
           "key": "C",
-          "text": "$R < P < Q$",
-          "score": 0
-        },
-        {
-          "key": "D",
           "text": "$P < Q < R$",
           "score": 0
         },
         {
+          "key": "D",
+          "text": "$P < R < Q$",
+          "score": 0
+        },
+        {
           "key": "E",
-          "text": "$Q < R < P$",
+          "text": "$R < P < Q$",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: A. $P = 3 \\times 25 = 75$, $Q = \\dfrac{109 + 72 + 41}{3} = 74$, $R = 3^{4} = 81$. Jadi Q < P < R."
+      "explanation": "Jawaban benar: B. $P = 3 \\times 25 = 75$, $Q = \\dfrac{109 + 72 + 41}{3} = 74$, $R = 3^{4} = 81$. Jadi Q < P < R."
     },
     {
-      "number": 20,
+      "number": 19,
       "category": "TIU",
       "label": "TIU – Numerik Perbandingan Kuantitatif",
       "question": "$3x + y = 26$\n$2x - y = 4$\n\nHubungan yang tepat antara $x$ dan $y$ adalah ...",
@@ -687,6 +653,40 @@
         }
       ],
       "explanation": "Jawaban benar: B. Selesaikan kedua persamaan (eliminasi/substitusi): $x = 6$ dan $y = 8$. Periksa: $3(6) + 1(8) = 26$ dan $2(6) - 1(8) = 4$. Jadi $x < y$."
+    },
+    {
+      "number": 20,
+      "category": "TIU",
+      "label": "TIU – Numerik Perbandingan Kuantitatif",
+      "question": "$x^2 - 4x + 3 = 0$\n$y = -1$\n\nHubungan yang tepat antara $x$ dan $y$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$x > y$",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "$x < y$",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "$x = y$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$x = 2y$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Hubungan $x$ dan $y$ tidak dapat ditentukan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. $x^2 - 4x + 3 = 0 \\Rightarrow (x - 1)(x - 3) = 0$, jadi $x = 1$ atau $x = 3$. Kedua nilai lebih besar dari $y = -1$, sehingga $x > y$."
     }
   ]
 }

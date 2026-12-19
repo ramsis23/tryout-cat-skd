@@ -1579,137 +1579,137 @@
       "number": 47,
       "category": "TIU",
       "label": "Model soal SKD 2020 · TIU – Numerik Deret Angka",
-      "question": "Bilangan yang tepat untuk menggantikan tanda tanya pada deret 7, 12, ?, 28, 39 adalah ...",
+      "question": "Dari tabel di bawah ini:\n$$\\def\\arraystretch{1.6}\\begin{array}{|c|c|c|c|c|c|}\\hline \\; \\textbf{n}\\; & \\; 1\\; & \\; 2\\; & \\; 3\\; & \\; 4\\; & \\; 5\\; \\\\ \\hline \\; \\boldsymbol{U_n}\\; & \\; 10\\; & \\; 14\\; & \\; 18\\; & \\; 22\\; & \\; 26\\; \\\\ \\hline \\end{array}$$\nNilai suku ke-26 adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "15",
+          "text": "118",
           "score": 0
         },
         {
           "key": "B",
-          "text": "21",
+          "text": "114",
           "score": 0
         },
         {
           "key": "C",
-          "text": "19",
+          "text": "110",
           "score": 5
         },
         {
           "key": "D",
-          "text": "23",
+          "text": "104",
           "score": 0
         },
         {
           "key": "E",
-          "text": "18",
+          "text": "120",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: C. Setiap suku adalah kuadrat bilangan berurutan + 3: 2² + 3 = 7, 3² + 3 = 12, sehingga suku ketiga 4² + 3 = 19."
+      "explanation": "Jawaban benar: C. Beda antarsuku 4, sehingga $U_n = 10 + (n-1) \\times 4 = 4n + 6$. Suku ke-26: $4 \\times 26 + 6 = 110$."
     },
     {
       "number": 48,
       "category": "TIU",
       "label": "Model soal SKD 2021 · TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 3, 6, 18, 72, 360, ... adalah ...",
+      "question": "Perhatikan tabel berikut!\n$$\\def\\arraystretch{1.6}\\large\\begin{array}{|c|c|c|}\\hline \\quad \\textbf{A}\\quad & \\quad \\textbf{B}\\quad & \\quad \\textbf{C}\\quad \\\\ \\hline \\quad 6\\quad & \\quad 3\\quad & \\quad 39\\quad \\\\ \\hline \\quad 11\\quad & \\quad 2\\quad & \\quad 123\\quad \\\\ \\hline \\quad 10\\quad & \\quad 6\\quad & \\quad 106\\quad \\\\ \\hline \\quad 4\\quad & \\quad 7\\quad & \\quad 23\\quad \\\\ \\hline \\quad 2\\quad & \\quad 12\\quad & \\quad ?\\quad \\\\ \\hline \\end{array}$$\nNilai yang tepat untuk menggantikan tanda tanya (?) adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "1.980",
+          "text": "26",
           "score": 0
         },
         {
           "key": "B",
-          "text": "2.340",
+          "text": "18",
           "score": 0
         },
         {
           "key": "C",
-          "text": "2.160",
+          "text": "16",
           "score": 5
         },
         {
           "key": "D",
-          "text": "2.520",
+          "text": "12",
           "score": 0
         },
         {
           "key": "E",
-          "text": "1.800",
+          "text": "23",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: C. Setiap suku dikali bilangan yang bertambah satu: ×2, ×3, ×4, ×5. Langkah berikutnya ×6: 360 × 6 = 2.160."
+      "explanation": "Jawaban benar: C. Pada setiap baris berlaku C = A² + B. Contoh baris pertama: A = 6 dan B = 3 menghasilkan C = 39. Baris terakhir: A = 2 dan B = 12, sehingga C = 16."
     },
     {
       "number": 49,
       "category": "TIU",
       "label": "Model soal SKD 2024 · TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 7, 3, 12, 6, 17, 12, 22, ... adalah ...",
+      "question": "Perhatikan tabel berikut!\n$$\\def\\arraystretch{1.6}\\large\\begin{array}{|c|c|c|}\\hline \\quad 15\\quad & \\quad x\\quad & \\quad 36\\quad \\\\ \\hline \\quad 19\\quad & \\quad 19\\quad & \\quad 38\\quad \\\\ \\hline \\quad 29\\quad & \\quad 29\\quad & \\quad 58\\quad \\\\ \\hline \\end{array}$$\nAngka yang tepat untuk mengganti x adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "28",
-          "score": 0
-        },
-        {
-          "key": "B",
-          "text": "29",
-          "score": 0
-        },
-        {
-          "key": "C",
           "text": "27",
           "score": 0
         },
         {
-          "key": "D",
+          "key": "B",
+          "text": "18",
+          "score": 0
+        },
+        {
+          "key": "C",
           "text": "24",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "21",
           "score": 5
         },
         {
           "key": "E",
-          "text": "17",
+          "text": "51",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: D. Deret ini gabungan dua deret yang berselang-seling. Suku ganjil bertambah 5 (7, 12, 17, 22); suku genap dikali 2 (3, 6, 12, ...). Suku berikutnya adalah suku genap: 24."
+      "explanation": "Jawaban benar: D. Pada setiap baris, kolom ketiga = kolom pertama + kolom kedua (mis. 19 + 19 = 38). Dengan aturan itu, x = 21."
     },
     {
       "number": 50,
       "category": "TIU",
       "label": "Model soal SKD 2025 · TIU – Numerik Deret Angka",
-      "question": "Bilangan berikutnya dari deret 20, 25, 32, 43, 56, 73, ... adalah ...",
+      "question": "Perhatikan tabel berikut!\n$$\\def\\arraystretch{1.6}\\large\\begin{array}{|c|c|}\\hline \\quad \\textbf{X}\\quad & \\quad \\textbf{Y}\\quad \\\\ \\hline \\quad 5\\quad & \\quad 30\\quad \\\\ \\hline \\quad 6\\quad & \\quad 42\\quad \\\\ \\hline \\quad 7\\quad & \\quad 56\\quad \\\\ \\hline \\quad 8\\quad & \\quad 72\\quad \\\\ \\hline \\quad 9\\quad & \\quad ?\\quad \\\\ \\hline \\end{array}$$\nNilai yang tepat untuk menggantikan tanda tanya (?) adalah ...",
       "options": [
         {
           "key": "A",
-          "text": "90",
+          "text": "99",
           "score": 0
         },
         {
           "key": "B",
-          "text": "91",
+          "text": "81",
           "score": 0
         },
         {
           "key": "C",
-          "text": "92",
+          "text": "90",
           "score": 5
         },
         {
           "key": "D",
-          "text": "93",
+          "text": "88",
           "score": 0
         },
         {
           "key": "E",
-          "text": "96",
+          "text": "86",
           "score": 0
         }
       ],
-      "explanation": "Jawaban benar: C. Selisih antarsuku adalah bilangan prima berurutan: 5, 7, 11, 13, 17. Selisih berikutnya 19, sehingga 73 + 19 = 92."
+      "explanation": "Jawaban benar: C. Setiap nilai Y = X² + X. Contoh X = 5 menghasilkan 30. Untuk X = 9 diperoleh Y = 90."
     },
     {
       "number": 51,

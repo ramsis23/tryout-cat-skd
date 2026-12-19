@@ -1,5 +1,6 @@
 // Bank soal yang dibundel ke aplikasi (public/bank, dibuat scripts/build-bank.mjs).
 import type { Category, Level } from "../types";
+import { BANK_VERSION } from "./bank-version";
 
 export interface BankOption {
   key: string;
@@ -69,10 +70,13 @@ export const MATERI: Record<string, { group: string; name: string }> = {
 
 const cache = new Map<string, Promise<unknown>>();
 
+// ?v=<hash isi bank>: path berkas sama di setiap versi, jadi tanpa ini WebView bisa
+// menyajikan bank lama dari cache setelah aplikasi diperbarui.
+
 function load<T>(path: string): Promise<T> {
   let p = cache.get(path) as Promise<T> | undefined;
   if (!p) {
-    p = fetch(path, { cache: "force-cache" }).then((r) => {
+    p = fetch(`${path}?v=${BANK_VERSION}`, { cache: "force-cache" }).then((r) => {
       if (!r.ok) throw new Error(`Bank soal ${path} tidak ditemukan (HTTP ${r.status}).`);
       return r.json() as Promise<T>;
     });
