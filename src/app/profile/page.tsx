@@ -6,6 +6,7 @@ import { AppHeader } from "@/components/AppHeader";
 import { AppLink } from "@/components/AppLink";
 import { InstitutionInput } from "@/components/InstitutionInput";
 import { RequireAuth } from "@/components/auth/RequireAuth";
+import { UpdateSettings } from "@/components/UpdateSettings";
 import { Alert, Button, Field, buttonClass, inputClass } from "@/components/ui";
 import { ApiError, api, errorMessage } from "@/lib/api";
 import { setUser, signedOut } from "@/lib/auth-store";
@@ -26,6 +27,7 @@ export default function ProfilePage() {
             </div>
             <ProfileForm user={user} token={token} />
             <PasswordForm token={token} />
+            <UpdateSettings />
             <DeleteAccount token={token} />
           </main>
         </div>

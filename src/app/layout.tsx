@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { UpdateNotice } from "@/components/UpdateNotice";
 import { APP_NAME } from "@/lib/config";
 import "./globals.css";
 
@@ -21,6 +22,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="id" className="h-full" suppressHydrationWarning>
       <body className="min-h-full" suppressHydrationWarning>
         {children}
+        <UpdateNotice />
       </body>
     </html>
   );

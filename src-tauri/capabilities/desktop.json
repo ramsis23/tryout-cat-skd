@@ -1,0 +1,8 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "desktop-updater",
+  "description": "Pembaruan otomatis di Windows/macOS: memeriksa & memasang rilis baru dari GitHub (tauri-plugin-updater) lalu membuka ulang aplikasi (tauri-plugin-process).",
+  "platforms": ["windows", "macOS", "linux"],
+  "windows": ["main"],
+  "permissions": ["updater:default", "process:allow-restart"]
+}

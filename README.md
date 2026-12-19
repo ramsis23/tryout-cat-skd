@@ -3,10 +3,17 @@
 Aplikasi tryout SKD CPNS 2026 yang berjalan **sepenuhnya offline** di perangkat:
 
 - **Akun lokal**: daftar & masuk tanpa server (password di-hash PBKDF2-SHA256). Satu perangkat boleh punya banyak akun.
-- **11 paket tryout** (Paket 1–11, masing-masing 110 soal / 100 menit) — semua terbuka, boleh dikerjakan ulang tanpa batas.
-- **Belajar**: Latihan Intensif 21 materi (500 soal) dengan penilaian & pembahasan seketika.
+- **11 paket tryout × 3 tingkat** (Mudah, Menengah, Tinggi) — 33 tryout berbeda, masing-masing 110 soal / 100 menit,
+  semua terbuka dan boleh dikerjakan ulang tanpa batas.
+- **Soal model 2026**: TKP & TWK berbasis kasus dengan bacaan panjang dan pilihan jawaban yang panjangnya setara
+  (jawaban terbaik tidak bisa ditebak dari pilihan terpanjang), TIU perbandingan kuantitatif tiga data, deret
+  bertingkat, analitis "pernyataan pasti benar", dan figural dua aturan untuk tingkat Tinggi.
+- **Belajar**: Latihan Intensif 21 materi × 3 tingkat (15/20/25 soal per set) dengan penilaian & pembahasan seketika.
 - Hasil, ambang batas KepmenPANRB 674/2026, riwayat nilai, pembahasan, dan peringkat antar-akun di perangkat yang sama.
-- Gratis, tanpa iklan, tanpa server: tidak ada pembelian, login online, maupun pengiriman data ke internet.
+- **Pembaruan dari dalam aplikasi** (mulai v1.1.0): Windows & macOS mengunduh, memverifikasi tanda tangan, dan memasang
+  versi baru sendiri; Android menampilkan pemberitahuan dengan tautan APK terbaru. Bisa dimatikan di halaman Profil.
+- Gratis, tanpa iklan, tanpa server: tidak ada pembelian, login online, maupun pengiriman data akun/nilai ke internet.
+  Satu-satunya akses internet adalah membaca daftar rilis di GitHub untuk pemeriksaan pembaruan.
 
 <p align="center">
   <a href="https://github.com/ramsis23/tryout-cat-skd/releases/latest"><img alt="Rilis terbaru" src="https://img.shields.io/github/v/release/ramsis23/tryout-cat-skd?label=rilis%20terbaru&color=1e3a8a"></a>
@@ -127,8 +134,8 @@ lalu `npm run android:build`. File keystore & sandinya **jangan** di-commit.
 
 Sumber soal ada di `bank-src/`:
 
-- `sample_paket_1.json` dan `paket/*.json` — paket tryout (urutan: Paket 1 lalu nama file)
-- `latihan/*.json` — set latihan intensif per materi
+- `paket/<tingkat>/paket_NN.json` — paket tryout per tingkat (`mudah`, `menengah`, `tinggi`)
+- `latihan/<tingkat>/<materi>.json` — set latihan intensif per materi dan tingkat
 - `soal/` — gambar figural (dirujuk sebagai `/soal/...` di `image_url`)
 
 Setelah mengubahnya, build ulang aplikasi: `npm run build` otomatis menjalankan `scripts/build-bank.mjs`
@@ -136,14 +143,26 @@ yang memvalidasi setiap soal (kategori, 5 opsi, bobot 0–5, gambar ada) lalu me
 
 ## Membuat rilis baru
 
-1. Naikkan versi di `package.json` dan `src-tauri/tauri.conf.json` (keduanya harus sama), lalu commit.
-2. Buat dan push tag: `git tag -a v1.0.1 -m "v1.0.1" && git push origin v1.0.1`.
-3. Workflow **Build aplikasi standalone** membuat draft Release berisi installer Windows, dan mengunggah APK Android
-   serta DMG macOS sebagai artefak workflow. Lampirkan APK/DMG ke draft tersebut. Runner macOS GitHub kadang tidak
-   tersedia; DMG universal bisa dibuat di Mac mana pun (Intel atau Apple Silicon) dengan
-   `rustup target add aarch64-apple-darwin x86_64-apple-darwin` lalu
-   `npx tauri build --target universal-apple-darwin --bundles app dmg`.
-4. Tulis catatan rilis, publish, lalu perbarui tautan versi di bagian **Unduh Aplikasi** di atas.
+Paket pembaruan ditandatangani dengan kunci minisign milik pengembang (`~/.tauri/cat-skd-updater.key`, **jangan
+di-commit dan simpan cadangannya** — tanpa kunci ini pengguna lama tidak bisa menerima pembaruan). Kunci publiknya ada
+di `src-tauri/tauri.conf.json` (`plugins.updater.pubkey`). Kunci privat sengaja tidak disimpan di GitHub.
+
+1. Naikkan versi di `package.json`, `src-tauri/tauri.conf.json`, dan `src-tauri/Cargo.toml`, lalu commit.
+2. Buat dan push tag: `git tag -a v1.2.0 -m "v1.2.0" && git push origin v1.2.0`. Workflow **Build aplikasi standalone**
+   membuat draft Release berisi installer Windows (tanpa berkas updater, lihat `src-tauri/tauri.ci.conf.json`) serta
+   artefak APK Android.
+3. Di Mac, bangun DMG universal beserta paket updater-nya:
+   ```bash
+   export TAURI_SIGNING_PRIVATE_KEY="$(cat ~/.tauri/cat-skd-updater.key)" TAURI_SIGNING_PRIVATE_KEY_PASSWORD=""
+   npx tauri build --target universal-apple-darwin --bundles app dmg
+   ```
+   Hasilnya `…/bundle/dmg/*.dmg` dan `…/bundle/macos/Simulasi CAT SKD.app.tar.gz` (+ `.sig`).
+4. Unduh installer `*_x64-setup.exe` dari draft, tanda tangani: `npx tauri signer sign -f ~/.tauri/cat-skd-updater.key -p "" <setup.exe>`.
+5. Susun `latest.json` dengan `node scripts/updater-manifest.mjs --version 1.2.0 --notes-file catatan.md --windows
+   "<nama-aset-exe>=<setup.exe.sig>" --macos "<nama-aset-app.tar.gz>=<app.tar.gz.sig>"`.
+6. Lampirkan DMG, `*.app.tar.gz`, APK, dan `latest.json` ke draft, tulis catatan rilis, publish, lalu perbarui tautan
+   di bagian **Unduh Aplikasi**. Aplikasi terpasang membaca
+   `releases/latest/download/latest.json`, jadi pembaruan aktif begitu rilis dipublikasikan.
 
 ## Catatan & batasan
 
@@ -151,3 +170,5 @@ yang memvalidasi setiap soal (kategori, 5 opsi, bobot 0–5, gambar ada) lalu me
 - Kunci jawaban ikut terbundel di aplikasi (tidak ada server untuk menyembunyikannya).
 - Peringkat hanya membandingkan akun yang terdaftar di perangkat yang sama.
 - Menghapus aplikasi (atau data aplikasi di Android) menghapus seluruh akun dan nilai.
+- Memperbarui dari v1.0.0 ke v1.1.0 mengosongkan riwayat tryout dan progres latihan, karena seluruh paket soal diganti
+  (11 paket × 3 tingkat). Akun lokal tetap ada.

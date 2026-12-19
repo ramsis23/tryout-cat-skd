@@ -1,6 +1,6 @@
 [package]
 name = "cat-skd-standalone"
-version = "1.0.0"
+version = "1.1.0"
 description = "Simulasi CAT SKD CPNS 2026 offline"
 authors = ["Simulasi CAT SKD"]
 license = ""
@@ -25,3 +25,9 @@ tauri = { version = "2.13.1", features = [] }
 tauri-plugin-log = "2"
 tauri-plugin-sql = { version = "2", features = ["sqlite"] }
 tauri-plugin-opener = "2"
+
+# Pembaruan otomatis (Windows/macOS). Android tidak didukung plugin updater; di sana
+# aplikasi hanya menampilkan pemberitahuan versi baru dengan tautan APK.
+[target.'cfg(not(any(target_os = "android", target_os = "ios")))'.dependencies]
+tauri-plugin-updater = "2"
+tauri-plugin-process = "2"
