@@ -1,0 +1,522 @@
+{
+  "set": {
+    "slug": "tkp-jejaring-kerja",
+    "title": "TKP · Jejaring Kerja (Mudah)",
+    "description": "Membangun dan memelihara kolaborasi internal maupun eksternal.",
+    "free_count": 5,
+    "sort_order": 49,
+    "level": "mudah"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Anda staf dinas pariwisata yang ditunjuk memimpin persiapan festival kuliner kota. Festival itu melibatkan dinas perhubungan, dinas kesehatan, dan satpol PP, tetapi belum ada yang tahu tugasnya masing-masing.\nLangkah pertama Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengundang ketiga dinas rapat untuk menyepakati peran dan jadwal.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Menunggu arahan kepala dinas tentang siapa mengerjakan apa.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Mengirim surat berisi rencana festival dan meminta tanggapan tiap dinas.",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Mengerjakan sebagian besar persiapan sendiri agar tidak tertunda.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Menyusun pembagian tugas sendiri lalu mengirimkannya ke ketiga dinas.",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Kerja sama lintas dinas perlu diawali kesepakatan tentang peran dan jadwal. Rapat bersama membuat setiap dinas memahami tugasnya dan merasa ikut memiliki kegiatan, bukan sekadar menerima pembagian dari satu pihak. Urutan skor: A (5), C (4), E (3), B (2), D (1)."
+    },
+    {
+      "number": 2,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Anda staf Dinas Dukcapil yang sedang menyelesaikan pemutakhiran data bulanan dengan tenggat lusa. Bappeda meminta rekap jumlah penduduk per kelurahan untuk bahan laporan bupati.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyepakati pengiriman data seadanya sekarang dan melengkapinya nanti.",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Memintanya menunggu sampai pekerjaan Anda selesai tanpa tanggal pasti.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Menyepakati tanggal penyerahan yang realistis, lalu menepatinya.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Memintanya menghubungi rekan lain di bidang yang sama.",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "Menolak permintaan itu karena bukan bagian dari tugas pokok Anda.",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Jejaring kerja dibangun dengan responsif dan dapat dipercaya. Menyepakati waktu yang realistis lalu menepatinya membantu Bappeda tanpa mengorbankan tenggat pemutakhiran data yang sedang Anda kerjakan. Urutan skor: C (5), A (4), D (3), B (2), E (1)."
+    },
+    {
+      "number": 3,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Anda baru ditempatkan sebagai penyuluh pertanian di sebuah kecamatan. Program Anda membutuhkan dukungan kelompok tani, kepala desa, dan petugas pengairan yang belum Anda kenal.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menjalankan program dari kantor tanpa perlu mengenal mitra desa.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menunggu kesempatan berkenalan dalam rapat rutin di kecamatan.",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Menghubungi mereka hanya ketika muncul masalah di lapangan.",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Mendatangi mereka untuk berkenalan dan mendengar kebutuhannya.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Meminta daftar kontak dari penyuluh lama lalu mengirimi mereka pesan.",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Jejaring dibangun sejak awal dengan mengenal mitra secara langsung. Mendatangi dan mendengar kebutuhan mereka menumbuhkan kepercayaan sehingga program penyuluhan lebih mudah diterima petani. Urutan skor: D (5), E (4), B (3), C (2), A (1)."
+    },
+    {
+      "number": 4,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Dua guru yang ditugasi menyusun jadwal ujian sekolah berselisih tentang pembagian ruang, sehingga jadwal belum juga selesai. Ujian tinggal satu minggu lagi dan Anda wakil kepala sekolah bidang kurikulum.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta keduanya mengesampingkan perbedaan demi kepentingan siswa.",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Membiarkan keduanya menyelesaikan perselisihan itu tanpa campur tangan.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Mempertemukan keduanya untuk menyepakati satu jadwal bersama.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Langsung memakai usulan guru yang lebih senior di sekolah.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Menyepakati bahwa masing-masing menyusun jadwal kelasnya sendiri.",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Perselisihan yang menghambat kerja tim perlu diselesaikan lewat dialog. Mempertemukan kedua guru membuat mereka memahami alasan masing-masing dan menghasilkan jadwal yang disepakati bersama. Urutan skor: C (5), A (4), E (3), B (2), D (1)."
+    },
+    {
+      "number": 5,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Dinas lingkungan hidup tempat Anda bekerja ingin memetakan pencemaran sungai, tetapi tidak memiliki ahli kualitas air. Sebuah universitas negeri di kota Anda memiliki laboratorium dan dosen di bidang itu.\nTindakan Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mencari panduan pemetaan dari internet lalu mencobanya sendiri.",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Mengusulkan kerja sama resmi dengan universitas itu melalui dinas.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Menunda pemetaan sampai dinas mendapat formasi tenaga ahli sendiri.",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Meminta saran tidak resmi dari dosen yang Anda kenal secara pribadi.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Menjalankan pemetaan dengan alat seadanya tanpa tenaga ahli.",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Kerja sama resmi dengan perguruan tinggi memberi dinas akses pada keahlian yang dibutuhkan, dengan pembagian peran dan tanggung jawab yang jelas serta dapat dipertanggungjawabkan. Urutan skor: B (5), D (4), A (3), C (2), E (1)."
+    },
+    {
+      "number": 6,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Anda staf BPBD yang harus mengirim laporan kesiapsiagaan ke provinsi besok pagi. Data jumlah relawan dari PMI kabupaten belum juga dikirim, padahal sudah dijanjikan kemarin.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menelepon petugas PMI untuk menanyakan kendalanya.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Mengirim pesan pengingat resmi kepada PMI disertai batas waktunya.",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Mengirim laporan ke provinsi tanpa memuat data relawan PMI.",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Menyebut PMI sebagai penyebab keterlambatan dalam laporan itu.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Melaporkan keterlambatan data PMI itu kepada atasan Anda.",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Menghubungi langsung petugas PMI dan menanyakan kendalanya membuka jalan untuk mempercepat data sekaligus menjaga hubungan baik, lebih efektif daripada sekadar mengingatkan atau melapor ke atasan. Urutan skor: A (5), B (4), E (3), C (2), D (1)."
+    },
+    {
+      "number": 7,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Anda pegawai unit statistik sebuah kementerian yang sedang merancang survei kepuasan layanan. Ternyata unit humas juga menyiapkan survei serupa untuk responden yang sama pada bulan yang sama.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta atasan menghentikan survei humas karena unit Anda lebih ahli.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Mempercepat survei Anda agar lebih dulu sampai ke responden.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Melanjutkan survei masing-masing seperti yang telah direncanakan.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Memberi tahu unit humas tentang rencana survei unit Anda.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Mengajak unit humas menggabungkan kedua survei menjadi satu.",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Menggabungkan survei mencegah responden ditanya dua kali, menghemat anggaran, dan menghasilkan data yang lebih baik. Ini wujud sinergi antarunit dalam satu instansi. Urutan skor: E (5), D (4), C (3), B (2), A (1)."
+    },
+    {
+      "number": 8,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Dalam rapat tim promosi kesehatan puskesmas, seorang sanitarian muda jarang berbicara. Anda tahu ia pernah mengusulkan ide bagus tentang penyuluhan lewat video pendek. Anda ketua tim tersebut.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menunggu sampai ia berani berbicara atas kemauannya sendiri.",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Menanyakan pendapatnya secara pribadi setelah rapat selesai.",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Mengutamakan usulan dari anggota yang aktif berbicara saja.",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Menyampaikan ide video itu kepada peserta sebagai usulan Anda.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Memberinya kesempatan memaparkan idenya dalam rapat.",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Ketua tim perlu melibatkan semua anggota. Memberi kesempatan sanitarian itu memaparkan idenya di rapat menghargai kontribusinya dan membuat tim memperoleh gagasan yang bermanfaat. Urutan skor: E (5), B (4), A (3), C (2), D (1)."
+    },
+    {
+      "number": 9,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Pimpinan menunjuk Anda mewakili dinas perhubungan dalam forum antarkabupaten tentang trayek angkutan perdesaan. Anda belum pernah mengikuti forum tersebut.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hadir dan mendengarkan saja tanpa menyampaikan pandangan dinas.",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Hadir dan mencatat semua hasil forum untuk dilaporkan kepada pimpinan.",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Meminta rekan yang lebih berpengalaman untuk menggantikan Anda.",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Menyetujui semua usulan forum agar hubungan antardaerah tetap baik.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Menyiapkan data trayek dan sikap dinas sebelum menghadiri forum.",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Wakil instansi harus siap berdiskusi atas nama instansinya. Menyiapkan data dan sikap dinas sebelum forum membuat Anda dapat berperan aktif dan memperjuangkan kepentingan daerah secara tepat. Urutan skor: E (5), B (4), A (3), C (2), D (1)."
+    },
+    {
+      "number": 10,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Dalam rapat evaluasi program pembinaan di lembaga pemasyarakatan, perwakilan LSM pendamping warga binaan mengkritik minimnya pelatihan kerja. Anda mewakili lapas dalam rapat itu.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mencatat kritik itu untuk disampaikan kepada kepala lapas.",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Meminta LSM mengirim kritiknya secara tertulis ke lapas.",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Menjelaskan bahwa anggaran pelatihan berada di luar kendali lapas.",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Mengajak LSM merumuskan perbaikan program pelatihan kerja.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Membela program lapas dan menilai LSM kurang memahami kondisi.",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Kritik dari mitra adalah bahan perbaikan. Mengajak LSM merumuskan perbaikan bersama mengubah kritik menjadi kerja sama yang bermanfaat bagi pembinaan warga binaan. Urutan skor: D (5), A (4), B (3), C (2), E (1)."
+    },
+    {
+      "number": 11,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Kantor pajak tempat Anda bekerja dan Bapenda kabupaten sukses menggelar pekan layanan pajak terpadu. Dalam rapat evaluasi, kepala kantor memuji tim Anda tanpa menyebut peran Bapenda sama sekali.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyampaikan kepada kepala kantor bahwa Bapenda turut berperan.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Mengucapkan terima kasih langsung kepada tim Bapenda setelah rapat.",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Menganggap tim Anda memang paling berperan dalam kegiatan itu.",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Menerima pujian itu tanpa menambahkan apa pun dalam rapat.",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "Meminta tim tidak menyinggung peran Bapenda dalam laporan kegiatan.",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Mengakui peran mitra secara terbuka di depan pimpinan menjaga kepercayaan dan membuat kerja sama berikutnya lebih mudah. Keberhasilan bersama tidak diklaim sepihak. Urutan skor: A (5), B (4), D (3), C (2), E (1)."
+    },
+    {
+      "number": 12,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Kelurahan tempat Anda bertugas berhasil mempercepat layanan surat pengantar dengan antrean daring. Petugas dari kelurahan lain di kota yang sama meminta Anda berbagi pengalaman tersebut.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hanya menceritakan keberhasilan tanpa menyebut kendala yang ada.",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "Mengirim bahan paparan yang pernah dibuat tanpa penjelasan tambahan.",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Berbagi seperlunya karena pekerjaan Anda sendiri sedang banyak.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Berbagi cara kerja beserta kendala yang dialami secara terbuka.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Menolak berbagi agar kelurahan Anda tetap unggul dalam penilaian.",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Berbagi praktik baik secara terbuka, termasuk kendalanya, membantu kelurahan lain meniru dengan lebih sedikit kesalahan sehingga manfaatnya dirasakan lebih banyak warga. Urutan skor: D (5), B (4), C (3), A (2), E (1)."
+    },
+    {
+      "number": 13,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Anda bertugas di kepaniteraan pengadilan negeri dan menyusun laporan perkara bulanan bersama tiga rekan. Satu rekan belum menyerahkan bagiannya, padahal laporan harus dikirim lusa.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Melaporkannya kepada panitera tanpa berbicara dengannya dahulu.",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "Menanyakan kendalanya dan membantu mencari cara menyelesaikannya.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Mengingatkannya tentang tenggat yang telah disepakati bersama.",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Mengerjakan bagiannya sendiri tanpa membicarakannya dengan dia.",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "Mencoret namanya dari daftar penyusun laporan bulan ini.",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Memahami kendala rekan dan membantunya menjaga kekompakan tim sekaligus memastikan laporan selesai tepat waktu, lebih baik daripada sekadar mengingatkan atau langsung melapor. Urutan skor: B (5), C (4), D (3), A (2), E (1)."
+    },
+    {
+      "number": 14,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Anda staf kecamatan yang ingin menggelar pelatihan pengolahan sampah organik bagi kader PKK di sebuah desa. Kegiatan itu membutuhkan dukungan dana desa tahun depan.\nLangkah Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membatalkan rencana karena khawatir usulannya ditolak desa.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Berdialog dengan kepala desa agar kegiatan selaras dengan rencana desa.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Menjalankan pelatihan dengan dana seadanya tanpa melibatkan desa.",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Menyusun proposal lengkap dan mengirimkannya ke kantor desa.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Meminta camat yang menghubungi kepala desa untuk Anda.",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Program yang disusun lewat dialog dengan pemerintah desa lebih mungkin masuk rencana dan anggaran desa karena sesuai kebutuhan warganya. Urutan skor: B (5), D (4), E (3), C (2), A (1)."
+    },
+    {
+      "number": 15,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Tim BPKAD menyusun laporan realisasi bantuan bersama dinas sosial, tetapi kedua pihak memakai format tabel yang berbeda. Akibatnya data sulit digabungkan menjelang tenggat laporan.\nSikap Anda sebagai anggota tim BPKAD adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyesuaikan data tim Anda dengan format milik dinas sosial.",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Meminta dinas sosial menyesuaikan diri dengan format BPKAD.",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Mengusulkan satu format tabel bersama yang disepakati kedua pihak.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Menyusun laporan terpisah untuk masing-masing instansi saja.",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengubah sendiri angka dinas sosial agar cocok dengan tabel Anda.",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Format bersama yang disepakati kedua pihak memudahkan penggabungan data, mencegah salah hitung, dan dapat dipakai lagi untuk laporan berikutnya. Urutan skor: C (5), A (4), B (3), D (2), E (1)."
+    }
+  ]
+}

@@ -70,6 +70,9 @@ const MIGRATIONS: string[][] = [
       PRIMARY KEY (user_id, slug, number)
     )`,
   ],
+  // v2 (rilis 1.1.0): bank soal kini 3 tingkat per paket dengan ID paket & slug latihan baru.
+  // Riwayat lama merujuk soal yang sudah tidak ada, jadi dihapus; akun tetap dipertahankan.
+  [`DELETE FROM exam_sessions`, `DELETE FROM exam_results`, `DELETE FROM practice_answers`],
 ];
 
 async function migrate(db: Db) {

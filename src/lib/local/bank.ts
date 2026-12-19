@@ -1,5 +1,5 @@
 // Bank soal yang dibundel ke aplikasi (public/bank, dibuat scripts/build-bank.mjs).
-import type { Category } from "../types";
+import type { Category, Level } from "../types";
 
 export interface BankOption {
   key: string;
@@ -25,10 +25,16 @@ export interface BankPackage {
   duration_seconds: number;
   question_count: number;
   sort_order: number;
+  /** Nomor paket 1–11 (tiga tingkat per nomor). */
+  number: number;
+  level: Level;
 }
 
 export interface BankPracticeSet {
+  /** <materi>-<tingkat>, mis. "tkp-tik-tinggi". */
   slug: string;
+  materi: string;
+  level: Level;
   category: Category;
   title: string;
   description: string | null;

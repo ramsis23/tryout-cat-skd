@@ -1,0 +1,692 @@
+{
+  "set": {
+    "slug": "tkp-tik",
+    "title": "TKP · Adaptasi Teknologi Informasi dan Komunikasi (Menengah)",
+    "description": "Menyesuaikan diri dan memanfaatkan TIK secara bijak serta etis.",
+    "free_count": 5,
+    "sort_order": 56,
+    "level": "menengah"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Anda staf pelayanan di kantor kecamatan. Mulai bulan ini warga wajib mengambil nomor antrean melalui aplikasi daring. Pagi ini enam warga lanjut usia datang tanpa ponsel pintar dan tidak bisa mengambil nomor, sementara kepala seksi berpesan agar aturan antrean daring ditegakkan tanpa pengecualian. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mengambilkan nomor antrean lewat komputer loket sesuai urutan kedatangan mereka",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "melayani mereka langsung di loket mendahului warga yang sudah memegang nomor antrean",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "meminta mereka kembali besok bersama anggota keluarga yang memiliki ponsel pintar",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "meminta kepala seksi memberi pengecualian khusus bagi warga lanjut usia untuk hari ini",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "menunjukkan cara memasang aplikasi antrean di ponsel keluarga yang mengantar mereka",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Mengambilkan nomor melalui komputer loket tetap menjalankan aturan antrean daring sekaligus melayani warga yang tidak memiliki ponsel. Meminta pengecualian kepada kepala seksi memang sopan, tetapi menunda layanan dan tidak menyelesaikan masalah untuk hari berikutnya. Mendahulukan mereka di loket terasa peduli, tetapi tidak adil bagi warga yang sudah mengantre. Urutan skor: A (5), D (4), E (3), C (2), B (1)."
+    },
+    {
+      "number": 2,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Alat pemindai sidik jari untuk perekaman KTP-el di kantor Dukcapil kabupaten tempat Anda bekerja rusak sejak kemarin. Teknisi penyedia baru bisa datang tiga hari lagi, padahal puluhan pelajar dijadwalkan merekam data minggu ini untuk pendaftaran sekolah lanjutan. Seorang rekan menemukan video di internet tentang cara memasang ulang perangkat lunak alat itu dan ingin mencobanya. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mengumumkan penundaan perekaman kepada sekolah dan meminta pelajar datang tiga hari lagi",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "menunggu teknisi penyedia datang sesuai jadwal tanpa menghubungi pihak sekolah lebih dulu",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "membiarkan rekan memasang ulang perangkat lunak alat itu sesuai video agar cepat pulih",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "mengusulkan kepada atasan pengalihan perekaman sementara ke kecamatan yang alatnya berfungsi",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "meminta pelajar mencari sendiri tempat perekaman lain di kecamatan atau kabupaten tetangga",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Mengalihkan perekaman ke lokasi yang alatnya berfungsi menjaga layanan tetap berjalan tanpa mengutak-atik perangkat negara. Mengumumkan penundaan sudah jujur kepada sekolah, tetapi pelajar tetap kehilangan waktu. Membiarkan rekan memasang ulang perangkat lunak dari video internet melampaui kewenangan dan berisiko merusak alat serta data biometrik. Urutan skor: D (5), A (4), B (3), E (2), C (1)."
+    },
+    {
+      "number": 3,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Anda analis laboratorium di puskesmas yang mengirim hasil pemeriksaan ke dokter melalui sistem informasi puskesmas. Siang ini sistem melambat, dan seorang dokter meminta Anda memotret hasil tes HIV seorang pasien lalu mengirimnya ke WhatsApp pribadinya karena pasien sudah lama menunggu. Tindakan Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "memotret hasil tes dan mengirimnya ke WhatsApp dokter karena pasien sudah menunggu",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "meminta pasien sendiri mengambil hasil tes di laboratorium lalu membawanya ke dokter",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "meminta dokter menunggu sampai sistem kembali normal sebelum hasil dikirimkan",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "mengirim hasil melalui sistem meski lambat lalu memberi tahu dokter lewat telepon",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "mengantarkan lembar hasil tes itu langsung ke ruang dokter di dalam amplop tertutup",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Hasil tes HIV adalah data kesehatan yang sangat sensitif. Mengantarkannya dalam amplop tertutup cepat sekaligus menjaga kerahasiaan. Mengirim lewat sistem tetap patuh aturan, tetapi pasien masih menunggu lama. Mengirim foto ke WhatsApp pribadi memang cepat, tetapi membuat data pasien tersimpan di luar sistem resmi yang aman. Urutan skor: E (5), D (4), C (3), B (2), A (1)."
+    },
+    {
+      "number": 4,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Anda guru di sebuah SD negeri sekaligus koordinator pembelajaran digital. Seorang rekan guru ingin memakai aplikasi kuis gratis buatan luar negeri yang disukai siswa. Untuk mendaftarkan kelas, aplikasi itu meminta nama lengkap, tanggal lahir, dan foto wajah setiap siswa, sedangkan ujian tengah semester tinggal seminggu lagi. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "meminta izin tertulis orang tua sebelum data siswa didaftarkan ke aplikasi itu",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "mengizinkan pendaftaran karena aplikasi itu sudah dipakai banyak sekolah lain",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "menyarankan rekan memakai kuis kertas seperti biasa sampai ujian selesai",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "menyerahkan keputusan kepada rekan karena kelas itu menjadi tanggung jawabnya",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "membantu rekan mencari aplikasi kuis yang tidak meminta data pribadi siswa",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Data pribadi anak, terutama foto wajah, perlu perlindungan ekstra menurut UU 27/2022. Memilih aplikasi yang tidak meminta data pribadi tetap mendukung pembelajaran digital tanpa risiko. Izin orang tua lebih baik daripada tanpa izin, tetapi data tetap berpindah ke pihak asing. Kembali ke kuis kertas aman, tetapi menghambat adaptasi teknologi. Urutan skor: E (5), A (4), C (3), D (2), B (1)."
+    },
+    {
+      "number": 5,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Anda petugas layanan di kantor pelayanan pajak yang baru beralih ke sistem administrasi perpajakan daring yang baru. Seorang wajib pajak lanjut usia kesulitan melaporkan SPT dan menyodorkan ponselnya sambil menyebutkan kata sandinya agar Anda mengisikan laporan itu. Antrean di belakangnya masih panjang. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "memberikan buku panduan pengisian SPT agar ia mempelajarinya di rumah",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "menuliskan langkah pengisian di kertas lalu memintanya mencoba di kursi tunggu",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "memandu wajib pajak mengisi sendiri laporannya di ponsel secara bertahap",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "meminta ia kembali lain hari bersama anak atau kerabat yang paham teknologi",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "mengisikan laporan itu dengan kata sandinya agar antrean cepat bergerak",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Memandu wajib pajak mengisi sendiri menjaga kerahasiaan kata sandi dan membuatnya mampu melapor pada tahun berikutnya. Catatan langkah di kertas membantu, tetapi ia masih mungkin gagal tanpa pendampingan. Mengisikan laporan dengan kata sandinya mempercepat antrean, tetapi melanggar kerahasiaan akun dan membuat petugas ikut bertanggung jawab atas isi laporan. Urutan skor: C (5), B (4), A (3), D (2), E (1)."
+    },
+    {
+      "number": 6,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Anda petugas imigrasi di terminal kedatangan internasional. Siang ini dua gerbang otomatis berulang kali gagal mencocokkan wajah penumpang dengan paspornya sehingga antrean mengular. Seorang rekan mengusulkan agar fitur pencocokan wajah dimatikan sementara supaya penumpang cukup memindai paspor, sementara kepala seksi sedang mengikuti rapat. Tindakan Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menyetujui usul rekan mematikan pencocokan wajah agar penumpang cepat keluar",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "menunggu kepala seksi selesai rapat untuk berkoordinasi tentang langkah penanganan",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "meminta penumpang tetap mengantre di gerbang otomatis sambil mencoba berulang kali",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "membuka konter pemeriksaan manual tambahan untuk mengurai antrean penumpang",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "melaporkan gangguan gerbang otomatis ke tim TI lalu menunggu perbaikan selesai",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Konter manual mengurai antrean tanpa mengurangi pemeriksaan identitas. Melapor ke tim TI perlu, tetapi antrean tetap menumpuk selama menunggu perbaikan. Mematikan pencocokan wajah terlihat praktis, tetapi melemahkan pengawasan perlintasan orang dan melampaui kewenangan petugas. Urutan skor: D (5), E (4), C (3), B (2), A (1)."
+    },
+    {
+      "number": 7,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Anda petugas pusat pengendalian operasi BPBD. Pukul 02.00 sensor ketinggian air di hulu sungai mengirim status siaga, padahal hujan sudah reda sejak sore dan sensor itu pernah salah membaca karena tersangkut sampah. Prosedur tetap menyebutkan status siaga harus diteruskan ke perangkat desa di hilir paling lambat 15 menit. Tindakan Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "meneruskan status siaga ke desa hilir dalam batas 15 menit sesuai prosedur",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "mencatat status siaga di buku piket dan menunggu pembacaan sensor berikutnya",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "menelepon kepala pelaksana untuk meminta keputusan apakah status perlu diteruskan",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "menghubungi relawan di hulu untuk memastikan ketinggian air sebelum meneruskan status",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "menandai status itu sebagai galat sensor karena hujan sudah reda sejak sore",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Peringatan dini menyangkut keselamatan warga, sehingga prosedur 15 menit harus dipatuhi meskipun sensor pernah keliru. Memastikan ke relawan memang baik, tetapi bila dilakukan lebih dulu dapat membuat peringatan terlambat. Menganggapnya galat tanpa pemeriksaan mempertaruhkan nyawa warga di hilir. Urutan skor: A (5), D (4), B (3), C (2), E (1)."
+    },
+    {
+      "number": 8,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Anda staf pusat kendali lalu lintas dinas perhubungan kota yang mengelola puluhan kamera pengawas di persimpangan. Seorang warga datang membawa laporan polisi tentang tabrak lari dan meminta salinan rekaman satu persimpangan pada jam kejadian. Ia ingin rekaman dikirim ke ponselnya hari ini karena rekaman di sistem otomatis tertimpa setelah tujuh hari. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mengirim rekaman ke ponsel warga hari ini juga karena ia sudah membawa laporan polisi",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "mengamankan potongan rekaman jam kejadian agar tidak tertimpa, lalu memproses permohonannya",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "menjelaskan bahwa kamera itu hanya untuk memantau lalu lintas, bukan untuk kepentingan warga",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "menyarankan warga meminta penyidik perkaranya mengajukan permintaan rekaman secara resmi",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "mencatat permintaan warga dan berjanji menghubunginya bila atasan sudah memberi izin",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Rekaman yang hampir tertimpa perlu diamankan lebih dulu agar bukti tidak hilang, lalu diserahkan melalui jalur resmi. Mengarahkan ke penyidik sudah tepat secara prosedur, tetapi rekaman bisa terhapus sebelum permintaan datang. Mengirim langsung ke ponsel warga memang membantu, tetapi melewati prosedur dan berisiko menyebarkan rekaman orang lain. Urutan skor: B (5), D (4), E (3), C (2), A (1)."
+    },
+    {
+      "number": 9,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Anda pranata komputer di unit data sebuah kementerian yang akan merilis data terbuka jumlah penerima beasiswa per desa. Saat memeriksa tabel, Anda melihat beberapa desa hanya memiliki satu atau dua penerima, lengkap dengan jenis kelamin dan program studinya, sehingga identitas mereka mudah ditebak warga setempat. Rilis dijadwalkan lusa sesuai kalender publikasi. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "merilis tabel sesuai jadwal karena data itu sama sekali tidak memuat nama penerima",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "mengusulkan agar sel berjumlah kecil digabung ke tingkat kecamatan sebelum tabel dirilis",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "menghapus baris desa berjumlah kecil tanpa menuliskannya dalam catatan metodologi",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "mengusulkan rilis ditunda sampai ada pedoman resmi tentang sel berjumlah kecil",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "menyampaikan temuan itu kepada ketua tim lalu menunggu arahan sebelum hari rilis",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Penggabungan sel kecil adalah teknik umum untuk mencegah identitas tertebak sambil tetap menjaga jadwal rilis. Menyampaikan temuan kepada ketua tim benar, tetapi belum membawa solusi. Merilis apa adanya keliru karena data tanpa nama pun dapat mengungkap identitas bila jumlahnya sangat kecil. Urutan skor: B (5), E (4), D (3), C (2), A (1)."
+    },
+    {
+      "number": 10,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Lapas tempat Anda bertugas menyediakan layanan kunjungan daring melalui panggilan video bagi keluarga warga binaan. Karena hanya ada dua perangkat resmi, jadwal penuh hingga tiga minggu ke depan dan keluarga mulai mengeluh. Seorang rekan menawarkan ponsel pribadinya agar dipakai sebagai perangkat tambahan. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mengumumkan slot kunjungan yang tersedia secara terbuka agar keluarga dapat merencanakan",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "menerima tawaran rekan agar ponsel pribadinya dipakai untuk kunjungan tambahan",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "menyarankan keluarga beralih ke kunjungan tatap muka bila tidak sabar menunggu jadwal",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "menjelaskan kepada keluarga yang mengeluh bahwa jumlah perangkat resmi memang terbatas",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "mengusulkan perpanjangan jam layanan kunjungan daring dengan perangkat resmi yang ada",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Komunikasi warga binaan harus melalui perangkat resmi yang terpantau, sehingga menambah jam layanan adalah cara aman untuk menambah kapasitas. Mengumumkan slot membantu keluarga, tetapi tidak mengurangi antrean. Ponsel pribadi petugas terasa menolong, tetapi membuka celah komunikasi yang tidak terawasi di dalam lapas. Urutan skor: E (5), A (4), D (3), C (2), B (1)."
+    },
+    {
+      "number": 11,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Anda petugas meja layanan terpadu di pengadilan negeri yang menerima berkas perkara secara elektronik. Menjelang pukul 15.00, seorang advokat menelepon bahwa unggahan berkas jawabannya selalu gagal karena ukurannya melebihi batas, padahal tenggat penyerahan berakhir hari ini. Ia meminta berkas itu dikirim ke surel pribadi Anda untuk diunggahkan. Tindakan Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mencatat kendala unggah advokat lalu meneruskannya kepada panitera untuk dipertimbangkan",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "menerima berkas melalui surel pribadi Anda lalu mengunggahkannya atas nama advokat",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "memandu advokat memampatkan atau memecah berkas agar sesuai batas ukuran unggah di sistem",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "menyampaikan bahwa kendala unggah adalah tanggung jawab advokat sebagai pengguna terdaftar",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "menyarankan advokat datang langsung membawa berkas cetak sebelum jam layanan berakhir",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Memandu advokat menyesuaikan ukuran berkas menyelesaikan masalah di dalam sistem resmi sebelum tenggat. Meneruskan kendala kepada panitera benar secara prosedur, tetapi belum tentu selesai hari ini. Menerima berkas di surel pribadi memang membantu, tetapi membuat petugas bertindak atas nama pihak berperkara dan melanggar netralitas. Urutan skor: C (5), A (4), E (3), D (2), B (1)."
+    },
+    {
+      "number": 12,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Dinas lingkungan hidup meluncurkan aplikasi pelaporan tumpukan sampah liar yang mewajibkan foto bertanda lokasi. Sebulan berjalan, Anda menemukan banyak laporan memakai foto yang sama dari akun berbeda, diduga demi hadiah pulsa bagi pelapor terbanyak. Kepala bidang meminta jumlah laporan bulan ini segera dimasukkan ke bahan rapat pimpinan. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "meminta kepala bidang menunda rapat sampai semua laporan selesai diverifikasi di lapangan",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "menyajikan jumlah laporan yang lolos verifikasi beserta catatan dugaan laporan ganda",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "menyajikan seluruh laporan lalu menyampaikan dugaan duplikasi secara lisan di dalam rapat",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "menyerahkan data mentah kepada kepala bidang tanpa menyebut temuan laporan ganda",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "menghapus akun pelapor yang dicurigai dan membatalkan hadiahnya tanpa pemeriksaan",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Bahan rapat pimpinan harus akurat agar keputusan tidak salah arah. Menyajikan angka terverifikasi dengan catatan menjaga ketepatan sekaligus memenuhi tenggat. Menyampaikan dugaan secara lisan masih membuat angka di bahan tertulis menyesatkan, sedangkan menghapus akun tanpa pemeriksaan bertindak sepihak terhadap warga. Urutan skor: B (5), C (4), A (3), D (2), E (1)."
+    },
+    {
+      "number": 13,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Anda penyuluh pertanian yang wajib memasukkan titik koordinat lahan setiap petani ke aplikasi pendataan kementerian paling lambat akhir bulan. Sinyal di sebagian sawah sangat lemah sehingga aplikasi sering gagal menyimpan lokasi. Aplikasi itu sebenarnya punya mode luring yang belum pernah Anda coba, sementara rekan menyarankan agar koordinat diisi dari kantor berdasarkan perkiraan peta daring. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mencoba mode luring aplikasi di lahan lalu mengunggah datanya saat mendapat sinyal",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "mendatangi lahan pada pagi hari saat sinyal biasanya lebih baik untuk mengisi koordinat",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "menunggu perbaikan jaringan di desa sebelum melanjutkan pengisian koordinat lahan",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "melaporkan kendala sinyal kepada dinas dan meminta agar tenggat pengisian diperpanjang",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "mengisi koordinat dari kantor berdasarkan perkiraan peta daring agar tenggat terpenuhi",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Mode luring dibuat untuk wilayah bersinyal lemah, sehingga mempelajarinya adalah bentuk adaptasi yang menghasilkan data akurat tepat waktu. Datang pagi hari mungkin berhasil, tetapi bergantung pada keberuntungan sinyal. Mengisi koordinat perkiraan dari kantor memang cepat, tetapi menghasilkan data palsu yang merugikan petani. Urutan skor: A (5), B (4), D (3), C (2), E (1)."
+    },
+    {
+      "number": 14,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Anda staf promosi dinas pariwisata. Sebuah destinasi milik daerah mendapat puluhan ulasan bintang satu di platform peta daring karena loket tiket sempat tutup saat libur panjang. Kepala seksi meminta Anda mengajak teman dan keluarga memberi ulasan bintang lima agar peringkatnya naik sebelum musim liburan berikutnya. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mengajak teman dan keluarga memberi ulasan bintang lima sesuai permintaan kepala seksi",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "membiarkan ulasan itu karena peringkat destinasi akan pulih dengan sendirinya",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "membuat unggahan klarifikasi di akun media sosial dinas tentang penutupan loket tiket",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "membalas ulasan itu dari akun resmi pengelola dengan penjelasan dan langkah perbaikannya",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "meminta pengelola platform menghapus ulasan bintang satu karena merugikan daerah",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Ulasan negatif paling tepat dijawab di tempat ulasan itu muncul, secara jujur dan disertai perbaikan nyata. Klarifikasi di media sosial dinas benar, tetapi tidak terlihat oleh calon pengunjung yang membaca ulasan. Ulasan bintang lima dari kenalan adalah manipulasi informasi yang menyesatkan publik meskipun diminta atasan. Urutan skor: D (5), C (4), B (3), E (2), A (1)."
+    },
+    {
+      "number": 15,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Seorang rekan di kantor kelurahan panik karena kemarin memasang berkas APK berlabel \"Surat Tilang Elektronik\" yang diterimanya lewat WhatsApp. Sejak itu ponselnya mengirim pesan aneh ke banyak kontak. Di ponsel itu juga terpasang aplikasi layanan kelurahan dan surel kantor yang masih dalam keadaan masuk. Saran pertama yang paling tepat dari Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "membawa ponsel ke tempat servis besok agar diperiksa oleh teknisi yang paham",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "menghapus aplikasi palsu itu dari ponsel lalu memantau pesan yang terkirim keluar",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "memasang aplikasi antivirus gratis dari tautan yang beredar di grup kelurahan",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "memutus internet ponsel itu dan mengganti sandi akun kantor lewat komputer lain",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "mengabari semua kontaknya agar tidak membuka pesan yang dikirim dari nomornya",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. APK berbahaya dapat mencuri sandi dan kode verifikasi, sehingga koneksi perlu diputus dan sandi akun kantor diganti dari perangkat yang bersih. Menghapus aplikasi belum tentu membersihkan semua akses penyerang. Memasang antivirus dari tautan yang beredar justru mengulangi kesalahan yang sama. Urutan skor: D (5), B (4), E (3), A (2), C (1)."
+    },
+    {
+      "number": 16,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Anda staf tata usaha di kejaksaan negeri. Pagi ini Anda menemukan flashdisk berlabel \"Daftar Kenaikan Pangkat 2027\" tergeletak di ruang tunggu tamu. Beberapa rekan penasaran dan meminta Anda membukanya di komputer kantor untuk mencari tahu pemiliknya. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menyerahkan flashdisk itu ke pengelola TI tanpa mencolokkannya ke komputer",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "membuang flashdisk itu agar tidak menimbulkan masalah keamanan di kemudian hari",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "membukanya di komputer kantor bersama rekan agar pemiliknya cepat diketahui",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "menyimpan flashdisk itu di laci lalu mengumumkan di grup kantor ada barang temuan",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "menitipkan flashdisk itu kepada petugas keamanan sebagai barang temuan ruang tunggu",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Flashdisk tak dikenal dengan label menggoda adalah modus umum penyebaran perangkat lunak jahat. Menyerahkannya ke pengelola TI tanpa mencolokkannya memungkinkan pemeriksaan aman. Mengumumkan di grup kantor sopan, tetapi tidak menangani risiko keamanannya. Membukanya di komputer kantor dapat menginfeksi jaringan kejaksaan. Urutan skor: A (5), D (4), E (3), B (2), C (1)."
+    },
+    {
+      "number": 17,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Pemerintah provinsi mewajibkan semua dokumen kerja dinas pendidikan disimpan di penyimpanan awan resmi milik pemerintah daerah mulai bulan depan. Anda ketua tim pengelola beasiswa, dan sebagian anggota masih menyimpan berkas pendaftar di akun penyimpanan pribadi karena terbiasa. Seleksi beasiswa sedang berjalan dan anggota khawatir pemindahan berkas mengganggu pekerjaan. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "membiarkan berkas tetap di akun pribadi karena seleksi lebih penting daripada aturan",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "menunda pemindahan berkas sampai seleksi selesai meski melewati batas yang ditetapkan",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "mengirim edaran kewajiban penyimpanan resmi kepada anggota tanpa pendampingan teknis",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "meminta semua anggota memindahkan berkas sekaligus pada akhir pekan sebelum tenggat",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "menyusun jadwal pemindahan bertahap ke penyimpanan resmi tanpa menghentikan seleksi",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Pemindahan bertahap memenuhi kewajiban penyimpanan resmi tanpa mengganggu seleksi yang sedang berjalan. Memindahkan sekaligus pada akhir pekan tetap patuh, tetapi rawan berkas tertinggal atau rusak. Membiarkan berkas pendaftar di akun pribadi berisiko kebocoran data dan melanggar ketentuan instansi. Urutan skor: E (5), D (4), C (3), B (2), A (1)."
+    },
+    {
+      "number": 18,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Anda petugas pemungut retribusi di dinas yang mengelola pasar daerah. Pedagang membayar retribusi harian dengan memindai kode QR resmi yang ditempel di setiap kios. Pagi ini seorang pedagang mengeluh pembayarannya tercatat atas nama perorangan, dan Anda mendapati stiker kode QR di beberapa kios tampak ditimpa stiker lain yang mirip. Tindakan pertama Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mencabut semua kode QR di pasar dan menghentikan pembayaran nontunai seterusnya",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "meminta pedagang yang dirugikan mengurus sendiri pengembalian dananya ke bank",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "menutup stiker yang mencurigakan dan mengalihkan pembayaran ke karcis resmi sementara",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "memotret stiker yang mencurigakan lalu melaporkannya ke bank penerbit kode QR resmi",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "mengumumkan agar pedagang memeriksa nama penerima di layar sebelum membayar",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Langkah pertama adalah menghentikan kerugian yang sedang berlangsung, yaitu menutup stiker palsu dan memakai karcis resmi sementara. Melapor ke bank penerbit perlu, tetapi tidak segera menghentikan pembayaran ke rekening palsu. Menghentikan pembayaran nontunai selamanya berlebihan dan memundurkan layanan digital. Urutan skor: C (5), D (4), E (3), B (2), A (1)."
+    },
+    {
+      "number": 19,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Lisensi perangkat lunak statistik berbayar di dinas kesehatan habis dan tidak diperpanjang karena anggaran dialihkan. Unit Anda diminta beralih ke perangkat lunak sumber terbuka, padahal laporan surveilans penyakit harus terbit dua minggu lagi. Seorang rekan menawarkan salinan versi lama perangkat lunak berbayar yang sudah dibobol agar tim tidak perlu belajar dari awal. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "memakai salinan versi lama yang dibobol hanya sampai laporan surveilans terbit",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "meminta kepala bidang mengusulkan lagi perpanjangan lisensi pada perubahan anggaran tahun ini",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "mempelajari perangkat lunak sumber terbuka lewat pelatihan singkat dan contoh skrip",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "menyerahkan pengolahan data kepada rekan yang sudah mahir perangkat lunak baru itu",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "mengolah data surveilans dengan lembar kerja biasa meski analisisnya menjadi lebih terbatas",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Mempelajari perangkat lunak sumber terbuka adalah adaptasi yang legal dan berkelanjutan. Mengusulkan perpanjangan lisensi wajar, tetapi tidak menjawab tenggat dua minggu. Memakai perangkat lunak bajakan, meski sementara, melanggar hak cipta dan berisiko membawa perangkat lunak jahat ke komputer dinas. Urutan skor: C (5), B (4), E (3), D (2), A (1)."
+    },
+    {
+      "number": 20,
+      "category": "TKP",
+      "label": "TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Anda moderator rapat daring terbatas di unit kebijakan sebuah kementerian yang membahas rancangan peraturan yang belum boleh dipublikasikan. Beberapa menit setelah rapat dimulai, muncul peserta bernama \"Asisten Notulen AI\" dari akun mitra swasta yang otomatis merekam dan merangkum pembicaraan. Pimpinan rapat sedang memaparkan materi dan belum menyadarinya. Tindakan Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mengirim pesan kepada pimpinan rapat agar ia memutuskan nasib peserta otomatis itu",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "mengeluarkan asisten AI itu dari ruang rapat sesuai kewenangan moderator rapat",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "menunggu sesi tanya jawab untuk menanyakan siapa yang mengundang asisten AI itu",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "membiarkan asisten AI itu karena rangkumannya membantu menyusun notulen",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "mencatat kehadiran asisten AI itu dalam notulen tanpa mengambil tindakan apa pun",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Moderator berwenang mengatur peserta, dan bahan rapat terbatas tidak boleh terekam oleh layanan pihak luar. Mengeluarkan asisten AI segera menghentikan kebocoran. Mengirim pesan kepada pimpinan benar, tetapi rekaman terus berjalan selama menunggu. Membiarkannya karena terasa membantu justru menyerahkan isi rancangan kepada pihak swasta. Urutan skor: B (5), A (4), C (3), E (2), D (1)."
+    }
+  ]
+}

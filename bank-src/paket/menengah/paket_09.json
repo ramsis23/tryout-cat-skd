@@ -1,0 +1,3803 @@
+{
+  "package": {
+    "id": "f757121f-8b1b-4720-9cad-664a46b69633",
+    "title": "Tryout SKD CPNS 2026 - Paket 9 (Menengah)",
+    "description": "Tingkat Menengah: soal setara rata-rata SKD sesungguhnya, dengan kasus yang lebih panjang dan pengecoh yang mirip. Simulasi CAT SKD sesuai KepmenPANRB No. 674 Tahun 2026: 110 soal (TWK 30, TIU 35, TKP 45), durasi 100 menit, materi TWK (nasionalisme, integritas, bela negara, empat konsensus kebangsaan, bahasa Indonesia), TIU (verbal silogisme, penalaran induktif, analitis; numerik; figural), dan TKP. Nilai ambang batas kebutuhan umum: TWK 65, TIU 80, TKP 166. Semua soal disusun ulang (bukan soal asli BKN) mengikuti kisi-kisi SKD; label \"Model soal SKD 20XX\" menunjukkan tipe/pola soal yang tercatat muncul pada tahun tersebut menurut buku latihan dan tryout yang menjadi rujukan. Setiap soal dilengkapi pembahasan.",
+    "price": 10000,
+    "duration_seconds": 6000,
+    "is_active": true,
+    "sort_order": 26,
+    "number": 9,
+    "level": "menengah"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TWK",
+      "label": "Model soal SKD 2020 · TWK – Nasionalisme",
+      "question": "Dalam diskusi kelas, seorang mahasiswa mempertanyakan mengapa tanggal berdirinya Budi Utomo, 20 Mei 1908, yang diperingati sebagai Hari Kebangkitan Nasional, padahal organisasi itu awalnya bergerak di bidang pendidikan dan kebudayaan serta anggotanya terbatas pada kalangan priayi Jawa.\n\nArgumen yang paling tepat untuk menjawab keberatan mahasiswa tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Budi Utomo adalah partai politik pertama yang ikut serta dalam pemilihan anggota Volksraad",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Budi Utomo didirikan langsung oleh Soekarno dan Hatta ketika masih menempuh pendidikan di STOVIA",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Budi Utomo merupakan organisasi pertama yang anggotanya berasal dari seluruh suku bangsa di Hindia Belanda",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Budi Utomo sejak awal menuntut kemerdekaan penuh dari pemerintah kolonial Belanda secara terbuka",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Budi Utomo menjadi organisasi modern pertama sehingga menjadi model perjuangan berorganisasi",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Budi Utomo memang bersifat kedaerahan dan kultural pada awalnya, tetapi ia menjadi organisasi modern pertama yang memakai cara berorganisasi (pengurus, anggaran dasar, kongres). Cara perjuangan inilah yang kemudian ditiru organisasi pergerakan lain. Budi Utomo tidak menuntut kemerdekaan secara terbuka, bukan partai politik, dan didirikan oleh Soetomo bersama pelajar STOVIA atas gagasan dr. Wahidin Sudirohusodo."
+    },
+    {
+      "number": 2,
+      "category": "TWK",
+      "label": "Model soal SKD 2021 · TWK – Nasionalisme",
+      "question": "Konferensi Asia Afrika di Bandung pada 18–24 April 1955 menghasilkan Dasasila Bandung. Di tengah persaingan Blok Barat dan Blok Timur, keikutsertaan Indonesia sebagai salah satu negara pemrakarsa sejalan dengan prinsip politik luar negeri bebas aktif.\n\nMakna \"bebas aktif\" yang paling tepat tercermin dalam peran Indonesia pada konferensi tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "tidak memihak blok mana pun, tetapi aktif memperjuangkan perdamaian dunia",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "memihak blok yang memberi bantuan ekonomi terbesar asalkan kedaulatan nasional tetap terjaga",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "membentuk pakta pertahanan bersama negara Asia Afrika untuk menandingi kekuatan kedua blok",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "tidak terlibat dalam urusan internasional agar dapat memusatkan perhatian pada pembangunan dalam negeri",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "bebas menjalin hubungan dengan negara mana pun dan aktif mengirim pasukan ke wilayah konflik",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Politik bebas aktif berarti bebas menentukan sikap tanpa terikat blok mana pun, dan aktif ikut mewujudkan ketertiban dunia, perdamaian, serta penghapusan penjajahan. KAA tidak membentuk pakta militer; semangatnya justru solidaritas dan perdamaian. Sikap menjauh dari urusan internasional bertentangan dengan unsur \"aktif\"."
+    },
+    {
+      "number": 3,
+      "category": "TWK",
+      "label": "Model soal SKD 2022 · TWK – Nasionalisme",
+      "question": "Sebuah perusahaan minuman membuat iklan yang memakai melodi lagu Indonesia Raya dengan lirik yang diubah menjadi ajakan membeli produknya. Iklan itu ditayangkan menjelang peringatan HUT Kemerdekaan dan dianggap kreatif oleh sebagian warganet.\n\nBerdasarkan UU No. 24 Tahun 2009, penilaian yang tepat atas iklan tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "diperbolehkan, karena bertujuan menumbuhkan semangat kebangsaan menjelang HUT RI",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "dilarang, karena mengubah lagu kebangsaan untuk kepentingan komersial",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "diperbolehkan, selama perusahaan mencantumkan nama pencipta lagu dalam iklan",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "dilarang hanya bila iklan tersebut ditayangkan di luar wilayah negara Indonesia",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "diperbolehkan, asalkan durasi melodi yang dipakai tidak lebih dari satu bait lagu",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. UU No. 24 Tahun 2009 melarang setiap orang mengubah lagu kebangsaan dengan nada, irama, kata-kata, dan bentuk lain untuk kepentingan komersial. Niat \"menumbuhkan semangat kebangsaan\" atau pencantuman nama W.R. Supratman tidak menghapus larangan itu."
+    },
+    {
+      "number": 4,
+      "category": "TWK",
+      "label": "Model soal SKD 2021 · TWK – Nasionalisme",
+      "question": "Pada 1913 Soewardi Soerjaningrat menulis artikel \"Als ik een Nederlander was\" (Seandainya Aku Seorang Belanda) yang menyindir rencana perayaan seratus tahun kemerdekaan Belanda dari Prancis dengan memungut dana dari rakyat jajahan. Akibatnya, ia bersama dua rekannya di Indische Partij diasingkan ke Belanda.\n\nDua rekan Soewardi yang dimaksud adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tjipto Mangoenkoesoemo dan Raden Mas Soewardi Soerjaningrat",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "E.F.E. Douwes Dekker dan Ki Hadjar Dewantara",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Samanhudi dan Tjipto Mangoenkoesoemo",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Soetomo dan Gunawan Mangunkusumo",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "E.F.E. Douwes Dekker dan Tjipto Mangoenkoesoemo",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Indische Partij (1912) didirikan oleh Tiga Serangkai: E.F.E. Douwes Dekker, Tjipto Mangoenkoesoemo, dan Soewardi Soerjaningrat. Ketiganya diasingkan ke Belanda setelah tulisan Soewardi dan dukungan kedua rekannya. Ki Hadjar Dewantara adalah nama Soewardi sendiri, sedangkan Samanhudi adalah pendiri Sarekat Dagang Islam."
+    },
+    {
+      "number": 5,
+      "category": "TWK",
+      "label": "Model soal SKD 2022 · TWK – Nasionalisme",
+      "question": "Butir ketiga Sumpah Pemuda 28 Oktober 1928 berbunyi \"menjunjung bahasa persatuan, bahasa Indonesia\", bukan \"berbahasa satu\". Seorang peneliti menilai pilihan kata itu penting bagi kebijakan bahasa daerah saat ini.\n\nKesimpulan yang paling tepat dari rumusan tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bahasa Indonesia dijunjung sebagai pemersatu tanpa meniadakan bahasa daerah",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Bahasa daerah ditetapkan sejajar dengan bahasa Indonesia sebagai bahasa negara",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Pemuda 1928 belum sepakat menjadikan bahasa Indonesia sebagai bahasa negara",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Bahasa daerah harus ditinggalkan agar bahasa Indonesia menjadi satu-satunya bahasa",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Bahasa Indonesia hanya dipakai dalam urusan resmi dan tidak untuk pergaulan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Kata \"menjunjung\" menempatkan bahasa Indonesia sebagai bahasa persatuan yang dihormati, tetapi tidak menuntut penghapusan bahasa daerah. Kedudukan bahasa negara baru ditetapkan kemudian dalam Pasal 36 UUD 1945, sementara bahasa daerah tetap dihormati dan dipelihara."
+    },
+    {
+      "number": 6,
+      "category": "TWK",
+      "label": "Model soal SKD 2023 · TWK – Nasionalisme",
+      "question": "Menjelang kompetisi olahraga internasional, sebagian pendukung tim nasional melontarkan ujaran merendahkan bangsa lawan di media sosial dan menyerukan boikot semua produk negara tersebut. Mereka menyebut sikapnya sebagai bukti cinta tanah air.\n\nAnalisis yang paling tepat atas sikap tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sikap itu wajar asalkan tidak dilakukan oleh aparatur sipil negara secara terbuka di media sosial",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Sikap itu wajar karena nasionalisme menuntut keyakinan bahwa bangsa sendiri paling unggul",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Sikap itu cenderung chauvinisme, bukan nasionalisme yang menghormati bangsa lain",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Sikap itu termasuk patriotisme karena dilakukan secara sukarela tanpa paksaan negara",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Sikap itu termasuk kosmopolitanisme karena peserta mengikuti kompetisi internasional",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Chauvinisme adalah cinta tanah air yang berlebihan sampai merendahkan bangsa lain. Nasionalisme Pancasila mencintai bangsa sendiri sambil menghormati bangsa lain sesuai sila kedua. Kosmopolitanisme justru menganggap diri warga dunia sehingga tidak relevan dengan kasus ini."
+    },
+    {
+      "number": 7,
+      "category": "TWK",
+      "label": "Model soal SKD 2024 · TWK – Integritas",
+      "question": "Komite etik sebuah kementerian menyusun poster kampanye berisi tiga nilai dari sembilan nilai antikorupsi yang dirumuskan KPK. Desainer mengusulkan beberapa kombinasi, tetapi hanya satu kombinasi yang ketiga nilainya benar-benar termasuk sembilan nilai tersebut.\n\nKombinasi yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "kerja keras, hemat, tanggung jawab",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "sederhana, mandiri, adil",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "jujur, loyal, disiplin",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "religius, jujur, mandiri",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "peduli, tegas, berani",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Sembilan nilai antikorupsi KPK: jujur, peduli, mandiri, disiplin, tanggung jawab, kerja keras, sederhana, berani, dan adil. Loyal, tegas, hemat, dan religius bukan bagian dari sembilan nilai itu meskipun bernilai baik, sehingga hanya kombinasi sederhana, mandiri, adil yang seluruhnya tepat."
+    },
+    {
+      "number": 8,
+      "category": "TWK",
+      "label": "Model soal SKD 2021 · TWK – Integritas",
+      "question": "Rudi adalah pejabat pembuat komitmen (PPK) pengadaan alat laboratorium di dinasnya. Saat dokumen penawaran dibuka, ia mendapati salah satu peserta tender adalah perusahaan milik adik iparnya. Rudi yakin dapat tetap bersikap objektif.\n\nTindakan Rudi yang paling sesuai dengan prinsip pencegahan benturan kepentingan adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menyatakan hubungan keluarga itu kepada atasan dan menarik diri dari proses tender tersebut",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "merahasiakan hubungan itu selama harga penawaran perusahaan adik iparnya paling murah",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "tetap memproses tender tetapi memberi nilai lebih rendah kepada perusahaan milik adik iparnya",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "tetap memproses tender sendiri karena hubungan ipar tidak termasuk keluarga sedarah",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "meminta adik iparnya mundur dari tender agar proses pengadaan tetap berjalan tanpa hambatan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Benturan kepentingan terjadi ketika kepentingan pribadi berpotensi memengaruhi keputusan jabatan. Langkah yang benar adalah mengungkapkannya dan menarik diri dari keputusan. Menekan peserta mundur atau sengaja menurunkan nilainya juga mencederai persaingan sehat, sedangkan merahasiakannya melanggar etika pengadaan."
+    },
+    {
+      "number": 9,
+      "category": "TWK",
+      "label": "Model soal SKD 2022 · TWK – Integritas",
+      "question": "Dalam perkara korupsi dana hibah, seorang bendahara yang ikut terlibat bersedia mengakui perbuatannya, mengembalikan uang yang ia terima, dan memberikan keterangan yang membantu penyidik mengungkap peran kepala dinas sebagai otak perbuatan.\n\nKedudukan bendahara tersebut paling tepat disebut ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "saksi pelaku yang bekerja sama (justice collaborator)",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "saksi ahli yang ditunjuk oleh penyidik",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "pelapor tindak pidana yang dilindungi (whistleblower)",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "saksi mahkota yang otomatis dibebaskan dari segala tuntutan",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "korban tindak pidana yang dilindungi LPSK",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Justice collaborator adalah pelaku yang bukan pelaku utama, mengakui perbuatannya, dan bersedia membantu mengungkap pelaku lain; ia dapat memperoleh penanganan khusus atau keringanan. Whistleblower adalah pelapor yang tidak terlibat dalam kejahatan tersebut, sedangkan saksi ahli memberi keterangan berdasarkan keahlian."
+    },
+    {
+      "number": 10,
+      "category": "TWK",
+      "label": "Model soal SKD 2021 · TWK – Integritas",
+      "question": "Sepekan setelah membantu proses perizinan, Wulan, seorang ASN, menerima kiriman parsel berisi barang elektronik dari pemohon dengan kartu ucapan terima kasih. Wulan tidak meminta apa pun dan khawatir pemohon tersinggung jika parsel dikembalikan.\n\nMenurut UU Pemberantasan Tindak Pidana Korupsi, langkah Wulan agar tidak dianggap menerima suap adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menyimpan parsel dan melaporkannya bila nilainya melebihi satu tahun gaji",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "mengembalikan parsel melalui kurir tanpa mencatat atau melaporkannya ke mana pun",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "melaporkan penerimaan itu kepada KPK paling lambat 30 hari kerja sejak diterima",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "membagikan isi parsel kepada seluruh rekan satu tim agar tidak dinikmati sendiri",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "menerima parsel karena diberikan setelah layanan selesai dan tanpa permintaan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Pasal 12C UU No. 20 Tahun 2001 menyatakan gratifikasi tidak dianggap suap bila dilaporkan kepada KPK paling lambat 30 hari kerja sejak diterima. Pemberian yang berkaitan dengan jabatan tetap merupakan gratifikasi walaupun diberikan setelah layanan selesai. Membagikannya ke rekan tidak menghapus kewajiban melapor."
+    },
+    {
+      "number": 11,
+      "category": "TWK",
+      "label": "Model soal SKD 2022 · TWK – Integritas",
+      "question": "Menjelang pilkada, Hendra, seorang analis kebijakan berstatus ASN, membagikan ulang unggahan kampanye salah satu pasangan calon di akun media sosial pribadinya. Ia berdalih akun itu bukan akun kantor dan unggahan dibuat di luar jam kerja.\n\nPenilaian yang paling tepat atas perbuatan Hendra adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tetap melanggar asas netralitas ASN karena menunjukkan keberpihakan politik",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Melanggar hanya apabila pasangan calon tersebut kemudian memenangi pilkada",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Tidak melanggar karena dilakukan di akun pribadi dan di luar jam kerja",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Tidak melanggar karena hak politik ASN dijamin penuh seperti warga negara lainnya",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Tidak melanggar selama Hendra tidak memberi komentar pada unggahan itu",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Asas netralitas mengharuskan ASN tidak berpihak dari segala bentuk pengaruh dan kepentingan politik. Membagikan ulang materi kampanye menunjukkan keberpihakan, di akun pribadi maupun di luar jam kerja. ASN tetap memiliki hak pilih, tetapi tidak boleh menunjukkan dukungan politik secara terbuka."
+    },
+    {
+      "number": 12,
+      "category": "TWK",
+      "label": "Model soal SKD 2023 · TWK – Integritas",
+      "question": "Seorang pegawai sering memakai printer dan kertas kantor untuk mencetak tugas sekolah anaknya dalam jumlah besar. Ia menganggap hal itu sepele karena kantor tidak pernah kekurangan kertas.\n\nNilai dasar ASN BerAKHLAK yang paling dilanggar oleh pegawai tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Loyal",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Akuntabel",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Kompeten",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Adaptif",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Kolaboratif",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Panduan perilaku Akuntabel antara lain menggunakan kekayaan dan barang milik negara secara bertanggung jawab, efektif, dan efisien. Memakai fasilitas kantor untuk keperluan pribadi bertentangan dengan nilai itu. Kompeten berkaitan dengan peningkatan kemampuan, sedangkan Kolaboratif berkaitan dengan kerja sama yang sinergis."
+    },
+    {
+      "number": 13,
+      "category": "TWK",
+      "label": "Model soal SKD 2024 · TWK – Bela Negara",
+      "question": "Perhatikan dua ketentuan UUD NRI 1945 berikut.\n(a) Pasal 27 ayat (3)\n(b) Pasal 30 ayat (1)\n\nPernyataan yang tepat mengenai isi kedua pasal tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "(a) mengatur hak dan kewajiban usaha pertahanan dan keamanan negara, (b) hak dan kewajiban upaya pembelaan negara",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "(a) mengatur hak dan kewajiban bela negara, (b) mengatur TNI dan Polri sebagai kekuatan utama",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "(a) mengatur hak dan kewajiban upaya pembelaan negara, (b) hak dan kewajiban usaha pertahanan dan keamanan negara",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "(a) mengatur hak atas pekerjaan yang layak, (b) mengatur sistem pertahanan rakyat semesta",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "(a) mengatur kewajiban membayar pajak, (b) mengatur kewajiban ikut serta dalam pembelaan negara",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Pasal 27 ayat (3): setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara. Pasal 30 ayat (1): tiap-tiap warga negara berhak dan wajib ikut serta dalam usaha pertahanan dan keamanan negara. Ketentuan TNI dan Polri sebagai kekuatan utama terdapat dalam Pasal 30 ayat (2)."
+    },
+    {
+      "number": 14,
+      "category": "TWK",
+      "label": "Model soal SKD 2025 · TWK – Bela Negara",
+      "question": "Setelah banjir bandang melanda sebuah kabupaten, pemuda karang taruna yang sebelumnya dilatih pertolongan pertama segera membantu evakuasi lansia, mendirikan dapur umum, dan menyaring kabar bohong tentang bendungan jebol yang beredar di grup percakapan warga.\n\nAnalisis yang paling tepat atas peristiwa tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bencana alam termasuk ancaman militer karena penanganannya melibatkan prajurit TNI",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Bencana alam termasuk ancaman nonmiliter, dan tindakan para pemuda itu merupakan wujud bela negara",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Tindakan pemuda itu baru dapat disebut bela negara jika mereka telah tergabung dalam komponen cadangan",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Bencana alam bukan ancaman negara sehingga tindakan pemuda itu hanya kegiatan sosial biasa",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Bencana alam termasuk ancaman hibrida karena disertai beredarnya kabar bohong di tengah masyarakat",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Ancaman nonmiliter mencakup ancaman berdimensi keselamatan umum, termasuk bencana alam. Bela negara tidak terbatas pada keikutsertaan dalam komponen cadangan; aksi kemanusiaan dan melawan hoaks saat bencana termasuk wujudnya. Hoaks yang menyertai bencana tidak otomatis menjadikannya ancaman hibrida."
+    },
+    {
+      "number": 15,
+      "category": "TWK",
+      "label": "Model soal SKD 2020 · TWK – Bela Negara",
+      "question": "Dalam konsep ketahanan nasional, astagatra terdiri atas trigatra (aspek alamiah) dan pancagatra (aspek sosial). Sebuah kajian ketahanan provinsi kepulauan membahas jumlah penduduk, kemiskinan, kerukunan antarumat beragama, dan potensi perikanan.\n\nPengelompokan berikut yang TIDAK tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "kemiskinan berkaitan dengan gatra ekonomi",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "kerukunan antarumat beragama termasuk trigatra",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "jumlah penduduk termasuk trigatra",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "letak geografis provinsi kepulauan itu termasuk trigatra",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "potensi perikanan termasuk trigatra",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Trigatra terdiri atas geografi, kependudukan (demografi), dan sumber kekayaan alam. Pancagatra terdiri atas ideologi, politik, ekonomi, sosial budaya, serta pertahanan dan keamanan. Kerukunan antarumat beragama termasuk gatra sosial budaya (pancagatra), bukan trigatra."
+    },
+    {
+      "number": 16,
+      "category": "TWK",
+      "label": "Model soal SKD 2021 · TWK – Bela Negara",
+      "question": "Sebuah negara pesaing dalam sengketa perbatasan melakukan serangan siber terhadap sistem kelistrikan Indonesia, menyebarkan disinformasi untuk memecah belah warga di wilayah sengketa, dan pada saat yang sama mengerahkan kapal perang ke dekat garis batas laut.\n\nBentuk ancaman yang paling tepat untuk menggambarkan situasi tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "ancaman dimensi teknologi",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "ancaman hibrida",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "ancaman ideologi",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "ancaman nonmiliter",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "ancaman militer",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Ancaman hibrida adalah ancaman yang memadukan unsur militer dan nonmiliter secara bersamaan. Serangan siber dan disinformasi (nonmiliter) yang disertai pengerahan kapal perang (militer) menunjukkan kombinasi tersebut, sehingga istilah militer atau nonmiliter saja tidak cukup."
+    },
+    {
+      "number": 17,
+      "category": "TWK",
+      "label": "Model soal SKD 2022 · TWK – Bela Negara",
+      "question": "Fajar, seorang ASN berusia 30 tahun di dinas kesehatan, tertarik menjadi anggota komponen cadangan. Rekan kerjanya berpendapat bahwa sebagai ASN, Fajar otomatis akan ditunjuk tanpa perlu mendaftar.\n\nBerdasarkan UU No. 23 Tahun 2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara, pernyataan yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Komponen cadangan merupakan kekuatan utama pertahanan negara menggantikan TNI",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Seluruh ASN otomatis menjadi komponen cadangan begitu diangkat sebagai pegawai",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Keanggotaan komponen cadangan bersifat sukarela melalui pendaftaran dan seleksi",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Anggota komponen cadangan berstatus prajurit TNI aktif selama masa pengabdian",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Komponen cadangan hanya terbuka bagi purnawirawan TNI dan Polri yang masih sehat jasmani",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Pendaftaran komponen cadangan bersifat sukarela, disertai seleksi dan pelatihan dasar kemiliteran. Komponen utama pertahanan negara adalah TNI, sedangkan komponen cadangan disiapkan untuk memperbesar dan memperkuat komponen utama. Anggotanya hanya berstatus militer saat masa aktif dalam pelatihan atau mobilisasi."
+    },
+    {
+      "number": 18,
+      "category": "TWK",
+      "label": "Model soal SKD 2023 · TWK – Bela Negara",
+      "question": "Seorang pranata komputer di kementerian menolak memasang aplikasi bajakan di komputer kantor, rutin memperbarui sistem keamanan, dan melatih rekan-rekannya mengenali surel phishing.\n\nPerilaku tersebut paling tepat dipandang sebagai ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "bentuk kewajiban militer yang dibebankan kepada setiap ASN",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "tugas teknis rutin pranata komputer yang tidak berkaitan dengan bela negara",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "upaya pertahanan yang seharusnya hanya dilakukan oleh TNI",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "bela negara fisik karena melindungi aset negara secara langsung",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "bela negara nonfisik melalui profesi untuk menangkal ancaman siber",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Bela negara dapat diwujudkan secara nonfisik melalui pengabdian sesuai profesi. Menjaga keamanan sistem informasi instansi berarti ikut menangkal ancaman nonmiliter berdimensi teknologi seperti serangan siber, sehingga bukan sekadar tugas rutin dan bukan kewajiban militer."
+    },
+    {
+      "number": 19,
+      "category": "TWK",
+      "label": "Model soal SKD 2024 · TWK – Empat Konsensus Kebangsaan",
+      "question": "Perhatikan peristiwa berikut.\n(1) Soekarno menyampaikan pidato yang memperkenalkan istilah Pancasila dalam sidang BPUPKI.\n(2) PPKI mengesahkan UUD yang pembukaannya memuat rumusan Pancasila.\n(3) Panitia Sembilan menyepakati rancangan pembukaan yang dikenal sebagai Piagam Jakarta.\n\nPasangan urutan dan tanggal yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "(1) 29 Mei 1945 → (3) 22 Juni 1945 → (2) 17 Agustus 1945",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "(3) 1 Juni 1945 → (1) 22 Juni 1945 → (2) 18 Agustus 1945",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "(1) 1 Juni 1945 → (2) 22 Juni 1945 → (3) 18 Agustus 1945",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "(1) 1 Juni 1945 → (3) 22 Juni 1945 → (2) 18 Agustus 1945",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "(1) 1 Juni 1945 → (3) 10 Juli 1945 → (2) 18 Agustus 1945",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Soekarno berpidato pada 1 Juni 1945 (kini Hari Lahir Pancasila), Panitia Sembilan merumuskan Piagam Jakarta pada 22 Juni 1945, dan PPKI mengesahkan UUD beserta pembukaannya pada 18 Agustus 1945. Tanggal 29 Mei 1945 adalah hari pertama sidang BPUPKI."
+    },
+    {
+      "number": 20,
+      "category": "TWK",
+      "label": "Model soal SKD 2021 · TWK – Empat Konsensus Kebangsaan",
+      "question": "Sebuah kabupaten berencana menerbitkan peraturan daerah yang mengatur tata cara peribadatan suatu agama dan membentuk satuan pengamanan perbatasan sendiri. Bupati beralasan bahwa Pasal 18 ayat (5) UUD NRI 1945 memberi daerah otonomi seluas-luasnya.\n\nPenilaian yang paling tepat atas rencana tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tidak tepat, karena daerah kabupaten tidak berwenang menetapkan peraturan daerah apa pun",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Tepat, selama perda tersebut disetujui DPRD dan tidak ditolak oleh masyarakat setempat",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Tepat, karena Pasal 18 ayat (5) memberi daerah kewenangan atas seluruh urusan pemerintahan tanpa kecuali",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Tepat, karena urusan agama dan keamanan termasuk urusan pemerintahan pilihan yang dapat diatur daerah",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Tidak tepat, karena otonomi seluas-luasnya tidak mencakup urusan yang menjadi kewenangan Pemerintah Pusat",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Pasal 18 ayat (5) berbunyi bahwa pemerintahan daerah menjalankan otonomi seluas-luasnya, kecuali urusan pemerintahan yang oleh undang-undang ditentukan sebagai urusan Pemerintah Pusat. Agama dan pertahanan termasuk urusan absolut pusat. Daerah tetap berhak menetapkan perda sesuai Pasal 18 ayat (6)."
+    },
+    {
+      "number": 21,
+      "category": "TWK",
+      "label": "Model soal SKD 2023 · TWK – Empat Konsensus Kebangsaan",
+      "question": "Seorang investor mengajukan izin untuk menguasai seluruh mata air di sebuah kecamatan dan menjual airnya kepada warga dengan harga yang ditentukan sendiri, sehingga warga kehilangan akses air bersih secara cuma-cuma dari sumber tersebut.\n\nKetentuan UUD NRI 1945 yang paling langsung dapat dijadikan dasar untuk menilai izin tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pasal 34 ayat (1) tentang fakir miskin dan anak terlantar yang dipelihara oleh negara",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Pasal 33 ayat (1) tentang perekonomian yang disusun sebagai usaha bersama berdasar asas kekeluargaan",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Pasal 33 ayat (4) tentang demokrasi ekonomi dengan prinsip efisiensi berkeadilan dan berkelanjutan",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Pasal 33 ayat (3) tentang penguasaan bumi, air, dan kekayaan alam oleh negara",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Pasal 28H ayat (4) tentang hak milik pribadi yang tidak boleh diambil alih secara sewenang-wenang",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Pasal 33 ayat (3) menyatakan bumi dan air dan kekayaan alam yang terkandung di dalamnya dikuasai oleh negara dan dipergunakan untuk sebesar-besar kemakmuran rakyat. Ayat (1) dan (4) relevan dengan sistem ekonomi secara umum, tetapi kasus penguasaan sumber air paling langsung terkait ayat (3)."
+    },
+    {
+      "number": 22,
+      "category": "TWK",
+      "label": "Model soal SKD 2024 · TWK – Empat Konsensus Kebangsaan",
+      "question": "Dalam rapat dengar pendapat, sebuah kelompok mengusulkan agar Indonesia diubah menjadi negara federal melalui amendemen kelima UUD NRI 1945, dengan alasan bahwa semua pasal UUD dapat diubah oleh MPR.\n\nTanggapan yang paling tepat berdasarkan UUD NRI 1945 adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Usul itu tidak dapat diterima, karena UUD NRI 1945 sama sekali tidak dapat diamendemen",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Usul itu dapat diterima, karena Pasal 1 ayat (1) hanya menyebut Indonesia negara kesatuan",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Usul itu dapat diterima, asalkan diajukan sekurang-kurangnya oleh sepertiga anggota MPR",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Usul itu tidak dapat diterima, karena Pasal 37 ayat (5) melarang perubahan bentuk NKRI",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Usul itu dapat diterima, selama disetujui melalui referendum oleh seluruh rakyat Indonesia",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Pasal 37 ayat (5) menegaskan bahwa khusus mengenai bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan. Syarat sepertiga anggota MPR (Pasal 37 ayat (1)) berlaku untuk usul perubahan pasal lain. UUD tetap dapat diamendemen, kecuali bentuk negara kesatuan."
+    },
+    {
+      "number": 23,
+      "category": "TWK",
+      "label": "Model soal SKD 2025 · TWK – Empat Konsensus Kebangsaan",
+      "question": "Semboyan Bhinneka Tunggal Ika berasal dari Kakawin Sutasoma karya Mpu Tantular pada masa Majapahit. Dalam konteks aslinya, ungkapan itu menggambarkan kerukunan dua ajaran keagamaan yang berbeda tetapi hakikatnya satu.\n\nPenerapan semboyan tersebut yang paling tepat dalam kehidupan bernegara saat ini adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menghapus identitas kesukuan dan menggantinya dengan satu identitas nasional",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "menyeragamkan budaya daerah agar persatuan bangsa lebih mudah dicapai",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "mengutamakan kepentingan kelompok mayoritas demi stabilitas nasional",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "mengakui keberagaman sambil tetap mengutamakan persatuan bangsa",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "menjaga keberagaman dengan membatasi interaksi antarkelompok yang berbeda",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Bhinneka Tunggal Ika berarti berbeda-beda tetapi tetap satu. Keberagaman diakui dan dihargai, tetapi diikat oleh persatuan. Penyeragaman, penghapusan identitas suku, atau dominasi mayoritas bertentangan dengan makna semboyan, sedangkan membatasi interaksi justru melemahkan persatuan."
+    },
+    {
+      "number": 24,
+      "category": "TWK",
+      "label": "Model soal SKD 2024 · TWK – Empat Konsensus Kebangsaan",
+      "question": "Pasal 1 ayat (3) UUD NRI 1945 hasil amendemen menyatakan \"Negara Indonesia adalah negara hukum.\" Seorang kepala daerah menolak melaksanakan putusan pengadilan yang telah berkekuatan hukum tetap karena menurutnya putusan itu merugikan program pembangunan daerahnya.\n\nAnalisis yang paling tepat atas sikap kepala daerah tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sikap itu hanya bermasalah bila putusan pengadilan berasal dari Mahkamah Agung",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Sikap itu dapat dibenarkan karena kepala daerah dipilih langsung oleh rakyat",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Sikap itu dapat dibenarkan selama program pembangunan memberi manfaat bagi mayoritas",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Sikap itu bertentangan dengan prinsip negara hukum yang mewajibkan pejabat tunduk pada hukum",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Sikap itu sah karena otonomi daerah memberi kewenangan kepada kepala daerah menafsirkan putusan pengadilan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Salah satu ciri negara hukum adalah supremasi hukum: setiap penyelenggara negara wajib tunduk pada hukum, termasuk putusan pengadilan yang berkekuatan hukum tetap. Legitimasi pemilihan langsung atau manfaat pembangunan tidak membenarkan pengabaian putusan."
+    },
+    {
+      "number": 25,
+      "category": "TWK",
+      "label": "Model soal SKD 2024 · TWK – Bahasa Indonesia",
+      "question": "Perhatikan kalimat-kalimat berikut.\n(1) Rapat dipimpin oleh Kepala Dinas Kesehatan Provinsi Jawa Tengah.\n(2) Setiap Kepala Puskesmas wajib menyerahkan laporan bulanan.\n(3) Para peserta berasal dari Suku Sasak dan Suku Bugis.\n(4) Laporan itu wajib ditulis dalam Bahasa Indonesia yang baku.\n\nKalimat yang penulisan huruf kapitalnya sudah tepat menurut EYD Edisi V adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "(1) dan (2)",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "(2) dan (3)",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "(1) dan (4)",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "(3) dan (4)",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "(1) saja",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Huruf kapital dipakai pada nama jabatan yang diikuti nama instansi atau tempat, seperti Kepala Dinas Kesehatan Provinsi Jawa Tengah. Kalimat (2) memakai jabatan secara umum sehingga ditulis \"kepala puskesmas\". Kata \"suku\" ditulis dengan huruf kecil (suku Sasak), begitu pula kata \"bahasa\" pada nama bahasa (bahasa Indonesia)."
+    },
+    {
+      "number": 26,
+      "category": "TWK",
+      "label": "Model soal SKD 2020 · TWK – Bahasa Indonesia",
+      "question": "Sebuah naskah laporan analisis kebijakan perlu disunting agar seluruh kata serapannya baku.\n\nKalimat yang seluruh kata serapannya sudah baku adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hasil analisa menunjukkan kualitas praktik pencatatan di apotek masih rendah.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Hasil analisis menunjukkan kualitas praktik pencatatan di apotek masih rendah.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Hasil analisis menunjukkan kwalitas praktik pencatatan di apotek masih rendah.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Hasil analisis menunjukkan kualitas praktik pencatatan di apotik masih rendah.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Hasil analisis menunjukkan kualitas praktek pencatatan di apotek masih rendah.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Bentuk baku unsur serapan dalam kalimat tersebut adalah analisis (bukan analisa), kualitas (bukan kwalitas), praktik (bukan praktek), dan apotek (bukan apotik). Hanya satu kalimat yang memakai keempat bentuk baku tersebut."
+    },
+    {
+      "number": 27,
+      "category": "TWK",
+      "label": "Model soal SKD 2021 · TWK – Bahasa Indonesia",
+      "question": "(1) Badan Pusat Statistik mencatat persentase penduduk miskin turun dari tahun sebelumnya. (2) Penurunan itu terjadi di perkotaan maupun di perdesaan. (3) Program bantuan sosial tampaknya menjadi faktor paling menentukan dalam penurunan tersebut. (4) Pada periode yang sama, jumlah penerima bantuan pangan bertambah di 20 provinsi.\n\nKalimat yang berisi opini adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "kalimat (1) dan (4)",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "kalimat (2)",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "kalimat (3)",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "kalimat (4)",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "kalimat (1)",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Kalimat (3) memuat dugaan dan penilaian penulis yang ditandai kata \"tampaknya\" dan \"paling menentukan\", sehingga merupakan opini. Kalimat (1), (2), dan (4) berisi data yang dapat diperiksa kebenarannya sehingga tergolong fakta."
+    },
+    {
+      "number": 28,
+      "category": "TWK",
+      "label": "Model soal SKD 2024 · TWK – Bahasa Indonesia",
+      "question": "Seorang staf menulis kalimat berikut dalam nota dinas: \"Bagi seluruh pegawai yang belum mengisi survei kepuasan kerja diharapkan agar supaya segera mengisinya paling lambat hari Jumat.\"\n\nPerbaikan kalimat yang paling efektif adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bagi pegawai yang belum mengisi survei kepuasan kerja agar supaya mengisinya paling lambat pada hari Jumat.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Kepada seluruh pegawai yang belum mengisi survei diharapkan supaya mengisinya hari Jumat.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Pegawai yang belum mengisi survei kepuasan kerja diharapkan mengisinya paling lambat hari Jumat.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Seluruh pegawai-pegawai yang belum mengisi survei diharapkan agar mengisinya hari Jumat.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Bagi seluruh pegawai yang belum mengisi survei kepuasan kerja diharapkan segera mengisinya.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Kalimat asal tidak bersubjek karena diawali kata \"bagi\", dan memakai bentuk mubazir \"agar supaya\". Kalimat efektif menghilangkan \"bagi/kepada\" di awal kalimat, membuang kata mubazir, serta tidak menjamakkan dua kali (seluruh pegawai-pegawai)."
+    },
+    {
+      "number": 29,
+      "category": "TWK",
+      "label": "Model soal SKD 2020 · TWK – Bahasa Indonesia",
+      "question": "(1) Puskesmas di daerah terpencil menghadapi kekurangan tenaga kesehatan. (2) Banyak dokter muda enggan bertugas lama karena fasilitas penunjang terbatas. (3) Akses transportasi yang sulit juga membuat distribusi obat sering terlambat. (4) Pemerintah membangun gedung olahraga baru di ibu kota provinsi tahun lalu. (5) Akibatnya, mutu layanan kesehatan dasar di wilayah tersebut tertinggal.\n\nKalimat sumbang dalam paragraf tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "kalimat (2)",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "kalimat (5)",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "kalimat (4)",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "kalimat (1)",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "kalimat (3)",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Paragraf membahas kendala layanan kesehatan di daerah terpencil: kekurangan tenaga, fasilitas, distribusi obat, dan dampaknya. Kalimat (4) tentang pembangunan gedung olahraga tidak berhubungan dengan gagasan utama tersebut sehingga merusak kepaduan paragraf."
+    },
+    {
+      "number": 30,
+      "category": "TWK",
+      "label": "Model soal SKD 2021 · TWK – Bahasa Indonesia",
+      "question": "Sebuah pengembang meresmikan gedung perkantoran baru di Jakarta yang hanya diberi nama \"Prime Business Tower\" tanpa padanan berbahasa Indonesia. Pengembang beralasan bahwa nama asing lebih menarik bagi penyewa multinasional.\n\nBerdasarkan UU No. 24 Tahun 2009, penilaian yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nama asing diperbolehkan selama penyewa gedung sebagian besar perusahaan multinasional",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Penamaan bebas karena gedung milik swasta tidak terikat ketentuan penggunaan bahasa Indonesia dalam UU tersebut",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Nama asing diperbolehkan asalkan papan nama juga mencantumkan alamat dalam bahasa Indonesia",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Nama gedung wajib berbahasa Indonesia; bahasa asing hanya boleh bila bernilai sejarah, budaya, adat, atau keagamaan",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Bahasa Indonesia hanya wajib dipakai untuk nama gedung milik pemerintah pusat, pemerintah daerah, dan lembaga negara",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. UU No. 24 Tahun 2009 mewajibkan penggunaan bahasa Indonesia untuk nama bangunan atau gedung, termasuk perkantoran milik swasta. Nama dalam bahasa daerah atau asing hanya dapat digunakan bila memiliki nilai sejarah, budaya, adat istiadat, dan/atau keagamaan, sehingga alasan pemasaran tidak dapat dibenarkan."
+    },
+    {
+      "number": 31,
+      "category": "TIU",
+      "label": "Model soal SKD 2020 · TIU – Verbal Silogisme",
+      "question": "Premis 1: Semua rancangan peraturan menteri yang diundangkan telah melalui harmonisasi.\nPremis 2: Jika suatu rancangan telah melalui harmonisasi, rancangan itu tercatat dalam sistem JDIH kementerian.\nPremis 3: Rancangan peraturan tentang tata kelola data statistik tidak tercatat dalam sistem JDIH kementerian.\n\nKesimpulan yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rancangan peraturan tersebut telah diharmonisasi tetapi belum sempat diundangkan.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Rancangan peraturan tersebut diundangkan tanpa melalui harmonisasi.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Sebagian rancangan yang tercatat dalam JDIH tidak diundangkan.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Semua rancangan yang tercatat dalam JDIH pasti telah diundangkan.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Rancangan peraturan tentang tata kelola data statistik tidak diundangkan.",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Dari Premis 2 dan 3 (modus tollens), rancangan itu tidak melalui harmonisasi. Dari Premis 1 (kontraposisi), rancangan yang tidak melalui harmonisasi tidak diundangkan. Pernyataan bahwa semua yang tercatat di JDIH pasti diundangkan merupakan kesalahan membalik implikasi."
+    },
+    {
+      "number": 32,
+      "category": "TIU",
+      "label": "Model soal SKD 2021 · TIU – Verbal Silogisme",
+      "question": "Premis 1: Semua peneliti di unit statistik menguasai bahasa pemrograman R.\nPremis 2: Sebagian peneliti di unit statistik adalah lulusan perguruan tinggi luar negeri.\nPremis 3: Tidak ada orang yang menguasai bahasa pemrograman R yang belum mengikuti sertifikasi analis data.\n\nKesimpulan yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Semua lulusan perguruan tinggi luar negeri menguasai bahasa pemrograman R.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Sebagian lulusan perguruan tinggi luar negeri telah mengikuti sertifikasi analis data.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Tidak ada lulusan luar negeri yang belum menguasai bahasa pemrograman R.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Semua orang yang telah mengikuti sertifikasi analis data adalah peneliti unit statistik.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Sebagian peneliti di unit statistik tersebut belum pernah mengikuti sertifikasi analis data.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Premis 3 setara dengan \"semua yang menguasai R telah mengikuti sertifikasi\". Jadi semua peneliti unit statistik telah bersertifikasi. Karena sebagian peneliti adalah lulusan luar negeri, sebagian lulusan luar negeri (yakni yang menjadi peneliti) telah bersertifikasi. Lulusan luar negeri di luar unit tidak dapat dipastikan."
+    },
+    {
+      "number": 33,
+      "category": "TIU",
+      "label": "Model soal SKD 2023 · TIU – Verbal Silogisme",
+      "question": "Premis 1: Pada hari Senin, Dina bertugas di loket layanan atau mengikuti rapat evaluasi.\nPremis 2: Jika Dina mengikuti rapat evaluasi, ia menyiapkan bahan paparan.\nPremis 3: Pada Senin ini Dina tidak menyiapkan bahan paparan.\n\nKesimpulan yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pada Senin ini Dina tidak bertugas di loket dan tidak mengikuti rapat.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Pada Senin ini Dina bertugas di loket sekaligus mengikuti rapat evaluasi.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Pada Senin ini Dina mengikuti rapat evaluasi tanpa bahan paparan.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Pada Senin ini Dina bertugas di loket layanan.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Pada Senin ini Dina tidak dapat dipastikan bertugas di loket layanan.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Dari Premis 2 dan 3 diperoleh bahwa Dina tidak mengikuti rapat evaluasi (modus tollens). Karena Premis 1 menyatakan salah satu dari dua kegiatan pasti dilakukan, Dina bertugas di loket layanan (silogisme disjungtif). Kemungkinan ia mengikuti rapat menjadi gugur."
+    },
+    {
+      "number": 34,
+      "category": "TIU",
+      "label": "Model soal SKD 2024 · TIU – Verbal Silogisme",
+      "question": "Premis 1: Jika curah hujan di atas normal, debit sungai meningkat.\nPremis 2: Jika debit sungai meningkat, status siaga banjir diberlakukan.\nPremis 3: Pekan ini status siaga banjir tidak diberlakukan di Kabupaten M.\n\nPernyataan berikut yang TIDAK dapat disimpulkan dari premis-premis tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pekan ini debit sungai di Kabupaten M tidak meningkat.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Jika status siaga banjir diberlakukan, curah hujan berada di atas normal.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Jika curah hujan di atas normal, status siaga banjir diberlakukan.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Pekan ini curah hujan di Kabupaten M tidak berada di atas normal.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Jika status siaga banjir tidak diberlakukan, debit sungai tidak meningkat.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Rantai Premis 1 dan 2 menghasilkan \"jika curah hujan di atas normal, status siaga diberlakukan\", dan kontraposisinya sah. Dengan Premis 3, debit sungai tidak meningkat dan curah hujan tidak di atas normal. Membalik implikasi menjadi \"jika siaga diberlakukan, curah hujan di atas normal\" adalah kesalahan menegaskan konsekuen."
+    },
+    {
+      "number": 35,
+      "category": "TIU",
+      "label": "Model soal SKD 2020 · TIU – Verbal Silogisme",
+      "question": "Premis 1: Tidak ada pegawai yang sedang cuti yang mengikuti apel pagi.\nPremis 2: Semua pegawai yang mengikuti apel pagi menerima arahan pimpinan.\nPremis 3: Rani tidak menerima arahan pimpinan pagi ini.\n\nKesimpulan yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rani tidak mengikuti apel pagi ini.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Rani mengikuti apel pagi tetapi datang terlambat.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Semua pegawai yang cuti tidak menerima arahan pimpinan.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Rani sedang menjalani cuti hari ini.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Rani tidak sedang menjalani cuti hari ini.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Dari Premis 2 dan 3 (modus tollens), Rani tidak mengikuti apel pagi. Namun, tidak mengikuti apel belum tentu karena cuti, sebab Premis 1 hanya menyatakan yang cuti tidak ikut apel, bukan sebaliknya. Status cuti Rani tidak dapat dipastikan."
+    },
+    {
+      "number": 36,
+      "category": "TIU",
+      "label": "Model soal SKD 2022 · TIU – Verbal Penalaran Induktif",
+      "question": "Sebuah kementerian meluncurkan layanan perizinan daring pada Januari. Laporan semester menyebut rata-rata waktu penyelesaian izin turun dari 14 hari menjadi 6 hari, lalu pimpinan menyimpulkan bahwa digitalisasi layanan adalah penyebab utama percepatan tersebut dan berencana menerapkannya di seluruh unit.\n\nInformasi berikut yang paling MEMPERLEMAH kesimpulan pimpinan adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rata-rata waktu penyelesaian izin di kementerian lain tidak berubah pada semester itu",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Biaya pengembangan aplikasi perizinan daring lebih besar daripada perkiraan awal",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Sebagian pemohon menilai tampilan aplikasi perizinan daring masih kurang ramah bagi pengguna lansia",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Layanan perizinan daring juga telah diterapkan oleh beberapa pemerintah provinsi sejak tahun lalu",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Pada periode yang sama jumlah permohonan izin turun separuh karena moratorium izin baru",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Kesimpulan menganggap digitalisasi sebagai penyebab percepatan. Jika pada saat yang sama beban permohonan turun separuh, percepatan dapat disebabkan berkurangnya antrean, bukan sistem daring. Keluhan tampilan atau biaya tidak menyentuh hubungan sebab-akibat, sedangkan data kementerian lain yang tidak berubah justru cenderung mendukung kesimpulan."
+    },
+    {
+      "number": 37,
+      "category": "TIU",
+      "label": "Model soal SKD 2023 · TIU – Verbal Penalaran Induktif",
+      "question": "Puskesmas Mekarsari mengirim pesan pengingat jadwal imunisasi melalui ponsel kepada orang tua balita di lima desa. Setahun kemudian, cakupan imunisasi dasar lengkap di kelima desa itu naik dari 72% menjadi 88%. Kepala puskesmas menyimpulkan bahwa pesan pengingat efektif meningkatkan cakupan imunisasi.\n\nPernyataan yang paling MEMPERKUAT kesimpulan tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Di desa lain berkarakteristik serupa yang tidak menerima pesan, cakupan tetap sekitar 72%",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Cakupan imunisasi dasar lengkap secara nasional pada tahun itu juga ikut meningkat",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Kader posyandu di kelima desa itu juga menambah kunjungan rumah ke keluarga balita selama tahun itu",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Petugas puskesmas menilai pengiriman pesan pengingat tidak memerlukan biaya besar",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Sebagian besar orang tua balita di kelima desa tersebut telah memiliki telepon seluler",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Pembanding dengan desa serupa tanpa pesan pengingat yang cakupannya tetap menunjukkan bahwa kenaikan memang terkait intervensi. Kenaikan nasional dan tambahan kunjungan kader justru membuka penjelasan lain sehingga memperlemah, sedangkan kepemilikan ponsel dan biaya tidak membuktikan efektivitas."
+    },
+    {
+      "number": 38,
+      "category": "TIU",
+      "label": "Model soal SKD 2024 · TIU – Verbal Penalaran Induktif",
+      "question": "Data sebuah survei di 30 kabupaten menunjukkan bahwa kabupaten dengan persentase rumah tangga yang memiliki akses internet lebih tinggi cenderung memiliki persentase UMKM yang berjualan daring lebih tinggi. Namun, kabupaten dengan akses internet tinggi umumnya juga memiliki pendapatan per kapita dan tingkat pendidikan yang lebih tinggi.\n\nSimpulan yang paling dapat dipertanggungjawabkan dari data tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Penambahan akses internet di kabupaten mana pun pasti akan meningkatkan jumlah UMKM yang berjualan daring",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "UMKM di kabupaten berpendidikan rendah tidak akan mampu berjualan secara daring",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Pendapatan per kapita adalah satu-satunya penyebab UMKM di kabupaten tersebut beralih ke penjualan daring",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Akses internet tidak berpengaruh apa pun terhadap kegiatan penjualan daring UMKM",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Akses internet berhubungan positif dengan penjualan daring UMKM, tetapi belum tentu menjadi penyebab",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Data hanya menunjukkan korelasi. Karena pendapatan dan pendidikan ikut tinggi di kabupaten yang sama, keduanya dapat menjadi variabel pengganggu, sehingga hubungan sebab-akibat belum dapat dipastikan. Pernyataan \"pasti\", \"satu-satunya\", atau \"tidak berpengaruh apa pun\" melampaui data."
+    },
+    {
+      "number": 39,
+      "category": "TIU",
+      "label": "Model soal SKD 2020 · TIU – Verbal Penalaran Induktif",
+      "question": "Kota P menerapkan jalur khusus sepeda di pusat kota. Dalam dua tahun, jumlah pesepeda harian naik tiga kali lipat dan kecelakaan yang melibatkan pesepeda turun 30%. Pemerintah Kota Q yang memiliki kepadatan penduduk, cuaca, dan pola lalu lintas mirip dengan Kota P berencana meniru kebijakan itu.\n\nDugaan yang paling masuk akal tentang penerapan kebijakan tersebut di Kota Q adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Jumlah kecelakaan pesepeda di Kota Q pasti turun tepat 30% dalam dua tahun",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Jumlah pesepeda di Kota Q tidak akan berubah karena kebiasaan warga di kota itu sulit diubah",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Jumlah pesepeda di Kota Q kemungkinan bertambah dan risiko kecelakaannya cenderung turun",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Kebijakan itu hanya berhasil di Kota P sehingga tidak relevan untuk diterapkan di kota lain mana pun",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Kemacetan kendaraan bermotor di Kota Q pasti hilang sepenuhnya setelah dua tahun",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Penalaran analogi kuat bila kedua kasus memiliki kesamaan relevan; di sini kepadatan, cuaca, dan pola lalu lintas mirip. Dugaan yang wajar adalah hasil serupa dengan bahasa kemungkinan. Angka \"tepat 30%\" atau \"pasti hilang\" terlalu pasti, sedangkan menolak relevansi mengabaikan kesamaan kedua kota."
+    },
+    {
+      "number": 40,
+      "category": "TIU",
+      "label": "Model soal SKD 2025 · TIU – Verbal Analitis",
+      "question": "Lima pegawai, yaitu Irfan, Tono, Andi, Made, dan Nur, duduk berderet pada kursi nomor 1 sampai 5 dari kiri ke kanan.\n- Nur duduk tepat di sebelah kanan Andi.\n- Tono dan Made tidak duduk bersebelahan.\n- Irfan dan Andi tidak duduk bersebelahan.\n- Irfan duduk di sebelah kiri Made, tetapi tidak bersebelahan.\n\nBerdasarkan seluruh petunjuk di atas, pernyataan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Andi dan Nur tidak duduk bersebelahan.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Tono duduk di sebelah kiri Andi, tetapi tidak bersebelahan.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Andi duduk tepat di sebelah kanan Made.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Irfan duduk di salah satu kursi paling ujung.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Made dan Nur tidak duduk bersebelahan.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Seluruh petunjuk hanya dipenuhi oleh satu susunan: kursi 1: Irfan; kursi 2: Tono; kursi 3: Andi; kursi 4: Nur; kursi 5: Made. Pada susunan itu pernyataan \"Irfan duduk di salah satu kursi paling ujung\" benar, sedangkan keempat pernyataan lain bertentangan dengan susunan tersebut."
+    },
+    {
+      "number": 41,
+      "category": "TIU",
+      "label": "Model soal SKD 2020 · TIU – Verbal Analitis",
+      "question": "Lima peserta pelatihan, yaitu Citra, Hana, Oki, Budi, dan Lina, dibandingkan berdasarkan usia; tidak ada dua orang yang usianya sama.\n- Citra bukan yang tertua dan bukan yang termuda.\n- Hana lebih muda daripada Lina.\n- Citra lebih tua daripada Budi.\n- Budi lebih tua daripada Lina.\n\nJika kelimanya diurutkan dari yang tertua, siapakah yang berada di urutan kedua?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Budi",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Citra",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Hana",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Lina",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Oki",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Dengan mencoba menempatkan setiap objek sesuai semua petunjuk, hanya ada satu susunan yang memenuhi: urutan pertama: Oki; urutan kedua: Citra; urutan ketiga: Budi; urutan keempat: Lina; urutan kelima: Hana. Jadi jawabannya Citra."
+    },
+    {
+      "number": 42,
+      "category": "TIU",
+      "label": "Model soal SKD 2021 · TIU – Verbal Analitis",
+      "question": "Lima pelatihan, yaitu Analisis Data, Manajemen Risiko, Keuangan, Keamanan Siber, dan Kepemimpinan, dijadwalkan pada hari Senin sampai Jumat dalam satu pekan, satu pelatihan setiap hari.\n- Pelatihan Keuangan dilaksanakan lebih awal daripada pelatihan Manajemen Risiko, tetapi tidak pada hari yang berurutan.\n- Pelatihan Analisis Data tidak dilaksanakan pada hari Senin.\n- Pelatihan Kepemimpinan dilaksanakan tepat sehari sebelum pelatihan Keamanan Siber.\n- Pelatihan Analisis Data dilaksanakan lebih awal daripada pelatihan Manajemen Risiko, tetapi tidak pada hari yang berurutan.\n\nPelatihan yang dilaksanakan pada hari Selasa adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Analisis Data",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Keamanan Siber",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Kepemimpinan",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Keuangan",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Manajemen Risiko",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Dengan mencoba menempatkan setiap objek sesuai semua petunjuk, hanya ada satu susunan yang memenuhi: hari Senin: Keuangan; hari Selasa: Analisis Data; hari Rabu: Kepemimpinan; hari Kamis: Keamanan Siber; hari Jumat: Manajemen Risiko. Jadi jawabannya Analisis Data."
+    },
+    {
+      "number": 43,
+      "category": "TIU",
+      "label": "Model soal SKD 2022 · TIU – Numerik Berhitung",
+      "question": "Hasil dari $\\sqrt{1.936} - 2^{4}$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "28",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "36",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "38",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "30",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "26",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. $\\sqrt{1.936} = 44$ karena $44^2 = 1.936$, dan $2^{4} = 16$. Jadi $44 - 16 = 28$."
+    },
+    {
+      "number": 44,
+      "category": "TIU",
+      "label": "Model soal SKD 2021 · TIU – Numerik Berhitung",
+      "question": "Jika $3x + 8 = x + 14$, maka nilai $3x^2 - 5x$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "42",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "24",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "2",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "30",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "12",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. $3x - x = 14 - 8 \\Rightarrow 2x = 6 \\Rightarrow x = 3$. Jadi $3x^2 - 5x = 3(3)^2 - 5(3) = 12$."
+    },
+    {
+      "number": 45,
+      "category": "TIU",
+      "label": "Model soal SKD 2022 · TIU – Numerik Berhitung",
+      "question": "Nilai dari $\\dfrac{4}{5}$ dari $25\\%$ dari $260$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "52",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "42",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "104",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "65",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "208",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. $25\\%$ dari $260$ adalah $65$. Lalu $\\dfrac{4}{5} \\times 65 = 52$."
+    },
+    {
+      "number": 46,
+      "category": "TIU",
+      "label": "Model soal SKD 2023 · TIU – Numerik Berhitung",
+      "question": "Hasil dari $\\left(\\dfrac{3}{8} + \\dfrac{2}{3}\\right) : \\dfrac{25}{16}$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$\\dfrac{2}{3}$",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "$\\dfrac{16}{55}$",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "$\\dfrac{3}{2}$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$\\dfrac{625}{384}$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "$\\dfrac{5}{6}$",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Samakan penyebut: $\\dfrac{3}{8} + \\dfrac{2}{3} = \\dfrac{25}{24}$. Membagi dengan $\\dfrac{25}{16}$ sama dengan mengalikan kebalikannya: $\\dfrac{25}{24} \\times \\dfrac{16}{25} = \\dfrac{2}{3}$."
+    },
+    {
+      "number": 47,
+      "category": "TIU",
+      "label": "Model soal SKD 2020 · TIU – Numerik Deret Angka",
+      "question": "Bilangan berikutnya dari deret 4, 5, 15, 16, 48, 49, ... adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "50",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "144",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "148",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "147",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "145",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Polanya bergantian: +1, ×3, +1, ×3, +1. Langkah berikutnya ×3: 49 × 3 = 147."
+    },
+    {
+      "number": 48,
+      "category": "TIU",
+      "label": "Model soal SKD 2021 · TIU – Numerik Deret Angka",
+      "question": "Bilangan berikutnya dari deret 4, 6, 7, 9, 10, 12, 13, ... adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "18",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "13",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "17",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "16",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "15",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Deret ini gabungan dua deret yang berselang-seling. Suku ganjil bertambah 3 (4, 7, 10, 13); suku genap bertambah 3 (6, 9, 12, ...). Suku berikutnya adalah suku genap: 15."
+    },
+    {
+      "number": 49,
+      "category": "TIU",
+      "label": "Model soal SKD 2024 · TIU – Numerik Deret Angka",
+      "question": "Bilangan berikutnya dari deret 2, 4, 12, 48, 240, ... adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "1.320",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "1.560",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "1.680",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "1.440",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "1.200",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Setiap suku dikali bilangan yang bertambah satu: ×2, ×3, ×4, ×5. Langkah berikutnya ×6: 240 × 6 = 1.440."
+    },
+    {
+      "number": 50,
+      "category": "TIU",
+      "label": "Model soal SKD 2025 · TIU – Numerik Deret Angka",
+      "question": "Bilangan berikutnya dari deret 21, 24, 29, 36, 47, 60, ... adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "73",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "78",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "75",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "77",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "76",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Selisih antarsuku adalah bilangan prima berurutan: 3, 5, 7, 11, 13. Selisih berikutnya 17, sehingga 60 + 17 = 77."
+    },
+    {
+      "number": 51,
+      "category": "TIU",
+      "label": "Model soal SKD 2021 · TIU – Numerik Perbandingan Kuantitatif",
+      "question": "Diketahui:\n$P = 2^{6}$\n$Q = 45\\%$ dari 120\n$R = 0{,}625 \\times 112$\n\nHubungan yang tepat antara P, Q, dan R adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$P < R < Q$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$Q < P < R$",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "$P < Q < R$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$R < P < Q$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "$Q < R < P$",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. $P = 2^{6} = 64$, $Q = 45\\% \\times 120 = 54$, $R = 0{,}625 \\times 112 = 70$. Jadi Q < P < R."
+    },
+    {
+      "number": 52,
+      "category": "TIU",
+      "label": "Model soal SKD 2020 · TIU – Numerik Perbandingan Kuantitatif",
+      "question": "$x$ = rata-rata dari 21, 24, 29, 33\n$y$ = rata-rata dari 20, 23, 28, 32, 36\n\nHubungan yang tepat antara $x$ dan $y$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$x > y$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$x < y$",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "$x = y$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$x = 2y$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Hubungan $x$ dan $y$ tidak dapat ditentukan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. $x = \\dfrac{107}{4} = 26{,}75$ dan $y = \\dfrac{139}{5} = 27{,}8$. Jadi $x < y$."
+    },
+    {
+      "number": 53,
+      "category": "TIU",
+      "label": "Model soal SKD 2021 · TIU – Numerik Perbandingan Kuantitatif",
+      "question": "$x$ adalah bilangan bulat yang memenuhi $2x + 6 > 24$ dan $5x - 7 \\le 53$\n$y = 12$\n\nHubungan yang tepat antara $x$ dan $y$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$x > y$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$x < y$",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "$x = y$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$x = 2y$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Hubungan $x$ dan $y$ tidak dapat ditentukan",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. $2x + 6 > 24 \\Rightarrow x > 9$ dan $5x - 7 \\le 53 \\Rightarrow x \\le 12$, jadi $x \\in \\{10, 11, 12\\}$. Untuk $y = 12$, nilai $x$ bisa sama dengan, lebih besar, atau lebih kecil dari $y$, sehingga hubungannya tidak dapat ditentukan."
+    },
+    {
+      "number": 54,
+      "category": "TIU",
+      "label": "Model soal SKD 2025 · TIU – Numerik Soal Cerita",
+      "question": "Sebanyak 6 liter larutan gula berkadar 20% dicampur dengan 12 liter larutan gula berkadar 5%. Kadar gula pada larutan campuran adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "25%",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "10%",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "15%",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "12%",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "8%",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Gula pada larutan pertama 6 × 20% = 1,2 liter dan pada larutan kedua 12 × 5% = 0,6 liter. Kadar campuran = (1,2 + 0,6) : 18 = 10%."
+    },
+    {
+      "number": 55,
+      "category": "TIU",
+      "label": "Model soal SKD 2020 · TIU – Numerik Soal Cerita",
+      "question": "Rata-rata nilai 24 peserta kelas A adalah 73, sedangkan rata-rata nilai peserta kelas B adalah 80. Jika rata-rata nilai gabungan kedua kelas adalah 78, banyak peserta kelas B adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "72 orang",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "24 orang",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "60 orang",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "9 orang",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "62 orang",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. $24 \\times 73 + n \\times 80 = (24 + n) \\times 78 \\Rightarrow 24 \\times (78 - 73) = n \\times (80 - 78) \\Rightarrow n = 60$ orang."
+    },
+    {
+      "number": 56,
+      "category": "TIU",
+      "label": "Model soal SKD 2023 · TIU – Numerik Soal Cerita",
+      "question": "Irfan dapat menyelesaikan pengecatan sebuah ruangan dalam 10 hari, sedangkan Zahra dapat menyelesaikan pekerjaan yang sama dalam 15 hari. Jika mereka bekerja bersama-sama, pekerjaan tersebut selesai dalam waktu ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "12 hari",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "4 hari",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "6 hari",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "9 hari",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "5 hari",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Dalam sehari mereka menyelesaikan $\\dfrac{1}{10} + \\dfrac{1}{15} = \\dfrac{3}{30} + \\dfrac{2}{30} = \\dfrac{5}{30} = \\dfrac{1}{6}$ bagian pekerjaan. Jadi seluruh pekerjaan selesai dalam 6 hari."
+    },
+    {
+      "number": 57,
+      "category": "TIU",
+      "label": "Model soal SKD 2024 · TIU – Numerik Soal Cerita",
+      "question": "Perbandingan umur Eko dan Nur saat ini adalah 6 : 1. 10 tahun lagi, perbandingan umur mereka menjadi 8 : 3. Umur Eko saat ini adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "15 tahun",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "34 tahun",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "5 tahun",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "20 tahun",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "30 tahun",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Misalkan umur sekarang $6k$ dan $1k$. Maka $\\dfrac{6k + 10}{1k + 10} = \\dfrac{8}{3}$, sehingga $3(6k + 10) = 8(1k + 10)$ dan diperoleh $k = 5$. Umur Eko sekarang $6 \\times 5 = 30$ tahun."
+    },
+    {
+      "number": 58,
+      "category": "TIU",
+      "label": "Model soal SKD 2022 · TIU – Figural Serial",
+      "question": "[Figural – serial] Perhatikan pola gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/menengah-p09/58-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/menengah-p09/58-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/menengah-p09/58-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/menengah-p09/58-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/menengah-p09/58-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/menengah-p09/58-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: A. Banyak sisi bangun bertambah satu pada setiap langkah (3, 4, 5, 6), dan warnanya berselang-seling. Bangun berikutnya bersisi 7 dan berwarna putih."
+    },
+    {
+      "number": 59,
+      "category": "TIU",
+      "label": "Model soal SKD 2023 · TIU – Figural Serial",
+      "question": "[Figural – serial] Perhatikan pola gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/menengah-p09/59-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/menengah-p09/59-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/menengah-p09/59-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/menengah-p09/59-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/menengah-p09/59-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/menengah-p09/59-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: E. Ada dua aturan: segitiga berputar 90° berlawanan arah jarum jam pada setiap langkah, dan warnanya berselang hitam–putih. Gambar kelima harus berwarna putih dengan posisi hasil putaran berikutnya."
+    },
+    {
+      "number": 60,
+      "category": "TIU",
+      "label": "Model soal SKD 2021 · TIU – Figural Serial",
+      "question": "[Figural – serial] Perhatikan pola gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/menengah-p09/60-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/menengah-p09/60-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/menengah-p09/60-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/menengah-p09/60-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/menengah-p09/60-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/menengah-p09/60-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: D. Perhatikan kotak hitam yang bergerak di sepanjang tepi kisi. Kotak pertama bergeser 2 kotak searah jarum jam, sedangkan kotak kedua bergeser 2 kotak berlawanan arah jarum jam pada setiap langkah. Gambar berikutnya diperoleh dengan menggeser keduanya sekali lagi."
+    },
+    {
+      "number": 61,
+      "category": "TIU",
+      "label": "Model soal SKD 2022 · TIU – Figural Analogi",
+      "question": "[Figural – analogi] Perhatikan hubungan gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/menengah-p09/61-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/menengah-p09/61-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/menengah-p09/61-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/menengah-p09/61-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/menengah-p09/61-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/menengah-p09/61-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: C. Bentuk dan warnanya tetap, lalu ditambahkan titik hitam di tengahnya. Jadi segi enam putih menjadi segi enam putih bertitik."
+    },
+    {
+      "number": 62,
+      "category": "TIU",
+      "label": "Model soal SKD 2023 · TIU – Figural Analogi",
+      "question": "[Figural – analogi] Perhatikan hubungan gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/menengah-p09/62-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/menengah-p09/62-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/menengah-p09/62-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/menengah-p09/62-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/menengah-p09/62-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/menengah-p09/62-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: A. Dari gambar pertama ke kedua terjadi dua perubahan: segitiga diputar 90° berlawanan arah jarum jam dan warnanya dibalik. Segitiga ketiga diputar dengan arah yang sama dan warnanya juga dibalik."
+    },
+    {
+      "number": 63,
+      "category": "TIU",
+      "label": "Model soal SKD 2024 · TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/menengah-p09/63-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/menengah-p09/63-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/menengah-p09/63-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/menengah-p09/63-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/menengah-p09/63-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/menengah-p09/63-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: A. Pada setiap baris, gambar ketiga adalah gabungan kotak hitam gambar pertama dan gambar kedua (kotak hitam keduanya ditumpuk). Baris ketiga digabungkan dengan cara yang sama."
+    },
+    {
+      "number": 64,
+      "category": "TIU",
+      "label": "Model soal SKD 2024 · TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/menengah-p09/64-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/menengah-p09/64-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/menengah-p09/64-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/menengah-p09/64-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/menengah-p09/64-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/menengah-p09/64-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: B. Setiap baris dan setiap kolom memuat tepat satu segi enam, satu lingkaran, dan satu segitiga (semuanya hitam). Bentuk yang belum ada pada baris dan kolom tanda tanya adalah segi enam."
+    },
+    {
+      "number": 65,
+      "category": "TIU",
+      "label": "Model soal SKD 2020 · TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/menengah-p09/65-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/menengah-p09/65-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/menengah-p09/65-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/menengah-p09/65-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/menengah-p09/65-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/menengah-p09/65-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: C. Banyak lingkaran hitam sama dengan nomor baris, sedangkan banyak lingkaran putih sama dengan nomor kolom. Sel tanda tanya berada di baris 2 kolom 3, sehingga berisi 2 lingkaran hitam dan 3 lingkaran putih."
+    },
+    {
+      "number": 66,
+      "category": "TKP",
+      "label": "Model soal SKD 2021 · TKP – Pelayanan Publik",
+      "question": "Anda bertugas di loket pendaftaran puskesmas. Pagi ini sistem antrean daring mati sehingga puluhan warga yang sudah mendaftar daring datang bersamaan dengan warga yang mendaftar langsung, dan suasana mulai riuh. Di barisan belakang, seorang lansia tampak sesak napas, sementara kepala puskesmas sedang rapat di dinas kesehatan.\n\nTindakan pertama yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyusun antrean manual berdasarkan bukti pendaftaran daring yang ditunjukkan warga",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Menelepon kepala puskesmas untuk meminta arahan sebelum mengubah sistem antrean",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Meminta seluruh warga menunggu sampai sistem antrean daring dapat dipulihkan teknisi",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Meminta perawat triase segera memeriksa lansia yang sesak napas di barisan belakang",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Melayani warga yang paling dulu tiba di loket tanpa memeriksa bukti pendaftaran daring",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Kondisi gawat darurat harus didahulukan, sehingga meminta perawat triase memeriksa lansia yang sesak napas adalah langkah pertama. Menyusun antrean manual memang perlu, tetapi tidak lebih mendesak daripada keselamatan pasien. Menelepon kepala puskesmas menunda keputusan yang sebenarnya masih dalam kewenangan petugas, sedangkan menyuruh warga menunggu sistem pulih membuat layanan berhenti. Urutan skor: D (5), A (4), B (3), C (2), E (1)."
+    },
+    {
+      "number": 67,
+      "category": "TKP",
+      "label": "Model soal SKD 2023 · TKP – Pelayanan Publik",
+      "question": "Anda staf layanan data di unit statistik sebuah kementerian. Seorang mahasiswa meminta data mikro hasil survei lengkap dengan nama dan alamat responden untuk skripsinya yang harus diserahkan tiga hari lagi. Ketentuan instansi menyatakan data mikro hanya diberikan setelah dianonimkan dan melalui permohonan resmi yang diproses lima hari kerja.\n\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menjelaskan aturan anonimisasi dan membantu mahasiswa memakai tabel agregat yang sudah tersedia",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Meminta mahasiswa mencari data serupa di situs lembaga lain yang mungkin lebih cepat diakses",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Menyarankan mahasiswa meminta dosen pembimbing memperpanjang tenggat pengumpulan skripsi",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Menerima permohonan resmi data mikro anonim dan menyampaikan perkiraan waktu prosesnya",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Mengirimkan data mikro lengkap secara pribadi karena dipakai untuk keperluan pendidikan",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Data identitas responden wajib dilindungi, jadi data mikro lengkap tidak boleh dibagikan. Skor tertinggi diberikan pada sikap yang tetap patuh aturan sekaligus memenuhi kebutuhan pengguna dengan alternatif yang segera bisa dipakai, yakni tabel agregat. Memproses permohonan data anonim benar tetapi tidak menjawab tenggat tiga hari, sedangkan menyuruh mencari ke lembaga lain berarti melimpahkan layanan. Urutan skor: A (5), D (4), C (3), B (2), E (1)."
+    },
+    {
+      "number": 68,
+      "category": "TKP",
+      "label": "Model soal SKD 2020 · TKP – Pelayanan Publik",
+      "question": "Anda petugas pengaduan di dinas kesehatan kabupaten. Seorang ibu datang dengan nada tinggi karena anaknya ditolak rujukan oleh puskesmas ke rumah sakit, padahal menurutnya anaknya sudah demam empat hari. Ia mengancam mengunggah kejadian itu ke media sosial. Anda belum mengetahui hasil pemeriksaan dokter puskesmas.\n\nTindakan yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyarankan ibu itu kembali ke puskesmas dan meminta penjelasan langsung kepada dokter jaga di sana",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "Mendengarkan keluhannya, lalu menghubungi puskesmas untuk menanyakan dasar medis keputusan rujukan",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Mencatat pengaduan secara lengkap dan menjanjikan tindak lanjut dalam waktu tiga hari kerja",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Menjelaskan alur rujukan berjenjang dan kriteria medis rujukan sesuai ketentuan yang berlaku",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "Menerbitkan surat pengantar agar anaknya dapat langsung dirujuk ke rumah sakit pilihannya",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Pengadu perlu didengar, dan petugas wajib memverifikasi fakta medis sebelum menilai, karena kondisi anak bisa mendesak. Mencatat dan menjanjikan tindak lanjut tiga hari benar tetapi kurang cepat untuk kasus anak sakit. Menjelaskan alur rujukan bersifat prosedural tanpa menyentuh masalah, sedangkan menerbitkan surat rujukan sendiri melampaui kewenangan medis. Urutan skor: B (5), C (4), D (3), A (2), E (1)."
+    },
+    {
+      "number": 69,
+      "category": "TKP",
+      "label": "Model soal SKD 2021 · TKP – Pelayanan Publik",
+      "question": "Anda petugas dinas kependudukan kabupaten. Seorang anak melapor bahwa ayahnya yang lumpuh total belum memiliki KTP elektronik sehingga tidak bisa mengurus bantuan sosial. Unit layanan keliling sudah terjadwal penuh hingga dua bulan ke depan, dan alat perekaman portabel hanya ada satu unit di kantor.\n\nTindakan Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mendaftarkan warga itu dalam daftar tunggu layanan keliling dan memberi tahu perkiraan jadwalnya",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Membawa pulang alat perekaman portabel agar dapat merekam data warga itu pada akhir pekan",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "Mengusulkan kepada atasan agar kunjungan perekaman ke rumah warga itu disisipkan di jadwal terdekat",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Meminta keluarga mengurus bantuan sosial terlebih dulu memakai kartu keluarga yang sudah ada",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Menyarankan keluarga membawa ayahnya ke kantor dengan bantuan ambulans desa bila kondisinya memungkinkan",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Warga dengan disabilitas berat berhak mendapat layanan prioritas, sehingga mengusulkan penyisipan jadwal kunjungan secara resmi adalah langkah terbaik. Memasukkan ke daftar tunggu benar tetapi membuat warga menunggu dua bulan. Meminta keluarga membawa ayahnya ke kantor membebani warga, dan membawa pulang alat kantor tanpa izin melanggar prosedur. Urutan skor: C (5), A (4), E (3), D (2), B (1)."
+    },
+    {
+      "number": 70,
+      "category": "TKP",
+      "label": "Model soal SKD 2023 · TKP – Pelayanan Publik",
+      "question": "Anda pranata humas di unit statistik sebuah kementerian. Seorang wartawan menelepon karena angka produksi beras pada publikasi cetak berbeda dengan angka pada tabel dinamis di situs web. Ia akan menerbitkan berita \"data pemerintah tidak konsisten\" sore ini. Anda belum tahu angka mana yang benar.\n\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyarankan wartawan mengutip angka publikasi cetak karena dokumen itu telah ditandatangani",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "Menjelaskan bahwa perbedaan angka biasanya disebabkan pemutakhiran data setelah publikasi terbit",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Meminta wartawan mengirim pertanyaan tertulis agar dapat dijawab melalui mekanisme resmi",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Meminta waktu singkat untuk memastikan ke tim pengolah, lalu memberi jawaban resmi sebelum sore",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Meminta wartawan menunda pemberitaan karena dapat merusak kepercayaan publik pada instansi",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Humas wajib memberi informasi yang akurat dan tepat waktu; memastikan fakta ke tim pengolah lalu menjawab sebelum tenggat adalah respons terbaik. Menjelaskan \"biasanya karena pemutakhiran\" terdengar masuk akal tetapi belum diverifikasi. Meminta pertanyaan tertulis bersifat prosedural dan lambat, sedangkan meminta penundaan berita mencampuri kebebasan pers. Urutan skor: D (5), B (4), C (3), A (2), E (1)."
+    },
+    {
+      "number": 71,
+      "category": "TKP",
+      "label": "Model soal SKD 2024 · TKP – Pelayanan Publik",
+      "question": "Anda dokter di puskesmas. Seorang pemuda meminta surat keterangan sehat untuk melamar kerja dan mendesak agar surat langsung dibuat tanpa pemeriksaan karena berkas harus diunggah satu jam lagi. Antrean pasien hari itu panjang, dan pemuda itu mengaku tidak punya keluhan apa pun.\n\nTindakan yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menjelaskan bahwa surat keterangan sehat hanya dapat dibuat setelah pemeriksaan fisik yang lengkap",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Melakukan pemeriksaan dasar yang singkat sebelum menerbitkan surat keterangan sehat tersebut",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Mendaftarkannya pada antrean pemeriksaan umum dan menjelaskan perkiraan waktu tunggunya",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Menyarankan pemuda itu mencari klinik swasta yang antreannya lebih pendek hari ini",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Menerbitkan surat keterangan sehat karena pemuda itu mengaku tidak memiliki keluhan",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Surat keterangan sehat harus didasarkan pada pemeriksaan, tetapi pemeriksaan dasar dapat dilakukan cepat sehingga kebutuhan pemohon tetap terlayani. Memasukkan ke antrean umum benar tetapi bisa melewati tenggat. Menyarankan ke klinik lain berarti melimpahkan layanan, dan menerbitkan surat tanpa pemeriksaan memberi keterangan yang tidak berdasar. Urutan skor: B (5), C (4), A (3), D (2), E (1)."
+    },
+    {
+      "number": 72,
+      "category": "TKP",
+      "label": "Model soal SKD 2023 · TKP – Pelayanan Publik",
+      "question": "Anda petugas layanan di kantor pajak daerah. Seorang wajib pajak tunarungu datang mengurus keberatan pajak bumi dan bangunan. Ia tampak kesulitan memahami penjelasan lisan, sementara kantor belum memiliki juru bahasa isyarat dan antrean di belakangnya cukup panjang.\n\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memberikan brosur prosedur keberatan dan memintanya membaca terlebih dahulu di ruang tunggu",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Mengisi formulir keberatan atas namanya agar antrean di belakangnya tidak tertahan",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "Mengantarkannya ke ruang konsultasi agar ia dilayani petugas lain dengan lebih tenang dan leluasa",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Berkomunikasi melalui tulisan dan menunjukkan formulir keberatan langkah demi langkah",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Menyarankan ia kembali bersama anggota keluarga yang dapat membantu menerjemahkan",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Layanan publik wajib aksesibel bagi penyandang disabilitas; menggunakan komunikasi tertulis langsung menjawab hambatan tanpa menunda. Memindahkan ke ruang konsultasi baik tetapi belum menyelesaikan hambatan komunikasi. Brosur bersifat pasif, menyuruh kembali bersama keluarga menunda layanan, dan mengisi formulir atas namanya berisiko keliru serta mengabaikan kehendak pemohon. Urutan skor: D (5), C (4), A (3), E (2), B (1)."
+    },
+    {
+      "number": 73,
+      "category": "TKP",
+      "label": "Model soal SKD 2024 · TKP – Pelayanan Publik",
+      "question": "Anda petugas pusat panggilan dinas kesehatan provinsi. Jadwal vaksinasi di sebuah kecamatan dimundurkan karena distribusi vaksin terlambat, dan banyak warga baru mengetahuinya setelah tiba di lokasi. Seorang penelepon marah karena sudah izin tidak bekerja, lalu menuntut kepastian jadwal baru hari ini juga.\n\nTanggapan yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyebutkan perkiraan tanggal vaksinasi agar penelepon tenang walaupun belum ada kepastian",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menyarankan penelepon memantau akun media sosial resmi dinas untuk pengumuman jadwal baru",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Mencatat nomor penelepon dan berjanji mengabarkan jadwal baru begitu informasinya resmi tersedia",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Mengalihkan telepon ke bidang pencegahan penyakit karena jadwal vaksinasi ditentukan di sana",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Meminta maaf, menjelaskan penyebab penundaan, dan memberi tahu kapan jadwal baru diumumkan",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Penelepon berhak atas penjelasan jujur dan kepastian proses; permintaan maaf, alasan penundaan, dan informasi kapan jadwal diumumkan menjawab semuanya. Berjanji mengabari benar tetapi kurang memberi kejelasan saat itu. Meminta memantau media sosial bersifat pasif, mengalihkan telepon melimpahkan masalah, dan menyebut tanggal tanpa dasar menyesatkan warga. Urutan skor: E (5), C (4), B (3), D (2), A (1)."
+    },
+    {
+      "number": 74,
+      "category": "TKP",
+      "label": "Model soal SKD 2024 · TKP – Jejaring Kerja",
+      "question": "Anda analis kebijakan di sebuah kementerian dan ditugasi menyusun naskah rekomendasi kebijakan bersama kementerian lain. Data yang dijanjikan mitra belum juga dikirim, padahal naskah harus diserahkan kepada pimpinan lima hari lagi. Kontak Anda di kementerian mitra beralasan sedang menunggu persetujuan atasannya.\n\nTindakan Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Melaporkan kepada pimpinan bahwa keterlambatan naskah sepenuhnya disebabkan oleh mitra",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "Menyusun naskah dengan data lama sambil menunggu data baru dari kementerian mitra selesai dikirim",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Mengirim surat resmi dari pimpinan unit kepada pejabat mitra yang berwenang menyetujui data",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Menghubungi kembali kontak Anda setiap hari untuk menanyakan perkembangan persetujuan data",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Meminta salinan data kepada kenalan Anda di unit lain kementerian mitra tanpa jalur resmi",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Hambatan ada pada persetujuan pejabat mitra, sehingga jalur kedinasan yang tepat adalah surat resmi kepada pejabat berwenang. Menagih kontak setiap hari tidak menyentuh pengambil keputusan. Memakai data lama hanya solusi sementara yang bisa menurunkan mutu, menyalahkan mitra tidak menyelesaikan masalah, dan meminta data lewat kenalan melanggar tata kelola data. Urutan skor: C (5), D (4), B (3), A (2), E (1)."
+    },
+    {
+      "number": 75,
+      "category": "TKP",
+      "label": "Model soal SKD 2020 · TKP – Jejaring Kerja",
+      "question": "Puskesmas tempat Anda bertugas merencanakan skrining anemia bagi siswi SMP di wilayah kerja. Kepala sekolah keberatan karena kegiatan itu dianggap mengganggu persiapan ujian, padahal angka anemia remaja di kecamatan itu termasuk tinggi. Program harus selesai pada triwulan ini.\n\nLangkah Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memaparkan data anemia remaja di kecamatan kepada kepala sekolah untuk meyakinkan pentingnya",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Mengadakan skrining di luar sekolah dengan mengundang siswi tanpa sepengetahuan pihak sekolah",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "Meminta dinas pendidikan menerbitkan surat perintah agar pihak sekolah bersedia menerima skrining",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Menunda skrining di sekolah itu dan mengalihkan kuota pemeriksaan ke sekolah lain lebih dulu",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Menawarkan jadwal skrining saat jam istirahat atau kegiatan UKS agar pelajaran tidak terganggu",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Keberatan sekolah berkaitan dengan waktu belajar, sehingga menawarkan jadwal yang tidak mengganggu pelajaran menjawab kepentingan kedua pihak. Memaparkan data penting tetapi belum menjawab keberatan. Meminta surat perintah dinas pendidikan cenderung memaksa dan merusak hubungan, menunda berarti menghindar, dan mengundang siswi tanpa sepengetahuan sekolah melanggar etika kemitraan. Urutan skor: E (5), A (4), C (3), D (2), B (1)."
+    },
+    {
+      "number": 76,
+      "category": "TKP",
+      "label": "Model soal SKD 2021 · TKP – Jejaring Kerja",
+      "question": "Anda statistisi di kementerian yang bermitra dengan sebuah pemerintah provinsi dalam survei kesejahteraan. Menjelang rilis, pejabat provinsi meminta agar indikator kemiskinan dihitung ulang memakai garis kemiskinan versi provinsi supaya angkanya tampak lebih rendah. Hubungan baik dengan provinsi penting untuk survei berikutnya.\n\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyampaikan permintaan itu kepada atasan Anda dan menunggu keputusan sebelum rilis dilakukan",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Tetap memakai metodologi baku, tetapi menawarkan analisis versi provinsi sebagai lampiran",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Menghitung ulang indikator sesuai permintaan demi menjaga hubungan baik dengan provinsi",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Menunda rilis hasil survei sampai pihak provinsi menyetujui angka yang akan dipublikasikan",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Menjelaskan bahwa metodologi survei sudah disepakati bersama sejak awal dan tidak dapat diubah",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Integritas data menuntut metodologi baku tetap dipakai, tetapi menawarkan analisis tambahan sebagai lampiran menjaga kemitraan. Menolak dengan alasan kesepakatan benar tetapi kurang menjaga hubungan. Menyerahkan kepada atasan bersifat pasif, menunda rilis merugikan publik, dan menghitung ulang demi angka yang lebih rendah mencederai objektivitas statistik. Urutan skor: B (5), E (4), A (3), D (2), C (1)."
+    },
+    {
+      "number": 77,
+      "category": "TKP",
+      "label": "Model soal SKD 2023 · TKP – Jejaring Kerja",
+      "question": "Anda staf dinas kesehatan yang menyusun daftar balita gizi kurang penerima makanan tambahan. Ternyata daftar dari dinas sosial berbeda: ada 60 nama di daftar mereka yang tidak ada di data Anda dan sebaliknya. Kedua daftar akan dipakai untuk penyaluran bantuan bulan depan.\n\nTindakan yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menggabungkan kedua daftar tanpa verifikasi agar tidak ada balita yang terlewat menerima bantuan",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Mengirimkan daftar versi dinas kesehatan kepada dinas sosial disertai metode penyusunannya",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Melaporkan perbedaan itu kepada atasan dan meminta keputusan daftar mana yang akan dipakai",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Membiarkan masing-masing dinas memakai daftarnya sendiri karena program dikelola terpisah",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengajak dinas sosial mencocokkan kedua daftar berdasarkan NIK dan hasil penimbangan posyandu",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Data yang berbeda perlu dicocokkan bersama dengan acuan yang sama, misalnya NIK dan hasil penimbangan, agar bantuan tepat sasaran. Mengirim daftar dan metode hanya komunikasi satu arah. Meminta atasan memilih tidak menyelesaikan akar masalah, dan menggabungkan tanpa verifikasi berisiko menyalurkan bantuan ganda atau salah sasaran. Urutan skor: E (5), B (4), C (3), D (2), A (1)."
+    },
+    {
+      "number": 78,
+      "category": "TKP",
+      "label": "Model soal SKD 2024 · TKP – Jejaring Kerja",
+      "question": "Anda staf dinas lingkungan hidup kota yang bermitra dengan komunitas relawan pengelola bank sampah. Ketua komunitas meminta izin memakai logo pemerintah kota pada proposal sponsor ke perusahaan swasta agar lebih mudah mendapat dana. Kerja sama ini selama ini berjalan baik.\n\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menjelaskan aturan penggunaan logo dan menawarkan surat dukungan resmi dari dinas",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Menyarankan komunitas mencari sponsor tanpa melibatkan nama pemerintah kota sama sekali",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Mengizinkan pemakaian logo setelah memastikan isi proposal tidak bertentangan dengan program",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengizinkan pemakaian logo secara lisan karena komunitas itu sudah lama bermitra dengan dinas",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Meminta komunitas mengajukan permohonan penggunaan logo secara tertulis kepada kepala dinas",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Logo instansi tidak boleh dipakai sembarangan, terlebih untuk penggalangan dana swasta. Menjelaskan aturan sambil menawarkan surat dukungan resmi tetap membantu mitra. Permohonan tertulis prosedural tetapi tidak memberi alternatif, sedangkan mengizinkan pemakaian logo tanpa kewenangan, apalagi secara lisan, melampaui wewenang staf. Urutan skor: A (5), E (4), C (3), B (2), D (1)."
+    },
+    {
+      "number": 79,
+      "category": "TKP",
+      "label": "Model soal SKD 2020 · TKP – Jejaring Kerja",
+      "question": "Di wilayah puskesmas tempat Anda bekerja, bidan desa dan kader posyandu berselisih karena kader mencatat berat badan balita di buku sendiri, sedangkan bidan meminta pencatatan langsung di aplikasi. Akibatnya, data bulan lalu tidak cocok. Anda koordinator program gizi.\n\nLangkah yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membiarkan keduanya mencatat dengan cara masing-masing selama laporan bulanan tetap masuk",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "Melatih kader memakai aplikasi pencatatan agar data langsung tersimpan dalam satu sistem",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Mempertemukan bidan dan kader untuk menyepakati satu alur pencatatan beserta pendampingannya",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Meminta bidan menyalin catatan buku kader ke aplikasi setiap akhir bulan sebagai jalan tengah",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "Menetapkan bahwa hanya catatan bidan yang dipakai karena kader bukan tenaga kesehatan",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Perselisihan bersumber dari alur kerja yang tidak disepakati, sehingga mempertemukan kedua pihak untuk menyepakati satu alur adalah langkah paling tuntas. Pelatihan aplikasi penting tetapi belum menyelesaikan konflik. Membebani bidan menyalin data bersifat tambal sulam, dan meremehkan kader merusak kemitraan dengan masyarakat. Urutan skor: C (5), B (4), D (3), A (2), E (1)."
+    },
+    {
+      "number": 80,
+      "category": "TKP",
+      "label": "Model soal SKD 2021 · TKP – Jejaring Kerja",
+      "question": "Dalam rapat lintas unit di kementerian, seorang pejabat senior dari unit lain terus mendominasi diskusi dan menolak temuan survei dari unit Anda tanpa melihat datanya. Pimpinan rapat tampak segan menegurnya, padahal temuan itu menentukan arah kebijakan yang sedang dibahas.\n\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengikuti arah rapat dan mencatat keberatan unit Anda dalam notula sebagai bahan berikutnya",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Meminta atasan Anda yang lain menghadiri rapat berikutnya untuk menghadapi pejabat senior itu",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Menyindir sikap pejabat senior itu agar peserta lain menyadari bahwa ia tidak membaca data",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Mengirim bahan temuan lengkap kepada seluruh peserta rapat melalui surel seusai pertemuan",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Meminta waktu untuk menunjukkan ringkasan data dan metode survei secara singkat dalam rapat",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Diskusi kebijakan harus berbasis bukti; menyampaikan ringkasan data secara langsung dan santun memberi kesempatan semua peserta menilai. Mengirim bahan seusai rapat terlambat untuk memengaruhi keputusan. Sekadar mencatat keberatan bersifat pasif, melempar ke atasan berarti menghindar, dan menyindir merusak hubungan kerja. Urutan skor: E (5), D (4), A (3), B (2), C (1)."
+    },
+    {
+      "number": 81,
+      "category": "TKP",
+      "label": "Model soal SKD 2023 · TKP – Sosial Budaya",
+      "question": "Anda bidan koordinator di puskesmas yang wilayahnya dihuni masyarakat adat. Sebagian ibu hamil memilih bersalin di rumah dengan bantuan dukun beranak karena tradisi turun-temurun, padahal dua kasus perdarahan terjadi tahun ini. Tokoh adat setempat sangat dihormati dan didengar warga, sementara anggaran promosi kesehatan puskesmas terbatas.\n\nLangkah Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta tokoh adat menyampaikan pentingnya persalinan di fasilitas kesehatan kepada seluruh warga",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Mengadakan penyuluhan bahaya persalinan di rumah melalui kelas ibu hamil di setiap desa",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Merangkul dukun beranak sebagai pendamping yang mengantar ibu hamil bersalin ke puskesmas",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Mengusulkan sanksi berupa penundaan bantuan sosial bagi keluarga yang bersalin di rumah",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Mencatat ibu hamil yang memilih bersalin di rumah dan memantaunya ketika jadwal posyandu tiba",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Bermitra dengan dukun beranak menghormati peran budaya sekaligus mengarahkan persalinan ke fasilitas yang aman, sehingga paling berkelanjutan. Melibatkan tokoh adat juga baik, tetapi tidak mengubah peran pihak yang langsung menolong persalinan. Penyuluhan bersifat satu arah, memantau saja bersifat pasif, dan sanksi bantuan sosial memaksa serta merugikan warga. Urutan skor: C (5), A (4), B (3), E (2), D (1)."
+    },
+    {
+      "number": 82,
+      "category": "TKP",
+      "label": "Model soal SKD 2024 · TKP – Sosial Budaya",
+      "question": "Di grup percakapan kerja unit data kementerian, beberapa rekan sering melontarkan candaan tentang logat dan asal daerah seorang pegawai baru dari Maluku. Pegawai baru itu selalu membalas dengan stiker tertawa, tetapi belakangan ia jarang aktif dan terlihat menyendiri saat makan siang.\n\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyapa pegawai baru itu secara pribadi dan menanyakan apakah ia merasa nyaman di unit kerja",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Mengingatkan di grup bahwa candaan tentang asal daerah dapat menyinggung meski tidak disengaja",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Menganggap candaan itu wajar karena pegawai baru sendiri ikut membalas dengan stiker tertawa",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Mengeluarkan rekan-rekan yang suka bercanda dari grup kerja agar suasana kembali tertib",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Tidak ikut menanggapi candaan tersebut dan tetap bersikap ramah kepada pegawai baru itu",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Perubahan sikap pegawai baru menandakan ia mungkin tidak nyaman; menyapanya secara pribadi memberi ruang aman dan menjadi dasar langkah berikutnya. Mengingatkan di grup baik tetapi bisa mempermalukan pihak tertentu sebelum memahami situasi. Sekadar tidak ikut bercanda bersifat pasif, dan mengeluarkan anggota grup melampaui peran Anda. Urutan skor: A (5), B (4), E (3), C (2), D (1)."
+    },
+    {
+      "number": 83,
+      "category": "TKP",
+      "label": "Model soal SKD 2020 · TKP – Sosial Budaya",
+      "question": "Anda petugas pencacah survei sosial ekonomi dari sebuah kementerian. Di satu kampung, warga menolak didata karena merasa pendataan sebelumnya tidak membawa bantuan dan malah memicu kecemburuan antartetangga. Ketua RT bersedia membantu, tetapi meminta Anda datang saat pertemuan warga malam hari.\n\nTindakan yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengisi kuesioner berdasarkan perkiraan ketua RT agar target pencacahan tetap terpenuhi",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Hadir di pertemuan warga untuk menjelaskan tujuan survei yang berbeda dari pendataan bantuan",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Meminta ketua RT menyampaikan surat pengantar survei kepada setiap rumah tangga di kampung",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Melaporkan kepada pengawas lapangan bahwa kampung tersebut menolak untuk didata tahun ini",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Mendatangi rumah tangga satu per satu pada siang hari sambil menunjukkan surat tugas resmi pencacah",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Penolakan berakar pada salah paham dan kekecewaan, sehingga hadir di forum warga untuk menjelaskan tujuan survei paling efektif membangun kepercayaan. Surat pengantar dan kunjungan siang hari kurang menyentuh kekhawatiran bersama. Melaporkan penolakan berarti menyerah, dan mengisi berdasarkan perkiraan memalsukan data. Urutan skor: B (5), C (4), E (3), D (2), A (1)."
+    },
+    {
+      "number": 84,
+      "category": "TKP",
+      "label": "Model soal SKD 2021 · TKP – Sosial Budaya",
+      "question": "Dinas kesehatan tempat Anda bekerja menjalankan program pemberian makanan tambahan untuk balita gizi kurang. Para ibu di sebuah desa nelayan enggan memberikan biskuit pabrikan dari program karena anak mereka terbiasa makan ikan dan olahan sagu. Dana program sudah dialokasikan untuk pengadaan biskuit tahun ini.\n\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengajak ibu-ibu mencoba resep olahan biskuit yang dipadukan dengan ikan dan sagu khas setempat",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Mengusulkan menu makanan tambahan berbahan ikan dan sagu lokal untuk tahun anggaran berikutnya",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Mengalihkan jatah biskuit desa itu ke desa lain yang tidak menolak program makanan tambahan",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Menjelaskan kandungan gizi biskuit pabrikan kepada para ibu melalui kegiatan posyandu desa",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "Mewajibkan ibu menandatangani pernyataan menolak bantuan bila tetap tidak memberikan biskuit",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Program gizi lebih berhasil bila sesuai kebiasaan makan setempat; mengusulkan menu berbahan lokal adalah perbaikan jangka panjang yang tetap sesuai siklus anggaran. Memadukan biskuit dengan olahan lokal merupakan langkah jangka pendek yang baik. Penyuluhan saja kurang mengubah kebiasaan, sedangkan mengalihkan jatah dan memaksa surat pernyataan merugikan balita. Urutan skor: B (5), A (4), D (3), C (2), E (1)."
+    },
+    {
+      "number": 85,
+      "category": "TKP",
+      "label": "Model soal SKD 2023 · TKP – Sosial Budaya",
+      "question": "Anda baru dimutasi ke kantor kecamatan di daerah yang menjunjung musyawarah adat. Setiap rencana program harus dibicarakan dalam pertemuan tetua kampung yang berlangsung berjam-jam, sehingga jadwal kegiatan kantor sering mundur. Atasan Anda meminta program pelatihan UMKM dimulai bulan ini.\n\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengusulkan kepada camat agar program kantor tidak lagi perlu dibahas dalam musyawarah adat",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menjalankan pelatihan sesuai jadwal kantor lalu melaporkannya dalam musyawarah adat berikutnya",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Menyerahkan urusan musyawarah kepada staf lokal agar Anda dapat fokus pada persiapan teknis",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Menghadiri musyawarah adat dan menyiapkan paparan program yang ringkas sejak awal",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Meminta waktu kepada tetua kampung agar program dibahas paling awal dalam pertemuan",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Menghormati musyawarah adat sambil menyiapkan paparan ringkas membuat pembahasan efisien tanpa melangkahi tradisi. Meminta program dibahas paling awal cukup baik tetapi bisa dianggap memaksakan urutan adat. Menjalankan program dulu mengabaikan forum warga, melimpahkan kepada staf lokal menghindari tanggung jawab, dan menghapus musyawarah meremehkan budaya. Urutan skor: D (5), E (4), B (3), C (2), A (1)."
+    },
+    {
+      "number": 86,
+      "category": "TKP",
+      "label": "Model soal SKD 2024 · TKP – Sosial Budaya",
+      "question": "Anda dokter laki-laki yang bertugas jaga di puskesmas rawat inap pada malam hari. Seorang pasien perempuan dengan nyeri perut menolak diperiksa karena keyakinannya mengharuskan pemeriksaan oleh tenaga kesehatan perempuan. Bidan jaga sedang menangani persalinan dan baru bisa bebas sekitar satu jam lagi.\n\nTindakan yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menawarkan pemeriksaan segera dengan didampingi perawat perempuan dan keluarga pasien",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Menunggu bidan jaga selesai sambil memantau tanda vital pasien melalui perawat perempuan",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Tetap memeriksa pasien karena kondisi nyeri perut tidak dapat menunggu persetujuan keluarga",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Menyarankan pasien dirujuk ke rumah sakit yang memiliki dokter perempuan pada malam hari",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Menjelaskan risiko menunda pemeriksaan dan meminta pasien menandatangani persetujuan tindakan",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Pendampingan perawat perempuan dan keluarga menghormati keyakinan pasien sambil memastikan pemeriksaan segera dilakukan. Menunggu bidan sambil memantau tanda vital masih wajar bila kondisi stabil, tetapi berisiko bila nyeri memburuk. Merujuk malam hari tanpa pemeriksaan bersifat melimpahkan, dan memeriksa tanpa persetujuan melanggar hak pasien. Urutan skor: A (5), B (4), E (3), D (2), C (1)."
+    },
+    {
+      "number": 87,
+      "category": "TKP",
+      "label": "Model soal SKD 2020 · TKP – Sosial Budaya",
+      "question": "Menjelang perayaan hari besar keagamaan, panitia di unit kebijakan kementerian tempat Anda bekerja mewajibkan seluruh pegawai memakai busana keagamaan tertentu selama sepekan. Dua rekan beda agama menyampaikan kepada Anda bahwa mereka keberatan, tetapi segan berbicara kepada panitia.\n\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengajak rekan-rekan lain menolak seluruh rangkaian perayaan agar panitia mengubah aturan",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menenangkan kedua rekan bahwa aturan busana itu hanya berlaku selama satu pekan saja",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Mengikuti ketentuan panitia dan tidak mencampuri keberatan rekan karena bukan urusan Anda",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Menyarankan kedua rekan menyampaikan keberatannya langsung kepada panitia secara sopan",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Menyampaikan kepada panitia agar ketentuan busana dijadikan anjuran yang tidak mengikat",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Menyampaikan usulan agar busana bersifat anjuran menjaga semangat perayaan tanpa memaksa keyakinan orang lain. Mendorong rekan bicara sendiri juga baik, tetapi kurang membantu karena mereka sudah menyatakan segan. Menenangkan dengan alasan sepekan mengabaikan keberatan, diam bersifat pasif, dan menggalang penolakan memperuncing perbedaan. Urutan skor: E (5), D (4), B (3), C (2), A (1)."
+    },
+    {
+      "number": 88,
+      "category": "TKP",
+      "label": "Model soal SKD 2021 · TKP – Sosial Budaya",
+      "question": "Anda staf pemerintah desa. Warga pendatang yang membuka usaha tambak di hulu desa dan warga asli saling menyalahkan karena sumber air sawah berkurang pada musim kemarau. Ketegangan mulai terlihat di media sosial, dan sebagian warga asli meminta pendatang diusir dari desa.\n\nLangkah Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta dinas terkait mengukur debit air untuk memastikan penyebab berkurangnya air sawah",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Menunggu musim hujan tiba karena masalah kekurangan air biasanya selesai dengan sendirinya",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Mengusulkan pertemuan kedua kelompok bersama kepala desa untuk mengatur jadwal air",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Mengimbau warga melalui grup desa agar tidak menyebarkan unggahan bernada permusuhan",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "Mendukung permintaan warga asli agar usaha tambak pendatang ditutup demi meredam ketegangan",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Konflik antarkelompok perlu diselesaikan dengan dialog yang menghasilkan kesepakatan pembagian air, sehingga pertemuan bersama kepala desa paling tuntas. Pengukuran debit berguna sebagai data, tetapi tidak meredakan ketegangan. Imbauan di grup hanya menyentuh gejala, menunggu musim hujan menghindari masalah, dan menutup usaha secara sepihak bersifat diskriminatif. Urutan skor: C (5), A (4), D (3), B (2), E (1)."
+    },
+    {
+      "number": 89,
+      "category": "TKP",
+      "label": "Model soal SKD 2023 · TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Anda analis data di sebuah kementerian. Seorang rekan mengunggah berkas mentah hasil pendataan yang memuat NIK dan alamat warga ke layanan AI generatif publik agar ringkasan laporan selesai lebih cepat. Ia beralasan tenggat laporan tinggal dua jam dan layanan itu gratis serta mudah dipakai.\n\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menawarkan bantuan merangkum laporan secara manual agar tenggat dua jam itu tetap dapat terkejar",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Memintanya segera menghapus berkas itu dari layanan AI dan melapor ke petugas keamanan data",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Menyarankan rekan itu memakai akun AI berbayar pribadi agar data lebih aman tersimpan",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Membiarkannya karena ringkasan yang dihasilkan tidak memuat NIK maupun alamat warga",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengingatkan bahwa data pribadi tidak boleh diunggah ke layanan AI publik di lain waktu",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Mengunggah data pribadi ke layanan publik berisiko melanggar UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi; langkah terbaik menghentikan dampak dan melapor agar insiden ditangani sesuai prosedur. Membantu merangkum manual menolong tenggat tetapi membiarkan data yang sudah bocor. Sekadar mengingatkan untuk lain kali bersifat pasif, dan akun berbayar pribadi tetap di luar kendali instansi. Urutan skor: B (5), A (4), E (3), D (2), C (1)."
+    },
+    {
+      "number": 90,
+      "category": "TKP",
+      "label": "Model soal SKD 2024 · TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Anda staf administrasi di dinas kesehatan provinsi. Kepala bidang sedang cuti di luar negeri dan meminta Anda memakai akun tanda tangan elektroniknya untuk menandatangani surat rekomendasi izin klinik yang harus terbit hari ini. Ia mengirimkan kata sandi akun tersebut melalui pesan singkat.\n\nTindakan Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyerahkan urusan itu kepada rekan yang lebih senior agar ia yang memutuskan langkah berikutnya",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "Menghubungi pemohon izin klinik untuk menjelaskan bahwa surat rekomendasi akan sedikit terlambat",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Menyiapkan seluruh berkas surat agar dapat ditandatangani kepala bidang segera setelah kembali",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Menandatangani surat memakai akun kepala bidang karena ia sendiri yang telah memberi izin",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Menolak secara sopan dan menanyakan pejabat pelaksana harian yang berwenang menandatangani",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Tanda tangan elektronik melekat pada pemiliknya, sehingga memakainya atas nama orang lain sama dengan pemalsuan meski diizinkan. Langkah terbaik menolak dan mencari pejabat pelaksana harian yang sah agar layanan tetap berjalan. Menyiapkan berkas atau mengabari pemohon membuat layanan tertunda, sedangkan menyerahkan kepada rekan senior menghindari keputusan. Urutan skor: E (5), C (4), B (3), A (2), D (1)."
+    },
+    {
+      "number": 91,
+      "category": "TKP",
+      "label": "Model soal SKD 2020 · TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Di grup percakapan kader kesehatan binaan puskesmas tempat Anda bertugas, beredar video yang mengklaim vaksin campak menyebabkan kemandulan. Beberapa kader mulai ragu mengajak warga ke posyandu, padahal pekan depan ada kampanye imunisasi. Anda pengelola program imunisasi.\n\nTindakan yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta admin grup menghapus video itu agar tidak tersebar lebih luas di antara para kader",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Menunggu ada kader yang bertanya langsung sebelum menanggapi video tersebut di grup kader",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Melaporkan pengunggah video kepada polisi karena telah menyebarkan berita bohong di grup",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Menanggapi di grup dengan penjelasan singkat dan tautan klarifikasi resmi Kementerian Kesehatan",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Mengundang para kader ke pertemuan tatap muka untuk membahas keamanan vaksin bersama dokter puskesmas",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Hoaks perlu diluruskan cepat di tempat ia beredar dengan sumber resmi, sehingga menanggapi di grup paling efektif sebelum kampanye. Pertemuan tatap muka bagus untuk pendalaman tetapi lebih lambat. Menghapus video tanpa klarifikasi menyisakan keraguan, menunggu pertanyaan bersifat pasif, dan melaporkan kader ke polisi berlebihan untuk kasus yang belum jelas niatnya. Urutan skor: D (5), E (4), A (3), B (2), C (1)."
+    },
+    {
+      "number": 92,
+      "category": "TKP",
+      "label": "Model soal SKD 2021 · TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Unit Anda di kementerian ingin membuat aplikasi pengelolaan arsip sendiri karena aplikasi umum yang disediakan dalam kerangka SPBE dinilai kurang praktis. Pimpinan unit meminta Anda menyusun kerangka acuan pengadaan aplikasi baru, padahal anggaran teknologi informasi tahun ini dipotong.\n\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyusun kerangka acuan sesuai permintaan karena pimpinan unit berwenang menentukan kebutuhan",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Menyusun kerangka acuan sesuai permintaan dengan menambahkan catatan risiko duplikasi aplikasi",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Mengembangkan aplikasi sendiri di luar jam kerja agar unit tidak perlu mengeluarkan anggaran",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Mengusulkan agar kekurangan aplikasi umum dilaporkan kepada instansi pengelolanya untuk diperbaiki",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Menunda penyusunan kerangka acuan sampai ada kepastian tambahan anggaran teknologi informasi",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Kebijakan SPBE mendorong pemakaian aplikasi umum untuk mencegah duplikasi dan pemborosan; menyampaikan kekurangan kepada pengelola agar diperbaiki adalah langkah paling efisien. Menyusun kerangka acuan dengan catatan risiko masih memberi pertimbangan, tetapi tetap berujung pada duplikasi. Menunda tanpa usulan bersifat menghindar, dan membuat aplikasi diam-diam melanggar tata kelola. Urutan skor: D (5), B (4), A (3), E (2), C (1)."
+    },
+    {
+      "number": 93,
+      "category": "TKP",
+      "label": "Model soal SKD 2023 · TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Unit Anda di kementerian menerapkan kerja hibrida. Seusai rapat daring pembahasan rancangan kebijakan yang belum final, Anda melihat seorang rekan mengunggah potongan rekaman rapat ke akun media sosialnya sebagai konten \"keseharian ASN\". Rekaman itu memperlihatkan wajah peserta dan materi paparan.\n\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menghubungi rekan itu secara langsung dan memintanya segera menurunkan unggahan rekaman rapat",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Memberi komentar pada unggahan itu bahwa materi rapat sebaiknya tidak dipublikasikan dahulu",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Menyebarkan tangkapan layar unggahan itu ke grup kantor agar rekan-rekan menegurnya ramai-ramai",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Menyampaikan kepada pimpinan rapat agar menetapkan aturan perekaman pada setiap rapat daring",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Membiarkannya karena unggahan dibuat di akun pribadi dan isinya tidak menyebut kebijakan",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Materi kebijakan yang belum final dan wajah peserta tanpa izin tidak boleh dipublikasikan; meminta rekan menurunkan unggahan segera menghentikan dampaknya. Usulan aturan perekaman penting untuk pencegahan tetapi tidak menyelesaikan unggahan yang sudah tayang. Berkomentar di unggahan malah menarik perhatian publik, dan menyebarkan tangkapan layar mempermalukan rekan. Urutan skor: A (5), D (4), B (3), E (2), C (1)."
+    },
+    {
+      "number": 94,
+      "category": "TKP",
+      "label": "Model soal SKD 2024 · TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Anda menerima surel yang tampak berasal dari kepala pusat data dan informasi di kementerian Anda. Surel itu meminta Anda segera mengirim daftar akun dan kata sandi aplikasi pelaporan unit karena ada \"audit mendadak\". Alamat pengirim sedikit berbeda dari alamat resmi, dan tenggat yang diminta satu jam.\n\nTindakan yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengonfirmasi kebenaran permintaan audit itu kepada kepala pusat melalui nomor teleponnya",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Menghapus surel itu dari kotak masuk dan melanjutkan pekerjaan seperti biasa tanpa tindakan lain",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Membalas surel untuk meminta surat tugas audit sebelum mengirimkan daftar akun aplikasi",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Mengirimkan daftar akun tanpa kata sandi sebagai bentuk kepatuhan sambil menunggu konfirmasi",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Tidak membalas surel itu dan meneruskannya ke tim tanggap insiden siber di instansi Anda",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Ciri phishing terlihat jelas: alamat pengirim janggal, permintaan kredensial, dan tekanan waktu. Meneruskan ke tim tanggap insiden memungkinkan peringatan ke pegawai lain. Konfirmasi lewat telepon aman tetapi tidak membantu instansi mencegah korban lain. Menghapus saja bersifat pasif, sedangkan membalas atau mengirim daftar akun memberi informasi kepada penyerang. Urutan skor: E (5), A (4), B (3), C (2), D (1)."
+    },
+    {
+      "number": 95,
+      "category": "TKP",
+      "label": "Model soal SKD 2020 · TKP – Adaptasi Teknologi Informasi dan Komunikasi",
+      "question": "Untuk laporan kegiatan, seorang perawat di puskesmas tempat Anda bekerja memotret pasien yang sedang menjalani pengobatan TBC lalu mengunggahnya ke akun media sosial resmi puskesmas. Wajah pasien terlihat jelas, dan keterangan foto menyebut nama desa pasien. Unggahan itu sudah dibagikan beberapa kali.\n\nTindakan Anda sebagai pengelola akun media sosial puskesmas adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta pasien menandatangani persetujuan publikasi setelah unggahan beredar agar sah",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menurunkan unggahan itu segera dan menyampaikan permintaan maaf kepada pasien",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Mengganti foto dalam unggahan itu dengan versi yang wajah pasiennya sudah diburamkan",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Membiarkan unggahan karena tujuannya menunjukkan layanan puskesmas kepada masyarakat",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Menyusun panduan dokumentasi kegiatan yang melindungi identitas pasien untuk seluruh petugas",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Adaptasi Teknologi Informasi dan Komunikasi. Data kesehatan termasuk data pribadi yang bersifat spesifik menurut UU No. 27 Tahun 2022, sehingga unggahan harus segera diturunkan dan pasien dimintai maaf. Memburamkan foto masih menyisakan keterangan desa dan salinan yang sudah dibagikan. Panduan dokumentasi penting untuk pencegahan tetapi bukan langkah pertama, dan persetujuan susulan tidak menghapus pelanggaran. Urutan skor: B (5), C (4), E (3), D (2), A (1)."
+    },
+    {
+      "number": 96,
+      "category": "TKP",
+      "label": "Model soal SKD 2023 · TKP – Profesionalisme",
+      "question": "Anda statistisi di kementerian yang menyiapkan rilis angka pengangguran. Sehari sebelum rilis, atasan meminta agar angka ditampilkan dengan pembulatan dan pemilihan periode pembanding yang membuat penurunan pengangguran tampak lebih besar, karena rilis itu akan dikutip dalam pidato menteri.\n\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta rekan lain yang mengerjakan penyajian rilis agar Anda tidak terlibat dalam masalah ini",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "Mengikuti permintaan atasan tetapi menambahkan catatan metodologi di bagian akhir rilis",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Menyajikan angka sesuai standar rilis dan menjelaskan risiko penyajian bias kepada atasan",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Mengikuti permintaan atasan karena pemilihan pembanding tidak mengubah angka sebenarnya",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Menyiapkan dua versi penyajian dan menyerahkan keputusan akhirnya kepada atasan Anda",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Profesionalisme. Statistik resmi harus objektif dan konsisten dengan standar penyajian. Menyampaikan risikonya kepada atasan menjaga kepercayaan publik sekaligus menghormati atasan. Menyiapkan dua versi terlihat kompromistis tetapi membuka peluang penyajian bias. Catatan metodologi di akhir tidak menghapus kesan menyesatkan, dan menghindar dengan melempar ke rekan tidak profesional. Urutan skor: C (5), E (4), B (3), A (2), D (1)."
+    },
+    {
+      "number": 97,
+      "category": "TKP",
+      "label": "Model soal SKD 2024 · TKP – Profesionalisme",
+      "question": "Anda pengelola data di dinas kesehatan kabupaten. Laporan cakupan pelayanan kesehatan ibu harus dikirim ke provinsi besok pagi, tetapi tiga dari dua belas puskesmas belum mengirim data. Petugas di tiga puskesmas itu sulit dihubungi karena sinyal di wilayahnya buruk.\n\nTindakan Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta perpanjangan waktu kepada provinsi sampai seluruh data puskesmas lengkap diterima",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Mengirim laporan tepat waktu dengan menandai tiga puskesmas yang datanya menyusul",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Meminta kepala puskesmas di wilayah tetangga untuk membantu menghubungi ketiga puskesmas",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengisi data ketiga puskesmas memakai angka bulan lalu agar laporan tampak lengkap dan rapi",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Menunda pengiriman laporan sampai ketiga puskesmas tersebut berhasil dihubungi oleh dinas",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Profesionalisme. Laporan tepat waktu dengan keterangan jujur tentang data yang belum masuk menjaga akuntabilitas dan kegunaan data. Meminta perpanjangan masih wajar tetapi menghambat proses di tingkat provinsi. Meminta bantuan puskesmas tetangga belum menjamin data tiba, menunda tanpa kepastian merugikan, dan memakai angka lama berarti memanipulasi data. Urutan skor: B (5), A (4), C (3), E (2), D (1)."
+    },
+    {
+      "number": 98,
+      "category": "TKP",
+      "label": "Model soal SKD 2025 · TKP – Profesionalisme",
+      "question": "Saat merapikan rekam medis di puskesmas, Anda menemukan bahwa dosis obat yang dicatat rekan perawat untuk seorang pasien anak dua kali lipat dari resep dokter. Pasien sudah pulang membawa obat sejak pagi, dan rekan itu sedang libur.\n\nTindakan yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menghubungi rekan perawat itu untuk memastikan apakah benar terjadi kesalahan pencatatan",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Menunggu rekan perawat itu masuk kerja besok agar ia sendiri yang menyelesaikan kesalahannya",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Merahasiakan temuan itu agar rekan perawat tidak mendapat teguran dari kepala puskesmas",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Memperbaiki catatan dosis di rekam medis sesuai resep dokter dan mencatat waktu perbaikannya",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "Memberi tahu dokter penanggung jawab agar keluarga pasien anak itu segera dihubungi",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Profesionalisme. Keselamatan pasien adalah prioritas; dokter penanggung jawab berwenang menilai risiko dan menghubungi keluarga. Mengonfirmasi ke rekan perawat memang perlu, tetapi tidak boleh mendahului keselamatan pasien. Memperbaiki catatan saja tidak menjangkau pasien yang sudah membawa obat, dan menunggu atau merahasiakan temuan membahayakan pasien. Urutan skor: E (5), A (4), D (3), B (2), C (1)."
+    },
+    {
+      "number": 99,
+      "category": "TKP",
+      "label": "Model soal SKD 2020 · TKP – Profesionalisme",
+      "question": "Anda analis kebijakan bidang kesehatan di sebuah kementerian. Pimpinan tiba-tiba menugasi Anda menyusun kajian dampak ekonomi kebijakan cukai minuman berpemanis dalam dua minggu, padahal Anda tidak berlatar belakang ekonomi. Rekan dari unit ekonomi pernah menulis kajian serupa.\n\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyampaikan kepada pimpinan bahwa kajian itu lebih tepat dikerjakan oleh unit ekonomi saja",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Menerima tugas sambil mempelajari metode analisis ekonomi secara mandiri dari berbagai sumber",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Meminta perpanjangan tenggat menjadi satu bulan dengan alasan Anda perlu belajar lebih dulu",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Menerima tugas itu dan meminta masukan rekan unit ekonomi tentang metode kajian yang tepat",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Menyalin kajian lama dari rekan unit ekonomi dan mengganti datanya dengan data terbaru",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Profesionalisme. Profesionalisme berarti menerima amanah sambil memanfaatkan keahlian rekan agar kajian bermutu dan tepat waktu. Belajar mandiri menunjukkan kesungguhan, tetapi berisiko tidak tuntas dalam dua minggu. Mengalihkan tugas ke unit lain atau meminta tenggat panjang bersifat menghindar, dan menyalin kajian lama melanggar etika keilmuan. Urutan skor: D (5), B (4), A (3), C (2), E (1)."
+    },
+    {
+      "number": 100,
+      "category": "TKP",
+      "label": "Model soal SKD 2024 · TKP – Profesionalisme",
+      "question": "Anda staf perencanaan di badan perencanaan daerah. Dua atasan, kepala bidang dan sekretaris badan, masing-masing meminta Anda menyelesaikan dokumen berbeda dengan tenggat yang sama, yaitu besok siang. Anda hanya sanggup menyelesaikan satu dokumen dengan baik dalam waktu tersebut.\n\nTindakan yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengerjakan dokumen yang lebih mudah lebih dulu agar setidaknya satu tugas pasti selesai",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "Mengerjakan dokumen dari atasan langsung lebih dulu karena ia yang menilai kinerja Anda",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Menyampaikan bentrokan tenggat itu kepada kedua atasan agar urutan prioritasnya disepakati",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Meminta rekan sebidang mengerjakan salah satu dokumen atas nama Anda tanpa memberi tahu atasan",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Mengerjakan kedua dokumen bersamaan semampunya meskipun hasilnya mungkin kurang sempurna",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Profesionalisme. Bentrokan prioritas sebaiknya diputuskan oleh pihak yang berwenang; menyampaikannya secara terbuka kepada kedua atasan menghasilkan keputusan yang jelas. Mendahulukan atasan langsung masuk akal tetapi bisa merugikan kebutuhan organisasi yang lebih mendesak. Mengerjakan keduanya setengah matang menurunkan mutu, dan mengalihkan tugas diam-diam tidak jujur. Urutan skor: C (5), B (4), E (3), A (2), D (1)."
+    },
+    {
+      "number": 101,
+      "category": "TKP",
+      "label": "Model soal SKD 2025 · TKP – Profesionalisme",
+      "question": "Dinas kesehatan tempat Anda bekerja mewajibkan seluruh staf mengikuti pelatihan daring analisis data selama tiga hari. Pada saat yang sama, Anda sedang menyelesaikan rekapitulasi data kasus demam berdarah yang dibutuhkan untuk penentuan lokasi pengasapan pekan ini.\n\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membicarakan dengan atasan cara membagi waktu antara pelatihan dan rekapitulasi",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Masuk ke ruang pelatihan daring hanya untuk mengisi presensi lalu kembali mengerjakan data",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "Mengikuti pelatihan sambil mengerjakan rekapitulasi pada sesi yang dirasa kurang penting",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Meminta dibebaskan dari pelatihan karena sedang mengerjakan tugas yang lebih mendesak",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengikuti pelatihan sepenuhnya dan menyelesaikan rekapitulasi setelah pelatihan berakhir",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Profesionalisme. Kedua tugas penting; membicarakannya dengan atasan menghasilkan pembagian waktu yang sah tanpa mengorbankan pengendalian demam berdarah. Mengerjakan rekap di sesi pelatihan membuat keduanya tidak optimal. Menunda rekap mengancam penentuan lokasi pengasapan, meminta dibebaskan menghindari pengembangan diri, dan sekadar mengisi presensi tidak jujur. Urutan skor: A (5), C (4), E (3), D (2), B (1)."
+    },
+    {
+      "number": 102,
+      "category": "TKP",
+      "label": "Model soal SKD 2020 · TKP – Profesionalisme",
+      "question": "Seminggu setelah publikasi statistik daerah dirilis oleh unit Anda di kementerian, Anda menyadari ada kesalahan input pada salah satu tabel yang Anda kerjakan sendiri. Kesalahan itu belum diketahui siapa pun, tetapi angkanya sudah dikutip beberapa media.\n\nTindakan yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membiarkan kesalahan tersebut karena selisih angkanya kecil dan tidak mengubah kesimpulan umum",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Mencatat kesalahan itu untuk diperbaiki pada edisi publikasi tahun depan agar tidak terulang",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Memperbaiki tabel pada versi daring publikasi tersebut tanpa perlu menunggu edisi cetak berikutnya",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Menunggu ada pengguna data yang menanyakan kejanggalan angka itu sebelum mengambil tindakan",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Melaporkan kesalahan itu kepada atasan dan mengusulkan penerbitan ralat resmi atas publikasi",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Profesionalisme. Kejujuran dan akuntabilitas menuntut kesalahan diakui dan diralat secara resmi agar pengguna, termasuk media, mendapat koreksi. Memperbaiki versi daring diam-diam tidak memberi tahu yang sudah mengutip. Menunda ke tahun depan atau menunggu pertanyaan bersifat pasif, dan membiarkan kesalahan merugikan kepercayaan publik. Urutan skor: E (5), C (4), B (3), D (2), A (1)."
+    },
+    {
+      "number": 103,
+      "category": "TKP",
+      "label": "Model soal SKD 2021 · TKP – Profesionalisme",
+      "question": "Anda pejabat penilai kinerja di sebuah kantor pemerintah kabupaten. Seorang staf yang juga teman dekat Anda meminta diberi predikat kinerja \"sangat baik\" karena ia sedang mengajukan tugas belajar. Catatan kinerjanya tahun ini sebenarnya berada pada predikat \"baik\".\n\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memberi predikat sesuai bukti kinerja tanpa membicarakan permintaan itu lebih lanjut dengannya",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Memberi predikat sesuai bukti kinerja dan menjelaskan dasar penilaian itu kepadanya secara langsung",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Memberi predikat sangat baik karena ia memang rajin dan tugas belajar bermanfaat bagi kantor",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Menunda penilaian sampai batas waktu terakhir agar ia tidak segera mengetahui hasilnya",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Menyarankan ia meminta pertimbangan pejabat lain yang mengenal hasil kerjanya selama setahun",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Profesionalisme. Penilaian kinerja harus objektif berdasarkan bukti. Menjelaskan dasar penilaian kepada staf membantu ia memahami dan memperbaiki kinerja. Menilai benar tanpa penjelasan kurang membina, menyarankan pejabat lain melempar tanggung jawab, menunda tanpa alasan menghindar, dan menaikkan predikat merupakan penilaian yang tidak jujur. Urutan skor: B (5), A (4), E (3), D (2), C (1)."
+    },
+    {
+      "number": 104,
+      "category": "TKP",
+      "label": "Model soal SKD 2022 · TKP – Anti-Radikalisme",
+      "question": "Anda tenaga promosi kesehatan di puskesmas. Seorang kader posyandu membagikan selebaran dari kelompok kajian yang menyebut program keluarga berencana dan imunisasi sebagai \"produk pemerintah thogut\" yang wajib ditolak. Beberapa ibu mulai enggan datang ke posyandu, dan kader itu cukup berpengaruh di lingkungannya.\n\nTindakan yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menarik selebaran yang beredar di posyandu dan menggantinya dengan materi resmi dari puskesmas",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Melibatkan tokoh agama setempat untuk menjelaskan pandangan keagamaan tentang imunisasi kepada warga",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Mengajak kader itu berdialog secara pribadi untuk memahami sumber pandangannya dan meluruskannya",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Memberhentikan kader itu dan mengumumkan alasannya di depan warga agar menjadi pelajaran",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Menghentikan sementara kegiatan posyandu di wilayah itu sampai suasana warga kembali kondusif",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Anti-Radikalisme. Dialog pribadi membuka kesempatan memahami dan meluruskan pandangan kader yang berpengaruh tanpa mempermalukannya, sehingga dampaknya paling berkelanjutan. Melibatkan tokoh agama sangat baik untuk warga, tetapi sumber persoalan pada kader belum tersentuh. Menarik selebaran hanya menangani gejala, menghentikan posyandu merugikan balita, dan mempermalukan kader dapat memperkuat sikap ekstremnya. Urutan skor: C (5), B (4), A (3), E (2), D (1)."
+    },
+    {
+      "number": 105,
+      "category": "TKP",
+      "label": "Model soal SKD 2023 · TKP – Anti-Radikalisme",
+      "question": "Seorang rekan di unit kebijakan kementerian tempat Anda bekerja sering membagikan di grup kantor video ceramah yang menyebut sistem demokrasi dan Pancasila bertentangan dengan agama serta perlu diganti. Beberapa rekan muda mulai ikut menyukai dan mengomentari video tersebut.\n\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyampaikan kepada atasan langsung agar rekan itu dibina sesuai ketentuan disiplin ASN yang berlaku",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Keluar dari grup kantor agar tidak terpapar konten yang tidak sesuai dengan pandangan Anda",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Mengajak rekan itu berdiskusi secara pribadi tentang kewajiban setia ASN kepada Pancasila",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Membalas di grup dengan menyebut rekan itu antek kelompok radikal agar ia berhenti berbagi",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Membagikan konten tandingan tentang Pancasila di grup kantor tanpa menyinggung siapa pun",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Anti-Radikalisme. ASN wajib setia kepada Pancasila dan UUD 1945; ajakan mengganti dasar negara yang disebarkan berulang di grup kantor dan mulai memengaruhi rekan lain perlu ditangani atasan melalui pembinaan resmi. Diskusi pribadi baik tetapi tidak cukup karena penyebarannya sudah meluas. Konten tandingan hanya menyentuh gejala, keluar grup bersifat menghindar, dan melabeli rekan memicu konflik. Urutan skor: A (5), C (4), E (3), B (2), D (1)."
+    },
+    {
+      "number": 106,
+      "category": "TKP",
+      "label": "Model soal SKD 2024 · TKP – Anti-Radikalisme",
+      "question": "Anda membimbing mahasiswa magang di kantor dinas komunikasi dan informatika kota. Seorang mahasiswa bercerita bahwa ia diajak bergabung ke grup daring tertutup yang menawarkan beasiswa luar negeri asalkan bersedia mengikuti \"kajian khusus\" dan merahasiakannya dari keluarga. Ia tampak tertarik.\n\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengingatkan tanda bahaya pola perekrutan itu dan mengajaknya memeriksa kebenaran beasiswa",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Menyampaikan informasi beasiswa resmi pemerintah yang dapat ia ikuti sebagai alternatif",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Meminta mahasiswa itu masuk ke grup lebih dulu agar dapat mengumpulkan bukti kegiatannya",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Membiarkan mahasiswa memutuskan sendiri karena urusan beasiswa berada di luar tugas magang",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Menyarankan mahasiswa itu menceritakan tawaran tersebut kepada orang tua dan kampusnya",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Anti-Radikalisme. Kerahasiaan dari keluarga dan \"kajian khusus\" sebagai syarat beasiswa adalah pola perekrutan kelompok radikal; membantu mahasiswa menyadarinya dan memverifikasi tawaran paling melindungi. Melibatkan orang tua dan kampus baik tetapi belum membekali pemahaman. Menawarkan beasiswa lain tidak menyentuh bahaya, membiarkan bersifat pasif, dan menyuruh menyusup membahayakan mahasiswa. Urutan skor: A (5), E (4), B (3), D (2), C (1)."
+    },
+    {
+      "number": 107,
+      "category": "TKP",
+      "label": "Model soal SKD 2021 · TKP – Anti-Radikalisme",
+      "question": "Dalam kampanye vaksinasi di sebuah kecamatan, sekelompok warga menyebarkan narasi bahwa vaksin adalah alat kelompok agama tertentu untuk melemahkan umat lain. Narasi itu mulai memicu ketegangan antarwarga beda agama. Anda petugas dinas kesehatan yang memimpin tim vaksinasi di kecamatan tersebut.\n\nLangkah Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengajak forum kerukunan umat beragama setempat menyampaikan pesan bersama tentang vaksin",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Memindahkan lokasi vaksinasi ke kecamatan lain sampai ketegangan antarwarga mereda dengan sendirinya",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Menyampaikan bukti keamanan dan kehalalan vaksin melalui penyuluhan di balai desa setempat",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Meminta aparat keamanan membubarkan setiap kerumunan warga yang membahas narasi tersebut",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Melaporkan penyebaran narasi itu kepada camat dan menunggu arahan sebelum vaksinasi dilanjutkan",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Anti-Radikalisme. Narasi yang mengadu domba antarumat beragama paling efektif ditangkal oleh pesan bersama tokoh lintas agama yang dipercaya warga. Penyuluhan bukti keamanan penting tetapi belum meredam sentimen antarumat. Menunggu arahan camat dan memindahkan lokasi menunda layanan, sedangkan membubarkan kerumunan secara represif dapat memperuncing ketegangan. Urutan skor: A (5), C (4), E (3), B (2), D (1)."
+    },
+    {
+      "number": 108,
+      "category": "TKP",
+      "label": "Model soal SKD 2022 · TKP – Anti-Radikalisme",
+      "question": "Anda analis di unit kebijakan sebuah kementerian. Setelah ada demonstrasi besar, sebuah kelompok massa mendesak agar kementerian menerbitkan surat edaran yang membatasi kegiatan ibadah kelompok minoritas di fasilitas umum. Pimpinan meminta Anda menyiapkan telaah kebijakan dalam tiga hari.\n\nSikap Anda dalam menyusun telaah adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyusun telaah berdasarkan hasil jajak pendapat publik tentang usulan pembatasan tersebut",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Meminta pimpinan menunda penyusunan telaah sampai situasi politik setelah demonstrasi benar-benar mereda",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Menelaah usulan itu berdasarkan jaminan konstitusi atas kebebasan beribadah bagi semua warga",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Menyusun surat edaran sesuai desakan massa karena dapat mencegah terjadinya demonstrasi lanjutan",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Menampung aspirasi kelompok massa sambil mencari bentuk pembatasan yang paling ringan",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Anti-Radikalisme. Kebijakan publik harus berpijak pada konstitusi, termasuk Pasal 28E dan 29 ayat (2) UUD 1945 yang menjamin kebebasan beribadah, bukan pada tekanan massa. Mencari pembatasan \"paling ringan\" tetap berangkat dari desakan yang diskriminatif. Jajak pendapat tidak dapat mengalahkan hak konstitusional, menunda bersifat menghindar, dan mengikuti desakan massa melanggar hak minoritas. Urutan skor: C (5), E (4), A (3), B (2), D (1)."
+    },
+    {
+      "number": 109,
+      "category": "TKP",
+      "label": "Model soal SKD 2023 · TKP – Anti-Radikalisme",
+      "question": "Di lingkungan rumah Anda, sebuah keluarga baru jarang bergaul, memasang tirai rapat, dan sering menerima tamu pada malam hari. Beberapa tetangga mulai menuduh mereka anggota jaringan teroris di grup RT dan mengajak warga mendatangi rumah itu untuk meminta mereka pindah. Anda ASN yang juga pengurus RT.\n\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Melaporkan kecurigaan warga kepada Bhabinkamtibmas agar ia memantau keluarga baru tersebut",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Ikut mendesak keluarga itu pindah demi menjaga rasa aman warga sebelum terjadi sesuatu",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "Meminta warga berhenti menuduh di grup RT karena tuduhan tanpa bukti dapat menjadi fitnah",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Menenangkan warga dan mengajak ketua RT bertamu secara wajar untuk berkenalan dengan keluarga itu",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Membiarkan warga mendatangi rumah itu selama dilakukan dengan tertib dan tanpa kekerasan",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Anti-Radikalisme. Kecurigaan perlu disikapi dengan pendekatan wajar, seperti bertamu bersama ketua RT, yang sekaligus mengenalkan keluarga baru kepada lingkungan dan mencegah persekusi. Melarang tuduhan di grup baik tetapi belum menjawab kegelisahan warga. Melapor ke Bhabinkamtibmas tanpa dasar kuat bersifat melimpahkan, sedangkan membiarkan atau ikut mendesak pindah merupakan persekusi. Urutan skor: D (5), C (4), A (3), E (2), B (1)."
+    },
+    {
+      "number": 110,
+      "category": "TKP",
+      "label": "Model soal SKD 2024 · TKP – Anti-Radikalisme",
+      "question": "Panitia pengajian bulanan di kementerian tempat Anda bekerja berencana mengundang penceramah yang sedang viral. Anda menemukan beberapa rekaman ceramahnya yang mengajak jemaah tidak menghormati bendera merah putih dan menyebut ASN yang ikut upacara telah menyimpang dari agama.\n\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyebarkan rekaman ceramah itu ke grup kantor agar pegawai lain menolak kedatangannya",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Tidak menghadiri pengajian tersebut tanpa menyampaikan apa pun kepada panitia penyelenggara",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Meminta panitia memastikan penceramah itu tidak membahas topik kebangsaan saat mengisi pengajian",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Menyampaikan rekaman itu kepada panitia dan mengusulkan penceramah lain yang moderat",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Menghadiri pengajian itu untuk menilai langsung isi ceramahnya sebelum menyampaikan pendapat",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Anti-Radikalisme. Penceramah yang merendahkan simbol negara tidak sejalan dengan nilai kebangsaan ASN; menyampaikan bukti kepada panitia sambil mengusulkan pengganti mencegah masalah tanpa menghentikan kegiatan keagamaan. Membatasi topik tidak menjamin isi ceramah. Menilai langsung saat acara sudah terlambat, diam bersifat pasif, dan menyebarkan rekaman memicu kegaduhan. Urutan skor: D (5), C (4), E (3), B (2), A (1)."
+    }
+  ]
+}

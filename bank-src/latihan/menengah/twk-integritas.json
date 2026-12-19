@@ -1,0 +1,692 @@
+{
+  "set": {
+    "slug": "twk-integritas",
+    "title": "TWK · Integritas (Menengah)",
+    "description": "Keselarasan pikiran, perkataan, dan tindakan berdasarkan kejujuran, tanggung jawab, dan keteguhan moral.",
+    "free_count": 5,
+    "sort_order": 5,
+    "level": "menengah"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "KPK mengelompokkan sembilan nilai antikorupsi ke dalam tiga kelompok, yaitu nilai inti, nilai etos kerja, dan nilai sikap. Seorang penyuluh pertanian menolak memakai dana kelompok tani untuk keperluannya walaupun tidak ada yang memeriksa, lalu menyerahkan seluruh laporan penyaluran tepat waktu dan siap menjelaskan setiap angkanya.\n\nNilai yang paling menonjol pada perilaku penyuluh tersebut termasuk kelompok ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "nilai etos kerja, yaitu jujur, sederhana, dan tanggung jawab",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "nilai etos kerja, yaitu disiplin, kerja keras, dan mandiri",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "nilai sikap, yaitu jujur, adil, berani, dan disiplin",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "nilai inti, yaitu jujur, disiplin, dan tanggung jawab",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "nilai sikap, yaitu peduli, disiplin, dan tanggung jawab",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Dalam pengelompokan KPK, nilai inti terdiri atas jujur, disiplin, dan tanggung jawab; nilai etos kerja terdiri atas kerja keras, sederhana, dan mandiri; nilai sikap terdiri atas adil, berani, dan peduli. Menolak memakai dana yang bukan haknya, tepat waktu, dan siap mempertanggungjawabkan laporan menunjukkan ketiga nilai inti. Pilihan lain mencampur anggota kelompok secara keliru."
+    },
+    {
+      "number": 2,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Seorang petugas pengujian kendaraan bermotor mengatakan kepada pemilik perusahaan bus bahwa armadanya tidak akan dinyatakan lulus uji kecuali pemilik menyerahkan sejumlah uang kepadanya. Karena takut busnya tidak dapat beroperasi menjelang musim libur, pemilik bus akhirnya memberikan uang tersebut.\n\nDitinjau dari jenis tindak pidana korupsi, perbuatan petugas itu paling tepat dikategorikan sebagai ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "gratifikasi tanpa kesepakatan",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "penggelapan dalam jabatan",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "perdagangan pengaruh",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "pemerasan dalam jabatan",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "suap aktif oleh pemilik bus",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Ciri pemerasan dalam jabatan adalah inisiatif datang dari pegawai negeri yang menyalahgunakan kekuasaannya untuk memaksa orang lain memberikan sesuatu. Pada suap ada kesepakatan antara pemberi dan penerima, sedangkan gratifikasi tidak didahului permintaan atau paksaan. Perdagangan pengaruh dan penggelapan tidak sesuai dengan pola paksaan dalam kasus ini."
+    },
+    {
+      "number": 3,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Pak Darto, kepala dinas penanaman modal, menerima permohonan izin usaha dari perusahaan yang salah satu komisarisnya adalah istrinya sendiri. Ia berencana tetap menandatangani izin itu karena seluruh persyaratan sudah lengkap dan sesuai aturan.\n\nMenurut UU Nomor 30 Tahun 2014 tentang Administrasi Pemerintahan, langkah yang seharusnya ditempuh Pak Darto adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menunda izin sampai masa jabatannya sebagai kepala dinas berakhir",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "memberi tahu atasan agar keputusan diambil oleh pejabat lain",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "tetap menandatangani karena seluruh syarat sudah terpenuhi",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "meminta istrinya mundur sementara dari jabatan komisaris",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "menandatangani setelah meminta pendapat inspektorat daerah",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. UU Administrasi Pemerintahan melarang pejabat yang memiliki konflik kepentingan menetapkan keputusan atas perkara tersebut. Ia wajib memberitahukannya kepada atasan, lalu keputusan diambil oleh pejabat lain. Kelengkapan syarat tidak menghapus konflik kepentingan, pendapat inspektorat tidak menggantikan kewajiban mundur dari keputusan, dan menunda izin merugikan pemohon."
+    },
+    {
+      "number": 4,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Bu Maya baru dilantik pada jabatan yang termasuk wajib lapor LHKPN. Saat mengisi e-LHKPN, ia hanya mencantumkan harta atas namanya sendiri. Rumah dan deposito atas nama suaminya, serta mobil atas nama anaknya yang masih kuliah dan menjadi tanggungannya, tidak ia cantumkan karena menurutnya bukan miliknya.\n\nPenilaian yang paling tepat terhadap pengisian LHKPN tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "belum lengkap karena harta pasangan dan anak tanggungan wajib dilaporkan",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "belum perlu dinilai karena LHKPN baru wajib diisi setelah setahun menjabat",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "belum lengkap karena harta orang tua dan saudara kandung juga wajib dilaporkan",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "sudah tepat asalkan harta suami dan anaknya telah tercantum dalam SPT pajak",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "sudah tepat karena LHKPN hanya memuat harta atas nama penyelenggara negara",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. LHKPN memuat harta kekayaan penyelenggara negara beserta pasangan dan anak yang masih menjadi tanggungannya, sehingga laporan Bu Maya belum lengkap. SPT pajak tidak menggantikan LHKPN, harta orang tua dan saudara kandung tidak termasuk kewajiban lapor, dan kewajiban melapor sudah muncul sejak seseorang menduduki jabatan wajib lapor."
+    },
+    {
+      "number": 5,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Sebuah kementerian menerima laporan melalui whistleblowing system tentang dugaan manipulasi biaya perjalanan dinas. Dalam rapat klarifikasi, kepala biro membacakan nama pelapor di depan para pegawai yang dilaporkan dengan alasan agar \"semua pihak terbuka dan bisa saling menjelaskan\".\n\nTindakan kepala biro tersebut terutama bertentangan dengan prinsip whistleblowing system, yaitu ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "praduga tak bersalah bagi terlapor",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "akuntabilitas pejabat penerima laporan",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "keterbukaan informasi kepada publik",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "kecepatan tindak lanjut pengaduan",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "jaminan kerahasiaan identitas pelapor",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Whistleblowing system bertumpu pada jaminan kerahasiaan identitas pelapor agar pelapor terlindung dari pembalasan dan orang lain berani melapor. Membuka nama pelapor di depan terlapor justru mematikan saluran pengaduan. Praduga tak bersalah memang penting, tetapi tidak menjadi alasan membuka identitas pelapor, dan keterbukaan informasi publik tidak mencakup identitas pelapor."
+    },
+    {
+      "number": 6,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Pak Fajar ditunjuk sebagai anggota panitia seleksi pengadaan PPPK di kabupatennya. Belakangan ia mengetahui bahwa anak kandungnya terdaftar sebagai peserta pada formasi yang sama. Ia berencana tetap bertugas karena nilai ujian dihitung otomatis oleh sistem CAT.\n\nSikap Pak Fajar yang paling sesuai dengan sistem merit dalam manajemen ASN adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "tetap bertugas tetapi tidak menangani berkas milik anaknya",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "meminta anaknya pindah ke formasi lain agar tidak janggal",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "tetap bertugas karena nilai CAT tidak dapat diubah panitia",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "tetap bertugas setelah menandatangani pakta tidak berpihak",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "mundur dari kepanitiaan dan menyampaikan alasannya kepada atasan",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Sistem merit menuntut seleksi yang adil berdasarkan kualifikasi, kompetensi, dan kinerja, serta bebas dari kepentingan keluarga. Selain nilai CAT, panitia ikut menangani verifikasi berkas, sanggahan, dan pengumuman, sehingga hubungan keluarga dengan peserta tetap menimbulkan benturan kepentingan. Tidak menangani satu berkas atau menandatangani pakta tidak menghilangkan benturan tersebut."
+    },
+    {
+      "number": 7,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Rudi, pengelola barang milik negara di sebuah balai, menolak permintaan rekannya yang ingin meminjam proyektor kantor untuk acara pernikahan keluarga. Ia juga rutin memastikan setiap aset tercatat, terawat, dan dipakai sesuai peruntukannya.\n\nPerilaku Rudi paling sesuai dengan nilai dasar ASN ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Berorientasi Pelayanan, karena aset siap dipakai melayani warga",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Harmonis, karena ia menolak dengan cara yang tidak menyinggung",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Akuntabel, karena BMN digunakan secara bertanggung jawab",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Kompeten, karena ia menguasai aturan pengelolaan barang",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Loyal, karena ia menjaga nama baik instansi tempatnya bekerja",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Salah satu panduan perilaku nilai Akuntabel adalah menggunakan kekayaan dan barang milik negara secara bertanggung jawab, efektif, dan efisien. Menolak peminjaman untuk acara pribadi dan menjaga pencatatan aset adalah wujud nilai tersebut. Loyal, Harmonis, Kompeten, dan Berorientasi Pelayanan memiliki fokus lain sehingga tidak paling sesuai."
+    },
+    {
+      "number": 8,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Seorang PNS di dinas perhubungan terbukti beberapa kali tidak masuk kerja tanpa alasan yang sah. Sebelum menentukan langkah, atasannya mempelajari jenis hukuman disiplin dalam PP Nomor 94 Tahun 2021 tentang Disiplin Pegawai Negeri Sipil.\n\nPernyataan berikut yang TIDAK sesuai dengan ketentuan tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "pernyataan tidak puas secara tertulis termasuk hukuman disiplin ringan",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "pemotongan tunjangan kinerja termasuk jenis hukuman disiplin ringan",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "teguran lisan dan teguran tertulis termasuk hukuman disiplin ringan",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "hukuman disiplin dijatuhkan oleh pejabat yang berwenang menghukum",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "penurunan jabatan setingkat lebih rendah termasuk hukuman disiplin berat",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. PP 94/2021 membagi hukuman disiplin menjadi ringan (teguran lisan, teguran tertulis, pernyataan tidak puas secara tertulis), sedang (pemotongan tunjangan kinerja), dan berat (antara lain penurunan jabatan setingkat lebih rendah, pembebasan dari jabatan, dan pemberhentian). Jadi, pemotongan tunjangan kinerja adalah hukuman disiplin sedang, bukan ringan."
+    },
+    {
+      "number": 9,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Menjelang akhir tahun anggaran, sebuah dinas pendidikan harus membeli komputer untuk seluruh sekolah dengan nilai total yang semestinya melalui tender. Agar cepat, pejabat pengadaan memecah pembelian itu menjadi belasan paket kecil sehingga masing-masing dapat dilakukan dengan pengadaan langsung kepada penyedia yang sama.\n\nAnalisis yang paling tepat terhadap tindakan tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "dibenarkan asalkan total harga tidak melebihi pagu anggaran",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "dibenarkan karena waktu pelaksanaan anggaran sudah sempit",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "melanggar karena paket dipecah untuk menghindari tender",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "melanggar hanya jika harga komputer di atas harga pasar",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "dibenarkan karena pengadaan langsung lebih hemat biaya",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Ketentuan pengadaan barang/jasa pemerintah melarang pemecahan paket dengan maksud menghindari tender atau seleksi. Tender menjamin persaingan sehat dan harga terbaik, sehingga keterbatasan waktu, kesesuaian dengan pagu, atau anggapan lebih hemat tidak membenarkan pemecahan paket. Pelanggaran tetap terjadi walaupun harga tidak melebihi harga pasar."
+    },
+    {
+      "number": 10,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Wina, analis data di sebuah badan, memakai laptop dinas dan langganan perangkat lunak berbayar milik kantor untuk mengerjakan pesanan desain dari klien pribadinya pada malam hari. Ia berpendapat tidak ada kerugian karena pekerjaan kantor tetap selesai dan laptop itu memang dipinjamkan kepadanya.\n\nPenilaian yang paling tepat terhadap tindakan Wina adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "melanggar hanya jika laptop rusak akibat pekerjaan pribadinya",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "tidak melanggar karena dikerjakan di luar jam kerja kantor",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "tetap menyalahgunakan fasilitas negara untuk keuntungan pribadi",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "tidak melanggar karena laptop itu telah diserahkan kepadanya",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "melanggar hanya pada perangkat lunak, tidak pada laptopnya",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Fasilitas yang dipinjamkan kepada pegawai tetap milik negara dan hanya boleh dipakai untuk kepentingan dinas. Memakainya untuk usaha pribadi adalah penyalahgunaan fasilitas negara, baik di dalam maupun di luar jam kerja. Pelanggaran tidak bergantung pada ada tidaknya kerusakan, dan berlaku untuk laptop maupun lisensi perangkat lunaknya."
+    },
+    {
+      "number": 11,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Dalam menyusun kajian kebijakan, Toni menyalin beberapa paragraf dari laporan penelitian lembaga lain, lalu meminta aplikasi AI generatif mengubah susunan kalimatnya agar tidak terdeteksi alat pemeriksa kemiripan. Ia tidak mencantumkan laporan tersebut sebagai sumber.\n\nPenilaian yang paling tepat terhadap perbuatan Toni adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "bukan plagiarisme karena laporan lembaga lain merupakan dokumen publik",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "bukan plagiarisme asalkan penggunaan AI dicantumkan dalam lampiran kajian",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "termasuk plagiarisme hanya jika kajian itu diterbitkan untuk umum",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "termasuk plagiarisme karena karya orang lain dipakai tanpa menyebut sumber",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "bukan plagiarisme karena susunan kalimatnya sudah diubah dengan bantuan AI",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Plagiarisme adalah memakai gagasan, data, atau tulisan orang lain seolah-olah milik sendiri tanpa menyebut sumbernya. Mengubah susunan kalimat dengan AI tidak menghapus kewajiban menyebut sumber, dan dokumen publik tetap harus dikutip. Pelanggaran terjadi sejak karya itu diakui sebagai buatan sendiri, bukan hanya saat diterbitkan, dan catatan penggunaan AI tidak menggantikan rujukan sumber."
+    },
+    {
+      "number": 12,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Di sebuah kantor kelurahan, petugas meminta \"biaya administrasi\" Rp50.000 untuk penerbitan surat keterangan domisili, padahal peraturan daerah setempat menetapkan layanan itu tanpa biaya. Uang tersebut tidak disertai kuitansi resmi dan dipakai untuk membeli konsumsi rapat kantor.\n\nPernyataan yang paling tepat mengenai praktik tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "bukan pungutan liar karena uangnya dipakai untuk kepentingan kantor",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "bukan pungutan liar asalkan kelak dicatat sebagai penerimaan kas",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "bukan pungutan liar karena jumlahnya kecil dan warga membayar sendiri",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "termasuk pungutan liar karena pungutannya tidak memiliki dasar hukum",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "termasuk pungutan liar hanya jika ada warga yang menyatakan keberatan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Pungutan liar adalah pungutan yang tidak memiliki dasar hukum atau melebihi tarif resmi. Layanan yang ditetapkan gratis tidak boleh dipungut biaya, berapa pun jumlahnya dan untuk apa pun uangnya dipakai. Pencatatan belakangan tidak memberi dasar hukum, dan pelanggaran tidak bergantung pada ada tidaknya keberatan warga."
+    },
+    {
+      "number": 13,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Setelah akta kelahiran anaknya selesai tepat waktu, seorang warga kembali ke kantor dinas kependudukan dan memaksa menyerahkan amplop kepada petugas sebagai \"tanda terima kasih\". Ia menegaskan bahwa layanan sudah selesai sehingga pemberian itu tidak mungkin memengaruhi keputusan apa pun.\n\nAnalisis yang paling tepat terhadap pemberian tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "boleh diterima asalkan nilainya lebih kecil daripada biaya layanan",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "boleh diterima karena diberikan setelah seluruh layanan selesai",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "boleh diterima asalkan dibagi rata kepada seluruh petugas loket",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "boleh diterima karena warga memberikannya dengan ikhlas dan terbuka",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "termasuk gratifikasi terkait jabatan sehingga wajib ditolak atau dilaporkan",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Pemberian kepada petugas karena layanan yang ia berikan tetap berhubungan dengan jabatannya, walaupun diberikan setelah layanan selesai dan dengan ikhlas. Budaya \"uang terima kasih\" membentuk harapan perlakuan istimewa pada layanan berikutnya. Karena itu pemberian harus ditolak atau, jika tidak dapat ditolak, dilaporkan sebagai gratifikasi. Membagi rata uang itu tidak menghapus pelanggarannya."
+    },
+    {
+      "number": 14,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Menjelang pemilihan kepala daerah, Yanto, seorang PNS di kantor kecamatan, diminta menjadi admin grup percakapan relawan salah satu pasangan calon. Ia hanya mengatur keanggotaan grup dan tidak pernah menulis ajakan memilih. Semua itu ia lakukan dari ponsel pribadi di luar jam kerja.\n\nPenilaian yang paling tepat terhadap tindakan Yanto adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "tidak melanggar karena memakai ponsel pribadi, bukan fasilitas dinas",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "melanggar hanya jika grup itu dibuat pada masa kampanye resmi",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "melanggar netralitas karena ikut menyokong kegiatan pemenangan calon",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "tidak melanggar karena ia tidak pernah menulis ajakan untuk memilih",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "tidak melanggar karena kegiatannya dilakukan di luar jam kerja kantor",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Asas netralitas menuntut ASN tidak berpihak kepada kepentingan politik mana pun. Menjadi pengelola grup relawan berarti ikut menyokong kegiatan pemenangan calon, walaupun tanpa ajakan tertulis. Larangan itu berlaku di dalam maupun di luar jam kerja, dengan perangkat pribadi maupun dinas, dan tidak terbatas pada masa kampanye resmi."
+    },
+    {
+      "number": 15,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Sebuah kantor imigrasi sedang membangun zona integritas menuju predikat Wilayah Bebas dari Korupsi (WBK). Tim kerja diminta menyusun rencana aksi pada setiap area perubahan sesuai pedoman pembangunan zona integritas dari Kementerian PANRB, lalu melaporkan kemajuannya secara berkala.\n\nUsulan berikut yang BUKAN termasuk area perubahan dalam pembangunan zona integritas adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "peningkatan anggaran belanja modal",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "penguatan akuntabilitas kinerja",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "penataan sistem manajemen SDM",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "peningkatan kualitas pelayanan publik",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "penguatan pengawasan internal",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Pembangunan zona integritas mencakup enam area perubahan: manajemen perubahan, penataan tata laksana, penataan sistem manajemen SDM, penguatan akuntabilitas kinerja, penguatan pengawasan, dan peningkatan kualitas pelayanan publik. Penambahan anggaran belanja modal bukan area perubahan, karena zona integritas menilai perubahan tata kelola dan budaya kerja, bukan besarnya anggaran."
+    },
+    {
+      "number": 16,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Dalam perkara korupsi pengadaan alat kesehatan, Hesti, seorang staf pengadaan, mengakui perbuatannya dan menyerahkan bukti aliran dana kepada penyidik. Joko, pengusaha yang merancang seluruh skema dan menerima keuntungan terbesar, juga menyatakan bersedia bekerja sama setelah ditetapkan sebagai tersangka.\n\nPernyataan yang paling tepat mengenai status justice collaborator dalam perkara tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Joko tidak dapat menjadi justice collaborator karena ia pelaku utama",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Joko paling layak karena ia paling mengetahui seluruh skema kejahatan",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "justice collaborator hanya diberikan kepada pelapor dari luar perkara",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Hesti tidak dapat menjadi justice collaborator karena ia ikut terlibat",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "semua terdakwa dapat menjadi justice collaborator asalkan mengaku",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Justice collaborator adalah saksi pelaku yang bekerja sama dengan penegak hukum untuk membongkar perkara. Salah satu syaratnya, ia bukan pelaku utama. Hesti yang ikut terlibat tetapi bukan pelaku utama dapat dipertimbangkan, sedangkan Joko sebagai perancang skema tidak memenuhi syarat. Pelapor dari luar perkara disebut pelapor atau whistleblower, bukan justice collaborator."
+    },
+    {
+      "number": 17,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Badan penanggulangan bencana daerah menerima data bahwa tanggul sungai di dekat permukiman padat berpotensi jebol dalam beberapa jam ke depan. Sebagian pejabat ingin menunggu rapat pimpinan esok hari agar pengumuman tidak menimbulkan kepanikan warga.\n\nMenurut UU Nomor 14 Tahun 2008 tentang Keterbukaan Informasi Publik, informasi tersebut termasuk ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "informasi yang wajib diumumkan serta merta",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "informasi yang wajib disediakan setiap saat",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "informasi yang dikecualikan sementara",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "informasi yang diumumkan secara berkala",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "informasi yang diberikan atas permintaan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. UU KIP mewajibkan badan publik mengumumkan secara serta merta informasi yang dapat mengancam hajat hidup orang banyak dan ketertiban umum, seperti ancaman bencana. Menunda pengumuman sampai rapat esok hari dapat membahayakan keselamatan warga. Informasi berkala dan informasi setiap saat memiliki tenggat yang tidak sesuai dengan keadaan darurat."
+    },
+    {
+      "number": 18,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Seorang staf bagian kepegawaian mengunggah foto draf surat keputusan mutasi pejabat yang belum ditandatangani ke status media sosialnya dengan keterangan \"siap-siap ada yang pindah\". Ia beralasan tidak menyebut nama siapa pun dan hanya bercanda dengan teman-temannya.\n\nNilai dasar ASN yang paling dilanggar oleh tindakan tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kolaboratif, karena ia tidak melibatkan atasan sebelum mengunggah",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Loyal, yang antara lain menuntut ASN menjaga rahasia jabatan",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Adaptif, karena media sosial harus dipakai secara kreatif",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Kompeten, karena ia belum menguasai etika komunikasi digital",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Harmonis, karena unggahan itu dapat menyinggung rekan kerja",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Panduan perilaku nilai Loyal mencakup menjaga nama baik instansi serta menjaga rahasia jabatan dan negara. Draf keputusan mutasi yang belum ditetapkan adalah informasi jabatan yang tidak boleh disebarkan. Unggahan itu mungkin juga menyinggung rekan, tetapi inti pelanggarannya adalah membocorkan rahasia jabatan, bukan soal keharmonisan atau kreativitas."
+    },
+    {
+      "number": 19,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Seorang staf khusus menteri menerima uang dari pengusaha dengan janji akan \"membantu\" agar perusahaan itu terpilih dalam program di kementerian lain. Ia tidak memiliki kewenangan apa pun atas program tersebut, tetapi dikenal dekat dengan pejabat yang menentukan pemenangnya.\n\nPerbuatan staf khusus itu paling tepat disebut ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "nepotisme jabatan",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "benturan kepentingan",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "gratifikasi tanam budi",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "pemerasan dalam jabatan",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "perdagangan pengaruh",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Perdagangan pengaruh (trading in influence) adalah menerima atau meminta keuntungan dengan imbalan menggunakan pengaruh, baik nyata maupun dugaan, terhadap pejabat lain yang berwenang. Perbuatan ini dikenal dalam Konvensi PBB Antikorupsi (UNCAC) yang diratifikasi Indonesia melalui UU Nomor 7 Tahun 2006. Tidak ada paksaan sehingga bukan pemerasan, dan tidak ada hubungan keluarga sehingga bukan nepotisme."
+    },
+    {
+      "number": 20,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Seorang bendahara pengeluaran terlilit utang judi daring. Ia mengetahui bahwa rekonsiliasi kas di kantornya hanya dilakukan setahun sekali, lalu meyakinkan dirinya bahwa uang yang ia ambil hanya \"dipinjam\" dan akan dikembalikan sebelum pemeriksaan.\n\nMenurut teori segitiga kecurangan (fraud triangle), keyakinan bahwa uang itu hanya dipinjam merupakan unsur ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "arogansi terhadap aturan",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "rasionalisasi atas perbuatan",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "kapabilitas pelaku kecurangan",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "kesempatan dari lemahnya kontrol",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "tekanan finansial pribadi",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Fraud triangle dari Donald Cressey terdiri atas tekanan, kesempatan, dan rasionalisasi. Utang judi adalah tekanan, rekonsiliasi kas yang jarang adalah kesempatan, sedangkan pembenaran bahwa uang itu hanya dipinjam adalah rasionalisasi. Kapabilitas dan arogansi merupakan unsur tambahan pada model pengembangan lain, bukan unsur yang dimaksud dalam kasus ini."
+    }
+  ]
+}

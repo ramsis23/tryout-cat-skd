@@ -1,0 +1,862 @@
+{
+  "set": {
+    "slug": "tiu-analitis",
+    "title": "TIU Verbal · Analitis (Tinggi)",
+    "description": "Mengurai informasi kompleks dan menyusun keputusan yang valid berdasarkan syarat dan batasan.",
+    "free_count": 5,
+    "sort_order": 24,
+    "level": "tinggi"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TIU",
+      "label": "TIU – Verbal Analitis",
+      "question": "Lima pegawai, yaitu Putri, Hana, Nur, Kiki, dan Gita, duduk berderet pada kursi nomor 1 sampai 5 dari kiri ke kanan.\n- Gita duduk di sebelah kiri Nur, tetapi tidak bersebelahan.\n- Putri dan Gita tidak duduk bersebelahan.\n- Nur dan Kiki duduk bersebelahan.\n- Hana dan Kiki duduk bersebelahan.\n\nBerdasarkan seluruh petunjuk di atas, pernyataan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Putri duduk di sebelah kiri Nur, tetapi tidak bersebelahan.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Kiki dan Gita tidak duduk bersebelahan.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Putri duduk di sebelah kiri Gita, tetapi tidak bersebelahan.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Kiki duduk tepat di sebelah kanan Putri.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Putri dan Kiki duduk bersebelahan.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Seluruh petunjuk hanya dipenuhi oleh satu susunan: kursi 1: Gita; kursi 2: Hana; kursi 3: Kiki; kursi 4: Nur; kursi 5: Putri. Pada susunan itu pernyataan \"Kiki dan Gita tidak duduk bersebelahan\" benar, sedangkan keempat pernyataan lain bertentangan dengan susunan tersebut."
+    },
+    {
+      "number": 2,
+      "category": "TIU",
+      "label": "TIU – Verbal Analitis",
+      "question": "Lima pelatihan, yaitu Keuangan, Keamanan Siber, Pelayanan Prima, Kehumasan, dan Penulisan Naskah Dinas, dijadwalkan pada hari Senin sampai Jumat dalam satu pekan, satu pelatihan setiap hari.\n- Pelatihan Kehumasan tidak dilaksanakan pada hari Senin.\n- Pelatihan Penulisan Naskah Dinas dilaksanakan tepat sehari sebelum pelatihan Keuangan.\n- Pelatihan Pelayanan Prima dilaksanakan lebih awal daripada pelatihan Penulisan Naskah Dinas, tetapi tidak pada hari yang berurutan.\n- Pelatihan Kehumasan dilaksanakan lebih awal daripada pelatihan Penulisan Naskah Dinas, tetapi tidak pada hari yang berurutan.\n\nBerdasarkan seluruh petunjuk di atas, pernyataan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pelatihan Keamanan Siber dilaksanakan tepat sehari sebelum pelatihan Pelayanan Prima.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Pelatihan Penulisan Naskah Dinas dilaksanakan lebih awal daripada pelatihan Keuangan, tetapi tidak pada hari yang berurutan.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Pelatihan Keamanan Siber dilaksanakan lebih awal daripada pelatihan Kehumasan, tetapi tidak pada hari yang berurutan.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Pelatihan Keamanan Siber tidak dilaksanakan pada hari Jumat.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Pelatihan Pelayanan Prima tidak dilaksanakan pada hari Senin.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Seluruh petunjuk hanya dipenuhi oleh satu susunan: hari Senin: Pelayanan Prima; hari Selasa: Kehumasan; hari Rabu: Keamanan Siber; hari Kamis: Penulisan Naskah Dinas; hari Jumat: Keuangan. Pada susunan itu pernyataan \"Pelatihan Keamanan Siber tidak dilaksanakan pada hari Jumat\" benar, sedangkan keempat pernyataan lain bertentangan dengan susunan tersebut."
+    },
+    {
+      "number": 3,
+      "category": "TIU",
+      "label": "TIU – Verbal Analitis",
+      "question": "Lima peserta pelatihan, yaitu Nur, Gita, Andi, Hana, dan Eko, dibandingkan berdasarkan berat badan; tidak ada dua orang yang berat badannya sama.\n- Gita lebih ringan daripada Nur.\n- Hana bukan yang terberat dan bukan yang teringan.\n- Gita lebih berat daripada Hana.\n- Eko lebih berat daripada Gita.\n- Eko bukan yang terberat dan bukan yang teringan.\n\nBerdasarkan seluruh petunjuk di atas, pernyataan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nur lebih berat daripada Hana.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Nur bukan yang terberat dan bukan yang teringan.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Andi lebih berat daripada Hana.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Nur lebih ringan daripada Eko.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Andi bukan yang terberat dan bukan yang teringan.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Seluruh petunjuk hanya dipenuhi oleh satu susunan: urutan pertama: Nur; urutan kedua: Eko; urutan ketiga: Gita; urutan keempat: Hana; urutan kelima: Andi. Pada susunan itu pernyataan \"Nur lebih berat daripada Hana\" benar, sedangkan keempat pernyataan lain bertentangan dengan susunan tersebut."
+    },
+    {
+      "number": 4,
+      "category": "TIU",
+      "label": "TIU – Verbal Analitis",
+      "question": "Lima peserta pelatihan, yaitu Hana, Fajar, Irfan, Gita, dan Sari, dibandingkan berdasarkan berat badan; tidak ada dua orang yang berat badannya sama.\n- Fajar lebih ringan daripada Hana.\n- Gita lebih berat daripada Irfan.\n- Sari lebih ringan daripada Fajar.\n- Gita lebih ringan daripada Sari.\n\nJika kelimanya diurutkan dari yang terberat, siapakah yang berada di urutan kedua?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Fajar",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Gita",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Hana",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Irfan",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Sari",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Dengan mencoba menempatkan setiap objek sesuai semua petunjuk, hanya ada satu susunan yang memenuhi: urutan pertama: Hana; urutan kedua: Fajar; urutan ketiga: Sari; urutan keempat: Gita; urutan kelima: Irfan. Jadi jawabannya Fajar."
+    },
+    {
+      "number": 5,
+      "category": "TIU",
+      "label": "TIU – Verbal Analitis",
+      "question": "Lima pelatihan, yaitu Analisis Data, Pengadaan, Pelayanan Prima, Kehumasan, dan Kearsipan, dijadwalkan pada hari Senin sampai Jumat dalam satu pekan, satu pelatihan setiap hari.\n- Pelatihan Analisis Data dilaksanakan lebih awal daripada pelatihan Pelayanan Prima, tetapi tidak pada hari yang berurutan.\n- Pelatihan Kearsipan dilaksanakan tepat sehari sebelum pelatihan Pengadaan.\n- Pelatihan Analisis Data dilaksanakan tepat sehari sebelum pelatihan Kearsipan.\n- Pelatihan Kehumasan dilaksanakan tepat sehari sebelum pelatihan Pelayanan Prima.\n\nPelatihan yang dilaksanakan pada hari Selasa adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Analisis Data",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Kearsipan",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Kehumasan",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Pelayanan Prima",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Pengadaan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Dengan mencoba menempatkan setiap objek sesuai semua petunjuk, hanya ada satu susunan yang memenuhi: hari Senin: Analisis Data; hari Selasa: Kearsipan; hari Rabu: Pengadaan; hari Kamis: Kehumasan; hari Jumat: Pelayanan Prima. Jadi jawabannya Kearsipan."
+    },
+    {
+      "number": 6,
+      "category": "TIU",
+      "label": "TIU – Verbal Analitis",
+      "question": "Lima pegawai, yaitu Joko, Citra, Wati, Zahra, dan Rudi, duduk berderet pada kursi nomor 1 sampai 5 dari kiri ke kanan.\n- Citra duduk tepat di sebelah kanan Joko.\n- Zahra dan Rudi duduk bersebelahan.\n- Wati dan Rudi tidak duduk bersebelahan.\n- Citra dan Zahra duduk bersebelahan.\n\nSiapakah yang duduk di kursi nomor 1?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Citra",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Joko",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Rudi",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Wati",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Zahra",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Dengan mencoba menempatkan setiap objek sesuai semua petunjuk, hanya ada satu susunan yang memenuhi: kursi 1: Wati; kursi 2: Joko; kursi 3: Citra; kursi 4: Zahra; kursi 5: Rudi. Jadi jawabannya Wati."
+    },
+    {
+      "number": 7,
+      "category": "TIU",
+      "label": "TIU – Verbal Analitis",
+      "question": "Lima pegawai, yaitu Wati, Fajar, Nur, Yusuf, dan Putri, duduk berderet pada kursi nomor 1 sampai 5 dari kiri ke kanan.\n- Fajar dan Nur tidak duduk bersebelahan.\n- Yusuf dan Putri duduk bersebelahan.\n- Wati dan Putri duduk bersebelahan.\n- Wati duduk tepat di sebelah kanan Fajar.\n\nBerdasarkan seluruh petunjuk di atas, pernyataan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nur tidak duduk di kursi paling ujung.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Nur duduk di sebelah kiri Fajar, tetapi tidak bersebelahan.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Wati dan Yusuf tidak duduk bersebelahan.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Fajar dan Yusuf duduk bersebelahan.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Wati dan Yusuf duduk bersebelahan.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Seluruh petunjuk hanya dipenuhi oleh satu susunan: kursi 1: Fajar; kursi 2: Wati; kursi 3: Putri; kursi 4: Yusuf; kursi 5: Nur. Pada susunan itu pernyataan \"Wati dan Yusuf tidak duduk bersebelahan\" benar, sedangkan keempat pernyataan lain bertentangan dengan susunan tersebut."
+    },
+    {
+      "number": 8,
+      "category": "TIU",
+      "label": "TIU – Verbal Analitis",
+      "question": "Lima pelatihan, yaitu Kepemimpinan, Keamanan Siber, Kehumasan, Kearsipan, dan Keuangan, dijadwalkan pada hari Senin sampai Jumat dalam satu pekan, satu pelatihan setiap hari.\n- Pelatihan Kearsipan dilaksanakan lebih awal daripada pelatihan Keuangan, tetapi tidak pada hari yang berurutan.\n- Pelatihan Kearsipan dilaksanakan lebih awal daripada pelatihan Keamanan Siber, tetapi tidak pada hari yang berurutan.\n- Pelatihan Kearsipan tidak dilaksanakan pada hari Senin.\n- Pelatihan Keamanan Siber tidak dilaksanakan pada hari Jumat.\n- Pelatihan Kehumasan dilaksanakan lebih awal daripada pelatihan Keamanan Siber, tetapi tidak pada hari yang berurutan.\n\nBerdasarkan seluruh petunjuk di atas, pernyataan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pelatihan Kearsipan dilaksanakan tepat sehari sebelum pelatihan Keuangan.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Pelatihan Kehumasan dilaksanakan tepat sehari sebelum pelatihan Keamanan Siber.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Pelatihan Kearsipan dilaksanakan tepat sehari sebelum pelatihan Kepemimpinan.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Pelatihan Keamanan Siber dilaksanakan lebih awal daripada pelatihan Kepemimpinan, tetapi tidak pada hari yang berurutan.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Pelatihan Keuangan dilaksanakan tepat sehari sebelum pelatihan Kepemimpinan.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Seluruh petunjuk hanya dipenuhi oleh satu susunan: hari Senin: Kehumasan; hari Selasa: Kearsipan; hari Rabu: Kepemimpinan; hari Kamis: Keamanan Siber; hari Jumat: Keuangan. Pada susunan itu pernyataan \"Pelatihan Kearsipan dilaksanakan tepat sehari sebelum pelatihan Kepemimpinan\" benar, sedangkan keempat pernyataan lain bertentangan dengan susunan tersebut."
+    },
+    {
+      "number": 9,
+      "category": "TIU",
+      "label": "TIU – Verbal Analitis",
+      "question": "Lima peserta pelatihan, yaitu Rudi, Nur, Kiki, Yusuf, dan Eko, dibandingkan berdasarkan usia; tidak ada dua orang yang usianya sama.\n- Yusuf lebih tua daripada Kiki.\n- Eko bukan yang tertua dan bukan yang termuda.\n- Nur lebih muda daripada Kiki.\n- Yusuf bukan yang tertua dan bukan yang termuda.\n- Eko lebih muda daripada Kiki.\n\nBerdasarkan seluruh petunjuk di atas, pernyataan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Eko lebih tua daripada Nur.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Eko lebih muda daripada Nur.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Rudi lebih muda daripada Eko.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Kiki lebih tua daripada Rudi.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Yusuf lebih muda daripada Eko.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Seluruh petunjuk hanya dipenuhi oleh satu susunan: urutan pertama: Rudi; urutan kedua: Yusuf; urutan ketiga: Kiki; urutan keempat: Eko; urutan kelima: Nur. Pada susunan itu pernyataan \"Eko lebih tua daripada Nur\" benar, sedangkan keempat pernyataan lain bertentangan dengan susunan tersebut."
+    },
+    {
+      "number": 10,
+      "category": "TIU",
+      "label": "TIU – Verbal Analitis",
+      "question": "Lima peserta pelatihan, yaitu Hana, Gita, Tono, Yusuf, dan Rudi, dibandingkan berdasarkan tinggi badan; tidak ada dua orang yang tinggi badannya sama.\n- Yusuf lebih pendek daripada Gita.\n- Tono lebih tinggi daripada Hana.\n- Rudi lebih tinggi daripada Gita.\n- Hana lebih tinggi daripada Rudi.\n\nJika kelimanya diurutkan dari yang tertinggi, siapakah yang berada di urutan keempat?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gita",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Hana",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Rudi",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Tono",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Yusuf",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Dengan mencoba menempatkan setiap objek sesuai semua petunjuk, hanya ada satu susunan yang memenuhi: urutan pertama: Tono; urutan kedua: Hana; urutan ketiga: Rudi; urutan keempat: Gita; urutan kelima: Yusuf. Jadi jawabannya Gita."
+    },
+    {
+      "number": 11,
+      "category": "TIU",
+      "label": "TIU – Verbal Analitis",
+      "question": "Lima pelatihan, yaitu Pelayanan Prima, Manajemen Risiko, Analisis Data, Kepemimpinan, dan Keuangan, dijadwalkan pada hari Senin sampai Jumat dalam satu pekan, satu pelatihan setiap hari.\n- Pelatihan Pelayanan Prima dilaksanakan tepat sehari sebelum pelatihan Manajemen Risiko.\n- Pelatihan Analisis Data dilaksanakan lebih awal daripada pelatihan Keuangan, tetapi tidak pada hari yang berurutan.\n- Pelatihan Analisis Data tidak dilaksanakan pada hari Senin.\n- Pelatihan Kepemimpinan tidak dilaksanakan pada hari Senin.\n\nPelatihan yang dilaksanakan pada hari Kamis adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Analisis Data",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Kepemimpinan",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Keuangan",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Manajemen Risiko",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Pelayanan Prima",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Dengan mencoba menempatkan setiap objek sesuai semua petunjuk, hanya ada satu susunan yang memenuhi: hari Senin: Pelayanan Prima; hari Selasa: Manajemen Risiko; hari Rabu: Analisis Data; hari Kamis: Kepemimpinan; hari Jumat: Keuangan. Jadi jawabannya Kepemimpinan."
+    },
+    {
+      "number": 12,
+      "category": "TIU",
+      "label": "TIU – Verbal Analitis",
+      "question": "Lima pegawai, yaitu Tono, Putri, Oki, Yusuf, dan Citra, duduk berderet pada kursi nomor 1 sampai 5 dari kiri ke kanan.\n- Oki dan Yusuf duduk bersebelahan.\n- Yusuf duduk di sebelah kiri Tono, tetapi tidak bersebelahan.\n- Citra duduk di sebelah kiri Putri, tetapi tidak bersebelahan.\n- Putri duduk tepat di sebelah kanan Oki.\n\nSiapakah yang duduk tepat di sebelah kiri Yusuf?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Citra",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Oki",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Putri",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Tono",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Yusuf",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Dengan mencoba menempatkan setiap objek sesuai semua petunjuk, hanya ada satu susunan yang memenuhi: kursi 1: Citra; kursi 2: Yusuf; kursi 3: Oki; kursi 4: Putri; kursi 5: Tono. Jadi jawabannya Citra."
+    },
+    {
+      "number": 13,
+      "category": "TIU",
+      "label": "TIU – Verbal Analitis",
+      "question": "Lima pegawai, yaitu Hana, Wati, Oki, Made, dan Joko, duduk berderet pada kursi nomor 1 sampai 5 dari kiri ke kanan.\n- Wati duduk di salah satu kursi paling ujung.\n- Wati duduk tepat di sebelah kanan Hana.\n- Hana dan Joko duduk bersebelahan.\n- Oki dan Joko duduk bersebelahan.\n\nBerdasarkan seluruh petunjuk di atas, pernyataan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hana duduk tepat di sebelah kanan Wati.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Made duduk di sebelah kiri Joko, tetapi tidak bersebelahan.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Hana duduk di sebelah kiri Oki, tetapi tidak bersebelahan.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Made duduk tepat di sebelah kanan Hana.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Wati duduk di sebelah kiri Oki, tetapi tidak bersebelahan.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Seluruh petunjuk hanya dipenuhi oleh satu susunan: kursi 1: Made; kursi 2: Oki; kursi 3: Joko; kursi 4: Hana; kursi 5: Wati. Pada susunan itu pernyataan \"Made duduk di sebelah kiri Joko, tetapi tidak bersebelahan\" benar, sedangkan keempat pernyataan lain bertentangan dengan susunan tersebut."
+    },
+    {
+      "number": 14,
+      "category": "TIU",
+      "label": "TIU – Verbal Analitis",
+      "question": "Lima pelatihan, yaitu Keuangan, Penulisan Naskah Dinas, Analisis Data, Kearsipan, dan Keamanan Siber, dijadwalkan pada hari Senin sampai Jumat dalam satu pekan, satu pelatihan setiap hari.\n- Pelatihan Keuangan dilaksanakan tepat sehari sebelum pelatihan Keamanan Siber.\n- Pelatihan Kearsipan tidak dilaksanakan pada hari Jumat.\n- Pelatihan Keuangan dilaksanakan lebih awal daripada pelatihan Kearsipan, tetapi tidak pada hari yang berurutan.\n- Pelatihan Keamanan Siber dilaksanakan tepat sehari sebelum pelatihan Analisis Data.\n\nBerdasarkan seluruh petunjuk di atas, pernyataan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pelatihan Keuangan dilaksanakan lebih awal daripada pelatihan Analisis Data, tetapi tidak pada hari yang berurutan.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Pelatihan Penulisan Naskah Dinas dilaksanakan tepat sehari sebelum pelatihan Analisis Data.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Pelatihan Keuangan dilaksanakan tepat sehari sebelum pelatihan Penulisan Naskah Dinas.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Pelatihan Penulisan Naskah Dinas dilaksanakan tepat sehari sebelum pelatihan Keuangan.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Pelatihan Penulisan Naskah Dinas dilaksanakan lebih awal daripada pelatihan Analisis Data, tetapi tidak pada hari yang berurutan.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Seluruh petunjuk hanya dipenuhi oleh satu susunan: hari Senin: Keuangan; hari Selasa: Keamanan Siber; hari Rabu: Analisis Data; hari Kamis: Kearsipan; hari Jumat: Penulisan Naskah Dinas. Pada susunan itu pernyataan \"Pelatihan Keuangan dilaksanakan lebih awal daripada pelatihan Analisis Data, tetapi tidak pada hari yang berurutan\" benar, sedangkan keempat pernyataan lain bertentangan dengan susunan tersebut."
+    },
+    {
+      "number": 15,
+      "category": "TIU",
+      "label": "TIU – Verbal Analitis",
+      "question": "Lima peserta pelatihan, yaitu Yusuf, Nur, Putri, Oki, dan Gita, dibandingkan berdasarkan berat badan; tidak ada dua orang yang berat badannya sama.\n- Gita lebih ringan daripada Nur.\n- Yusuf lebih ringan daripada Putri.\n- Oki lebih ringan daripada Gita.\n- Putri lebih ringan daripada Oki.\n\nBerdasarkan seluruh petunjuk di atas, pernyataan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gita lebih ringan daripada Putri.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Nur lebih berat daripada Putri.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Oki lebih ringan daripada Yusuf.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Putri lebih berat daripada Nur.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Yusuf lebih berat daripada Nur.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Seluruh petunjuk hanya dipenuhi oleh satu susunan: urutan pertama: Nur; urutan kedua: Gita; urutan ketiga: Oki; urutan keempat: Putri; urutan kelima: Yusuf. Pada susunan itu pernyataan \"Nur lebih berat daripada Putri\" benar, sedangkan keempat pernyataan lain bertentangan dengan susunan tersebut."
+    },
+    {
+      "number": 16,
+      "category": "TIU",
+      "label": "TIU – Verbal Analitis",
+      "question": "Lima peserta pelatihan, yaitu Irfan, Hana, Eko, Fajar, dan Tono, dibandingkan berdasarkan tinggi badan; tidak ada dua orang yang tinggi badannya sama.\n- Tono lebih pendek daripada Irfan.\n- Hana lebih tinggi daripada Eko.\n- Eko lebih tinggi daripada Fajar.\n- Fajar lebih tinggi daripada Irfan.\n\nJika kelimanya diurutkan dari yang tertinggi, siapakah yang berada di urutan ketiga?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Eko",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Fajar",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Hana",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Irfan",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Tono",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Dengan mencoba menempatkan setiap objek sesuai semua petunjuk, hanya ada satu susunan yang memenuhi: urutan pertama: Hana; urutan kedua: Eko; urutan ketiga: Fajar; urutan keempat: Irfan; urutan kelima: Tono. Jadi jawabannya Fajar."
+    },
+    {
+      "number": 17,
+      "category": "TIU",
+      "label": "TIU – Verbal Analitis",
+      "question": "Lima pelatihan, yaitu Penulisan Naskah Dinas, Kepemimpinan, Pelayanan Prima, Pengadaan, dan Keamanan Siber, dijadwalkan pada hari Senin sampai Jumat dalam satu pekan, satu pelatihan setiap hari.\n- Pelatihan Pelayanan Prima dilaksanakan tepat sehari sebelum pelatihan Pengadaan.\n- Pelatihan Pelayanan Prima dilaksanakan lebih awal daripada pelatihan Keamanan Siber, tetapi tidak pada hari yang berurutan.\n- Pelatihan Pelayanan Prima tidak dilaksanakan pada hari Senin.\n- Pelatihan Penulisan Naskah Dinas dilaksanakan tepat sehari sebelum pelatihan Kepemimpinan.\n\nPelatihan yang dilaksanakan pada hari Selasa adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Keamanan Siber",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Kepemimpinan",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Pelayanan Prima",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Pengadaan",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Penulisan Naskah Dinas",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Dengan mencoba menempatkan setiap objek sesuai semua petunjuk, hanya ada satu susunan yang memenuhi: hari Senin: Penulisan Naskah Dinas; hari Selasa: Kepemimpinan; hari Rabu: Pelayanan Prima; hari Kamis: Pengadaan; hari Jumat: Keamanan Siber. Jadi jawabannya Kepemimpinan."
+    },
+    {
+      "number": 18,
+      "category": "TIU",
+      "label": "TIU – Verbal Analitis",
+      "question": "Lima pegawai, yaitu Tono, Made, Andi, Budi, dan Fajar, duduk berderet pada kursi nomor 1 sampai 5 dari kiri ke kanan.\n- Tono dan Budi duduk bersebelahan.\n- Budi dan Fajar duduk bersebelahan.\n- Fajar duduk di sebelah kiri Tono, tetapi tidak bersebelahan.\n- Andi duduk di sebelah kiri Made, tetapi tidak bersebelahan.\n\nSiapakah yang duduk tepat di sebelah kiri Budi?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Andi",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Budi",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Fajar",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Made",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Tono",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Dengan mencoba menempatkan setiap objek sesuai semua petunjuk, hanya ada satu susunan yang memenuhi: kursi 1: Andi; kursi 2: Fajar; kursi 3: Budi; kursi 4: Tono; kursi 5: Made. Jadi jawabannya Fajar."
+    },
+    {
+      "number": 19,
+      "category": "TIU",
+      "label": "TIU – Verbal Analitis",
+      "question": "Lima pegawai, yaitu Lina, Tono, Made, Citra, dan Yusuf, duduk berderet pada kursi nomor 1 sampai 5 dari kiri ke kanan.\n- Lina dan Tono tidak duduk bersebelahan.\n- Yusuf duduk tepat di sebelah kanan Tono.\n- Yusuf duduk di salah satu kursi paling ujung.\n- Citra duduk tepat di sebelah kanan Made.\n\nBerdasarkan seluruh petunjuk di atas, pernyataan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tono duduk tepat di sebelah kanan Yusuf.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Tono duduk di sebelah kiri Made, tetapi tidak bersebelahan.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Tono dan Yusuf duduk bersebelahan.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Tono duduk di sebelah kiri Lina, tetapi tidak bersebelahan.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Lina duduk di sebelah kiri Made, tetapi tidak bersebelahan.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Seluruh petunjuk hanya dipenuhi oleh satu susunan: kursi 1: Lina; kursi 2: Made; kursi 3: Citra; kursi 4: Tono; kursi 5: Yusuf. Pada susunan itu pernyataan \"Tono dan Yusuf duduk bersebelahan\" benar, sedangkan keempat pernyataan lain bertentangan dengan susunan tersebut."
+    },
+    {
+      "number": 20,
+      "category": "TIU",
+      "label": "TIU – Verbal Analitis",
+      "question": "Lima pelatihan, yaitu Pengadaan, Keamanan Siber, Pelayanan Prima, Penulisan Naskah Dinas, dan Kehumasan, dijadwalkan pada hari Senin sampai Jumat dalam satu pekan, satu pelatihan setiap hari.\n- Pelatihan Keamanan Siber dilaksanakan lebih awal daripada pelatihan Kehumasan, tetapi tidak pada hari yang berurutan.\n- Pelatihan Kehumasan dilaksanakan tepat sehari sebelum pelatihan Pelayanan Prima.\n- Pelatihan Keamanan Siber dilaksanakan tepat sehari sebelum pelatihan Pengadaan.\n- Pelatihan Pelayanan Prima tidak dilaksanakan pada hari Jumat.\n\nBerdasarkan seluruh petunjuk di atas, pernyataan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pelatihan Pelayanan Prima dilaksanakan lebih awal daripada pelatihan Pengadaan, tetapi tidak pada hari yang berurutan.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Pelatihan Kehumasan dilaksanakan lebih awal daripada pelatihan Pengadaan, tetapi tidak pada hari yang berurutan.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Pelatihan Pelayanan Prima dilaksanakan tepat sehari sebelum pelatihan Pengadaan.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Pelatihan Pengadaan dilaksanakan tepat sehari sebelum pelatihan Kehumasan.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Pelatihan Penulisan Naskah Dinas tidak dilaksanakan pada hari Jumat.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Seluruh petunjuk hanya dipenuhi oleh satu susunan: hari Senin: Keamanan Siber; hari Selasa: Pengadaan; hari Rabu: Kehumasan; hari Kamis: Pelayanan Prima; hari Jumat: Penulisan Naskah Dinas. Pada susunan itu pernyataan \"Pelatihan Pengadaan dilaksanakan tepat sehari sebelum pelatihan Kehumasan\" benar, sedangkan keempat pernyataan lain bertentangan dengan susunan tersebut."
+    },
+    {
+      "number": 21,
+      "category": "TIU",
+      "label": "TIU – Verbal Analitis",
+      "question": "Lima peserta pelatihan, yaitu Irfan, Made, Putri, Budi, dan Kiki, dibandingkan berdasarkan berat badan; tidak ada dua orang yang berat badannya sama.\n- Putri lebih ringan daripada Irfan.\n- Irfan bukan yang terberat dan bukan yang teringan.\n- Kiki lebih berat daripada Budi.\n- Kiki lebih ringan daripada Putri.\n\nBerdasarkan seluruh petunjuk di atas, pernyataan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Made bukan yang terberat dan bukan yang teringan.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Made lebih ringan daripada Putri.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Budi lebih berat daripada Kiki.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Made lebih ringan daripada Irfan.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Putri bukan yang terberat dan bukan yang teringan.",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Seluruh petunjuk hanya dipenuhi oleh satu susunan: urutan pertama: Made; urutan kedua: Irfan; urutan ketiga: Putri; urutan keempat: Kiki; urutan kelima: Budi. Pada susunan itu pernyataan \"Putri bukan yang terberat dan bukan yang teringan\" benar, sedangkan keempat pernyataan lain bertentangan dengan susunan tersebut."
+    },
+    {
+      "number": 22,
+      "category": "TIU",
+      "label": "TIU – Verbal Analitis",
+      "question": "Lima peserta pelatihan, yaitu Sari, Hana, Tono, Andi, dan Citra, dibandingkan berdasarkan berat badan; tidak ada dua orang yang berat badannya sama.\n- Tono lebih ringan daripada Hana.\n- Sari bukan yang terberat dan bukan yang teringan.\n- Citra bukan yang terberat dan bukan yang teringan.\n- Citra lebih berat daripada Hana.\n- Hana lebih berat daripada Sari.\n\nJika kelimanya diurutkan dari yang terberat, siapakah yang berada di urutan ketiga?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Andi",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Citra",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Hana",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Sari",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Tono",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Dengan mencoba menempatkan setiap objek sesuai semua petunjuk, hanya ada satu susunan yang memenuhi: urutan pertama: Andi; urutan kedua: Citra; urutan ketiga: Hana; urutan keempat: Sari; urutan kelima: Tono. Jadi jawabannya Hana."
+    },
+    {
+      "number": 23,
+      "category": "TIU",
+      "label": "TIU – Verbal Analitis",
+      "question": "Lima pelatihan, yaitu Analisis Data, Keuangan, Pelayanan Prima, Kepemimpinan, dan Pengadaan, dijadwalkan pada hari Senin sampai Jumat dalam satu pekan, satu pelatihan setiap hari.\n- Pelatihan Kepemimpinan tidak dilaksanakan pada hari Jumat.\n- Pelatihan Pelayanan Prima tidak dilaksanakan pada hari Senin.\n- Pelatihan Keuangan tidak dilaksanakan pada hari Jumat.\n- Pelatihan Pelayanan Prima dilaksanakan tepat sehari sebelum pelatihan Keuangan.\n- Pelatihan Analisis Data dilaksanakan tepat sehari sebelum pelatihan Kepemimpinan.\n\nPelatihan yang dilaksanakan pada hari Jumat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Analisis Data",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Kepemimpinan",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Keuangan",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Pelayanan Prima",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Pengadaan",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Dengan mencoba menempatkan setiap objek sesuai semua petunjuk, hanya ada satu susunan yang memenuhi: hari Senin: Analisis Data; hari Selasa: Kepemimpinan; hari Rabu: Pelayanan Prima; hari Kamis: Keuangan; hari Jumat: Pengadaan. Jadi jawabannya Pengadaan."
+    },
+    {
+      "number": 24,
+      "category": "TIU",
+      "label": "TIU – Verbal Analitis",
+      "question": "Lima pegawai, yaitu Dewi, Oki, Yusuf, Made, dan Andi, duduk berderet pada kursi nomor 1 sampai 5 dari kiri ke kanan.\n- Andi duduk tepat di sebelah kanan Yusuf.\n- Dewi dan Made duduk bersebelahan.\n- Oki dan Andi duduk bersebelahan.\n- Yusuf duduk tepat di sebelah kanan Made.\n\nSiapakah yang duduk tepat di sebelah kiri Andi?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Andi",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Dewi",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Made",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Oki",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Yusuf",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Dengan mencoba menempatkan setiap objek sesuai semua petunjuk, hanya ada satu susunan yang memenuhi: kursi 1: Dewi; kursi 2: Made; kursi 3: Yusuf; kursi 4: Andi; kursi 5: Oki. Jadi jawabannya Yusuf."
+    },
+    {
+      "number": 25,
+      "category": "TIU",
+      "label": "TIU – Verbal Analitis",
+      "question": "Lima pegawai, yaitu Gita, Andi, Irfan, Tono, dan Made, duduk berderet pada kursi nomor 1 sampai 5 dari kiri ke kanan.\n- Gita dan Andi tidak duduk bersebelahan.\n- Gita duduk tepat di sebelah kanan Tono.\n- Andi dan Irfan duduk bersebelahan.\n- Made duduk tepat di sebelah kanan Irfan.\n\nBerdasarkan seluruh petunjuk di atas, pernyataan yang pasti benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Irfan duduk tepat di sebelah kanan Gita.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Made duduk di sebelah kiri Irfan, tetapi tidak bersebelahan.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Andi duduk tepat di sebelah kanan Irfan.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Made duduk tepat di sebelah kanan Gita.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Gita duduk di salah satu kursi paling ujung.",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Seluruh petunjuk hanya dipenuhi oleh satu susunan: kursi 1: Andi; kursi 2: Irfan; kursi 3: Made; kursi 4: Tono; kursi 5: Gita. Pada susunan itu pernyataan \"Gita duduk di salah satu kursi paling ujung\" benar, sedangkan keempat pernyataan lain bertentangan dengan susunan tersebut."
+    }
+  ]
+}

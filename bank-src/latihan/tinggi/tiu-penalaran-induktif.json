@@ -1,0 +1,862 @@
+{
+  "set": {
+    "slug": "tiu-penalaran-induktif",
+    "title": "TIU Verbal · Penalaran Induktif (Tinggi)",
+    "description": "Menemukan pola, tren, atau prinsip umum untuk merumuskan generalisasi, penjelasan, atau perkiraan yang paling berpeluang benar.",
+    "free_count": 5,
+    "sort_order": 21,
+    "level": "tinggi"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Dinas Pendidikan Kota Arga Mulya membandingkan nilai matematika siswa SMP. Rata-rata nilai siswa yang mengikuti ekstrakurikuler robotika adalah 84, sedangkan siswa yang tidak mengikutinya 71. Ekstrakurikuler itu bersifat pilihan, dan pendaftarnya diseleksi melalui tes logika. Kepala dinas lalu menyatakan, \"Jika robotika diwajibkan bagi semua siswa SMP, rata-rata nilai matematika kota ini akan naik mendekati 84.\"\n\nAsumsi yang paling mendasari pernyataan kepala dinas adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nilai matematika merupakan ukuran terpenting bagi keberhasilan pendidikan di jenjang SMP.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Siswa yang tidak ikut robotika saat ini mengikuti ekstrakurikuler lain yang jauh dari matematika.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Tes logika untuk seleksi robotika memakai bentuk soal yang mirip dengan ujian matematika.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Peserta robotika lebih menyukai pelajaran matematika daripada pelajaran lain di sekolah.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Keunggulan nilai peserta robotika berasal dari kegiatannya, bukan dari kemampuan awal mereka.",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Peserta robotika diseleksi dengan tes logika, sehingga mereka mungkin sejak awal lebih kuat dalam matematika. Pernyataan kepala dinas baru masuk akal bila selisih nilai disebabkan kegiatan robotika itu sendiri. Kegiatan siswa lain, kedudukan nilai matematika, dan kesukaan pada pelajaran tidak menjadi syarat logis, sedangkan kemiripan tes seleksi dengan ujian justru melemahkan pernyataan itu."
+    },
+    {
+      "number": 2,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Sebelum 2024, puskesmas di Kabupaten Wana Sari memeriksa dahak terduga TBC dengan mikroskop. Sejak 2024, seluruh puskesmas memakai alat tes molekuler cepat yang lebih peka, dan kader juga aktif menjaring warga yang batuk lebih dari dua minggu. Datanya sebagai berikut.\n• 2023: 4.000 orang diperiksa, 320 kasus positif.\n• 2025: 9.000 orang diperiksa, 540 kasus positif.\nSebuah media lokal memberitakan bahwa wabah TBC di Wana Sari melonjak hampir 70%.\n\nSimpulan yang paling tepat berdasarkan data tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Penularan TBC di Wana Sari benar-benar meningkat sekitar 70% dalam kurun dua tahun terakhir.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Penularan TBC di Wana Sari menurun karena proporsi hasil positif turun dari 8% menjadi 6%.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Kenaikan kasus tercatat lebih mungkin mencerminkan penjaringan yang lebih luas dan peka.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Alat tes molekuler cepat menghasilkan lebih banyak hasil positif palsu daripada mikroskop.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Kader kesehatan menjaring terlalu banyak warga yang sebenarnya tidak memiliki gejala TBC.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Jumlah orang yang diperiksa naik lebih dari dua kali lipat dengan alat yang lebih peka, sehingga lebih banyak kasus yang dahulu tidak terdeteksi kini tercatat. Kenaikan 320 menjadi 540 kasus belum tentu berarti penularan naik. Sebaliknya, turunnya proporsi positif juga wajar karena penjaringan makin luas, jadi tidak membuktikan penularan menurun. Positif palsu dan penjaringan yang berlebihan tidak didukung data."
+    },
+    {
+      "number": 3,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Data kesembuhan pasien pneumonia di dua rumah sakit daerah selama setahun:\n• RS Mawar: kasus ringan 400 pasien (380 sembuh), kasus berat 100 pasien (60 sembuh).\n• RS Melati: kasus ringan 100 pasien (97 sembuh), kasus berat 400 pasien (260 sembuh).\nSecara keseluruhan, angka kesembuhan RS Mawar 88%, sedangkan RS Melati sekitar 71%. Seorang anggota DPRD menyimpulkan bahwa mutu penanganan pneumonia di RS Mawar lebih baik.\n\nPenilaian yang paling tepat terhadap simpulan anggota DPRD adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Belum dapat dinilai, sebab data hanya mencakup satu jenis penyakit selama satu tahun.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Tepat, sebab angka kesembuhan keseluruhan RS Mawar lebih tinggi sekitar 17 poin persen.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Tepat, sebab RS Mawar menyembuhkan lebih banyak pasien secara jumlah, yaitu 440 orang.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Keliru, sebab RS Melati unggul pada kasus ringan maupun berat bila dibandingkan per kelompok.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Keliru, sebab jumlah pasien kedua rumah sakit sama sehingga tidak dapat dibandingkan.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Angka kesembuhan kasus ringan RS Melati 97% (RS Mawar 95%) dan kasus berat 65% (RS Mawar 60%). RS Melati unggul pada kedua kelompok, tetapi angka totalnya rendah karena sebagian besar pasiennya kasus berat. Angka total dan jumlah pasien sembuh menyesatkan bila komposisi pasien berbeda. Jumlah pasien yang sama tidak menghalangi perbandingan, dan data yang ada sudah cukup untuk menilai simpulan itu."
+    },
+    {
+      "number": 4,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Pemerintah Kota Batu Ampar menyelenggarakan Hari Bebas Kendaraan Bermotor di jalan protokol setiap Minggu pukul 06.00–10.00. Data stasiun pemantau di jalan protokol selama setahun menunjukkan rata-rata konsentrasi PM2,5 pada Minggu pagi 30% lebih rendah daripada rata-rata Senin–Sabtu pagi. Wali kota menyimpulkan bahwa program tersebut efektif menekan polusi udara dan berencana menambah satu hari bebas kendaraan pada hari Rabu.\n\nInformasi berikut yang paling memperlemah simpulan wali kota adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Peserta program lebih banyak berolahraga dan berjualan daripada sekadar berjalan santai.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Konsentrasi PM2,5 di jalan protokol pada Senin pagi tercatat paling tinggi dalam sepekan.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Kota tetangga tanpa program serupa juga mencatat PM2,5 Minggu pagi sekitar 28% lebih rendah.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Sebagian warga mengeluh harus memutar lebih jauh setiap Minggu pagi karena penutupan jalan.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Program itu dihadiri rata-rata 15.000 warga setiap Minggu menurut catatan panitia acara.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Jika kota tanpa program juga mengalami penurunan hampir sama pada Minggu pagi, penurunan di Batu Ampar lebih mungkin disebabkan berkurangnya aktivitas kerja dan lalu lintas pada akhir pekan, bukan program itu. Keluhan warga, puncak polusi hari Senin, kegiatan peserta, dan jumlah pengunjung tidak menyediakan penjelasan lain bagi penurunan PM2,5."
+    },
+    {
+      "number": 5,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Perusahaan daerah air minum Kota Tirta Kencana menaikkan tarif rata-rata 20% mulai Januari dengan harapan pendapatan naik dalam besaran serupa. Jumlah pelanggan terdaftar tetap sekitar 60.000 sambungan, tingkat kebocoran pipa tidak berubah, dan persentase tunggakan pembayaran sama seperti tahun lalu. Namun, pendapatan Januari–Juni hanya naik 4% dibandingkan periode yang sama tahun sebelumnya.\n\nPenjelasan yang paling mungkin atas selisih antara harapan dan kenyataan tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Banyak pelanggan mengurangi pemakaian atau beralih ke air sumur milik sendiri.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Sebagian pelanggan menunggak sehingga pendapatan belum tercatat secara penuh.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Kebocoran pipa meningkat sehingga banyak air hilang sebelum sampai ke pelanggan.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Jumlah pelanggan baru yang mendaftar pada Januari–Juni lebih sedikit dari target.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Tarif baru diumumkan melalui media sosial dan lembar tagihan pada bulan Desember.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Tarif per meter kubik naik 20%, tetapi pendapatan hanya naik 4%. Dengan jumlah pelanggan, kebocoran, dan tunggakan yang tetap, penjelasan yang tersisa adalah volume air terjual berkurang karena pelanggan berhemat atau memakai sumber lain. Penjelasan kebocoran dan tunggakan bertentangan dengan keterangan, target pelanggan baru tidak relevan karena jumlah pelanggan tetap, dan cara pengumuman tarif tidak memengaruhi pendapatan."
+    },
+    {
+      "number": 6,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Survei minat baca terhadap 2.400 warga Kota Purnama dibagi menurut kelompok usia. Setiap kelompok beranggotakan 800 responden.\n• 15–24 tahun: 70% membaca buku minimal sebulan sekali; 80% dari pembaca itu terutama memakai buku digital.\n• 25–44 tahun: 55% membaca buku minimal sebulan sekali; 50% dari pembaca itu terutama memakai buku digital.\n• 45 tahun ke atas: 40% membaca buku minimal sebulan sekali; 15% dari pembaca itu terutama memakai buku digital.\n\nPernyataan berikut yang paling didukung oleh data tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pembaca buku digital usia 25–44 tahun dua kali lipat usia 45 tahun ke atas.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Membaca buku digital menyebabkan minat baca kelompok usia muda lebih tinggi.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Pembaca buku cetak paling banyak berasal dari kelompok usia 45 tahun ke atas.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Kelompok usia 25–44 tahun memiliki pembaca buku cetak yang paling sedikit.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Sebagian besar dari seluruh responden survei terutama membaca buku digital.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Jumlah pembaca buku cetak: 15–24 tahun 112 orang (20% dari 560), 25–44 tahun 220 orang (50% dari 440), dan 45 tahun ke atas 272 orang (85% dari 320), sehingga terbanyak pada kelompok tertua. Pembaca digital hanya 716 dari 2.400 responden (sekitar 30%), pembaca digital usia 25–44 tahun (220) sekitar 4,6 kali usia 45 tahun ke atas (48), dan data survei tidak dapat membuktikan hubungan sebab-akibat."
+    },
+    {
+      "number": 7,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Lima desa di Kecamatan Sukatani mendirikan posyandu remaja yang memberikan tablet tambah darah setiap pekan dan edukasi gizi bagi remaja putri. Setahun kemudian, prevalensi anemia remaja putri di lima desa itu turun dari 32% menjadi 19%. Camat menyimpulkan bahwa posyandu remaja menurunkan anemia dan mengusulkan agar program itu diperluas ke seluruh desa di kecamatan.\n\nInformasi berikut yang paling memperkuat simpulan camat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kadar hemoglobin pada dua pengukuran itu diperiksa oleh petugas puskesmas yang berbeda.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Di tujuh desa tetangga tanpa posyandu remaja, prevalensi anemia bertahan sekitar 31%.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Lima desa itu dipilih karena memiliki kader kesehatan yang paling aktif di kecamatan.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Remaja putri yang paling rajin minum tablet umumnya sejak awal memang tidak anemia.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Pada tahun yang sama, harga telur dan ikan di kecamatan itu turun karena panen melimpah.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Desa tetangga tanpa posyandu remaja menjadi pembanding: prevalensinya tetap, sedangkan di lima desa program turun tajam. Pergantian petugas pemeriksa menimbulkan keraguan pada pengukuran, kepatuhan yang terpusat pada remaja tidak anemia memperlemah peran tablet, turunnya harga pangan adalah penjelasan lain, dan pemilihan desa dengan kader paling aktif menyulitkan perluasan hasil ke desa lain."
+    },
+    {
+      "number": 8,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Kepolisian sebuah kabupaten melaporkan bahwa dari 1.000 kecelakaan mobil tahun lalu, 720 kecelakaan melibatkan pengemudi yang telah memiliki SIM lebih dari sepuluh tahun, sedangkan hanya 120 kecelakaan yang melibatkan pengemudi dengan SIM kurang dari tiga tahun. Seorang pengamat menyimpulkan bahwa pengemudi berpengalaman justru lebih berisiko celaka sehingga perlu diwajibkan mengikuti pelatihan ulang.\n\nKelemahan paling mendasar dalam penalaran pengamat tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ia tidak membedakan kecelakaan yang terjadi pada siang hari dan pada malam hari.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Ia tidak memperhitungkan porsi tiap kelompok di antara seluruh pengemudi di jalan.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Ia tidak menjelaskan jenis pelatihan ulang yang paling cocok bagi pengemudi senior.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Ia hanya memakai data satu tahun sehingga tren jangka panjang belum dapat diketahui.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Ia mengabaikan kecelakaan sepeda motor yang jumlahnya lebih banyak daripada mobil.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Jika sebagian besar pengemudi di jalan memang telah memiliki SIM lebih dari sepuluh tahun, wajar mereka terlibat dalam lebih banyak kecelakaan. Risiko harus dihitung per jumlah pengemudi atau per jarak tempuh tiap kelompok. Jenis pelatihan, kecelakaan sepeda motor, rentang data, dan waktu kejadian bukan cacat utama penalaran itu."
+    },
+    {
+      "number": 9,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Survei terhadap 3.000 siswa kelas IV di sebuah provinsi menemukan bahwa siswa yang di rumahnya terdapat lebih dari 50 buku memiliki skor membaca rata-rata 25 poin lebih tinggi daripada siswa yang di rumahnya terdapat kurang dari 10 buku. Pemerintah provinsi berencana membagikan paket 50 buku cerita ke setiap rumah tangga yang memiliki anak usia SD agar kemampuan membaca siswa meningkat.\n\nInformasi yang paling perlu diketahui untuk menilai apakah rencana itu akan efektif adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Apakah buku cerita yang dibagikan ditulis oleh penulis lokal dan memakai bahasa daerah.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Berapa biaya pengadaan dan pengiriman paket buku ke seluruh rumah tangga di provinsi itu.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Apakah siswa kelas IV di provinsi itu lebih menyukai buku cerita daripada buku pelajaran.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Berapa jumlah perpustakaan sekolah yang tersedia di setiap kabupaten di provinsi tersebut.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Apakah selisih skor masih ada setelah pendidikan dan kebiasaan baca orang tua dihitung.",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Banyaknya buku di rumah bisa jadi hanya penanda orang tua yang berpendidikan dan gemar membaca, dan faktor itulah yang sebenarnya menaikkan skor anak. Jika selisih skor hilang setelah faktor orang tua diperhitungkan, membagikan buku saja kemungkinan tidak efektif. Biaya, asal penulis, jumlah perpustakaan, dan selera bacaan siswa tidak menjawab apakah buku di rumah memang menjadi penyebab."
+    },
+    {
+      "number": 10,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Kota Sentosa menggratiskan tarif bus kota mulai Februari. Dalam enam bulan, jumlah penumpang bus naik 40%, tetapi survei kecepatan lalu lintas pada jam sibuk tidak menunjukkan perbaikan, dan jumlah mobil pribadi yang melintas di koridor utama hampir tidak berubah. Pemerintah kota heran karena program itu dirancang untuk mengurangi kemacetan.\n\nPernyataan berikut yang paling dapat menjelaskan hasil tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Survei kecepatan lalu lintas dilakukan oleh konsultan yang berbeda dari tahun sebelumnya.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Bus kota makin penuh sehingga waktu berhenti di setiap halte menjadi lebih lama dari biasa.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Penumpang baru umumnya dulu berjalan kaki, bersepeda, atau naik angkot, bukan bermobil.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Sebagian halte di koridor utama dipindahkan agar lebih dekat ke pusat-pusat perbelanjaan.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Pemerintah kota menambah 20 unit bus baru agar jadwal kedatangan menjadi lebih rapat.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Jika penumpang baru berasal dari pejalan kaki, pesepeda, dan pengguna angkot, kenaikan penumpang tidak mengurangi mobil pribadi sehingga kemacetan tetap. Waktu berhenti di halte, pemindahan halte, dan penambahan bus tidak menjelaskan mengapa jumlah mobil tidak berubah, sedangkan pergantian konsultan tidak menyangkut data jumlah mobil yang juga tetap."
+    },
+    {
+      "number": 11,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Nelayan di Pelabuhan Teluk Sangkar mengeluhkan harga ikan yang rendah, rata-rata 30% di bawah harga di pelabuhan lain di provinsi yang sama. Dinas kelautan menduga harga rendah disebabkan mutu ikan cepat menurun karena kekurangan es, sehingga merencanakan pembangunan pabrik es senilai Rp8 miliar di pelabuhan itu agar harga jual ikan naik.\n\nTemuan berikut yang paling memperlemah dasar rencana dinas kelautan adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sebagian nelayan sudah membawa kotak pendingin sendiri, tetapi esnya cepat mencair di laut.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Pelabuhan lain di provinsi itu sudah memiliki pabrik es sejak lebih dari sepuluh tahun lalu.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Anggaran Rp8 miliar itu berasal dari dana alokasi khusus yang harus terserap tahun ini.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Harga solar untuk kapal nelayan di pelabuhan itu sedikit lebih mahal daripada di tempat lain.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Uji mutu menunjukkan ikan di sana sama segarnya, tetapi lelang dikuasai dua pembeli saja.",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Rencana didasarkan pada dugaan bahwa mutu ikan rendah. Jika ikan ternyata sama segarnya dan harga ditekan karena hanya dua pembeli yang menguasai lelang, pabrik es tidak menyentuh penyebab harga rendah. Es yang cepat mencair dan pabrik es di pelabuhan lain justru mendukung dugaan dinas, sedangkan harga solar dan sumber anggaran tidak menyangkut penyebab rendahnya harga ikan."
+    },
+    {
+      "number": 12,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Setelah Pemerintah Kota Lingga Raya memasang CCTV di 40 ruas jalan pusat kota, laporan penjambretan di ruas-ruas tersebut turun 45% dalam setahun. Berdasarkan hasil itu, wali kota menyatakan bahwa program CCTV telah menekan angka penjambretan di kota itu secara keseluruhan dan layak diperluas ke kecamatan lain.\n\nAsumsi yang paling mendasari pernyataan wali kota adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Penjambret di ruas ber-CCTV tidak hanya pindah ke ruas lain yang belum berkamera.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Kamera CCTV yang dipasang mampu merekam wajah pelaku dengan jelas pada malam hari.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Penjambretan merupakan kejahatan jalanan yang paling meresahkan warga kota itu.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Biaya pemasangan CCTV di kecamatan lain masih dapat ditanggung anggaran daerah.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Pelaku yang tertangkap kamera selalu dapat diproses hukum hingga ke pengadilan.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Data hanya menunjukkan penurunan di 40 ruas ber-CCTV, sedangkan wali kota menyimpulkan penurunan di seluruh kota. Simpulan itu hanya berlaku jika pelaku tidak berpindah ke ruas tanpa kamera. CCTV dapat mencegah kejahatan tanpa harus merekam wajah dengan jelas, sedangkan biaya, proses hukum, dan tingkat keresahan warga bukan syarat logis bagi klaim penurunan penjambretan."
+    },
+    {
+      "number": 13,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Balai penyuluhan menguji pengaruh pupuk nitrogen dan irigasi tetes pada jagung di lahan kering. Empat petak yang sama luas dan jenis tanahnya diberi perlakuan berbeda selama satu musim tanam, dengan hasil sebagai berikut.\n• Tanpa pupuk, tanpa irigasi tetes: 2,0 ton/ha.\n• Dengan pupuk, tanpa irigasi tetes: 2,1 ton/ha.\n• Tanpa pupuk, dengan irigasi tetes: 2,6 ton/ha.\n• Dengan pupuk, dengan irigasi tetes: 3,4 ton/ha.\n\nSimpulan yang paling didukung oleh data tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pupuk nitrogen hampir tidak berguna sehingga anggaran pupuk sebaiknya dialihkan seluruhnya.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Pupuk nitrogen baru menaikkan hasil secara berarti apabila kebutuhan air tanaman tercukupi.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Irigasi tetes menaikkan hasil jagung 1,4 ton/ha di semua jenis lahan dan pada semua musim.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Gabungan keduanya menaikkan hasil 70%, sehingga hasil itu pasti terulang pada musim depan.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Kenaikan terbesar berasal dari irigasi tetes, sedangkan pupuk tidak berpengaruh sama sekali.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Tanpa irigasi tetes, pupuk hanya menambah 0,1 ton/ha, tetapi dengan irigasi tetes pupuk menambah 0,8 ton/ha (2,6 menjadi 3,4). Jadi, pengaruh pupuk bergantung pada ketersediaan air. Data tidak mendukung bahwa pupuk tidak berguna, irigasi tetes sendiri hanya menambah 0,6 ton/ha dan diuji pada satu jenis lahan, dan hasil satu musim tidak dapat dipastikan terulang."
+    },
+    {
+      "number": 14,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Petani durian di Desa Gua Lawang melaporkan bahwa sejak sebagian gua kapur di desa itu ditambang tiga tahun lalu, populasi kelelawar di sana menyusut drastis dan jumlah buah durian yang terbentuk turun hampir separuh. Seorang peneliti menduga bahwa kelelawar berperan penting dalam penyerbukan bunga durian di desa tersebut.\n\nSemua informasi berikut memperkuat dugaan peneliti, KECUALI ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Di desa lain yang gua kelelawarnya masih utuh, jumlah buah durian per pohon tetap stabil.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Kemarau beberapa tahun terakhir lebih panjang sehingga banyak bunga gugur sebelum mekar.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Bunga durian mekar pada malam hari, saat kelelawar keluar dari gua untuk mencari makan.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Bunga yang dibungkus jaring agar tidak didatangi kelelawar jarang berkembang menjadi buah.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Serbuk sari durian ditemukan pada bulu sebagian besar kelelawar yang ditangkap di kebun.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Kemarau panjang adalah penjelasan lain atas turunnya jumlah buah, sehingga justru memperlemah dugaan peneliti. Waktu mekar bunga yang sesuai dengan waktu aktif kelelawar, serbuk sari pada bulu kelelawar, desa pembanding yang gua kelelawarnya utuh, dan percobaan bunga berjaring semuanya mendukung peran kelelawar sebagai penyerbuk."
+    },
+    {
+      "number": 15,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Laporan tahunan sebuah kepolisian resor memuat data pencurian sepeda motor.\n• Kecamatan Kali Jernih: 3 kasus (2024) menjadi 6 kasus (2025).\n• Kecamatan Pasar Lama: 240 kasus (2024) menjadi 264 kasus (2025).\n• Kecamatan Bukit Raya: 90 kasus (2024) menjadi 81 kasus (2025).\nSebuah portal berita menulis bahwa Kali Jernih kini menjadi wilayah paling rawan karena kasusnya naik 100%, sementara Pasar Lama hanya naik 10%.\n\nPenilaian yang paling tepat terhadap tulisan portal berita tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Keliru, sebab Bukit Raya pasti wilayah paling aman karena kasusnya satu-satunya yang turun.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Keliru, sebab data dua tahun terlalu pendek sehingga tidak ada simpulan yang dapat ditarik.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Keliru, sebab persentase kenaikan dari angka sangat kecil tidak menggambarkan kerawanan.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Tepat, sebab Kali Jernih satu-satunya kecamatan yang kasusnya berlipat dua dalam setahun.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Tepat, sebab kenaikan 100% jauh lebih besar daripada kenaikan 10% di Pasar Lama.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Kenaikan dari 3 menjadi 6 kasus hanya bertambah 3 kasus, sedangkan Pasar Lama bertambah 24 kasus dengan jumlah jauh lebih besar. Kerawanan lebih tepat dinilai dari jumlah kasus, sebaiknya per jumlah penduduk atau kendaraan. Penurunan di Bukit Raya tidak memastikan wilayah itu paling aman, dan data dua tahun tetap cukup untuk menilai bahwa tulisan portal itu menyesatkan."
+    },
+    {
+      "number": 16,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Sebuah lokapasar mencantumkan bahwa penanak nasi merek Dapur Rapi memperoleh nilai 4,8 dari 5 berdasarkan 50.000 ulasan. Seorang pengurus koperasi kantor mengusulkan agar koperasi membeli 200 unit penanak nasi itu untuk dijual kepada anggota dengan alasan, \"Dengan ulasan sebanyak dan setinggi itu, mutu produknya pasti terjamin.\"\n\nAsumsi yang paling mendasari alasan pengurus koperasi tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ulasan itu ditulis para pembeli sungguhan yang menilai produk secara jujur dan independen.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Penanak nasi dengan banyak fitur selalu lebih awet daripada penanak nasi yang sederhana.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Merek Dapur Rapi sudah lama dikenal masyarakat dan sering beriklan di televisi nasional.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Harga penanak nasi itu di lokapasar lebih murah daripada harga di toko elektronik setempat.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Anggota koperasi lebih suka membeli peralatan dapur lewat koperasi daripada secara daring.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Alasan pengurus menjadikan nilai ulasan sebagai bukti mutu. Hal itu hanya sah jika ulasan berasal dari pembeli sungguhan yang menilai secara jujur, bukan ulasan pesanan atau imbalan. Harga, kebiasaan belanja anggota, jumlah fitur, dan popularitas merek tidak menjadi syarat bagi hubungan antara ulasan dan mutu produk."
+    },
+    {
+      "number": 17,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Selama musim influenza, sebuah rumah sakit mencatat bahwa dari 100 pasien lansia yang dirawat karena influenza berat, 60 orang sudah divaksin dan 40 orang belum. Sebuah akun media sosial lalu menyebarkan klaim bahwa vaksin influenza tidak berguna karena pasien yang sudah divaksin justru lebih banyak. Di wilayah layanan rumah sakit itu, 90% lansia sudah mendapat vaksin influenza.\n\nSimpulan yang paling tepat berdasarkan data tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bila dihitung per kelompok, risiko dirawat lansia yang belum divaksin jauh lebih tinggi.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Lansia yang divaksin lebih mudah tertular karena merasa aman dan jarang memakai masker.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Vaksin influenza tidak efektif karena pasien yang telah divaksin mencapai 60% dari total.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Vaksin influenza efektif sepenuhnya karena semua pasien bergejala berat belum divaksin.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Data tidak dapat dipakai sama sekali karena hanya berasal dari satu rumah sakit saja.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Misalkan ada 10.000 lansia: 9.000 sudah divaksin dan 60 di antaranya dirawat (sekitar 0,7%), sedangkan 1.000 belum divaksin dan 40 di antaranya dirawat (4%). Risiko kelompok yang belum divaksin hampir enam kali lebih tinggi. Jumlah absolut pasien bervaksin besar karena cakupannya 90%. Klaim efektif sepenuhnya bertentangan dengan data, keterbatasan satu rumah sakit tidak membuat data tak berguna, dan perilaku bermasker tidak didukung keterangan."
+    },
+    {
+      "number": 18,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Tahun lalu Dinas Pendidikan Kabupaten Sekar Arum memilih sepuluh SD dengan rata-rata nilai asesmen terendah untuk mendapat pendampingan guru selama setahun. Tahun ini, rata-rata nilai kesepuluh sekolah itu naik 9 poin. Pada saat yang sama, sepuluh SD dengan nilai tertinggi tahun lalu, yang tidak mendapat perlakuan apa pun, rata-rata turun 6 poin. Jumlah siswa yang mengikuti asesmen di tiap sekolah hanya sekitar 20–30 orang.\n\nSimpulan yang paling hati-hati berdasarkan informasi tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sekolah bernilai tertinggi tahun lalu mengalami penurunan mutu karena tidak didampingi dinas.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Sebagian kenaikan mungkin fluktuasi alami, jadi perlu pembanding SD yang tidak didampingi.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Pendampingan guru terbukti menaikkan nilai 9 poin dan perlu segera diperluas ke semua SD.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Pendampingan tidak berpengaruh karena nilai sekolah lain juga berubah tanpa perlakuan apa pun.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Nilai asesmen SD di kabupaten itu tidak dapat dipercaya karena berubah naik turun setiap tahun.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Dengan peserta sedikit, nilai rata-rata sekolah mudah berfluktuasi. Sekolah yang terpilih karena nilainya ekstrem cenderung bergerak kembali ke rata-rata tahun berikutnya, seperti terlihat pada sekolah terbaik yang turun tanpa perlakuan. Karena itu, dampak pendampingan baru dapat dinilai dengan pembanding sekolah bernilai rendah yang tidak didampingi. Klaim terbukti, penurunan mutu, tidak berpengaruh, dan data tak dapat dipercaya semuanya melampaui bukti."
+    },
+    {
+      "number": 19,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Pemerintah Kabupaten Karang Asih menyatakan program padat karya berhasil karena tingkat pengangguran terbuka turun dari 8% menjadi 6% dalam setahun. Data statistik daerah menunjukkan angkatan kerja turun dari 100.000 menjadi 90.000 orang, sedangkan jumlah penganggur turun dari 8.000 menjadi 5.400 orang. Pada periode yang sama, banyak warga usia kerja merantau ke luar daerah.\n\nSimpulan yang paling tepat berdasarkan data tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Jumlah warga yang bekerja justru berkurang, sehingga klaim keberhasilan itu diragukan.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Turunnya tingkat pengangguran membuktikan perekonomian kabupaten itu sedang tumbuh pesat.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Pengangguran turun karena sebagian besar penganggur telah diterima menjadi pegawai daerah.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Berkurangnya angkatan kerja menandakan program padat karya menurunkan minat warga bekerja.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Program padat karya menciptakan sekitar 2.600 lapangan kerja baru selama setahun tersebut.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Jumlah yang bekerja adalah angkatan kerja dikurangi penganggur: 92.000 orang menjadi 84.600 orang, jadi berkurang 7.400 orang. Tingkat pengangguran turun terutama karena angkatan kerja menyusut, antara lain akibat perantauan. Selisih 2.600 penganggur bukan bukti lapangan kerja baru, pertumbuhan ekonomi tidak dapat disimpulkan, dan dampak program terhadap minat kerja serta penerimaan pegawai tidak didukung data."
+    },
+    {
+      "number": 20,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Dalam rapat perencanaan pembangunan, seorang pejabat berkata, \"Lihat saja gedung-gedung peninggalan awal abad ke-20 di pusat kota kita. Usianya lebih dari seratus tahun, tetapi masih berdiri kokoh. Artinya, teknik membangun pada masa itu lebih unggul daripada teknik sekarang, jadi standar konstruksi gedung baru sebaiknya meniru cara pembangunan gedung lama.\"\n\nKelemahan paling mendasar dalam penalaran pejabat tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ia tidak membandingkan tinggi gedung lama dengan tinggi gedung baru yang ada di pusat kota.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Ia tidak menyebutkan nama arsitek yang merancang gedung-gedung lama di pusat kota tersebut.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Ia mengabaikan bahwa biaya merawat gedung tua jauh lebih mahal daripada membangun gedung baru.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Ia hanya mengamati gedung lama yang bertahan, bukan gedung seangkatan yang sudah runtuh.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Ia tidak mempertimbangkan pendapat warga yang lebih menyukai tampilan gedung yang modern.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Gedung lama yang masih berdiri adalah gedung yang berhasil bertahan, sedangkan gedung seangkatan yang lemah sudah lama runtuh atau dibongkar sehingga tidak terlihat. Pengamatan yang hanya pada yang bertahan membuat teknik lama tampak lebih unggul. Nama arsitek, biaya perawatan, tinggi gedung, dan selera warga tidak menyentuh cacat utama generalisasi tersebut."
+    },
+    {
+      "number": 21,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Dinas kesehatan sebuah kota menggencarkan kampanye cuci tangan dan etika batuk mulai Juni 2025. Penjualan obat flu di apotek kota itu pada Juli–September 2025 turun 35% dibandingkan April–Mei 2025. Data tahun-tahun sebelumnya sebagai berikut.\n• 2023: penjualan Juli–September turun 33% dibandingkan April–Mei.\n• 2024: penjualan Juli–September turun 36% dibandingkan April–Mei.\nKepala dinas menyimpulkan bahwa kampanye tersebut berhasil menekan penularan flu.\n\nPenilaian yang paling tepat terhadap simpulan kepala dinas adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Penjualan obat flu tidak berkaitan dengan jumlah penderita flu sehingga data itu tak bermakna.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Kampanye gagal karena penurunan pada 2025 lebih kecil 1 poin persen daripada tahun 2024.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Kampanye berhasil karena penjualan obat flu turun tepat setelah kampanye mulai dijalankan.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Kampanye berhasil karena penurunan pada 2025 lebih besar 2 poin persen daripada tahun 2023.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Penurunan itu sejalan dengan pola musiman tahunan sehingga belum menunjukkan dampak kampanye.",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Penurunan sekitar sepertiga pada Juli–September terjadi setiap tahun, juga tanpa kampanye, sehingga penurunan 35% pada 2025 sesuai dengan pola musiman. Selisih 1–2 poin persen terlalu kecil untuk menyatakan kampanye berhasil atau gagal. Urutan waktu saja tidak membuktikan sebab-akibat, dan penjualan obat flu tetap merupakan petunjuk yang wajar bagi jumlah penderita."
+    },
+    {
+      "number": 22,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Kota Pelangi memberikan bantuan ongkos angkutan bagi siswa SMP dari keluarga miskin. Dalam dua tahun, angka putus sekolah SMP di kota itu turun dari 6% menjadi 2%. Survei sebelumnya menunjukkan alasan utama putus sekolah di Kota Pelangi adalah mahalnya ongkos perjalanan ke sekolah. Kabupaten Batu Tinggi, yang angka putus sekolah SMP-nya juga 6%, berencana meniru program tersebut dengan anggaran setara.\n\nTemuan survei berikut yang paling memperlemah perkiraan bahwa program itu akan berhasil di Kabupaten Batu Tinggi adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Angka putus sekolah SD di Batu Tinggi lebih rendah daripada angka putus sekolah SD di Pelangi.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Sebagian orang tua di Batu Tinggi ingin bantuan diberikan dalam bentuk seragam dan buku tulis.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Jumlah SMP per kecamatan di Batu Tinggi lebih sedikit daripada jumlah SMP di Kota Pelangi.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Mayoritas anak putus sekolah di Batu Tinggi berhenti karena bekerja membantu panen keluarga.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Ongkos angkutan umum di Batu Tinggi rata-rata sedikit lebih murah daripada di Kota Pelangi.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Program di Kota Pelangi berhasil karena menjawab penyebab utama putus sekolah, yaitu ongkos perjalanan. Jika anak di Batu Tinggi berhenti terutama karena bekerja membantu panen, bantuan ongkos tidak menyentuh penyebabnya. Sedikitnya SMP justru membuat jarak jauh dan ongkos penting, ongkos yang sedikit lebih murah dan keinginan bentuk bantuan lain hanya berpengaruh kecil, sedangkan angka putus sekolah SD tidak relevan."
+    },
+    {
+      "number": 23,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Sejak 2023, kelompok tani di Desa Sawah Lebar memasang 40 rumah burung hantu di tengah sawah untuk mengendalikan tikus. Luas sawah yang rusak akibat tikus turun dari 120 hektare pada musim tanam 2022 menjadi 35 hektare pada musim tanam 2025. Ketua kelompok tani menyimpulkan bahwa burung hantu berhasil menekan serangan tikus dan meminta desa lain memasang rumah serupa.\n\nInformasi berikut yang paling memperkuat simpulan ketua kelompok tani adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Musim tanam 2025 lebih kering sehingga populasi tikus di seluruh kabupaten itu menurun.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Selama 2024–2025 kelompok tani juga rutin berburu tikus beramai-ramai di semua petak sawah.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Harga gabah musim 2025 naik sehingga petani lebih rajin merawat sawahnya setiap hari.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Kerusakan terkecil ada di petak dekat rumah burung hantu dan makin besar seiring jarak.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Rumah burung hantu dibuat dari kayu bekas dan dipasang setinggi empat meter di pematang.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Pola kerusakan yang makin kecil di dekat rumah burung hantu menunjukkan hubungan sebab-akibat yang bertingkat sesuai jangkauan berburu burung hantu, sehingga memperkuat simpulan. Perburuan tikus massal, kemarau yang menekan tikus di seluruh kabupaten, dan perawatan sawah yang lebih intensif adalah penjelasan lain yang memperlemah, sedangkan bahan dan tinggi rumah burung hantu tidak menguji simpulan."
+    },
+    {
+      "number": 24,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Produsen minuman isotonik merek Segar Prima mengklaim produknya meningkatkan daya tahan pelari. Dalam uji yang mereka lakukan, 20 pelari amatir berlari 10 km tanpa minuman itu pada minggu pertama, lalu berlari lagi pada minggu kedua sambil meminumnya. Waktu tempuh rata-rata pada minggu kedua 3% lebih cepat. Para pelari tahu bahwa mereka sedang menguji produk sponsor klub mereka sendiri.\n\nPerbaikan rancangan uji yang paling dapat memastikan pengaruh minuman tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menambah peserta menjadi 200 pelari amatir dengan urutan uji yang tetap sama seperti semula.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Mengganti pelari amatir dengan pelari profesional yang catatan waktunya lebih stabil.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Mengulang uji pada minggu ketiga dan keempat sambil tetap meminum minuman yang sama.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Meminta pelari mengisi kuesioner kepuasan rasa dan kesegaran setelah meminum produk itu.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Membagi pelari secara acak menerima minuman itu atau plasebo serupa tanpa tahu isinya.",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Rancangan awal punya dua kelemahan: pelari bisa lebih cepat karena efek latihan seminggu, dan mereka tahu sedang menguji produk sponsor sehingga terdorong berlari lebih keras. Pembagian acak dengan plasebo yang tidak dikenali menyingkirkan kedua masalah itu. Menambah peserta, mengganti jenis pelari, atau mengulang uji dengan urutan sama tidak menghapus bias, sedangkan kuesioner rasa tidak mengukur daya tahan."
+    },
+    {
+      "number": 25,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Dinas Perhubungan Kota Mandala Raya mengusulkan agar jadwal pengangkutan sampah dipindahkan dari pukul 06.00–08.00 ke pukul 22.00–02.00. Dalam rapat, kepala dinas berargumen, \"Truk sampah berhenti di banyak titik dan berjalan lambat di jalan-jalan utama pada pagi hari. Jika jadwalnya dipindah ke malam hari, kemacetan pagi di jalan utama akan berkurang secara berarti.\"\n\nAsumsi yang paling mendasari argumen kepala dinas adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pengangkutan sampah pada malam hari tidak menimbulkan keluhan kebisingan dari warga.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Petugas pengangkut sampah bersedia bekerja pada malam hari dengan insentif lembur.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Warga dapat menaruh sampah di depan rumah pada malam hari tanpa diganggu hewan liar.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Truk sampah menyumbang bagian yang cukup berarti dari kemacetan pagi di jalan utama.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Biaya bahan bakar truk sampah pada malam hari lebih murah karena jalanan lebih sepi.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Argumen menyimpulkan bahwa memindahkan truk akan mengurangi kemacetan secara berarti. Hal itu hanya benar jika truk sampah memang penyumbang kemacetan yang cukup besar; jika sumbangannya kecil, pemindahan jadwal hampir tidak berdampak. Kesediaan petugas, gangguan hewan, kebisingan, dan biaya bahan bakar menyangkut pelaksanaan, bukan syarat logis bagi klaim berkurangnya kemacetan."
+    }
+  ]
+}

@@ -1,0 +1,692 @@
+{
+  "set": {
+    "slug": "tiu-penalaran-induktif",
+    "title": "TIU Verbal · Penalaran Induktif (Menengah)",
+    "description": "Menemukan pola, tren, atau prinsip umum untuk merumuskan generalisasi, penjelasan, atau perkiraan yang paling berpeluang benar.",
+    "free_count": 5,
+    "sort_order": 20,
+    "level": "menengah"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Perpustakaan Daerah Kabupaten Tanjung Rejo memperpanjang jam buka dari pukul 16.00 menjadi pukul 20.00 mulai bulan Oktober. Dalam dua bulan berikutnya, jumlah peminjaman buku naik 45% dibandingkan dua bulan sebelumnya. Kepala perpustakaan menyimpulkan bahwa perpanjangan jam buka itulah yang mendorong kenaikan peminjaman dan mengusulkan agar layanan malam dipertahankan.\n\nInformasi berikut yang paling memperlemah simpulan kepala perpustakaan adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Petugas jaga malam merasa jam kerjanya menjadi terlalu panjang dan melelahkan.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Peminjaman di kabupaten tetangga yang tidak menambah jam buka tetap saja.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Biaya listrik perpustakaan naik cukup besar sejak jam buka diperpanjang.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Kenaikan peminjaman hampir seluruhnya terjadi pada pukul 08.00–16.00.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Sebagian pengunjung malam datang hanya untuk memakai internet gratis.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Jika tambahan peminjaman hampir seluruhnya terjadi pada jam buka lama, jam malam tidak dapat disebut pendorong kenaikan. Pemakaian internet, biaya listrik, dan keluhan petugas tidak menyangkut sebab kenaikan peminjaman, sedangkan data kabupaten tetangga justru memperkuat simpulan."
+    },
+    {
+      "number": 2,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Di pesisir utara Kabupaten Lautan Teduh, kelompok nelayan menanam mangrove di sepanjang 3 kilometer pantai Desa Pasir Putih pada 2021. Pengukuran pada 2025 menunjukkan garis pantai desa itu mundur rata-rata 0,4 meter per tahun, padahal sebelum penanaman mundur 2,5 meter per tahun. Kelompok nelayan menyimpulkan bahwa mangrove menahan abrasi.\n\nInformasi berikut yang paling memperkuat simpulan tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pantai desa tetangga yang bergelombang serupa tanpa mangrove tetap mundur 2,5 meter per tahun.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Jumlah kepiting bakau di sekitar Desa Pasir Putih terus meningkat sejak tahun 2023.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Sebagian warga kini memanfaatkan kawasan mangrove sebagai tempat wisata dan memancing.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Penanaman mangrove itu didukung dana tanggung jawab sosial sebuah perusahaan swasta.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Bibit mangrove yang ditanam berasal dari persemaian milik kelompok nelayan itu sendiri.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Perbandingan dengan pantai tetangga yang kondisi gelombangnya serupa tetapi tanpa mangrove menunjukkan bahwa perlambatan abrasi bukan karena gelombang yang melemah. Asal bibit, kepiting bakau, sumber dana, dan pemanfaatan wisata tidak menguji hubungan mangrove dengan abrasi."
+    },
+    {
+      "number": 3,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Pasar Rakyat Sumber Rejeki direvitalisasi dengan atap baru, saluran air, dan lantai kedap air karena dahulu selalu becek dan bocor. Setahun kemudian, jumlah pengunjung hariannya naik dua kali lipat. Pemerintah kabupaten berencana merevitalisasi Pasar Talang Sari dengan desain yang sama karena pengunjung pasar itu juga terus menurun, dengan harapan hasilnya akan serupa.\n\nInformasi berikut yang paling memperlemah harapan pemerintah kabupaten adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pengunjung Pasar Talang Sari turun karena permukiman di sekitarnya direlokasi.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Revitalisasi Pasar Sumber Rejeki selesai dua bulan lebih cepat dari jadwal semula.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Pedagang Pasar Talang Sari meminta agar warna cat bangunan barunya dibedakan.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Biaya revitalisasi Pasar Talang Sari diperkirakan lebih mahal sekitar sepuluh persen.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Jumlah kios di Pasar Talang Sari sedikit lebih banyak daripada di Sumber Rejeki.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Analogi melemah bila penyebab masalah pada kedua kasus berbeda. Sumber Rejeki sepi karena bangunannya buruk, sedangkan Talang Sari sepi karena kehilangan pembeli di sekitarnya, yang tidak teratasi dengan atap dan lantai baru. Jumlah kios, biaya, warna cat, dan jadwal proyek tidak menyangkut penyebab sepinya pasar."
+    },
+    {
+      "number": 4,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Seorang peternak ayam petelur memiliki dua kandang dengan jumlah ayam, umur, dan pakan yang sama. Kandang pertama beratap seng tanpa kipas, sedangkan kandang kedua beratap genteng dan dilengkapi kipas angin. Selama dua minggu cuaca sangat panas, produksi telur di kandang pertama turun 30%, sedangkan di kandang kedua hanya turun 5%.\n\nSimpulan yang paling tepat berdasarkan pengamatan tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Atap genteng membuat ayam menghabiskan pakan lebih banyak setiap hari.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Kipas angin terbukti menaikkan produksi telur dalam segala jenis cuaca.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Ayam di kandang pertama sedang terserang penyakit yang cepat menular.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Suhu kandang yang tinggi kemungkinan menekan produksi telur ayam.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Pakan yang diberikan peternak tidak cocok untuk cuaca panas ekstrem.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Kedua kandang hanya berbeda pada kondisi panas di dalamnya, sehingga suhu kandang menjadi penjelasan paling beralasan. Pakan sama di kedua kandang, tidak ada data penyakit, dan pengamatan hanya pada cuaca panas sehingga tidak dapat digeneralisasi ke segala cuaca."
+    },
+    {
+      "number": 5,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Penyuluh pertanian di Kecamatan Gunung Sari mencatat bahwa petani sayur yang memakai pupuk organik cair buatan kelompok tani memanen rata-rata 25% lebih banyak per hektare daripada petani yang tidak memakainya. Penyuluh lalu menyimpulkan bahwa pupuk organik cair itu meningkatkan hasil panen sayur dan menyarankan semua petani memakainya.\n\nPernyataan berikut yang paling memperlemah simpulan penyuluh adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sebagian petani yang tidak memakai pupuk itu menanam jenis sayur yang sama.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Pemakai pupuk itu umumnya petani berpengalaman dengan lahan beririgasi baik.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Pupuk organik cair itu dibuat dari limbah sayur dan kotoran ternak setempat.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Harga pupuk organik cair itu lebih murah daripada pupuk kimia di toko tani.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Petani pemakai pupuk itu juga menjual hasil panennya melalui koperasi desa.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Jika pemakai pupuk sejak awal adalah petani berpengalaman dengan lahan beririgasi baik, selisih hasil panen dapat disebabkan pengalaman dan pengairan, bukan pupuk. Bahan baku, harga, dan saluran penjualan tidak menyangkut hasil per hektare, sedangkan kesamaan jenis sayur justru membuat perbandingan lebih adil."
+    },
+    {
+      "number": 6,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Sejak Maret, kantor Badan Kepegawaian Daerah sebuah provinsi menjalankan kampanye hemat energi: pendingin ruangan diatur pada suhu 25°C, lampu dimatikan saat istirahat siang, dan komputer dimatikan sepulang kerja. Tagihan listrik Maret–Agustus turun 18% dibandingkan periode yang sama tahun sebelumnya. Kepala kantor menyimpulkan bahwa kampanye itu efektif.\n\nInformasi berikut yang paling memperkuat simpulan kepala kantor adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tagihan tahun lalu sempat membengkak karena ada renovasi gedung selama enam bulan.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Tarif listrik, jumlah pegawai, dan jam kerja tidak berubah dari tahun lalu.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Kantor lain di provinsi itu berencana meniru kampanye hemat energi tersebut.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Kampanye itu diumumkan melalui surat edaran dan poster di setiap lantai gedung.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Sebagian pegawai merasa ruangan kurang sejuk sejak suhu pendingin dinaikkan.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Dengan tarif, jumlah pegawai, dan jam kerja yang tetap, penurunan tagihan tidak dapat dijelaskan oleh faktor lain sehingga simpulan menguat. Renovasi gedung tahun lalu justru melemahkan simpulan karena pembandingnya membengkak, sedangkan cara sosialisasi, keluhan pegawai, dan rencana kantor lain tidak menguji efektivitas."
+    },
+    {
+      "number": 7,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Sebuah klinik hewan di Kota Bukit Indah biasanya menerima satu atau dua kasus keracunan anjing per bulan. Pada minggu ketiga Juli, klinik menerima sembilan kasus. Hampir semua anjing tersebut diajak pemiliknya berjalan di Taman Kenari, yang rumputnya baru disemprot obat pembasmi gulma pada awal minggu itu. Anjing yang tidak dibawa ke taman itu tidak menunjukkan gejala serupa.\n\nDugaan yang paling beralasan adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pakan anjing kemasan yang dijual di kota itu pada bulan Juli sudah rusak.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Pemilik anjing kurang memperhatikan jadwal vaksinasi hewan peliharaannya.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Taman Kenari terlalu ramai sehingga anjing di sana mudah mengalami stres.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Obat pembasmi gulma di Taman Kenari kemungkinan memicu keracunan anjing.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Anjing di Kota Bukit Indah sedang terserang wabah penyakit menular musiman.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Lonjakan kasus terjadi tepat setelah penyemprotan dan hampir hanya menimpa anjing yang dibawa ke Taman Kenari. Pakan rusak atau wabah seharusnya juga menimpa anjing yang tidak ke taman, sedangkan vaksinasi dan stres tidak berkaitan dengan gejala keracunan."
+    },
+    {
+      "number": 8,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "SMA Negeri Cempaka melarang siswa membawa ponsel ke dalam kelas sejak semester ganjil. Pada akhir semester, rata-rata nilai ujian sekolah naik dari 72 menjadi 80. Kepala sekolah menyimpulkan bahwa larangan ponsel membuat siswa lebih fokus belajar dan mengusulkan agar kebijakan itu dijadikan peraturan tetap.\n\nInformasi berikut yang paling memperlemah simpulan kepala sekolah adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Soal ujian semester itu disusun jauh lebih mudah daripada semester lalu.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Sebagian siswa tetap membawa ponsel tetapi menitipkannya di ruang guru.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Nilai rata-rata siswa kelas XII naik lebih tinggi daripada siswa kelas X.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Orang tua siswa umumnya mendukung larangan membawa ponsel ke dalam kelas.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Sekolah lain di kota itu sedang mempertimbangkan larangan ponsel serupa.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Jika soal ujian jauh lebih mudah, kenaikan nilai dapat terjadi tanpa peran larangan ponsel, sehingga simpulan melemah. Penitipan ponsel, dukungan orang tua, perbedaan antarkelas, dan rencana sekolah lain tidak menunjukkan penyebab lain bagi kenaikan nilai."
+    },
+    {
+      "number": 9,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Bank sampah di Desa Mekar Jaya berhasil mengurangi sampah rumah tangga yang dibuang ke sungai hingga 60% dalam setahun. Keberhasilan itu ditopang oleh kelompok ibu-ibu yang aktif mencatat setoran dan oleh pengepul yang membeli sampah terpilah setiap minggu. Desa Sido Makmur, yang berjarak 20 kilometer, ingin mendirikan bank sampah serupa.\n\nInformasi berikut yang paling memperkuat perkiraan bahwa bank sampah Desa Sido Makmur akan berhasil adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Warga Desa Sido Makmur menghasilkan sampah plastik lebih banyak per hari.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Jumlah penduduk Sido Makmur sedikit lebih banyak daripada Desa Mekar Jaya.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Kepala Desa Sido Makmur pernah berkunjung ke bank sampah Desa Mekar Jaya.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Sungai yang melintasi Desa Sido Makmur lebih lebar daripada di Mekar Jaya.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Sido Makmur juga punya pengurus aktif dan pengepul yang siap membeli rutin.",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Analogi menguat bila kasus baru memiliki faktor yang menjadi kunci keberhasilan kasus lama, yaitu pengurus yang aktif dan pengepul yang membeli secara rutin. Jumlah penduduk, kunjungan kepala desa, lebar sungai, dan volume sampah tidak menjamin bank sampah berjalan."
+    },
+    {
+      "number": 10,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Sebuah media daring mewawancarai 500 orang di lima pusat kebugaran di Kota Mandiri pada pukul 06.00–09.00. Sebanyak 85% responden mengaku berolahraga minimal empat kali sepekan. Media itu lalu menurunkan berita berjudul \"Warga Kota Mandiri Kini Gemar Berolahraga\".\n\nKelemahan utama simpulan dalam judul berita tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Berita itu tidak menyebutkan jenis olahraga yang paling disukai responden.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Pusat kebugaran di Kota Mandiri umumnya memasang tarif keanggotaan mahal.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Responden diambil dari tempat yang memang didatangi orang yang rajin berolahraga.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Jumlah 500 responden terlalu banyak untuk diwawancarai dalam tiga jam saja.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Wawancara dilakukan pada pagi hari ketika udara kota masih relatif bersih.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Sampel diambil di pusat kebugaran sehingga sejak awal condong pada orang yang rajin berolahraga dan tidak mewakili seluruh warga kota. Jumlah responden, kualitas udara, jenis olahraga, dan tarif keanggotaan bukan kelemahan utama generalisasi tersebut."
+    },
+    {
+      "number": 11,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Dinas Lingkungan Hidup Kota Sabrang menanam pohon peneduh di sepanjang Jalan Merpati pada 2023. Pengukuran siang hari pada Agustus 2025 menunjukkan suhu permukaan aspal di jalan itu rata-rata 41°C, sedangkan pada Agustus 2022 mencapai 52°C. Dinas menyimpulkan bahwa pohon peneduh menurunkan suhu permukaan jalan.\n\nData tambahan yang paling memperkuat simpulan tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pemeliharaan pohon peneduh itu menghabiskan anggaran cukup besar per tahun.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Pohon yang ditanam merupakan jenis tanaman lokal yang tahan kekeringan.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Pada hari yang sama, aspal jalan sejajar tanpa pohon masih bersuhu 51°C.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Agustus 2025 memiliki lebih banyak hari berawan daripada Agustus 2022.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Pedagang kaki lima di Jalan Merpati mengaku lebih betah berjualan di sana.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Pengukuran pada hari yang sama di jalan sejajar tanpa pohon menyingkirkan pengaruh cuaca, sehingga selisih suhu dapat dikaitkan dengan pohon peneduh. Lebih banyaknya hari berawan justru melemahkan simpulan, sedangkan jenis pohon, kenyamanan pedagang, dan biaya pemeliharaan tidak menguji hubungan sebab-akibat."
+    },
+    {
+      "number": 12,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Pengembang aplikasi belajar bahasa Inggris mengklaim bahwa aplikasinya efektif. Buktinya, 300 pengguna yang mengerjakan tes awal, lalu memakai aplikasi selama 30 hari, memperoleh skor tes akhir rata-rata 15 poin lebih tinggi. Tes awal dan tes akhir memakai bentuk soal yang sama persis.\n\nTemuan berikut yang paling memperlemah klaim pengembang adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Orang yang hanya mengulang tes setelah 30 hari tanpa aplikasi juga naik 14 poin.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Skor akhir pengguna perempuan sedikit lebih tinggi daripada pengguna laki-laki.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Pengguna aplikasi berasal dari berbagai kota dan latar belakang pendidikan.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Sebagian pengguna membuka aplikasi itu kurang dari sepuluh menit setiap hari.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Aplikasi itu menyediakan fitur percakapan dengan penutur asli secara daring.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Jika orang yang hanya mengulang tes juga naik hampir sama, kenaikan skor lebih mungkin berasal dari terbiasa dengan bentuk soal, bukan dari aplikasi. Lama pemakaian sebagian pengguna, fitur aplikasi, latar pengguna, dan perbedaan jenis kelamin tidak menyediakan pembanding bagi klaim efektivitas."
+    },
+    {
+      "number": 13,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Pengelola kereta wisata di Kabupaten Ranu Asri mencatat rata-rata jumlah penumpang per hari selama setahun.\n• Senin–Kamis: 180 penumpang.\n• Jumat: 260 penumpang.\n• Sabtu–Minggu: 620 penumpang.\n• Hari libur nasional yang jatuh pada hari kerja: 590 penumpang.\nKapasitas kereta wisata itu 650 penumpang per hari.\n\nSimpulan yang paling didukung oleh data tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menambah jadwal pada Senin–Kamis pasti menaikkan jumlah penumpang harian.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Kereta wisata itu selalu penuh melebihi kapasitas pada setiap akhir pekan.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Jumlah penumpang terutama ditentukan oleh ada atau tidaknya hari libur.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Penumpang pada hari Jumat terutama wisatawan yang datang dari luar provinsi.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Hari libur nasional tidak berpengaruh pada jumlah penumpang kereta wisata.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Jumlah penumpang pada hari libur nasional yang jatuh pada hari kerja hampir sama dengan akhir pekan, jauh di atas hari kerja biasa. Jadi, faktor penentunya adalah hari libur. Rata-rata akhir pekan 620 masih di bawah kapasitas 650, asal penumpang Jumat tidak tercatat, dan dampak penambahan jadwal tidak dapat dipastikan."
+    },
+    {
+      "number": 14,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Sejak awal tahun, dua puluh nelayan di Teluk Batu Hitam memasang rumpon, yaitu alat bantu pengumpul ikan dari daun kelapa dan pelampung. Dalam enam bulan, rata-rata tangkapan mereka naik dari 40 kg menjadi 65 kg setiap kali melaut. Ketua kelompok nelayan menyimpulkan bahwa rumpon meningkatkan hasil tangkapan.\n\nInformasi berikut yang TIDAK memperkuat simpulan tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nelayan tanpa rumpon di perairan yang sama tidak mengalami kenaikan tangkapan.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Jumlah hari melaut dan jenis alat tangkap nelayan tidak berubah selama periode itu.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Kenaikan tangkapan mulai terlihat beberapa minggu setelah rumpon dipasang di laut.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Tangkapan naik terutama ketika nelayan melaut di sekitar titik pemasangan rumpon.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Harga ikan di tempat pelelangan naik cukup tajam dalam enam bulan itu.",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Simpulan menyangkut berat tangkapan, sedangkan harga ikan di pelelangan tidak mengubah berat ikan yang ditangkap. Pembanding nelayan tanpa rumpon, lokasi kenaikan di sekitar rumpon, kondisi melaut yang tetap, dan urutan waktu kenaikan semuanya menguatkan peran rumpon."
+    },
+    {
+      "number": 15,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Pemerintah Kota Sungai Lebar mengadakan lomba kebersihan antar-RT selama Mei–Juli. Pada periode itu, volume sampah yang tersangkut di saringan selokan utama turun 50% dibandingkan Februari–April. Wali kota menyimpulkan bahwa lomba itu menumbuhkan kepedulian warga untuk tidak membuang sampah ke selokan.\n\nInformasi berikut yang paling memperlemah simpulan wali kota adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hadiah lomba kebersihan berupa uang tunai dan piala bergilir untuk RT terbaik.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Lomba serupa pernah diadakan di kota tetangga dan diliput oleh media lokal.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Warga di RT pemenang lomba rutin bergotong royong setiap akhir pekan bersama.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Sebagian RT yang kalah dalam lomba mengaku kurang mendapat sosialisasi awal.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Mei–Juli adalah musim kemarau sehingga sampah jarang terbawa arus ke selokan.",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Februari–April umumnya musim hujan, sedangkan Mei–Juli kemarau. Sedikitnya aliran air dapat menurunkan sampah yang terbawa ke saringan tanpa perubahan perilaku warga. Bentuk hadiah, sosialisasi, kebiasaan gotong royong di RT pemenang, dan lomba di kota tetangga tidak memberi penjelasan lain atas penurunan itu."
+    },
+    {
+      "number": 16,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Di Danau Sari Tirta, jumlah keramba ikan bertambah dari 200 menjadi 900 unit dalam lima tahun. Pembudidaya biasa menebar pakan berlebih agar ikan cepat besar. Pada periode yang sama, tutupan eceng gondok meluas tiga kali lipat dan kadar oksigen air di dekat keramba menurun, sedangkan di bagian danau yang jauh dari keramba perubahannya jauh lebih kecil.\n\nPenjelasan yang paling mungkin atas perubahan tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ikan di keramba memakan habis hewan pemangsa alami eceng gondok di danau.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Suhu udara yang terus naik membuat oksigen di seluruh danau turun merata.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Musim hujan yang panjang membuat permukaan Danau Sari Tirta makin luas.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Sisa pakan menyuburkan air sehingga tumbuhan air berkembang pesat.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Warga sekitar sengaja menanam eceng gondok sebagai bahan baku kerajinan.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Perubahan terbesar terjadi di dekat keramba dan sejalan dengan bertambahnya keramba serta pakan berlebih. Sisa pakan memperkaya unsur hara sehingga eceng gondok tumbuh pesat dan oksigen berkurang. Penjelasan suhu bertentangan dengan data karena perubahan tidak merata, sedangkan musim hujan, pemangsa, dan penanaman sengaja tidak didukung keterangan."
+    },
+    {
+      "number": 17,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Data hasil panen padi di Kecamatan Ngudi Rejo:\n• 2022: luas panen 1.000 ha, produksi 5.000 ton.\n• 2023: luas panen 1.100 ha, produksi 5.280 ton.\n• 2024: luas panen 1.180 ha, produksi 5.400 ton.\n• 2025: luas panen 1.250 ha, produksi 5.500 ton.\n\nPernyataan berikut yang TIDAK sesuai dengan data tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Produksi padi total selalu naik setiap tahun selama periode 2022–2025.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Produktivitas padi per hektare terus meningkat dari tahun ke tahun.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Kenaikan produksi terutama didorong oleh bertambahnya luas panen padi.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Pertambahan luas panen terbesar terjadi antara tahun 2022 dan tahun 2023.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Hasil per hektare pada 2025 lebih rendah daripada hasil pada tahun 2022.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Hasil per hektare adalah 5,0 ton (2022), 4,8 ton (2023), sekitar 4,58 ton (2024), dan 4,4 ton (2025), jadi justru terus menurun. Produksi total memang naik setiap tahun karena luas panen bertambah 100 ha, 80 ha, lalu 70 ha, sehingga pertambahan terbesar terjadi antara 2022 dan 2023."
+    },
+    {
+      "number": 18,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Sebelum 2024, hasil kebun Desa Lereng Asri diangkut dengan sepeda motor melewati jembatan gantung, lalu dijual kepada satu pengepul di seberang sungai. Setelah jembatan diganti jembatan beton yang dapat dilalui truk, beberapa pedagang dari kota datang langsung ke desa, dan harga jeruk di tingkat petani naik 20%. Di desa tetangga yang masih memakai jembatan gantung, harga jeruk tidak berubah.\n\nPenjelasan yang paling mungkin atas kenaikan harga jeruk di Desa Lereng Asri adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pengepul lama menaikkan harga beli karena merasa iba kepada para petani.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Kualitas jeruk Desa Lereng Asri meningkat karena petani memakai bibit baru.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Petani kini punya lebih banyak calon pembeli sehingga posisi tawarnya naik.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Jembatan beton membuat jeruk lebih awet karena tidak terguncang di jalan.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Harga jeruk nasional naik tajam akibat gagal panen di banyak daerah lain.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Jembatan beton membuka akses bagi pedagang kota sehingga petani tidak lagi bergantung pada satu pengepul dan dapat menawar harga. Kenaikan harga nasional seharusnya juga dirasakan desa tetangga, sedangkan bibit baru, rasa iba pengepul, dan keawetan jeruk tidak didukung keterangan."
+    },
+    {
+      "number": 19,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Politeknik Harapan memundurkan jam kuliah pertama dari pukul 07.00 menjadi pukul 08.30. Setelah itu, angka keterlambatan mahasiswa turun dari 30% menjadi 8%. Sebagian besar mahasiswanya pulang-pergi dari kota satelit dengan kereta komuter yang paling padat pada pukul 06.00–07.30. Institut Bina Karya berencana meniru kebijakan itu untuk menekan keterlambatan mahasiswanya.\n\nFakta berikut yang paling memperlemah perkiraan bahwa Institut Bina Karya akan memperoleh hasil serupa adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Jumlah mahasiswa Institut Bina Karya dua kali lipat Politeknik Harapan.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Hampir semua mahasiswa Institut Bina Karya tinggal di asrama dalam kampus.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Banyak dosen Institut Bina Karya juga mengajar di kampus lain pada sore hari.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Gedung kuliah Institut Bina Karya lebih tua daripada gedung Politeknik Harapan.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Mahasiswa Institut Bina Karya lebih banyak memilih program studi teknik.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Kebijakan di Politeknik Harapan berhasil karena mahasiswanya terhambat kereta komuter yang padat pada jam pagi. Jika mahasiswa Institut Bina Karya tinggal di asrama kampus, faktor kunci itu tidak ada sehingga analogi melemah. Jumlah mahasiswa, usia gedung, jadwal dosen, dan program studi tidak menyangkut penyebab keterlambatan."
+    },
+    {
+      "number": 20,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Sebuah kantor mencoba menaruh lima jenis tanaman hias di ruang kerja ber-AC selama tiga bulan. Lidah mertua, sirih gading, dan zamioculcas tumbuh baik. Kalathea dan pakis layu dengan tepi daun mengering. Petugas mencatat bahwa kalathea dan pakis secara alami tumbuh di lantai hutan yang lembap, sedangkan ketiga tanaman lain dikenal tahan udara kering.\n\nDugaan yang paling beralasan berdasarkan pengamatan tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ruang kerja ber-AC hanya cocok untuk tanaman yang berasal dari gurun pasir.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Semua tanaman hias akan layu bila diletakkan lebih lama di ruangan ber-AC.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Kalathea dan pakis layu karena kurang mendapat cahaya matahari langsung.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Lidah mertua menyerap air dari tanaman lain yang berada di ruangan itu.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Udara kering ruangan ber-AC kurang cocok bagi tanaman asal tempat lembap.",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Kelima tanaman berada di ruangan yang sama, dan yang layu hanya tanaman asal tempat lembap, sehingga udara kering menjadi dugaan paling beralasan. Cahaya yang sama bagi semua tanaman tidak menjelaskan perbedaan, tiga tanaman justru tumbuh baik, dan sirih gading bukan tanaman gurun."
+    }
+  ]
+}

@@ -1,0 +1,522 @@
+{
+  "set": {
+    "slug": "tiu-soal-cerita",
+    "title": "TIU Numerik · Soal Cerita (Mudah)",
+    "description": "Analisis kuantitatif dari informasi dalam cerita.",
+    "free_count": 5,
+    "sort_order": 34,
+    "level": "mudah"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Andi menabung Rp4.000.000 di bank dengan bunga tunggal 8% per tahun. Besar tabungan Andi setelah 9 bulan adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rp4.140.000",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Rp240.000",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Rp4.320.000",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Rp4.480.000",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Rp4.240.000",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Bunga 9 bulan = 9/12 × 8% × Rp4.000.000 = Rp240.000. Tabungan akhir = Rp4.000.000 + Rp240.000 = Rp4.240.000."
+    },
+    {
+      "number": 2,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Sebuah proyek dapat diselesaikan oleh 11 pekerja dalam 18 hari. Agar proyek selesai dalam 6 hari, banyak pekerja tambahan yang diperlukan adalah ... (kemampuan setiap pekerja sama)",
+      "options": [
+        {
+          "key": "A",
+          "text": "33 orang",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "22 orang",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "4 orang",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "26 orang",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "12 orang",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Perbandingan berbalik nilai: 11 × 18 = n × 6, sehingga n = 33 pekerja. Tambahan pekerja = 33 − 11 = 22 orang."
+    },
+    {
+      "number": 3,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Seorang pedagang membeli sebuah barang seharga Rp220.000 dan menjualnya seharga Rp264.000. Persentase keuntungan pedagang tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "16%",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "15%",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "25%",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "20%",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "10%",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Untung = Rp264.000 − Rp220.000 = Rp44.000. Persentase untung dihitung dari harga beli: $\\dfrac{44.000}{220.000} \\times 100\\% = 20\\%$."
+    },
+    {
+      "number": 4,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Rata-rata nilai ujian 6 siswa adalah 66. Setelah nilai seorang siswa baru ditambahkan, rata-ratanya menjadi 69. Nilai siswa baru tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "87",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "69",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "89",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "90",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "93",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Jumlah nilai awal = 6 × 66 = 396. Jumlah nilai setelah ditambah = 7 × 69 = 483. Nilai siswa baru = 483 − 396 = 87."
+    },
+    {
+      "number": 5,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Sebuah sepatu berharga Rp540.000 mendapat diskon 30%, kemudian diberi diskon tambahan 10% dari harga setelah diskon pertama. Harga yang harus dibayar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rp378.000",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Rp345.200",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Rp340.200",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Rp367.200",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Rp324.000",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Setelah diskon pertama: 70% × Rp540.000 = Rp378.000. Setelah diskon kedua: 90% × Rp378.000 = Rp340.200. Diskon bertingkat tidak sama dengan diskon 40% sekaligus (Rp324.000)."
+    },
+    {
+      "number": 6,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Made menabung Rp3.000.000 di bank dengan bunga tunggal 8% per tahun. Besar tabungan Made setelah 10 bulan adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rp3.200.000",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Rp3.240.000",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Rp3.400.000",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Rp3.100.000",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Rp200.000",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Bunga 10 bulan = 10/12 × 8% × Rp3.000.000 = Rp200.000. Tabungan akhir = Rp3.000.000 + Rp200.000 = Rp3.200.000."
+    },
+    {
+      "number": 7,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Sebuah proyek dapat diselesaikan oleh 7 pekerja dalam 32 hari. Agar proyek selesai dalam 16 hari, banyak pekerja tambahan yang diperlukan adalah ... (kemampuan setiap pekerja sama)",
+      "options": [
+        {
+          "key": "A",
+          "text": "5 orang",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "4 orang",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "7 orang",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "16 orang",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "14 orang",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Perbandingan berbalik nilai: 7 × 32 = n × 16, sehingga n = 14 pekerja. Tambahan pekerja = 14 − 7 = 7 orang."
+    },
+    {
+      "number": 8,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Seorang pedagang membeli sebuah barang seharga Rp340.000 dan menjualnya seharga Rp476.000. Persentase keuntungan pedagang tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "28%",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "40%",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "35%",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "45%",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "140%",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Untung = Rp476.000 − Rp340.000 = Rp136.000. Persentase untung dihitung dari harga beli: $\\dfrac{136.000}{340.000} \\times 100\\% = 40\\%$."
+    },
+    {
+      "number": 9,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Rata-rata berat badan 5 orang anggota tim adalah 52 kg. Jika satu anggota keluar dari tim, rata-rata berat badan anggota yang tersisa menjadi 51 kg. Berat badan anggota yang keluar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "60 kg",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "55 kg",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "52 kg",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "56 kg",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "61 kg",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Jumlah berat awal = 5 × 52 = 260 kg. Jumlah berat 4 orang tersisa = 4 × 51 = 204 kg. Berat anggota yang keluar = 260 − 204 = 56 kg."
+    },
+    {
+      "number": 10,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Sebuah sepatu berharga Rp550.000 mendapat diskon 10%, kemudian diberi diskon tambahan 10% dari harga setelah diskon pertama. Harga yang harus dibayar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rp445.500",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Rp440.000",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Rp495.000",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Rp473.000",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Rp435.500",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Setelah diskon pertama: 90% × Rp550.000 = Rp495.000. Setelah diskon kedua: 90% × Rp495.000 = Rp445.500. Diskon bertingkat tidak sama dengan diskon 20% sekaligus (Rp440.000)."
+    },
+    {
+      "number": 11,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Irfan menabung Rp2.500.000 di bank dengan bunga tunggal 8% per tahun. Besar tabungan Irfan setelah 9 bulan adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rp2.550.000",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Rp2.700.000",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Rp150.000",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Rp2.650.000",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Rp2.800.000",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Bunga 9 bulan = 9/12 × 8% × Rp2.500.000 = Rp150.000. Tabungan akhir = Rp2.500.000 + Rp150.000 = Rp2.650.000."
+    },
+    {
+      "number": 12,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Sebuah proyek dapat diselesaikan oleh 15 pekerja dalam 24 hari. Agar proyek selesai dalam 6 hari, banyak pekerja tambahan yang diperlukan adalah ... (kemampuan setiap pekerja sama)",
+      "options": [
+        {
+          "key": "A",
+          "text": "60 orang",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "4 orang",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "18 orang",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "43 orang",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "45 orang",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Perbandingan berbalik nilai: 15 × 24 = n × 6, sehingga n = 60 pekerja. Tambahan pekerja = 60 − 15 = 45 orang."
+    },
+    {
+      "number": 13,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Seorang pedagang membeli sebuah barang seharga Rp580.000 dan menjualnya seharga Rp667.000. Persentase keuntungan pedagang tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "13%",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "5%",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "15%",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "20%",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "10%",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Untung = Rp667.000 − Rp580.000 = Rp87.000. Persentase untung dihitung dari harga beli: $\\dfrac{87.000}{580.000} \\times 100\\% = 15\\%$."
+    },
+    {
+      "number": 14,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Rata-rata nilai ujian 7 siswa adalah 52. Setelah nilai seorang siswa baru ditambahkan, rata-ratanya menjadi 55. Nilai siswa baru tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "72",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "79",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "55",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "83",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "76",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Jumlah nilai awal = 7 × 52 = 364. Jumlah nilai setelah ditambah = 8 × 55 = 440. Nilai siswa baru = 440 − 364 = 76."
+    },
+    {
+      "number": 15,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Sebuah sepatu berharga Rp460.000 mendapat diskon 25%, kemudian diberi diskon tambahan 5% dari harga setelah diskon pertama. Harga yang harus dibayar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rp339.250",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Rp327.750",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Rp322.000",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Rp337.750",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Rp345.000",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Setelah diskon pertama: 75% × Rp460.000 = Rp345.000. Setelah diskon kedua: 95% × Rp345.000 = Rp327.750. Diskon bertingkat tidak sama dengan diskon 30% sekaligus (Rp322.000)."
+    }
+  ]
+}

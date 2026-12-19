@@ -1,0 +1,862 @@
+{
+  "set": {
+    "slug": "twk-empat-konsensus",
+    "title": "TWK · Empat Konsensus Kebangsaan (Tinggi)",
+    "description": "Pancasila, UUD NRI 1945, NKRI, dan Bhinneka Tunggal Ika sebagai landasan hidup berbangsa dan bernegara.",
+    "free_count": 5,
+    "sort_order": 12,
+    "level": "tinggi"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Seorang peneliti membandingkan tiga rumusan dasar negara: usulan Soekarno dalam sidang BPUPKI 1 Juni 1945, rumusan Piagam Jakarta 22 Juni 1945, dan rumusan dalam Pembukaan UUD yang disahkan PPKI 18 Agustus 1945. Ia hanya ingin menuliskan satu simpulan perbandingan yang dapat dipertanggungjawabkan secara historis.\n\nSimpulan yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Usulan 1 Juni menempatkan ketuhanan sebagai dasar yang pertama.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Rumusan 18 Agustus mengubah urutan sila dari Piagam Jakarta.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Usulan 1 Juni dan Piagam Jakarta memiliki bunyi sila yang sama.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Piagam Jakarta menempatkan kebangsaan sebagai sila pertama.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Urutan sila dalam Piagam Jakarta sudah sama dengan rumusan 18 Agustus.",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Piagam Jakarta sudah memuat lima sila dengan urutan yang sama seperti rumusan 18 Agustus; perbedaannya hanya pada bunyi sila pertama, yang tujuh katanya dihapus. Usulan Soekarno 1 Juni justru dimulai dengan kebangsaan Indonesia dan menempatkan ketuhanan di urutan terakhir, sehingga bunyi dan urutannya berbeda dari Piagam Jakarta."
+    },
+    {
+      "number": 2,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Perhatikan tiga pendapat tentang tanggal penting dalam sejarah Pancasila berikut.\n(1) Tanggal 1 Juni 1945 penting karena Soekarno mengusulkan istilah Pancasila sebagai nama dasar negara.\n(2) Tanggal 22 Juni 1945 menghasilkan rumusan kompromi antara golongan kebangsaan dan golongan Islam.\n(3) Tanggal 18 Agustus 1945 menandai rumusan Pancasila yang sah secara konstitusional.\n\nPenilaian yang paling tepat terhadap ketiga pendapat itu adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "hanya (1) yang benar karena 1 Juni adalah hari lahir Pancasila",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "ketiganya benar dan merupakan satu rangkaian perumusan",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "(1) dan (2) benar, tetapi (3) keliru karena PPKI tidak berwenang",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "(2) dan (3) benar, tetapi (1) keliru karena belum ada rumusan",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "hanya (3) yang benar karena tanggal lain bersifat tidak resmi",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Ketiga tanggal merupakan tahap yang saling melengkapi: 1 Juni lahirnya gagasan dan istilah Pancasila, 22 Juni rumusan kompromi Panitia Sembilan dalam Piagam Jakarta, dan 18 Agustus pengesahan rumusan final oleh PPKI dalam Pembukaan UUD 1945. Menganggap hanya satu tanggal yang benar mengabaikan kesinambungan proses itu, dan PPKI memang berwenang mengesahkan UUD."
+    },
+    {
+      "number": 3,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Desa Sukamaju menerima bantuan bibit dan pupuk untuk 200 keluarga petani. Sebagian warga menuntut bantuan dibagi sama rata kepada semua keluarga. Data desa menunjukkan 60 keluarga petani penggarap tidak memiliki lahan sendiri dan paling terdampak gagal panen, sedangkan 30 keluarga lain memiliki lahan luas dengan hasil panen yang baik.\n\nKebijakan pembagian yang paling sesuai dengan nilai sila kelima adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "membagi bantuan sebanding dengan luas lahan milik tiap keluarga",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "membagi bantuan sama rata agar tidak ada warga yang merasa iri",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "menyerahkan pembagian kepada kelompok tani tanpa kriteria desa",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "mengundi penerima agar setiap keluarga punya peluang yang sama",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "mendahulukan keluarga yang paling terdampak sesuai data kebutuhan",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Keadilan sosial tidak selalu berarti sama rata; bantuan diberikan secara proporsional kepada yang paling membutuhkan. Pembagian sama rata atau undian tampak adil tetapi mengabaikan kebutuhan nyata, pembagian menurut luas lahan milik justru merugikan penggarap tanpa lahan, dan penyerahan tanpa kriteria membuka peluang ketidakadilan."
+    },
+    {
+      "number": 4,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Dalam rapat warga sebuah kompleks perumahan, mayoritas peserta setuju melarang keluarga pendatang dari luar pulau memakai balai warga untuk acara adat mereka, dengan alasan \"sudah diputuskan secara musyawarah\". Ketua RT ragu melaksanakan keputusan itu dan meminta pendapat Anda.\n\nAnalisis yang paling tepat berdasarkan Pancasila adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Keputusan itu sah karena diambil dengan suara mayoritas warga.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Keputusan perlu ditunda sampai seluruh warga mencapai mufakat.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Keputusan musyawarah tetap harus dijiwai sila-sila yang lain.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Keputusan sebaiknya diserahkan kepada pengurus kelurahan.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Keputusan itu sah selama keluarga pendatang diberi hak bicara.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Sila-sila Pancasila merupakan satu kesatuan yang utuh: sila keempat dijiwai oleh sila ketuhanan, kemanusiaan, dan persatuan. Keputusan mayoritas yang mendiskriminasi warga pendatang bertentangan dengan kemanusiaan dan persatuan, meskipun prosedurnya musyawarah. Memberi hak bicara atau menunda keputusan tidak menghapus cacat isi keputusan, dan melimpahkannya ke kelurahan hanya memindahkan masalah."
+    },
+    {
+      "number": 5,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Sebelum perubahan, Pasal 5 ayat (1) UUD 1945 menyatakan Presiden memegang kekuasaan membentuk undang-undang dengan persetujuan DPR. Setelah perubahan, Pasal 20 ayat (1) menyatakan DPR memegang kekuasaan membentuk undang-undang, sedangkan Pasal 5 ayat (1) menyatakan Presiden berhak mengajukan rancangan undang-undang kepada DPR.\n\nMakna pergeseran ketentuan ini yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mengubah sistem pemerintahan menjadi sistem parlementer",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "membuat undang-undang sah tanpa perlu dibahas bersama presiden",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "memperkuat fungsi legislasi DPR dalam rangka saling mengawasi",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "menjadikan DPR lembaga tertinggi menggantikan kedudukan MPR",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "menghapus peran presiden dalam pembentukan undang-undang",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Perubahan itu memindahkan titik berat kekuasaan legislasi ke DPR sebagai bagian dari mekanisme saling mengawasi dan mengimbangi. Peran presiden tidak hilang: Pasal 20 ayat (2) menyatakan setiap RUU dibahas DPR dan Presiden untuk mendapat persetujuan bersama. Setelah perubahan tidak ada lagi lembaga tertinggi, dan sistemnya tetap presidensial."
+    },
+    {
+      "number": 6,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Dalam sebuah sidang, kuasa hukum mendasarkan argumennya pada kutipan Penjelasan UUD 1945 bahwa Indonesia berdasar atas hukum, tidak berdasarkan kekuasaan belaka. Pihak lawan membantah bahwa Penjelasan tidak dapat lagi dijadikan dasar normatif. Pasal II Aturan Tambahan UUD NRI 1945 menyatakan UUD terdiri atas Pembukaan dan pasal-pasal.\n\nPenilaian yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "kutipan sah karena Penjelasan setingkat dengan pasal-pasal",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "bantahan tepat, prinsipnya kini ada di Pasal 1 ayat (3)",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "bantahan keliru karena Penjelasan hanya dapat dicabut MK",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "kutipan sah karena Penjelasan masih bagian resmi UUD 1945",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "bantahan tepat sehingga prinsip negara hukum tidak berlaku",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Sejak perubahan, UUD NRI 1945 hanya terdiri atas Pembukaan dan pasal-pasal, sehingga Penjelasan bukan lagi bagian UUD. Namun, prinsip negara hukum tetap berlaku karena hal normatif dari Penjelasan dimasukkan ke pasal-pasal, yaitu Pasal 1 ayat (3): \"Negara Indonesia adalah negara hukum.\" Jadi, bantahan benar, tetapi prinsipnya tidak hilang."
+    },
+    {
+      "number": 7,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Pemerintah dan DPR sedang membahas RUU tentang sistem pendidikan nasional. Sejumlah anggota DPD menuntut agar RUU itu tidak dapat disahkan tanpa persetujuan DPD, karena pendidikan menyangkut kepentingan seluruh daerah dan anggaran daerah.\n\nBerdasarkan Pasal 22D ayat (2) UUD NRI 1945, kedudukan DPD terhadap RUU tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "memberikan pertimbangan kepada DPR atas RUU",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "ikut memberikan persetujuan bersama DPR",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "mengawasi pelaksanaannya tanpa peran di tahap RUU",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "ikut membahas RUU bersama DPR dan presiden",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "mengajukan RUU pengganti kepada presiden",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Pasal 22D ayat (2) membedakan dua peran DPD: ikut membahas RUU yang berkaitan dengan otonomi daerah, hubungan pusat-daerah, pemekaran, sumber daya alam, dan perimbangan keuangan; serta memberikan pertimbangan kepada DPR atas RUU APBN dan RUU yang berkaitan dengan pajak, pendidikan, dan agama. Untuk RUU pendidikan, DPD memberi pertimbangan, bukan persetujuan."
+    },
+    {
+      "number": 8,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Misalkan wakil presiden wafat pada tahun ketiga masa jabatannya. Sebagian partai mengusulkan agar presiden langsung menunjuk menteri senior sebagai wakil presiden, sementara pihak lain mendesak pemilu ulang khusus untuk memilih wakil presiden baru.\n\nMenurut Pasal 8 ayat (2) UUD NRI 1945, mekanisme yang benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "MPR memilih dari dua calon yang diusulkan presiden",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "DPR memilih wakil presiden dari calon yang diusulkan partai",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "jabatan dibiarkan kosong sampai pemilu berikutnya",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "KPU menyelenggarakan pemilu khusus untuk wakil presiden",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "presiden mengangkat wakil presiden dengan pertimbangan DPR",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Pasal 8 ayat (2): jika terjadi kekosongan wakil presiden, selambat-lambatnya dalam enam puluh hari MPR menyelenggarakan sidang untuk memilih wakil presiden dari dua calon yang diusulkan presiden. Penunjukan langsung oleh presiden, pemilu khusus, maupun pemilihan oleh DPR tidak dikenal dalam UUD, dan jabatan tidak boleh dibiarkan kosong."
+    },
+    {
+      "number": 9,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Pemerintah merundingkan perjanjian perdagangan dengan sebuah blok negara. Perjanjian itu mewajibkan Indonesia menurunkan tarif sejumlah komoditas, yang berdampak pada penerimaan negara, dan menuntut perubahan beberapa undang-undang. Seorang pejabat berpendapat penandatanganan cukup dilakukan presiden karena hubungan luar negeri adalah kewenangan eksekutif.\n\nPenilaian yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "keliru, perjanjian itu harus diuji MK sebelum ditandatangani",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "keliru, perjanjian itu memerlukan pertimbangan DPD lebih dahulu",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "tepat, karena presiden adalah kepala negara dan pemerintahan",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "tepat, asalkan DPR diberi tahu setelah perjanjian ditandatangani",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "keliru, perjanjian semacam itu harus dengan persetujuan DPR",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Pasal 11 ayat (2) UUD NRI 1945 mewajibkan persetujuan DPR untuk perjanjian internasional yang menimbulkan akibat luas dan mendasar bagi kehidupan rakyat terkait beban keuangan negara dan/atau mengharuskan perubahan atau pembentukan undang-undang. Pemberitahuan setelah penandatanganan tidak cukup, dan UUD tidak mensyaratkan pengujian MK atau pertimbangan DPD."
+    },
+    {
+      "number": 10,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Mahkamah Agung kekurangan hakim agung untuk kamar pidana. Seorang pengamat mengusulkan agar Presiden langsung mengangkat hakim tinggi senior sebagai hakim agung demi kecepatan, sementara pengamat lain mengusulkan agar DPR menyeleksi sendiri calonnya.\n\nMenurut Pasal 24A ayat (3) UUD NRI 1945, alur pengisian hakim agung yang benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "MA mengusulkan calon kepada KY, DPR menyetujui, Presiden menetapkan",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "KY mengusulkan calon, Presiden menyetujui, lalu DPR menetapkan",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "KY mengusulkan calon, DPR menyetujui, lalu Presiden menetapkan",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Presiden mengusulkan calon, KY menilai, lalu DPR menetapkan",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "DPR mengusulkan calon, KY menyetujui, lalu Presiden menetapkan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Pasal 24A ayat (3): calon hakim agung diusulkan Komisi Yudisial kepada DPR untuk mendapat persetujuan, lalu ditetapkan sebagai hakim agung oleh Presiden. Alur ini sengaja melibatkan tiga lembaga agar pengisian hakim agung tidak dikuasai satu pihak; pengangkatan langsung oleh Presiden atau seleksi sendiri oleh DPR menyalahi ketentuan itu."
+    },
+    {
+      "number": 11,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Pasal 24C ayat (3) UUD NRI 1945 menentukan sembilan hakim konstitusi ditetapkan oleh Presiden, masing-masing tiga orang diajukan Mahkamah Agung, tiga orang oleh DPR, dan tiga orang oleh Presiden. Seorang mahasiswa diminta menjelaskan alasan konstitusional pola pengisian tersebut dalam ujian lisan.\n\nPenjelasan yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "memastikan seluruh hakim MK berasal dari kalangan hakim karier",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "menjadikan MK bagian dari Mahkamah Agung dalam kehakiman",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "memberi DPR kendali penuh atas putusan pengujian undang-undang",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "menjamin setiap provinsi terwakili dalam susunan hakim MK",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "mencerminkan keseimbangan peran tiga cabang kekuasaan negara",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Pengusulan oleh MA (yudikatif), DPR (legislatif), dan Presiden (eksekutif) dimaksudkan agar komposisi MK seimbang dan tidak didominasi satu cabang kekuasaan. Hakim MK tidak harus hakim karier, MK berdiri sendiri di samping MA (Pasal 24 ayat (2)), DPR hanya mengusulkan tiga orang, dan tidak ada ketentuan keterwakilan provinsi."
+    },
+    {
+      "number": 12,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Pemerintah kota menetapkan kebijakan menertibkan pengemis dan anak jalanan di persimpangan. Dalam praktiknya, mereka hanya dirazia lalu dipulangkan tanpa pendataan atau tindak lanjut, sehingga beberapa hari kemudian kembali ke jalan. DPRD meminta evaluasi kebijakan itu.\n\nBerdasarkan Pasal 34 UUD NRI 1945, evaluasi yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "penertiban perlu diserahkan sepenuhnya kepada lembaga sosial swasta",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "penertiban harus disertai pemeliharaan dan pemberdayaan oleh negara",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "penertiban keliru karena negara tidak boleh membatasi orang di jalan",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "penertiban sudah cukup karena ketertiban umum adalah urusan daerah",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "penertiban sebaiknya diganti larangan memberi uang di persimpangan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Pasal 34 ayat (1) menyatakan fakir miskin dan anak-anak terlantar dipelihara oleh negara, dan ayat (2) mewajibkan negara memberdayakan masyarakat yang lemah dan tidak mampu. Penertiban boleh dilakukan, tetapi tanpa pembinaan tidak menyelesaikan masalah; larangan memberi uang dan penyerahan kepada swasta juga tidak menggantikan kewajiban negara."
+    },
+    {
+      "number": 13,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Misalkan MPR beranggotakan 720 orang. Sebanyak 200 anggota menyampaikan secara lisan dalam rapat gabungan usul mengubah ketentuan pemilihan kepala daerah dalam Pasal 18 ayat (4), tanpa naskah tertulis yang menunjukkan bagian yang diubah dan alasannya. Pimpinan MPR menolak mengagendakan usul itu dalam sidang.\n\nPenilaian yang paling tepat atas penolakan tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "tepat, karena jumlah pengusul dan bentuk usulnya tidak memenuhi syarat",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "tepat, karena Pasal 18 termasuk ketentuan yang tidak dapat diubah",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "keliru, karena usul cukup diajukan oleh seperempat anggota MPR",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "tepat, karena usul perubahan hanya dapat diajukan oleh presiden",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "keliru, karena usul lisan dapat dilengkapi setelah sidang dimulai",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Pasal 37 ayat (1) mensyaratkan usul diajukan sekurang-kurangnya sepertiga anggota MPR (240 dari 720), sedangkan ayat (2) mewajibkan usul diajukan tertulis dengan menunjukkan bagian yang diubah beserta alasannya. Kedua syarat tidak terpenuhi. Yang tidak dapat diubah hanya bentuk NKRI (Pasal 37 ayat (5)), bukan Pasal 18, dan presiden tidak berwenang mengusulkan perubahan UUD."
+    },
+    {
+      "number": 14,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Dalam sebuah forum kebangsaan, seorang pembicara berkata, \"Agar bangsa ini benar-benar tunggal, perbedaan bahasa daerah, adat, dan busana sebaiknya dilebur menjadi satu budaya nasional yang seragam. Itulah makna sejati Bhinneka Tunggal Ika.\" Sebagian peserta bertepuk tangan, sebagian lain keberatan.\n\nPenilaian yang paling tepat atas pernyataan itu adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "keliru, karena setiap daerah berhak menolak budaya nasional",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "keliru, persatuan bangsa tidak menuntut dihapusnya keragaman budaya",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "tepat, karena kata tunggal ika menuntut keseragaman budaya",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "tepat, asalkan peleburan budaya dilakukan bertahap dan sukarela",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "keliru, karena kesatuan bangsa cukup dijamin bahasa Indonesia",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Bhinneka Tunggal Ika berarti berbeda-beda tetapi tetap satu: persatuan dibangun dengan menghormati keragaman, bukan menyeragamkannya. Pasal 32 UUD NRI 1945 mewajibkan negara menjamin kebebasan masyarakat memelihara nilai budayanya dan menghormati bahasa daerah. Peleburan bertahap tetap menghapus keragaman, sedangkan menolak budaya nasional atau bergantung pada bahasa saja juga keliru."
+    },
+    {
+      "number": 15,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Untuk menyelesaikan konflik tanah yang berlarut-larut, DPRD dan bupati sebuah kabupaten menyusun rancangan perda pembentukan \"pengadilan tanah daerah\" yang berwenang menjatuhkan pidana penjara dan menyita lahan. Mereka berdalih Pasal 18 ayat (5) UUD NRI 1945 memberi otonomi seluas-luasnya kepada daerah.\n\nPenilaian yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "rancangan itu keliru karena yustisi menjadi urusan pemerintah pusat",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "rancangan itu sah karena otonomi daerah diberikan seluas-luasnya",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "rancangan itu sah selama disetujui gubernur sebagai wakil pusat",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "rancangan itu sah bila hanya berlaku untuk sengketa tanah adat",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "rancangan itu perlu diuji MK lebih dahulu sebelum disahkan DPRD",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Pasal 18 ayat (5) sendiri mengecualikan urusan yang oleh undang-undang ditentukan sebagai urusan pusat, dan yustisi termasuk urusan absolut pemerintah pusat. Kekuasaan kehakiman dijalankan MA dan badan peradilan di bawahnya (Pasal 24 ayat (2)), sehingga daerah tidak dapat membentuk pengadilan. Persetujuan gubernur tidak mengubah hal itu, dan MK tidak menguji rancangan perda."
+    },
+    {
+      "number": 16,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Sebuah peraturan baru mengancam pidana setiap orang yang pernah menebang pohon di kawasan tertentu sejak 2020, padahal sebelum peraturan itu terbit penebangan tersebut tidak dilarang. Seorang warga yang menebang pohon di kawasan itu pada 2022 kemudian diproses secara pidana berdasarkan peraturan tersebut.\n\nHak konstitusional yang paling jelas dilanggar dalam kasus ini adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "hak untuk memperoleh keadilan melalui upaya hukum banding",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "hak atas perlindungan harta benda yang berada di bawah kuasanya",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "hak untuk tidak dituntut atas dasar hukum yang berlaku surut",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "hak untuk mengembangkan diri melalui pemenuhan kebutuhan dasar",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "hak atas lingkungan hidup yang baik dan sehat bagi warga",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Pasal 28I ayat (1) UUD NRI 1945 menyebut hak untuk tidak dituntut atas dasar hukum yang berlaku surut sebagai hak yang tidak dapat dikurangi dalam keadaan apa pun. Perlindungan harta benda dan upaya banding mungkin terkait, tetapi inti masalahnya adalah pemidanaan atas perbuatan yang belum dilarang ketika dilakukan."
+    },
+    {
+      "number": 17,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Sebuah instansi menetapkan formasi khusus bagi penyandang disabilitas dan putra-putri daerah tertinggal dalam seleksi pegawai. Sejumlah pelamar lain menggugat kebijakan itu karena dianggap diskriminatif dan melanggar Pasal 28D ayat (3) tentang kesempatan yang sama dalam pemerintahan.\n\nDasar konstitusional yang paling kuat untuk membela kebijakan itu adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pasal 27 ayat (1) tentang persamaan kedudukan dalam pemerintahan",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Pasal 28I ayat (2) tentang bebas dari perlakuan diskriminatif",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Pasal 28J ayat (2) tentang pembatasan hak dengan undang-undang",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Pasal 28H ayat (2) tentang hak kemudahan dan perlakuan khusus",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Pasal 28C ayat (2) tentang memperjuangkan hak secara kolektif",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Pasal 28H ayat (2) menyatakan setiap orang berhak mendapat kemudahan dan perlakuan khusus untuk memperoleh kesempatan dan manfaat yang sama guna mencapai persamaan dan keadilan. Inilah dasar tindakan afirmatif. Pasal 28I ayat (2) dan Pasal 27 ayat (1) justru menjadi dalil penggugat, sedangkan Pasal 28J ayat (2) mengatur pembatasan hak, bukan perlakuan khusus."
+    },
+    {
+      "number": 18,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Presiden menetapkan perppu tentang penanganan krisis pangan karena keadaan dinilai mendesak. Pada masa sidang DPR berikutnya, DPR menolak memberikan persetujuan. Pemerintah berpendapat perppu tetap berlaku sampai ada putusan pengadilan yang membatalkannya.\n\nMenurut Pasal 22 UUD NRI 1945, penilaian yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "tepat, karena hanya MK yang dapat menyatakan perppu tidak berlaku",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "keliru, perppu itu otomatis berubah menjadi peraturan pemerintah",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "keliru, perppu yang tidak disetujui DPR harus dicabut",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "keliru, perppu itu harus dimintakan persetujuan MPR sebagai gantinya",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "tepat, karena perppu setingkat undang-undang dalam hierarki",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Pasal 22 ayat (2) mewajibkan perppu mendapat persetujuan DPR dalam persidangan berikut, dan ayat (3) menyatakan jika tidak mendapat persetujuan, perppu itu harus dicabut. Kedudukannya memang setingkat undang-undang, tetapi keberlakuannya bergantung pada persetujuan DPR, bukan pada putusan pengadilan. Perppu tidak berubah menjadi PP dan tidak memerlukan persetujuan MPR."
+    },
+    {
+      "number": 19,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Seorang aktivis lingkungan yang populer ingin mencalonkan diri sebagai anggota DPRD kabupaten tanpa melalui partai politik. Ia berargumen bahwa calon perseorangan dibolehkan dalam pemilihan anggota DPD, sehingga hal yang sama seharusnya berlaku untuk DPRD yang juga mewakili daerah.\n\nBerdasarkan Pasal 22E UUD NRI 1945, penilaian yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "keliru, calon perseorangan hanya boleh mengikuti pemilihan presiden",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "keliru, calon DPRD harus diusulkan oleh pemerintah daerah setempat",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "tepat, karena setiap warga berhak dipilih dalam pemilihan umum",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "tepat, karena DPRD dan DPD sama-sama mewakili kepentingan daerah",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "keliru, peserta pemilu anggota DPR dan DPRD adalah partai politik",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Pasal 22E ayat (3) menyatakan peserta pemilu anggota DPR dan DPRD adalah partai politik, sedangkan ayat (4) menyatakan peserta pemilu anggota DPD adalah perseorangan. Kesamaan fungsi mewakili daerah tidak menghapus perbedaan itu. Pasangan presiden pun diusulkan partai atau gabungan partai (Pasal 6A ayat (2)), dan pemerintah daerah tidak mengusulkan calon DPRD."
+    },
+    {
+      "number": 20,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Untuk menambah dana perbaikan jalan, sebuah kementerian menerbitkan peraturan menteri yang mewajibkan setiap pemilik kendaraan membayar \"iuran pemeliharaan jalan\" tahunan dengan sanksi denda bagi yang tidak membayar. Pungutan itu tidak didasarkan pada undang-undang mana pun.\n\nPenilaian yang paling tepat berdasarkan UUD NRI 1945 adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "sah, karena menteri berwenang mengatur urusan di bidangnya",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "sah, asalkan hasil iuran dilaporkan dan diperiksa oleh BPK",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "bertentangan, karena pungutan hanya boleh ditetapkan dengan perda",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "bertentangan, pungutan memaksa wajib diatur undang-undang",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "sah, selama besaran iuran disetujui DPR dalam rapat kerja",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Pasal 23A UUD NRI 1945 menyatakan pajak dan pungutan lain yang bersifat memaksa untuk keperluan negara diatur dengan undang-undang. Kewenangan menteri, pemeriksaan BPK, atau persetujuan dalam rapat kerja tidak dapat menggantikan dasar undang-undang, dan pungutan negara tidak harus ditetapkan dengan perda."
+    },
+    {
+      "number": 21,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Pasal 25A UUD NRI 1945 menyatakan batas-batas dan hak-hak wilayah NKRI ditetapkan dengan undang-undang. Kapal patroli menemukan dua kapal asing: kapal A berlayar terus tanpa berhenti melintasi laut teritorial Indonesia, sedangkan kapal B menangkap ikan tanpa izin di zona ekonomi eksklusif Indonesia, sekitar 150 mil dari garis pangkal.\n\nPenilaian yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "A melanggar hak berdaulat, sedangkan B melanggar kedaulatan wilayah",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "keduanya melanggar kedaulatan penuh Indonesia atas seluruh laut",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "A melanggar kedaulatan, sedangkan B sah karena ZEE adalah laut bebas",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "A boleh lintas damai, sedangkan B melanggar hak berdaulat Indonesia",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "keduanya sah karena ZEE dan laut teritorial terbuka bagi kapal asing",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Di laut teritorial Indonesia berdaulat penuh, tetapi kapal asing tetap memiliki hak lintas damai selama berlayar terus dan tidak mengganggu keamanan. Di ZEE Indonesia tidak berdaulat penuh, tetapi memiliki hak berdaulat atas sumber daya alam, sehingga penangkapan ikan tanpa izin adalah pelanggaran. ZEE bukan laut bebas bagi kegiatan perikanan asing."
+    },
+    {
+      "number": 22,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Sebuah kelompok keagamaan menggelar ibadah tahunan dengan menutup jalan provinsi selama sehari penuh tanpa izin dan tanpa jalur alternatif. Ketika polisi memindahkan lokasi kegiatan ke lapangan terdekat, panitia menyatakan negara melanggar Pasal 29 ayat (2) yang menjamin kemerdekaan beribadat.\n\nAnalisis yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "ibadah yang tidak terdaftar resmi tidak dilindungi oleh Pasal 29",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "pelaksanaan ibadah di ruang publik boleh diatur demi ketertiban",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "negara harus melarang semua ibadah yang menggunakan ruang publik",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "polisi hanya boleh bertindak bila ada pengaduan dari warga sekitar",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "kemerdekaan beribadat tidak dapat dibatasi dalam keadaan apa pun",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Kebebasan meyakini agama tidak dapat dikurangi, tetapi pelaksanaannya di ruang publik dapat diatur. Pasal 28J ayat (2) membolehkan pembatasan dengan undang-undang demi hak orang lain dan ketertiban umum. Memindahkan lokasi tidak melarang ibadah, sedangkan melarang semua ibadah di ruang publik atau menolak melindungi ibadah yang tidak terdaftar justru berlebihan."
+    },
+    {
+      "number": 23,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Sebuah RUU mengusulkan agar seluruh pembangkitan dan distribusi listrik diserahkan kepada swasta melalui mekanisme pasar bebas, sementara negara hanya berperan sebagai pemungut pajak. Pengusul berpendapat frasa \"dikuasai oleh negara\" sudah terpenuhi karena negara menerima pajak dari usaha listrik.\n\nPenilaian yang paling tepat berdasarkan Pasal 33 ayat (2) UUD NRI 1945 adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "keliru, karena listrik termasuk kekayaan alam dalam Pasal 33 ayat (3)",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "tepat, asalkan tarif listrik tetap diawasi oleh lembaga konsumen",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "tepat, karena dikuasai negara tidak berarti harus dimiliki negara",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "keliru, dikuasai negara berarti negara tetap mengatur dan mengelolanya",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "keliru, karena listrik harus dikelola seluruhnya oleh BUMN tanpa swasta",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Cabang produksi yang penting bagi negara dan menguasai hajat hidup orang banyak dikuasai negara, artinya negara merumuskan kebijakan, mengatur, mengurus, mengelola, dan mengawasinya, bukan sekadar memungut pajak. Penguasaan memang tidak berarti seluruhnya harus dimiliki BUMN, tetapi juga tidak boleh diserahkan sepenuhnya kepada pasar. Listrik termasuk cabang produksi (ayat (2)), bukan kekayaan alam (ayat (3))."
+    },
+    {
+      "number": 24,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Misalkan DPR beranggotakan 580 orang. Dalam sidang paripurna yang dihadiri 420 anggota, sebanyak 270 anggota mendukung pengajuan permintaan kepada MK untuk memeriksa pendapat DPR bahwa Presiden melakukan pelanggaran hukum berupa penyuapan.\n\nMenurut Pasal 7B ayat (3) UUD NRI 1945, penilaian yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "permintaan sah karena DPR tidak memerlukan dukungan minimal",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "kuorum dan dukungan terpenuhi karena 270 melebihi separuh hadirin",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "dukungan cukup karena dua pertiga dihitung dari 387 anggota kuorum",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "kuorum terpenuhi, tetapi dukungan kurang dari dua pertiga hadirin",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "kuorum tidak terpenuhi karena kehadiran kurang dari tiga perempat",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Pasal 7B ayat (3) mensyaratkan sidang paripurna dihadiri sekurang-kurangnya 2/3 anggota DPR (minimal 387 dari 580) dan dukungan sekurang-kurangnya 2/3 anggota yang hadir. Kehadiran 420 memenuhi kuorum, tetapi 2/3 × 420 = 280, sehingga 270 dukungan belum cukup. Ambang tiga perempat adalah kuorum sidang MPR, bukan DPR."
+    },
+    {
+      "number": 25,
+      "category": "TWK",
+      "label": "TWK – Empat Konsensus Kebangsaan",
+      "question": "Konstituante hasil Pemilu 1955 gagal menetapkan undang-undang dasar baru, lalu Presiden Soekarno mengeluarkan Dekrit 5 Juli 1959. Seorang siswa menyusun daftar isi dekrit tersebut untuk bahan presentasi, tetapi gurunya menemukan satu butir yang sebenarnya merupakan peristiwa sesudahnya.\n\nButir berikut yang TIDAK termasuk isi Dekrit Presiden 5 Juli 1959 adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "pembubaran DPR hasil pemilu",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "pembentukan MPRS dan DPAS",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "pembubaran Konstituante",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "berlakunya kembali UUD 1945",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "tidak berlakunya lagi UUDS 1950",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Dekrit 5 Juli 1959 berisi pembubaran Konstituante, berlakunya kembali UUD 1945 dan tidak berlakunya lagi UUDS 1950, serta pembentukan MPRS dan DPAS dalam waktu sesingkat-singkatnya. DPR hasil Pemilu 1955 tidak dibubarkan oleh dekrit; pembubarannya terjadi kemudian, pada tahun 1960."
+    }
+  ]
+}

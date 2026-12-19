@@ -1,0 +1,522 @@
+{
+  "set": {
+    "slug": "tkp-sosial-budaya",
+    "title": "TKP · Sosial Budaya (Mudah)",
+    "description": "Hubungan sosial yang positif dengan menghargai keragaman latar belakang.",
+    "free_count": 5,
+    "sort_order": 52,
+    "level": "mudah"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda baru ditempatkan sebagai perawat di puskesmas sebuah kecamatan yang adat istiadatnya jauh berbeda dari daerah asal Anda. Beberapa warga tampak canggung ketika Anda menyapa mereka dengan cara yang biasa Anda lakukan di kampung halaman. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "bertanya kepada rekan setempat tentang kebiasaan yang perlu Anda perhatikan",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "menyesuaikan cara Anda menyapa dengan tata krama yang berlaku di daerah itu",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "tetap ramah seperti biasa sambil menunggu warga terbiasa dengan Anda",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "membatasi interaksi dengan warga pada urusan pemeriksaan kesehatan saja",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "meminta warga memaklumi kebiasaan Anda karena Anda berasal dari luar daerah",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Menyesuaikan cara menyapa dengan tata krama setempat menunjukkan rasa hormat dan membuat warga lebih mudah menerima Anda sebagai tenaga kesehatan. Bertanya kepada rekan setempat baik sebagai langkah awal, tetapi belum mengubah cara Anda bersikap. Urutan skor: B (5), A (4), C (3), D (2), E (1)."
+    },
+    {
+      "number": 2,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda pegawai di kantor pelayanan pajak. Pada bulan Ramadan, sebagian besar rekan satu ruangan Anda berpuasa, sedangkan Anda tidak menjalankannya. Saat jam istirahat siang tiba dan Anda hendak makan, sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mengajak rekan yang sedang berpuasa menemani Anda makan di kantin",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "bertanya kepada rekan apakah mereka keberatan bila Anda makan di ruangan",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "makan di meja kerja sambil menutupi makanan agar tidak terlalu terlihat",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "makan di meja kerja seperti biasa karena makan siang adalah hak Anda",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "makan di kantin atau pantri, tidak di depan rekan yang berpuasa",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Makan di kantin atau pantri menghormati rekan yang berpuasa tanpa mengorbankan hak Anda untuk makan. Bertanya lebih dulu juga sopan, tetapi tetap membuat rekan merasa sungkan untuk menolak. Urutan skor: E (5), B (4), C (3), A (2), D (1)."
+    },
+    {
+      "number": 3,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Di kantor dinas perhubungan tempat Anda bekerja, logat bicara seorang pegawai pindahan dari luar pulau sering ditirukan beberapa rekan saat apel pagi. Akhir-akhir ini ia terlihat enggan berbicara dalam rapat. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menyarankan pegawai itu menyesuaikan logatnya dengan rekan lain",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "mengajak pegawai pindahan itu mengobrol agar ia merasa diterima",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "menegur secara sopan rekan-rekan yang biasa menirukan logatnya",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "tidak ikut menirukan logatnya dan bersikap biasa saja kepadanya",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "ikut tertawa karena menganggap tiruan logat itu sekadar candaan",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Menegur rekan yang menirukan logat secara sopan menghentikan perundungan yang membuat pegawai pindahan itu enggan berbicara. Mengajaknya mengobrol menunjukkan kepedulian, tetapi perundungan tetap berlangsung. Urutan skor: C (5), B (4), D (3), A (2), E (1)."
+    },
+    {
+      "number": 4,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda analis data di sebuah kementerian. Dalam obrolan santai, seorang rekan berpendapat bahwa upacara adat pernikahan di daerah asal Anda terlalu boros dan sebaiknya ditinggalkan. Pendapat itu membuat Anda kurang nyaman. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mengakui bahwa biaya upacara adat memang perlu diperhatikan",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "menghindari mengobrol dengan rekan tersebut pada kesempatan lain",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "membalas dengan mengkritik adat daerah asal rekan tersebut",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "diam saja lalu mengalihkan pembicaraan ke urusan pekerjaan",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "menjelaskan makna upacara itu dengan tenang tanpa memaksanya setuju",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Menjelaskan makna upacara dengan tenang membuka dialog dan menghargai hak rekan untuk tetap berbeda pendapat. Diam atau menghindar tidak menyelesaikan salah paham, sedangkan membalas mengkritik adat rekan justru memperuncing perbedaan. Urutan skor: E (5), A (4), D (3), B (2), C (1)."
+    },
+    {
+      "number": 5,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda guru di sebuah SMP negeri. Seorang rekan guru yang beragama Hindu mengundang Anda bersilaturahmi ke rumahnya pada hari raya Galungan. Anda menganut agama lain, dan pada hari itu tidak ada kegiatan sekolah. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menolak undangan di depan rekan lain dengan alasan berbeda agama",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "mengirim ucapan selamat lewat pesan karena merasa sungkan untuk datang",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "datang sebentar karena khawatir dianggap tidak menghargai undangan",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "datang bersilaturahmi dan mengucapkan selamat hari raya kepadanya",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "tidak datang dan tidak memberi kabar apa pun kepada rekan tersebut",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Datang bersilaturahmi pada hari raya rekan merupakan wujud toleransi yang tetap sesuai batas keyakinan masing-masing. Mengirim ucapan lewat pesan masih baik, tetapi kurang mempererat hubungan dibanding hadir langsung. Urutan skor: D (5), B (4), C (3), E (2), A (1)."
+    },
+    {
+      "number": 6,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda panitia rapat koordinasi relawan di kantor BPBD kabupaten. Peserta berasal dari berbagai suku dan agama, dan data pendaftaran menunjukkan beberapa peserta adalah vegetarian. Dalam memesan konsumsi rapat, Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "memesan menu halal umum karena dapat dimakan oleh sebagian besar peserta",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "memesan menu yang paling murah agar anggaran konsumsi tetap hemat",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "memesan menu halal ditambah porsi vegetarian sesuai data pendaftaran",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "meminta peserta vegetarian membawa bekal sendiri bila memang diperlukan",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "memesan menu kesukaan panitia karena panitia yang paling sibuk bekerja",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Menyediakan menu halal sekaligus porsi vegetarian memastikan semua peserta dapat makan dengan nyaman sesuai keyakinan dan kebutuhannya. Menu halal umum sudah baik, tetapi masih mengabaikan peserta vegetarian. Urutan skor: C (5), A (4), D (3), B (2), E (1)."
+    },
+    {
+      "number": 7,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda petugas di kantor imigrasi bandara. Seorang pegawai baru dari luar pulau yang baru dua minggu bertugas terlihat sering makan sendirian dan jarang mengobrol dengan rekan satu regu. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "membiarkannya karena setiap orang punya cara beradaptasi sendiri",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "mengajaknya bergabung makan siang bersama rekan-rekan satu regu",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "menawarkan bantuan bila ia mengalami kesulitan dalam pekerjaan",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "menunggu ia sendiri yang mulai mendekat kepada rekan-rekan",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "menganggapnya tidak mau bergaul lalu ikut menjaga jarak darinya",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Mengajak pegawai baru bergabung makan bersama membantunya membangun hubungan dengan rekan satu regu sehingga ia cepat beradaptasi. Menawarkan bantuan pekerjaan baik, tetapi belum menjawab kesulitannya bergaul. Urutan skor: B (5), C (4), D (3), A (2), E (1)."
+    },
+    {
+      "number": 8,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda penyuluh dinas pertanian yang akan memperkenalkan varietas padi baru di sebuah desa. Di desa itu, setiap program baru biasanya dibahas lebih dulu dalam musyawarah adat yang dipimpin tetua kampung. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menjalankan program tanpa musyawarah karena sudah disetujui dinas",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "menemui tetua kampung secara pribadi untuk menjelaskan program",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "meminta waktu memaparkan program dalam musyawarah adat berikutnya",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "langsung membagikan benih kepada petani yang berminat mencoba",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "menunggu undangan dari tetua kampung tanpa menghubunginya dulu",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Memaparkan program melalui musyawarah adat menghormati kearifan lokal dan membuat keputusan warga lebih kuat. Menemui tetua secara pribadi sopan, tetapi warga lain tidak ikut mendengar penjelasan secara langsung. Urutan skor: C (5), B (4), D (3), E (2), A (1)."
+    },
+    {
+      "number": 9,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Di grup percakapan pegawai sebuah lembaga pemasyarakatan, seorang rekan beberapa kali mengirim lelucon yang menyinggung suku tertentu. Beberapa anggota grup berasal dari suku tersebut dan memilih diam. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menulis di grup agar semua anggota menjaga candaan supaya tetap pantas",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "tidak menanggapi lelucon itu sama sekali di grup percakapan",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "keluar dari grup agar tidak ikut terseret dalam masalah itu",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "mengingatkan rekan itu secara pribadi bahwa leluconnya menyinggung",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "memberi emoji tertawa agar suasana grup tidak menjadi canggung",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Mengingatkan secara pribadi menghentikan lelucon yang menyinggung tanpa mempermalukan rekan di depan anggota grup. Imbauan umum di grup masih baik, tetapi sering tidak dirasakan sebagai teguran oleh pelakunya. Urutan skor: D (5), A (4), B (3), C (2), E (1)."
+    },
+    {
+      "number": 10,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda memimpin rapat persiapan lomba kampung di kantor kelurahan. Seorang ketua RT menyampaikan usulan dengan suara keras dan nada tegas sesuai kebiasaan daerahnya, sehingga beberapa peserta lain tampak tersinggung. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "meminta semua peserta menyampaikan pendapat dengan nada tenang",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "meringkas isi usulannya agar peserta fokus pada substansinya",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "menegur ketua RT tersebut di depan peserta rapat yang lain",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "menunda pembahasan usulan itu sampai suasana rapat lebih tenang",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "mengabaikan usulan itu karena cara penyampaiannya kurang sopan",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Meringkas isi usulan mengalihkan perhatian peserta dari gaya bicara ke substansi, sehingga perbedaan kebiasaan berkomunikasi tidak menjadi konflik. Meminta semua peserta bernada tenang baik, tetapi belum menyelamatkan usulan yang sudah disampaikan. Urutan skor: B (5), A (4), D (3), C (2), E (1)."
+    },
+    {
+      "number": 11,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Kantor Dukcapil tempat Anda bekerja menyalakan genset hingga larut malam selama pemindahan server. Beberapa warga di sekitar kantor datang mengeluhkan suara bising yang mengganggu waktu istirahat anak-anak mereka. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "meneruskan keluhan itu kepada pimpinan beserta usulan jam operasi genset",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "mengabaikan keluhan karena kantor tidak melanggar aturan apa pun",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "meminta maaf kepada warga dan berjanji akan menyampaikan keluhan mereka",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "meminta warga menyampaikan keluhan secara tertulis ke bagian umum",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "menjelaskan kepada warga bahwa genset dibutuhkan untuk menjaga server",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Meneruskan keluhan kepada pimpinan dengan usulan konkret membuat keluhan warga benar-benar ditindaklanjuti dan hubungan kantor dengan lingkungan tetap baik. Meminta maaf dan berjanji saja belum memastikan ada perubahan. Urutan skor: A (5), C (4), E (3), D (2), B (1)."
+    },
+    {
+      "number": 12,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda petugas dinas kesehatan yang akan menyosialisasikan jadwal imunisasi anak di sebuah desa. Sebagian besar ibu di desa itu lebih lancar berbahasa daerah dan kurang memahami bahasa Indonesia. Saat sosialisasi berlangsung, Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "meminta kader posyandu setempat menerjemahkan bagian penting",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "membagikan selebaran tertulis tanpa memberikan penjelasan lisan",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "membatalkan sosialisasi karena kendala bahasa yang terlalu besar",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "menyiapkan poster bergambar agar materi lebih mudah dipahami",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "tetap memakai bahasa Indonesia baku sesuai materi dari dinas",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Bantuan kader posyandu yang menguasai bahasa daerah membuat pesan imunisasi dipahami para ibu secara utuh. Poster bergambar membantu, tetapi belum cukup menjelaskan jadwal dan manfaat imunisasi. Urutan skor: A (5), D (4), E (3), B (2), C (1)."
+    },
+    {
+      "number": 13,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda pegawai di kantor otoritas pelabuhan. Seorang teman mengirimkan pesan berantai berisi tuduhan bahwa pendatang dari suku tertentu menjadi penyebab maraknya pencurian di sekitar pelabuhan. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menjelaskan kepada teman itu bahwa tuduhan tersebut berupa prasangka",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "meneruskan pesan itu hanya kepada keluarga untuk berjaga-jaga",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "menyimpan pesan itu tanpa memberikan tanggapan kepada teman",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "meneruskan pesan itu ke grup warga agar semua orang lebih waspada",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "tidak meneruskan pesan itu dan langsung menghapusnya dari ponsel",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Menjelaskan bahwa tuduhan itu prasangka membantu teman berhenti menyebarkan pesan yang dapat memicu kebencian antarsuku. Menghapus pesan baik, tetapi teman Anda mungkin tetap meneruskannya kepada orang lain. Urutan skor: A (5), E (4), C (3), B (2), D (1)."
+    },
+    {
+      "number": 14,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda panitia kegiatan jalan sehat dalam rangka ulang tahun pengadilan negeri tempat Anda bekerja. Dua rekan Anda pengguna kursi roda, dan seorang rekan lain baru pulih dari operasi lutut. Sebagai panitia, Anda ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "membebaskan mereka dari kegiatan tanpa menyiapkan kegiatan lain",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "tidak memikirkan rekan yang tidak bisa ikut karena jumlahnya sedikit",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "meminta mereka membantu sebagai panitia di garis akhir kegiatan",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "menyiapkan rute pendek yang landai agar mereka dapat ikut serta",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "tetap memakai rute yang sama karena sudah disiapkan sejak awal",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Rute pendek yang landai memberi kesempatan rekan pengguna kursi roda dan yang baru pulih untuk ikut serta seperti pegawai lain. Melibatkan mereka sebagai panitia tetap baik, tetapi tidak membuat mereka benar-benar ikut kegiatan. Urutan skor: D (5), C (4), A (3), E (2), B (1)."
+    },
+    {
+      "number": 15,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda staf dinas pariwisata yang sedang mendampingi pengembangan sebuah desa wisata. Kepala desa mengundang Anda mengikuti tradisi gotong royong memanen padi bersama warga pada hari Sabtu. Sikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mengirimkan bantuan konsumsi tanpa ikut hadir dalam kegiatan itu",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "menolak dan menyebut tradisi itu tidak sesuai dengan zaman sekarang",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "menolak karena kegiatan itu berlangsung di luar jam kerja kantor",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "hadir sebentar untuk menunjukkan dukungan kepada kegiatan warga",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "ikut memanen bersama warga sebagai cara mengenal tradisi setempat",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Ikut memanen bersama warga menunjukkan penghargaan terhadap tradisi dan membangun kedekatan yang dibutuhkan dalam pendampingan desa wisata. Hadir sebentar masih baik, tetapi kurang membangun kedekatan dengan warga. Urutan skor: E (5), D (4), A (3), C (2), B (1)."
+    }
+  ]
+}

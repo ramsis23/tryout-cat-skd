@@ -1,0 +1,522 @@
+{
+  "set": {
+    "slug": "twk-bahasa-indonesia",
+    "title": "TWK · Bahasa Indonesia (Mudah)",
+    "description": "Pengetahuan kebahasaan dan kemampuan berbahasa Indonesia yang baik dan benar.",
+    "free_count": 5,
+    "sort_order": 13,
+    "level": "mudah"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TWK",
+      "label": "TWK – Bahasa Indonesia",
+      "question": "Petugas puskesmas menyusun papan informasi layanan untuk warga dan ingin memastikan setiap katanya baku.\n\nKata berikut yang baku menurut KBBI adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "nasehat",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "apotek",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "resiko",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "praktek",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "jadual",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Bentuk baku menurut KBBI adalah apotek, praktik, nasihat, risiko, dan jadwal. Jadi, hanya \"apotek\" yang sudah ditulis dalam bentuk baku."
+    },
+    {
+      "number": 2,
+      "category": "TWK",
+      "label": "TWK – Bahasa Indonesia",
+      "question": "Seorang staf tata usaha menulis catatan tentang tempat menyimpan berkas rapat.\n\nKalimat dengan penulisan kata \"di\" yang tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Berkas itu di letakkan di atas meja.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Berkas itu diletakkan diatas meja.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Berkas itu diletakan di atas meja.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Berkas itu diletakkan di atas meja.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Berkas itu di letakkan diatas meja.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. \"Di\" sebagai awalan pembentuk kata kerja pasif ditulis serangkai (diletakkan), sedangkan \"di\" sebagai kata depan penunjuk tempat ditulis terpisah (di atas). Kata dasar \"letak\" mendapat akhiran -kan sehingga huruf k ditulis dua kali: diletakkan."
+    },
+    {
+      "number": 3,
+      "category": "TWK",
+      "label": "TWK – Bahasa Indonesia",
+      "question": "Editor buletin kantor memeriksa penulisan huruf kapital dalam beberapa kalimat sesuai EYD Edisi V.\n\nPenulisan huruf kapital yang TIDAK tepat terdapat pada kalimat ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kepala Dinas Pendidikan membuka acara itu.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Ia lahir di Medan pada bulan agustus.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Kami mengunjungi Danau Toba saat libur.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Mereka berbicara dalam bahasa Jawa.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Rapat diadakan setiap hari Senin pagi.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Nama bulan diawali huruf kapital, jadi seharusnya \"Agustus\". Jabatan yang diikuti nama instansi (Kepala Dinas Pendidikan), nama geografi (Danau Toba), nama hari (Senin), dan nama bahasa (bahasa Jawa) pada kalimat lain sudah ditulis dengan tepat."
+    },
+    {
+      "number": 4,
+      "category": "TWK",
+      "label": "TWK – Bahasa Indonesia",
+      "question": "Panitia seleksi akan mengirim pengumuman singkat kepada calon peserta ujian melalui pesan resmi.\n\nKalimat berikut yang paling efektif untuk pengumuman itu adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Para peserta-peserta diharapkan hadir tepat waktu.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Peserta sekalian diharapkan agar supaya tepat waktu.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Kepada para peserta diharap untuk hadir tepat waktu.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Para peserta diharapkan hadir tepat waktu.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Bagi para peserta diharapkan hadir tepat waktu.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Kalimat efektif tidak menjamakkan kata dua kali (para peserta-peserta), tidak diawali kata depan \"bagi\" atau \"kepada\" yang membuat subjek kalimat hilang, dan tidak memakai kata bersinonim berurutan seperti \"agar supaya\"."
+    },
+    {
+      "number": 5,
+      "category": "TWK",
+      "label": "TWK – Bahasa Indonesia",
+      "question": "Kepala bagian umum meminta agar penggunaan kertas dan tinta printer di kantornya lebih efisien.\n\nKata \"efisien\" dalam kalimat tersebut bersinonim dengan ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "berhasil guna",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "berdaya guna",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "bernilai jual",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "berjangka panjang",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "bermutu tinggi",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Efisien berarti tepat dan tidak membuang waktu, tenaga, atau biaya, yang padanannya \"berdaya guna\". Adapun \"berhasil guna\" adalah padanan kata \"efektif\", yaitu membawa hasil."
+    },
+    {
+      "number": 6,
+      "category": "TWK",
+      "label": "TWK – Bahasa Indonesia",
+      "question": "Bacalah paragraf berikut.\n\n(1) Posyandu memiliki peran penting dalam menjaga kesehatan ibu dan anak di desa. (2) Melalui posyandu, pertumbuhan balita dipantau setiap bulan. (3) Ibu hamil juga mendapat pemeriksaan dan penyuluhan gizi. (4) Selain itu, imunisasi dasar dapat diberikan di tempat yang dekat dengan rumah warga.\n\nGagasan utama paragraf tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "pemantauan pertumbuhan balita di posyandu setiap bulan",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "pemberian imunisasi dasar di dekat tempat tinggal warga",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "pemeriksaan dan penyuluhan gizi bagi ibu hamil di desa",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "kebutuhan desa akan tambahan tenaga kesehatan terlatih",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "peran posyandu bagi kesehatan ibu dan anak di desa",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Kalimat (1) adalah kalimat utama, sedangkan kalimat (2) sampai (4) merinci bentuk peran itu. Karena itu, gagasan utamanya adalah peran posyandu bagi kesehatan ibu dan anak. Kebutuhan tenaga kesehatan tidak dibahas dalam paragraf."
+    },
+    {
+      "number": 7,
+      "category": "TWK",
+      "label": "TWK – Bahasa Indonesia",
+      "question": "Bacalah paragraf berikut.\n\n(1) Sejak ruang baca diperluas, jumlah pengunjung perpustakaan desa terus bertambah. (2) Anak-anak kini datang setiap sore untuk membaca buku cerita. (3) Para petani meminjam buku tentang budi daya tanaman. (4) Dengan demikian, perpustakaan desa makin bermanfaat bagi seluruh warga.\n\nBerdasarkan letak kalimat utamanya, paragraf tersebut termasuk paragraf ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "deduktif, karena kalimat utama berada di awal paragraf",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "deskriptif, karena paragraf tidak memiliki kalimat utama",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "campuran, karena kalimat utama berada di awal dan akhir paragraf",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "ineratif, karena kalimat utama berada di tengah paragraf",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "induktif, karena kalimat utama berada di akhir paragraf",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Kalimat (1) sampai (3) berisi rincian, lalu kalimat (4) yang diawali \"Dengan demikian\" menyimpulkannya. Kalimat utama yang terletak di akhir paragraf menandai paragraf induktif."
+    },
+    {
+      "number": 8,
+      "category": "TWK",
+      "label": "TWK – Bahasa Indonesia",
+      "question": "Sebuah loket pelayanan memasang papan bertuliskan kalimat berikut.\n\"Silahkan mengisi formulir pendaftaran sebelum antri di loket.\"\n\nKata tidak baku dalam kalimat tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "formulir dan antri",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "mengisi dan formulir",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "pendaftaran dan loket",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "silahkan dan antri",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "silahkan dan loket",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Bentuk baku kedua kata itu adalah \"silakan\" dan \"antre\". Kata mengisi, formulir, pendaftaran, dan loket sudah baku sehingga kalimat yang benar adalah \"Silakan mengisi formulir pendaftaran sebelum antre di loket.\""
+    },
+    {
+      "number": 9,
+      "category": "TWK",
+      "label": "TWK – Bahasa Indonesia",
+      "question": "Notulis rapat mencatat daftar alat tulis yang harus dibeli untuk kegiatan pekan depan.\n\nPenggunaan tanda koma yang tepat terdapat pada kalimat ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kami membeli kertas, map, dan pulpen untuk rapat.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Kami membeli, kertas, map dan pulpen untuk rapat.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Kami, membeli kertas map dan pulpen untuk rapat.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Kami membeli kertas map, dan, pulpen untuk rapat.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Kami membeli kertas map dan pulpen, untuk, rapat.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Tanda koma dipakai di antara unsur-unsur dalam suatu perincian, termasuk sebelum kata \"dan\" pada perincian tiga unsur atau lebih. Tanda koma tidak dipakai di antara subjek dan predikat atau di antara predikat dan objek."
+    },
+    {
+      "number": 10,
+      "category": "TWK",
+      "label": "TWK – Bahasa Indonesia",
+      "question": "Humas dinas menulis berita tentang pelatihan pegawai dan harus menulis bilangan sesuai EYD Edisi V.\n\nPenulisan bilangan yang tepat terdapat pada kalimat ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dua puluh peserta mengikuti pelatihan itu.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "20 peserta mengikuti pelatihan itu kemarin.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Panitia menerima 1 juta 5 ratus ribu rupiah.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Kegiatan itu dihadiri 5 puluh orang pegawai.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Biaya pelatihan itu Rp 250.000,00 per orang.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Bilangan di awal kalimat ditulis dengan huruf, seperti \"Dua puluh peserta\". Lambang mata uang Rp ditulis rapat dengan angkanya (Rp250.000,00), dan angka tidak dicampur dengan huruf secara sembarangan seperti \"5 puluh\" atau \"1 juta 5 ratus ribu\"."
+    },
+    {
+      "number": 11,
+      "category": "TWK",
+      "label": "TWK – Bahasa Indonesia",
+      "question": "Seorang analis menulis laporan tentang mutu pelayanan dan memakai beberapa kata serapan dari bahasa asing.\n\nKelompok kata serapan berikut yang penulisannya benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "sistim, kualitas, frekwensi",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "sistem, kwalitas, frekuensi",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "sistem, kualitas, frekuensi",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "sistem, kualitas, frekwensi",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "sistim, kwalitas, frekwensi",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Bentuk baku ketiga kata serapan itu adalah sistem, kualitas, dan frekuensi. Gugus \"qu\" pada kata asing diserap menjadi \"ku\" (quality menjadi kualitas, frequency menjadi frekuensi), bukan \"kw\"."
+    },
+    {
+      "number": 12,
+      "category": "TWK",
+      "label": "TWK – Bahasa Indonesia",
+      "question": "Lengkapilah kalimat berikut dengan kata penghubung yang tepat.\n\"... ia berangkat pagi-pagi, ia tetap terlambat karena jalan menuju kantor macet.\"\n\nKata penghubung yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Agar",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Sementara",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Meskipun",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Karena",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Seandainya",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Kedua klausa berhubungan pertentangan (konsesif): ia sudah berangkat pagi, tetapi tetap terlambat. Hubungan ini ditandai kata \"meskipun\". Kata \"karena\" menyatakan sebab, \"agar\" menyatakan tujuan, dan \"seandainya\" menyatakan pengandaian."
+    },
+    {
+      "number": 13,
+      "category": "TWK",
+      "label": "TWK – Bahasa Indonesia",
+      "question": "Petugas di depan sekolah meminta pengendara memberi jalan bagi ambulans yang hendak lewat.\n\nKalimat berikut yang mengandung pemborosan kata (pleonasme) adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pengendara itu mundur ke belakang agar ambulans lewat.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Pengendara itu mundur perlahan agar ambulans dapat lewat.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Pengendara itu berhenti sejenak agar ambulans dapat lewat.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Pengendara itu bergeser ke kiri agar ambulans dapat lewat.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Pengendara itu segera menepi agar ambulans dapat lewat.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Kata \"mundur\" sudah bermakna bergerak ke belakang sehingga keterangan \"ke belakang\" berlebihan. Keterangan \"ke kiri\", \"sejenak\", dan \"perlahan\" pada kalimat lain menambah informasi baru, jadi tidak boros."
+    },
+    {
+      "number": 14,
+      "category": "TWK",
+      "label": "TWK – Bahasa Indonesia",
+      "question": "Seorang auditor menulis catatan hasil pemeriksaan keuangan sebuah kantor kecamatan.\n\nPenulisan gabungan kata yang tepat terdapat pada kalimat ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ia harus mempertanggung-jawabkan penggunaan anggaran itu.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Kedua instansi itu menjalin kerjasama sejak tahun lalu.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Ia harus mempertanggungjawabkan penggunaan anggaran itu.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Mereka akan bertanggungjawab atas kegiatan itu.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Ia harus mempertanggung jawabkan penggunaan anggaran itu.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Gabungan kata yang mendapat awalan dan akhiran sekaligus ditulis serangkai, seperti mempertanggungjawabkan. Gabungan kata yang tidak berimbuhan atau hanya berawalan tetap ditulis terpisah: kerja sama dan bertanggung jawab."
+    },
+    {
+      "number": 15,
+      "category": "TWK",
+      "label": "TWK – Bahasa Indonesia",
+      "question": "Kata \"bisa\" memiliki dua makna yang tidak berhubungan satu sama lain sehingga termasuk homonim.\n\nKata \"bisa\" yang bermakna zat racun terdapat pada kalimat ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mereka bisa berbahasa Inggris dengan lancar.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Apakah kamu bisa membantu kami di gudang?",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Saya bisa datang ke balai desa besok pagi.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Ia bisa menyelesaikan laporan itu sendiri.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Bisa ular kobra itu sangat mematikan.",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Pada kalimat tentang ular kobra, \"bisa\" berarti zat racun yang dikeluarkan hewan. Pada kalimat lain, \"bisa\" berarti dapat atau mampu melakukan sesuatu."
+    }
+  ]
+}

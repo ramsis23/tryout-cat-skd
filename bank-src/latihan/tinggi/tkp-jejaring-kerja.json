@@ -1,0 +1,862 @@
+{
+  "set": {
+    "slug": "tkp-jejaring-kerja",
+    "title": "TKP · Jejaring Kerja (Tinggi)",
+    "description": "Membangun dan memelihara kolaborasi internal maupun eksternal.",
+    "free_count": 5,
+    "sort_order": 51,
+    "level": "tinggi"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Anda kepala seksi pelayanan di kantor kecamatan yang menjalankan layanan administrasi terpadu. Peraturan bupati sudah melimpahkan enam jenis izin usaha mikro kepada camat, tetapi petugas dinas penanaman modal dan PTSP tetap meminta semua berkas dikirim ke dinas untuk diperiksa ulang. Akibatnya izin yang seharusnya selesai tiga hari baru terbit dua minggu, dan pelaku usaha mulai mengeluh di media sosial. Kepala bidang di dinas itu menyatakan pemeriksaan ulang diperlukan karena petugas kecamatan belum pernah dilatih. Camat meminta Anda mencari jalan keluar tanpa merusak hubungan dengan dinas.\nLangkah Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyiapkan laporan keterlambatan izin untuk camat agar persoalan ini dibawa ke rapat pimpinan daerah.",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Tetap mengirim berkas ke dinas sesuai permintaannya sambil memberi tahu pelaku usaha perkiraan waktunya.",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Mengajak dinas menelaah daftar izin dalam perbup dan menyepakati pendampingan bagi petugas kecamatan.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Menyarankan pelaku usaha mengajukan izin langsung ke kantor dinas agar tidak perlu menunggu pengiriman.",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Menerbitkan juga izin di luar enam jenis itu agar pelaku usaha tidak perlu lagi bolak-balik ke dinas.",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Menelaah perbup bersama dinas dan menyepakati pendampingan menjawab alasan dinas sekaligus mengembalikan kewenangan yang sudah dilimpahkan, sehingga paling tuntas. Laporan ke rapat pimpinan benar, tetapi lebih lambat dan berkesan melangkahi mitra. Mengirim berkas sambil memberi kabar tertib tetapi membiarkan masalah berlanjut. Mengarahkan pelaku usaha ke dinas melepas layanan yang menjadi tugas kecamatan. Menerbitkan izin di luar pelimpahan tampak membantu, tetapi melampaui wewenang camat. Urutan skor: C (5), A (4), B (3), D (2), E (1)."
+    },
+    {
+      "number": 2,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Kelurahan tempat Anda bertugas mendapat kegiatan padat karya perbaikan saluran air yang menjangkau empat RW, dengan spesifikasi teknis dari dinas pekerjaan umum. Ketua LPM, yang selama ini paling aktif membantu kelurahan, mengusulkan agar seluruh pekerja direkrut dari RW tempat tinggalnya karena warganya paling siap. Tiga ketua RW lain keberatan dan menyebut kegiatan itu hanya menguntungkan satu kelompok. Lurah menugasi Anda menyusun mekanisme rekrutmen sebelum pekerjaan dimulai minggu depan. Petunjuk teknis kegiatan mengutamakan warga terdampak dan warga berpenghasilan rendah.\nTindakan Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menunda rekrutmen sampai ketua LPM dan ketiga ketua RW berhasil menyelesaikan perbedaan mereka.",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "Mengajak LPM dan keempat ketua RW bermusyawarah bersama sampai disepakati jumlah pekerja tiap RW.",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Meminta dinas pekerjaan umum menentukan pekerja karena dinas itu pemilik spesifikasi teknis kegiatan.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Menyusun kuota pekerja tiap RW berdasarkan panjang saluran dan jumlah warga prasejahtera di sana.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Menerima usulan ketua LPM karena warganya paling siap dan LPM selama ini paling banyak membantu.",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Kuota berdasarkan panjang saluran dan jumlah warga prasejahtera sejalan dengan petunjuk teknis dan adil bagi semua RW, sehingga mudah diterima. Musyawarah sampai sepakat menunjukkan itikad baik, tetapi tanpa kriteria dari juknis bisa berlarut dan dipengaruhi pihak terkuat. Menyerahkan ke dinas PU keliru karena dinas hanya memegang aspek teknis. Menunda rekrutmen membuat kegiatan terlambat. Menerima usulan ketua LPM terkesan menghargai mitra, tetapi memihak dan melanggar juknis. Urutan skor: D (5), B (4), C (3), A (2), E (1)."
+    },
+    {
+      "number": 3,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Anda kepala seksi pencatatan sipil di Disdukcapil. Sesuai kesepakatan dengan Kemenag kabupaten, data pernikahan dari KUA seharusnya dikirim secara elektronik agar kartu keluarga pasangan baru langsung diperbarui. Di satu kecamatan, KUA masih mengirim berkas kertas sebulan sekali karena akses aplikasinya belum aktif, sehingga pasangan harus datang dua kali ke Disdukcapil. Kepala KUA mengatakan aktivasi akses menunggu proses di kantor wilayah yang belum jelas waktunya. Musim pernikahan dua bulan lagi diperkirakan menambah ratusan pasangan.\nLangkah Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menempatkan petugas jemput bola di KUA itu setiap hari pencatatan nikah sampai aksesnya aktif.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Meminta KUA mengirim berkas kertas setiap minggu agar jeda pembaruan kartu keluarga lebih singkat.",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Meminjamkan akun aplikasi Disdukcapil kepada petugas KUA agar data nikah dapat dimasukkan sendiri.",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Menyurati Kemenag kabupaten agar mendesak kantor wilayah segera mengaktifkan akses aplikasi KUA itu.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Mengumumkan kepada pasangan baru bahwa pembaruan kartu keluarga memang harus diurus terpisah.",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Petugas jemput bola di KUA langsung menghapus kunjungan ganda warga selama akses belum aktif dan tetap dalam kewenangan Disdukcapil. Menyurati Kemenag kabupaten tepat untuk akar masalah, tetapi waktunya tidak pasti dan warga tetap bolak-balik. Pengiriman berkas mingguan hanya mempersingkat jeda. Mengumumkan bahwa warga harus mengurus terpisah berarti menyerah pada masalah. Meminjamkan akun tampak praktis, tetapi melanggar keamanan sistem dan pelindungan data kependudukan. Urutan skor: A (5), D (4), B (3), E (2), C (1)."
+    },
+    {
+      "number": 4,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Sebuah lembaga swadaya masyarakat yang meneliti perkawinan anak meminta data kependudukan per individu, lengkap dengan nama dan alamat, untuk seluruh perempuan yang menikah di bawah 19 tahun dalam lima tahun terakhir. Ketua lembaga itu dikenal dekat dengan kepala dinas Anda, dan hasil penelitiannya akan dipakai pemerintah kabupaten menyusun program pencegahan. Kepala dinas meminta Anda melayani permintaan itu sebaik mungkin. Anda pengelola data di Disdukcapil dan memahami bahwa data pribadi anak tergolong data yang harus dilindungi.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta lembaga itu mengajukan perjanjian kerja sama pemanfaatan data sebelum data apa pun diberikan.",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Menyarankan lembaga itu memakai data dari survei nasional yang sudah terbit agar tidak perlu meminta.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Menyampaikan kepada kepala dinas bahwa permintaan itu perlu dibahas dulu dengan bagian hukum daerah.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Memberikan data lengkap sesuai permintaan karena hasil penelitiannya dipakai untuk program pemerintah.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Menawarkan data agregat per desa dan kelompok umur yang cukup untuk analisis tanpa membuka identitas.",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Data agregat memenuhi kebutuhan penelitian dan program tanpa membuka identitas anak, sehingga kerja sama tetap berjalan dan pelindungan data terjaga. Perjanjian pemanfaatan data adalah jalur resmi, tetapi bila tetap memberi data per individu, risikonya belum tertangani. Membahas dulu dengan bagian hukum aman tetapi menunda tanpa menawarkan jalan. Menyarankan data survei lain cenderung menolak secara halus. Memberikan data lengkap tampak mendukung program, tetapi melanggar pelindungan data pribadi anak. Urutan skor: E (5), A (4), C (3), B (2), D (1)."
+    },
+    {
+      "number": 5,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Anda pengelola program tuberkulosis di dinas kesehatan kabupaten. Banyak pasien TB berobat ke dokter praktik mandiri dan klinik swasta, tetapi kasusnya jarang dilaporkan sehingga angka penemuan kasus jauh di bawah target. Para dokter swasta mengaku tidak keberatan berbagi data, tetapi tidak sempat mengisi aplikasi pelaporan yang menurut mereka rumit. Ikatan profesi dokter setempat bersedia membantu, sementara anggaran dinas untuk insentif pelaporan tidak ada.\nLangkah yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyampaikan kepada klinik bahwa izin praktik dapat ditinjau bila mereka tidak melaporkan kasus.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menugaskan petugas puskesmas terdekat membantu klinik binaannya mencatat kasus TB setiap bulan.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Mengadakan pelatihan pengisian aplikasi pelaporan bagi dokter swasta pada akhir pekan di dinas.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Meminta ikatan profesi menyurati anggotanya agar melaporkan kasus TB sesuai ketentuan yang berlaku.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Mencatat kekurangan laporan dari klinik swasta sebagai kendala dalam laporan program tahunan.",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Petugas puskesmas yang membantu pencatatan langsung menghapus hambatan utama, yaitu waktu dokter, tanpa anggaran tambahan, dan membangun hubungan rutin dengan klinik. Surat dari ikatan profesi memperkuat kepatuhan, tetapi tidak mengatasi rumitnya aplikasi. Pelatihan akhir pekan berguna, tetapi masih menambah beban dokter. Mencatat sebagai kendala hanya pasif. Mengancam peninjauan izin tampak tegas, tetapi merusak kemitraan dan bukan langkah pertama yang tepat. Urutan skor: B (5), D (4), C (3), E (2), A (1)."
+    },
+    {
+      "number": 6,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Puluhan santri di sebuah pondok pesantren mengalami diare dalam dua hari, dan Anda petugas surveilans dinas kesehatan yang ditugasi menyelidiki sumbernya. Pengasuh pondok menolak tim masuk karena khawatir nama pesantrennya tercemar dan wali santri menarik anak mereka. Seorang wartawan lokal sudah menghubungi dinas meminta konfirmasi. Kantor Kemenag kabupaten membina pondok itu dan memiliki hubungan baik dengan pengasuhnya. Sampel air harus segera diambil sebelum sumber pencemaran berubah.\nTindakan pertama yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta aparat kepolisian mendampingi tim agar pengasuh pondok bersedia membuka akses penyelidikan.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menemui pengasuh langsung dan menjelaskan bahwa penyelidikan bersifat rahasia dan tidak diumumkan.",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Meminta pejabat Kemenag kabupaten mendampingi tim menemui pengasuh untuk menjelaskan tujuannya.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Menunggu surat tugas dari kepala dinas agar tim memiliki dasar yang kuat untuk memasuki pondok.",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "Mengambil sampel air dari sumur warga di sekitar pondok sambil menunggu izin dari pengasuhnya.",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Pendampingan oleh Kemenag, pihak yang dipercaya pengasuh, paling cepat membuka akses sambil meredam kekhawatiran pondok. Menjelaskan langsung bahwa penyelidikan rahasia cukup baik, tetapi menjanjikan hasil tidak diumumkan bisa berbenturan dengan kewajiban informasi wabah. Menunggu surat tugas memperlambat penyelidikan. Mengambil sampel di luar pondok tidak menjawab sumber utama. Melibatkan polisi tampak efektif, tetapi menimbulkan ketakutan dan merusak kepercayaan. Urutan skor: C (5), B (4), D (3), E (2), A (1)."
+    },
+    {
+      "number": 7,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Anda koordinator hubungan industri di sebuah SMK negeri yang menempatkan tiga puluh siswa praktik kerja lapangan di pabrik garmen mitra. Setelah dua minggu, beberapa siswa melapor bahwa mereka diminta ikut sif malam hingga pukul 23.00 untuk mengejar pesanan ekspor. Perjanjian kerja sama hanya mengatur jam praktik pagi hingga sore, tetapi pabrik itu mitra terbesar sekolah dan kerap merekrut lulusan. Sebagian orang tua mulai bertanya, sementara siswa khawatir nilai praktiknya terpengaruh bila menolak. Kepala sekolah menyerahkan penanganan awal kepada Anda.\nTindakan Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menarik seluruh siswa dari pabrik itu hari ini juga dan menghentikan kerja sama praktik kerjanya.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Meminta siswa yang keberatan mengikuti sif malam untuk dipindahkan ke mitra industri yang lain.",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Mengirim surat resmi sekolah kepada pabrik berisi keberatan atas sif malam bagi siswa praktik kerja.",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Menyampaikan kepada orang tua bahwa sif malam bersifat sementara selama pesanan ekspor berjalan.",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Menemui bagian personalia pabrik untuk menegaskan jam praktik sesuai perjanjian yang sudah disepakati.",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Menemui personalia untuk menegaskan isi perjanjian melindungi siswa sambil menjaga hubungan dengan mitra terbesar sekolah. Surat keberatan resmi tepat, tetapi lebih berjarak dan lambat menyelesaikan masalah di lapangan. Memindahkan siswa yang keberatan tidak menyentuh pelanggaran perjanjian. Menenangkan orang tua dengan alasan sementara berarti membiarkan pelanggaran. Menarik semua siswa dan memutus kerja sama tampak tegas, tetapi berlebihan sebelum dialog. Urutan skor: E (5), C (4), B (3), D (2), A (1)."
+    },
+    {
+      "number": 8,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Dinas pendidikan kabupaten tempat Anda bekerja akan meredistribusi guru dari sekolah perkotaan yang kelebihan guru ke sekolah pedalaman yang kekurangan. Pengurus organisasi profesi guru di kabupaten menolak rancangan itu karena kriteria pemindahan dianggap tidak jelas dan tidak memperhatikan kondisi keluarga guru. Mereka mengancam mengadukan rencana ini ke DPRD. Kepala dinas tetap ingin redistribusi berjalan awal tahun ajaran, yaitu empat bulan lagi. Anda ditunjuk sebagai sekretaris tim penyusun.\nLangkah yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyusun daftar guru yang akan dipindahkan lebih dulu agar penolakan dapat segera dihentikan.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menyarankan kepala dinas menunda redistribusi sampai organisasi profesi tidak lagi menolaknya.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Mengusulkan agar wakil organisasi profesi ikut menyusun kriteria pemindahan guru sejak sekarang.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Melanjutkan penyusunan sesuai jadwal dan menampung keberatan organisasi pada saat uji publik.",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "Menyiapkan paparan data kekurangan guru di pedalaman untuk meyakinkan pengurus organisasi profesi.",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Melibatkan organisasi profesi dalam menyusun kriteria menjawab inti keberatan mereka dan masih menyisakan waktu sebelum tahun ajaran. Paparan data kekurangan guru meyakinkan, tetapi tidak menyentuh soal kriteria dan kondisi keluarga. Menampung keberatan saat uji publik prosedural tetapi terlambat. Menunda sampai tidak ada penolakan berarti menghindar. Menyusun daftar guru lebih dulu terlihat sigap, tetapi memaksakan keputusan dan memperuncing konflik. Urutan skor: C (5), E (4), D (3), B (2), A (1)."
+    },
+    {
+      "number": 9,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Anda account representative di kantor pelayanan pajak pratama. Asosiasi pengusaha kecil di kota Anda mengeluh karena banyak anggotanya kesulitan memakai sistem administrasi pajak yang baru, dan mereka meminta kantor pajak membuka layanan khusus di sekretariat asosiasi. Loket kantor Anda sendiri sedang penuh menjelang batas pelaporan, dan kepala seksi khawatir petugas tidak cukup. Sementara itu, pusat studi pajak sebuah universitas setempat beberapa kali menawarkan relawan mahasiswa yang sudah dilatih. Kepala kantor meminta usulan Anda besok pagi.\nUsulan Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyerahkan layanan di sekretariat sepenuhnya kepada relawan mahasiswa agar petugas tetap di loket.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Mengajak asosiasi menunjuk beberapa anggotanya untuk dilatih lalu membantu anggota yang lain.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Menyusun jadwal kunjungan petugas ke sekretariat asosiasi setelah masa pelaporan pajak berakhir.",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Membuka klinik di sekretariat asosiasi dengan relawan pusat studi pajak di bawah supervisi petugas.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Mengarahkan anggota asosiasi memakai kanal pengaduan daring dan video panduan yang sudah tersedia.",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Klinik bersama relawan yang diawasi petugas menjawab kebutuhan asosiasi tepat waktu tanpa mengosongkan loket, sambil menjaga mutu dan kerahasiaan. Kunjungan setelah masa pelaporan aman, tetapi terlambat bagi anggota yang harus melapor. Mengarahkan ke kanal daring prosedural, padahal masalahnya justru kesulitan memakai sistem. Meminta asosiasi melatih anggotanya melimpahkan beban kepada mitra. Menyerahkan layanan sepenuhnya kepada mahasiswa tampak efisien, tetapi berisiko bagi kerahasiaan data wajib pajak. Urutan skor: D (5), C (4), E (3), B (2), A (1)."
+    },
+    {
+      "number": 10,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Anda kepala subbidang di BPKAD yang menangani tindak lanjut hasil pemeriksaan. Tiga tahun berturut-turut temuan pemeriksa tentang pencatatan aset di dinas-dinas muncul kembali dengan pola yang sama. Inspektorat menilai BPKAD kurang membina, dinas merasa aturan BPKAD sering berubah, dan BPKAD merasa dinas tidak serius. Sekretaris daerah meminta temuan itu tidak muncul lagi tahun ini dan memberi Anda waktu dua minggu untuk menyusun rencana. Anggaran tambahan tidak tersedia.\nLangkah yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengoreksi sendiri catatan aset dinas di sistem keuangan agar temuan tidak muncul lagi.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Mengumpulkan surat pernyataan dari kepala dinas untuk menindaklanjuti temuan tahun ini.",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Meminta Inspektorat membina dinas karena pembinaan teknis merupakan bagian dari tugasnya.",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Menyusun rencana aksi bersama Inspektorat dan pengurus barang dinas berdasarkan pola temuan.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Menerbitkan pedoman pencatatan aset yang lebih rinci dan membagikannya kepada semua dinas.",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Rencana aksi bersama Inspektorat dan pengurus barang menyatukan tiga pihak yang saling menyalahkan dan menyasar pola masalah yang sebenarnya, sehingga paling berkelanjutan. Pedoman yang lebih rinci membantu, tetapi disusun sepihak dan berisiko dianggap perubahan aturan lagi. Surat pernyataan hanya formalitas. Melimpahkan pembinaan kepada Inspektorat menghindari peran BPKAD. Mengoreksi sendiri data dinas tampak cepat, tetapi melampaui kewenangan dan menghapus akuntabilitas dinas. Urutan skor: D (5), E (4), B (3), C (2), A (1)."
+    },
+    {
+      "number": 11,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Anda kepala seksi pengawasan di kantor imigrasi. Warga sekitar sebuah kawasan industri pengolahan nikel melapor bahwa sejumlah tenaga kerja asing masih bekerja meski kontraknya disebut sudah berakhir. Dinas tenaga kerja provinsi mengaku menerima laporan serupa, sedangkan pihak perusahaan menyatakan semua izin lengkap. Manajer perusahaan itu dikenal dekat dengan sejumlah pejabat daerah dan meminta pemeriksaan dilakukan secara diam-diam agar produksi tidak terganggu. Kantor Anda tergabung dalam tim pengawasan orang asing bersama instansi daerah.\nTindakan Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengusulkan pemeriksaan terpadu melalui tim pengawasan orang asing dengan dinas tenaga kerja.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Meneruskan laporan warga kepada dinas tenaga kerja karena kontrak kerja menjadi urusan dinas.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Menyetujui pemeriksaan diam-diam sesuai permintaan manajer agar hubungan dengan daerah terjaga.",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Memeriksa dokumen keimigrasian tenaga kerja asing itu sendiri tanpa melibatkan instansi lain.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Meminta perusahaan mengirim salinan izin tinggal dan kontrak kerja seluruh pekerja asingnya.",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Pemeriksaan terpadu lewat tim pengawasan orang asing memadukan kewenangan imigrasi dan ketenagakerjaan, sehingga hasilnya utuh dan sulit diintervensi. Memeriksa dokumen sendiri sah, tetapi hanya mencakup aspek keimigrasian. Meminta salinan dokumen dari perusahaan pasif dan mudah direkayasa. Meneruskan laporan ke dinas berarti melepas kewenangan sendiri. Menyetujui permintaan manajer tampak menjaga hubungan, tetapi membuka celah intervensi dan merugikan kepentingan publik. Urutan skor: A (5), D (4), E (3), B (2), C (1)."
+    },
+    {
+      "number": 12,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Anda supervisor imigrasi di pelabuhan yang akan menerima kapal pesiar berpenumpang sekitar 2.000 wisatawan asing. Kapal dijadwalkan sandar hanya delapan jam, sedangkan petugas yang tersedia enam orang. Pengelola pelabuhan dan dinas pariwisata mendesak agar pemeriksaan cepat karena paket wisata ke kota sudah terjual. Agen pelayaran menawarkan ruang di kapal dan data penumpang lebih awal. Kepala kantor meminta Anda memastikan pemeriksaan tetap sesuai prosedur.\nLangkah yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memeriksa sebagian penumpang secara acak saja agar seluruh wisatawan sempat mengikuti paket tur kota.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Meminta pengelola pelabuhan mengatur antrean penumpang karena kepadatan terminal menjadi urusannya.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Meminta tambahan petugas dari kantor imigrasi terdekat untuk membuka lebih banyak loket di terminal.",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Memeriksa penumpang di terminal seperti biasa dan meminta dinas pariwisata menyesuaikan jadwal tur.",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "Menyepakati dengan agen pelayaran pemeriksaan di atas kapal memakai data penumpang yang dikirim awal.",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Pemeriksaan di atas kapal dengan data yang diterima lebih awal memanfaatkan dukungan mitra sehingga cepat tanpa mengurangi prosedur. Tambahan petugas dari kantor lain membantu, tetapi belum tentu cukup dan bergantung pada izin kantor lain. Pemeriksaan biasa sambil meminta tur menyesuaikan tertib tetapi mengabaikan kepentingan mitra. Melimpahkan antrean kepada pengelola pelabuhan menghindari tanggung jawab. Pemeriksaan acak tampak memudahkan, tetapi melanggar prosedur keimigrasian. Urutan skor: E (5), C (4), D (3), B (2), A (1)."
+    },
+    {
+      "number": 13,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Setelah erupsi gunung api, pemerintah kabupaten berencana merelokasi sebuah dusun di zona bahaya. Dinas pekerjaan umum sudah menyiapkan lahan di dataran yang aman, tetapi sebagian besar warga menolak pindah karena lahan itu jauh dari ladang dan makam leluhur. Tokoh adat dusun dihormati warga, tetapi belum pernah diajak bicara oleh tim relokasi. Anda staf BPBD dalam tim tersebut, dan bupati ingin relokasi dimulai sebelum musim hujan, empat bulan lagi.\nLangkah Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menemui warga di balai dusun bersama camat untuk memaparkan risiko bahaya erupsi gunung api.",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Mengusulkan agar tim mengajak tokoh adat menilai lahan bersama sebelum lokasi relokasi ditetapkan.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Melanjutkan persiapan di lahan yang sudah dipilih dan menampung keberatan warga dalam berita acara.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Menyerahkan pendekatan kepada warga sepenuhnya kepada kepala desa karena ia lebih dekat dengan warga.",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengusulkan agar bantuan logistik dihentikan bagi warga yang menolak pindah ke lahan relokasi baru.",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Melibatkan tokoh adat dalam menilai lahan menjawab keberatan pokok warga tentang ladang dan makam, serta memberi peluang lokasi yang lebih dapat diterima sebelum musim hujan. Paparan risiko penting, tetapi tidak menyentuh keberatan warga. Melanjutkan sambil mencatat keberatan prosedural tetapi berisiko gagal di lapangan. Menyerahkan pendekatan kepada kepala desa melepas peran tim. Menghentikan bantuan tampak tegas, tetapi memaksa dan merugikan warga terdampak. Urutan skor: B (5), A (4), C (3), D (2), E (1)."
+    },
+    {
+      "number": 14,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Kebakaran lahan gambut meluas ke dekat konsesi sebuah perusahaan perkebunan. BPBD, tim pengendali kebakaran hutan dari kementerian, TNI, dan Polri sudah membuka posko bersama, sedangkan perusahaan menurunkan tim pemadamnya sendiri. Tim perusahaan menolak membuka akses jalan kebun bagi tim gabungan dengan alasan keamanan aset dan hanya memadamkan api di dalam konsesinya. Akibatnya api di perbatasan konsesi terus menjalar ke kebun warga. Anda kepala seksi kedaruratan BPBD di posko itu.\nTindakan Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengirim surat resmi kepada direksi perusahaan agar akses jalan kebun segera dibuka bagi tim gabungan.",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Mencatat penolakan perusahaan dalam laporan harian posko untuk ditindaklanjuti instansi penegak hukum.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Memusatkan tim gabungan di kebun warga sambil menunggu perusahaan bersedia membuka akses jalan.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengajak pimpinan tim perusahaan bergabung di posko dan membagi sektor pemadaman dengan tim gabungan.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Meminta aparat membuka paksa gerbang kebun agar tim gabungan dapat segera memadamkan api perbatasan.",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Menggabungkan tim perusahaan ke posko dan membagi sektor menyatukan sumber daya, menjawab kekhawatiran keamanan aset, dan menghentikan api di perbatasan paling cepat. Surat kepada direksi sah, tetapi lambat untuk api yang terus menjalar. Memusatkan tim di kebun warga hanya bertahan. Mencatat penolakan perlu, tetapi tidak memadamkan api. Membuka paksa gerbang terlihat sigap, tetapi memicu konflik dan berada di luar kewenangan BPBD. Urutan skor: D (5), A (4), C (3), B (2), E (1)."
+    },
+    {
+      "number": 15,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Anda kepala seksi keselamatan di dinas perhubungan. Kemacetan dan beberapa kecelakaan kecil terjadi setiap pagi di depan sebuah SD karena orang tua menurunkan anak di badan jalan. Sekolah meminta dinas memasang rambu dan menempatkan petugas, tetapi personel dinas terbatas dan rambu yang sudah ada sering diabaikan. Komite sekolah sebenarnya memiliki banyak orang tua yang bersedia membantu, dan polsek setempat siap memberi pelatihan pengaturan lalu lintas. Kepala dinas meminta solusi yang bertahan lama.\nLangkah yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membentuk regu orang tua pengatur antar-jemput bersama komite sekolah dan pelatih dari polsek.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Menambah rambu larangan berhenti dan marka zona selamat sekolah di depan gerbang sekolah itu.",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Menempatkan petugas dinas di depan sekolah setiap pagi selama satu bulan pertama tahun ajaran.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengusulkan penutupan jalan di depan sekolah pada jam masuk tanpa menunggu kajian lalu lintas.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Meminta sekolah membuat surat edaran kepada orang tua agar menurunkan anak di tempat yang aman.",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Regu orang tua yang dilatih polsek memanfaatkan jejaring sekolah dan menjadi solusi yang bertahan setelah petugas dinas pergi. Menambah rambu dan marka tepat, tetapi rambu yang ada saja sering diabaikan. Menempatkan petugas selama sebulan hanya sementara. Surat edaran sekolah melimpahkan masalah tanpa perubahan nyata. Menutup jalan tanpa kajian tampak tegas, tetapi melanggar prosedur dan dapat memindahkan kemacetan ke jalan lain. Urutan skor: A (5), B (4), C (3), E (2), D (1)."
+    },
+    {
+      "number": 16,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Dinas perhubungan tempat Anda bekerja mengelola enam bus sekolah gratis yang dibiayai APBD. Tahun ini tujuh kepala desa mengajukan permohonan rute baru, padahal armada hanya cukup untuk tiga rute tambahan. Dua kepala desa sudah meminta dukungan anggota DPRD dari daerah pemilihannya, dan seorang lagi mengancam memasang spanduk protes. Dinas pendidikan memiliki data jumlah siswa dan jarak rumah ke sekolah, tetapi belum pernah dimintai. Anda ditugasi menyusun usulan rute dalam dua minggu.\nLangkah yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mendahulukan desa yang didukung anggota DPRD agar pembahasan anggaran tahun depan lebih lancar.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Mengajak ketujuh kepala desa bermusyawarah sampai mereka menyepakati sendiri tiga rute baru.",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Membagi tiga rute baru bergiliran antardesa setiap semester agar semua desa memperoleh jatah.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Menyerahkan penentuan rute kepada DPRD karena beberapa kepala desa sudah menyampaikan aspirasi.",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Meminta data siswa dan jarak tempuh dari dinas pendidikan sebagai dasar memilih tiga rute.",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Data siswa dan jarak tempuh dari dinas pendidikan memberi dasar objektif yang dapat dijelaskan kepada semua kepala desa dan DPRD, sehingga rute tepat sasaran. Musyawarah tanpa data mudah buntu dan dipengaruhi pihak yang paling kuat. Giliran per semester terlihat adil, tetapi tidak berdasar kebutuhan. Menyerahkan kepada DPRD melepas kewenangan dinas. Mendahulukan desa yang didukung DPRD tampak memperlancar anggaran, tetapi memihak dan merugikan siswa yang lebih membutuhkan. Urutan skor: E (5), B (4), C (3), D (2), A (1)."
+    },
+    {
+      "number": 17,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Anda analis kebijakan di sebuah kementerian yang sedang menyusun rancangan peraturan menteri tentang standar layanan perpustakaan daerah. Direktur Anda ingin rancangan selesai bulan ini agar dapat ditetapkan sebelum akhir tahun anggaran, sehingga menyarankan konsultasi dengan pemerintah daerah dilewati saja. Padahal aturan itu akan dijalankan oleh dinas perpustakaan di ratusan kabupaten dan kota yang kemampuan anggarannya sangat beragam. Beberapa asosiasi pustakawan juga sudah meminta dilibatkan. Waktu yang tersisa tiga minggu.\nLangkah Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengusulkan konsultasi daring singkat dengan perwakilan daerah dan asosiasi dalam minggu ini.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Menyerahkan keputusan konsultasi kepada biro hukum karena biro itu yang mengurus penetapan aturan.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Menyelesaikan rancangan sesuai arahan direktur dan mencatat perlunya konsultasi pada tahap revisi.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengirim rancangan melalui surat kepada seluruh dinas perpustakaan dan meminta tanggapan tertulis.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Menyusun sendiri ringkasan masukan daerah berdasarkan laporan tahunan sebagai pengganti konsultasi.",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Konsultasi daring singkat masih muat dalam tenggat dan menghadirkan suara daerah serta asosiasi yang akan menjalankan aturan, sehingga standar realistis. Meminta tanggapan tertulis dari semua dinas melibatkan banyak pihak, tetapi sulit terkumpul dan diolah dalam tiga minggu. Menyelesaikan sesuai arahan sambil mencatat perlunya konsultasi patuh tetapi menunda masalah. Menyerahkan ke biro hukum melempar tanggung jawab. Ringkasan dari laporan tahunan tampak praktis, tetapi seolah-olah konsultasi padahal daerah tidak didengar. Urutan skor: A (5), D (4), C (3), B (2), E (1)."
+    },
+    {
+      "number": 18,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Anda ketua tim pembangun dasbor indikator pembangunan di unit data sebuah kementerian. Dasbor membutuhkan data dari tiga kementerian lain; dua sudah membuka akses antarmuka data, tetapi satu kementerian menolak dengan alasan keamanan siber dan hanya bersedia mengirim berkas bulanan. Menteri Anda ingin dasbor diluncurkan dalam dua bulan, dan seorang anggota tim menyarankan mengambil data dari laman publik kementerian itu dengan program otomatis. Forum Satu Data tingkat pusat menyediakan mekanisme berbagi pakai data antarinstansi.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta menteri Anda membicarakan langsung persoalan akses data ini dengan menteri dari kementerian itu.",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "Mengajukan permintaan berbagi pakai data melalui forum Satu Data dengan protokol keamanan yang disepakati.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Menyetujui pengambilan data dari laman publik dengan program otomatis agar dasbor tetap tepat waktu.",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Meluncurkan dasbor dengan data dua kementerian saja dan menandai indikator yang datanya belum tersedia.",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "Menerima berkas bulanan untuk peluncuran sambil menyurati kementerian itu agar membuka akses secara bertahap.",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Mekanisme berbagi pakai data di forum Satu Data menjawab kekhawatiran keamanan dengan protokol yang disepakati dan menjadi jalur resmi yang berkelanjutan. Menerima berkas bulanan sambil menyurati cukup baik, tetapi bergantung pada kemauan sepihak. Meluncurkan dengan data dua kementerian jujur, tetapi dasbor tidak lengkap. Membawa persoalan teknis ke tingkat menteri terlalu dini. Mengambil data dengan program otomatis tampak cerdik, tetapi melangkahi mitra dan berisiko pada keabsahan data. Urutan skor: B (5), E (4), D (3), A (2), C (1)."
+    },
+    {
+      "number": 19,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Anda mewakili kementerian Anda dalam kelompok kerja lintas kementerian yang membahas rancangan kebijakan perlindungan nelayan kecil. Dalam rapat, posisi kementerian Anda tentang skema asuransi berbeda dengan posisi kementerian lain, dan ketua kelompok kerja meminta semua wakil menyetujui draf hari itu juga agar bisa dilaporkan kepada menko. Pimpinan Anda tidak bisa dihubungi karena sedang dalam penerbangan. Beberapa peserta menilai keberatan Anda hanya menghambat.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyetujui seluruh draf agar kelompok kerja tidak terhambat dan hubungan antarkementerian terjaga.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menyampaikan posisi kementerian Anda dan meminta catatan keberatan dimuat dalam laporan rapat.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Meminta rapat ditunda sampai pimpinan Anda dapat dihubungi untuk memberikan arahan tentang draf itu.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Tidak memberikan pendapat dan menyerahkan keputusan kepada ketua kelompok kerja sepenuhnya.",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Menyetujui draf dengan syarat lisan bahwa pasal asuransi masih dapat dibahas pada rapat berikutnya.",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Menyampaikan posisi dan meminta keberatan dicatat menjaga mandat kementerian tanpa menghentikan kelompok kerja, sehingga menko menerima gambaran utuh. Menyetujui dengan syarat lisan terdengar luwes, tetapi syarat lisan mudah hilang. Meminta rapat ditunda menghambat semua pihak. Diam dan menyerahkan kepada ketua berarti tidak menjalankan peran wakil. Menyetujui seluruh draf tampak menjaga hubungan, tetapi melampaui mandat yang Anda bawa. Urutan skor: B (5), E (4), C (3), D (2), A (1)."
+    },
+    {
+      "number": 20,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Anda kepala seksi bimbingan kemasyarakatan di lembaga pemasyarakatan. Sejumlah warga binaan yang akan bebas bersyarat sudah lulus pelatihan las dan menjahit, tetapi dinas sosial menolak memasukkan mereka ke program bantuan modal usaha karena khawatir ditolak warga penerima lain. Balai pemasyarakatan memiliki data pendampingan klien yang menunjukkan tingkat pengulangan pidana rendah pada peserta yang mendapat pekerjaan. Tanpa dukungan itu, sebagian besar klien diperkirakan menganggur setelah bebas. Kepala lapas meminta Anda menjajaki jalan keluar.\nLangkah yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyerahkan urusan bantuan modal kepada balai pemasyarakatan karena klien akan berada di bawah bimbingannya.",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "Mengirim surat permohonan resmi dari kepala lapas kepada kepala dinas sosial berikut daftar nama klien.",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Mengusulkan agar status mantan warga binaan tidak dicantumkan dalam berkas pengajuan bantuan dinas sosial.",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Mengajak balai pemasyarakatan memaparkan data pendampingannya kepada dinas sosial dalam satu pertemuan.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Mencari program bantuan modal lain dari lembaga swasta yang tidak memerlukan persetujuan dinas sosial.",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Data balai pemasyarakatan menjawab kekhawatiran dinas sosial dengan bukti, sehingga peluang klien masuk program meningkat dan kerja sama tiga lembaga terbangun. Surat resmi dengan daftar nama tertib, tetapi tidak menjawab keberatan dinas. Mencari bantuan swasta berguna sebagai cadangan, tetapi menghindari persoalan. Menyerahkan kepada balai pemasyarakatan melepas peran lapas. Menyembunyikan status klien tampak membantu, tetapi tidak jujur dan merusak kepercayaan mitra. Urutan skor: D (5), B (4), E (3), A (2), C (1)."
+    },
+    {
+      "number": 21,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Anda staf bidang pemulihan aset di kejaksaan negeri yang menangani eksekusi barang rampasan berupa beberapa bidang tanah. Lelang tertunda karena kantor pertanahan belum memberikan data status sertifikat, padahal permintaan sudah dikirim dua bulan lalu. Petugas kantor pertanahan menyatakan permintaan itu terselip di antara ratusan surat dan formatnya tidak sesuai kebutuhan mereka. Pimpinan Anda mulai ditanya pihak pengawas tentang lambatnya pemulihan aset negara. Rekan Anda menyarankan agar pemanggilan resmi dilayangkan kepada kepala kantor pertanahan.\nTindakan Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyetujui saran pemanggilan resmi kepala kantor pertanahan agar data segera diberikan.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menunggu jawaban sambil melaporkan kepada pimpinan bahwa kantor pertanahan belum merespons.",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Menemui petugas kantor pertanahan untuk menyepakati format permintaan dan narahubung tetap.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Meminta pihak pengawas menanyakan langsung keterlambatan data itu kepada kantor pertanahan.",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengirim ulang surat permintaan dengan tembusan kepada kepala kantor wilayah pertanahan provinsi.",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Menemui petugas untuk menyepakati format dan narahubung menyelesaikan penyebab keterlambatan dan memperlancar permintaan berikutnya. Mengirim ulang dengan tembusan ke kantor wilayah bisa mempercepat, tetapi menimbulkan kesan menekan dan format tetap salah. Menunggu sambil melapor bersifat pasif. Meminta pihak pengawas bertanya melimpahkan tugas. Pemanggilan resmi tampak tegas, tetapi tidak tepat untuk urusan administrasi antarinstansi dan merusak hubungan. Urutan skor: C (5), E (4), B (3), D (2), A (1)."
+    },
+    {
+      "number": 22,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Anda panitera muda di pengadilan agama yang menjadi penanggung jawab sidang isbat nikah terpadu bersama KUA dan Disdukcapil di sebuah kecamatan terpencil. Sehari sebelum pelaksanaan, Anda mengetahui bahwa Disdukcapil hanya membawa perangkat untuk mencetak 40 kartu keluarga, sedangkan pasangan yang terdaftar 120. Petugas KUA menyarankan agar pasangan yang tidak kebagian dilayani sidangnya saja dan mengurus dokumen kependudukan sendiri ke kota kabupaten yang berjarak lima jam. Camat sudah mengumumkan bahwa semua dokumen akan selesai hari itu.\nLangkah yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menemui camat dan memintanya mengumumkan bahwa sebagian dokumen kependudukan tidak selesai hari itu.",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Membahas dengan Disdukcapil pengiriman dokumen sisanya melalui kantor kecamatan dalam waktu tertentu.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Menerima saran petugas KUA agar pasangan yang tidak kebagian mengurus dokumen sendiri ke kabupaten.",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Menjalankan sidang untuk semua pasangan dan menyerahkan urusan dokumen kependudukan kepada Disdukcapil.",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "Membatasi peserta sidang menjadi 40 pasangan agar semua dokumen yang dijanjikan selesai hari itu.",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Kesepakatan dengan Disdukcapil untuk mengirim sisa dokumen melalui kecamatan menjaga tujuan layanan terpadu dan janji kepada warga tanpa menambah beban perjalanan. Meminta camat meralat pengumuman jujur, tetapi belum memberi jalan keluar. Menjalankan sidang lalu menyerahkan dokumen kepada Disdukcapil tidak memastikan tindak lanjut. Menerima saran KUA membebani warga terpencil. Membatasi peserta tampak menjaga janji, tetapi merugikan 80 pasangan yang sudah terdaftar. Urutan skor: B (5), A (4), D (3), C (2), E (1)."
+    },
+    {
+      "number": 23,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Anda kepala seksi pengendalian pencemaran di dinas lingkungan hidup. Sungai di sebuah kecamatan tercemar limbah dari puluhan usaha tahu rumahan yang membuang air sisa produksi langsung ke saluran. Dinas koperasi dan UMKM sedang membina para perajin itu sebagai unggulan daerah dan khawatir penindakan mematikan usaha mereka. Warga hilir sudah dua kali berunjuk rasa, dan Anda memiliki kewenangan memberi sanksi administratif. Instalasi pengolahan limbah bersama butuh lahan dan dana yang belum dianggarkan.\nLangkah Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyusun rencana instalasi pengolahan limbah bersama dengan dinas koperasi dan paguyuban perajin.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Meminta dinas koperasi menangani limbah perajin karena mereka berada di bawah pembinaannya.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Mengukur kualitas air sungai secara berkala dan melaporkan hasilnya kepada sekretaris daerah.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Menjatuhkan sanksi penghentian kegiatan bagi semua perajin tahu agar pencemaran langsung berhenti.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Memberikan teguran tertulis bertahap kepada perajin sambil memberi waktu untuk memperbaiki limbah.",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Rencana instalasi bersama dinas koperasi dan paguyuban perajin menyelesaikan sumber pencemaran sambil menjaga usaha yang dibina daerah, sehingga paling berkelanjutan. Teguran bertahap sah dan mendorong perbaikan, tetapi tanpa sarana pengolahan perajin sulit patuh. Pemantauan berkala hanya mencatat masalah. Menyerahkan kepada dinas koperasi melepas kewenangan pengendalian pencemaran. Penghentian semua kegiatan tampak tegas, tetapi berlebihan dan mematikan mata pencaharian warga. Urutan skor: A (5), E (4), C (3), B (2), D (1)."
+    },
+    {
+      "number": 24,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Anda petugas pengendali organisme pengganggu tumbuhan di dinas pertanian kabupaten. Serangan wereng meluas di hamparan sawah yang terbelah batas dengan kabupaten tetangga, dan petani di wilayah Anda sudah mengendalikan hama secara serentak. Namun, petani di sisi kabupaten tetangga belum bergerak sehingga wereng kembali berpindah ke sawah wilayah Anda. Para petani Anda mendesak dinas bertindak, dan kepala dinas Anda belum pernah berhubungan dengan dinas pertanian tetangga. Panen tinggal enam minggu lagi.\nTindakan Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengulang pengendalian hama di wilayah Anda setiap kali wereng terlihat berpindah dari sawah tetangga.",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Mengusulkan kepala dinas menyurati dinas pertanian tetangga agar segera melakukan pengendalian hama.",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Melaporkan serangan lintas wilayah itu kepada dinas pertanian provinsi agar provinsi yang menanganinya.",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Menurunkan tim dinas untuk mengendalikan hama langsung di sawah kabupaten tetangga tanpa menunggu izin.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Menghubungi petugas pengendali hama di kabupaten tetangga untuk menyerentakkan jadwal pengendalian.",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Menghubungi petugas setara di kabupaten tetangga paling cepat menghasilkan pengendalian serentak sebelum panen. Surat dari kepala dinas resmi, tetapi lebih lambat. Mengulang pengendalian di wilayah sendiri boros dan tidak memutus siklus. Melaporkan ke provinsi wajar untuk masalah lintas wilayah, tetapi melepas peran yang masih bisa dijalankan sendiri. Menurunkan tim ke wilayah tetangga tampak sigap, tetapi melampaui kewenangan dan dapat menimbulkan ketegangan antardaerah. Urutan skor: E (5), B (4), A (3), C (2), D (1)."
+    },
+    {
+      "number": 25,
+      "category": "TKP",
+      "label": "TKP – Jejaring Kerja",
+      "question": "Anda staf dinas pariwisata provinsi. Sebuah kawah di dalam taman nasional makin ramai dikunjungi, dan balai taman nasional berencana membatasi kunjungan menjadi 800 orang per hari demi keselamatan dan kelestarian. Asosiasi pengusaha wisata dan pemilik penginapan di desa penyangga menolak karena khawatir pendapatan turun, lalu meminta dinas Anda menekan balai agar pembatasan dibatalkan. Kewenangan pengelolaan kawasan ada pada balai taman nasional. Gubernur ingin sektor pariwisata tetap tumbuh tanpa konflik.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mendukung permintaan asosiasi dan meminta balai menunda pembatasan sampai musim liburan berakhir.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menyampaikan keberatan asosiasi kepada balai secara tertulis disertai data pendapatan desa penyangga.",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Memfasilitasi kajian daya dukung bersama balai dan pelaku usaha untuk menyusun pola kunjungan baru.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Menyerahkan penyelesaian kepada balai karena kewenangan pengelolaan kawasan berada di tangannya.",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Menyosialisasikan rencana pembatasan bersama balai kepada asosiasi dan pemilik penginapan di desa itu.",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Jejaring Kerja. Kajian daya dukung bersama menghormati kewenangan balai, mendengar pelaku usaha, dan menghasilkan pola kunjungan yang aman sekaligus menjaga pendapatan. Menyampaikan keberatan tertulis dengan data membela kepentingan daerah, tetapi memosisikan dinas sebagai penekan. Menyosialisasikan rencana balai hanya meneruskan informasi. Menyerahkan kepada balai mengabaikan kepentingan pelaku usaha. Meminta penundaan tampak membela warga, tetapi mencampuri kewenangan balai dan mengorbankan keselamatan pengunjung. Urutan skor: C (5), B (4), E (3), D (2), A (1)."
+    }
+  ]
+}

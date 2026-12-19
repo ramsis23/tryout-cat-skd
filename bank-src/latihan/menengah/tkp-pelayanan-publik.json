@@ -1,0 +1,692 @@
+{
+  "set": {
+    "slug": "tkp-pelayanan-publik",
+    "title": "TKP · Pelayanan Publik (Menengah)",
+    "description": "Memberikan pelayanan terbaik: ramah, cekatan, tanpa pamrih, dan terus memperbaiki kualitas layanan.",
+    "free_count": 5,
+    "sort_order": 47,
+    "level": "menengah"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TKP",
+      "label": "TKP – Pelayanan Publik",
+      "question": "Anda staf pelayanan di kantor kelurahan. Pukul 13.00 seorang mahasiswa meminta surat keterangan tidak mampu untuk beasiswa yang pendaftarannya ditutup pukul 23.59 hari ini. Ia belum membawa surat pengantar RT, padahal aturan kelurahan mewajibkannya. Ketua RT-nya sedang bekerja, tetapi bisa dihubungi lewat telepon.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menelepon ketua RT agar pengantarnya dikirim hari ini, lalu segera memproses surat tersebut.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Menyiapkan draf surat lebih dulu dan memintanya mengambil pengantar RT secepat mungkin.",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Menerbitkan surat tanpa pengantar RT karena kondisi mahasiswa itu tampak jelas kurang mampu.",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Menjelaskan aturan pengantar RT dan mempersilakannya kembali setelah dokumennya lengkap.",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "Menyarankannya meminta surat keterangan dari kampus sebagai pengganti surat kelurahan.",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Menelepon ketua RT menyelesaikan syarat yang kurang tanpa melanggar aturan, sehingga surat bisa terbit sebelum tenggat. Menyiapkan draf sambil menunggu pengantar (4) membantu, tetapi beban mengejar RT tetap ada pada mahasiswa. Menjelaskan aturan lalu menyuruh kembali (3) prosedural namun pasif. Menyarankan surat dari kampus (2) mengalihkan tanggung jawab. Menerbitkan surat tanpa pengantar (1) melanggar ketentuan. Urutan skor: A (5), B (4), D (3), E (2), C (1)."
+    },
+    {
+      "number": 2,
+      "category": "TKP",
+      "label": "TKP – Pelayanan Publik",
+      "question": "Anda petugas layanan di kantor kecamatan. Dalam dua hari masuk 45 permohonan surat keterangan usaha untuk pencairan kredit usaha rakyat, dan bank penyalur menetapkan batas berkas hari Jumat. Hanya Anda dan satu rekan yang menangani layanan itu, sementara layanan lain juga harus tetap berjalan.\nTindakan Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta pemohon menanyakan sendiri kepada bank apakah batas waktunya dapat diundur.",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "Mengusulkan kepada sekretaris camat agar petugas seksi lain membantu sampai hari Jumat.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Menghentikan sementara layanan lain di kecamatan agar semua petugas fokus pada surat usaha.",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Bekerja lembur bersama rekan setiap hari sampai semua permohonan selesai sebelum Jumat.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Memproses permohonan sesuai urutan masuk dan memberi tahu pemohon bila ada risiko terlambat.",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Lonjakan beban yang bersifat sementara paling tepat diatasi dengan meminta tambahan petugas kepada pejabat yang berwenang, sehingga tenggat terkejar dan layanan lain tetap jalan. Lembur berdua (4) berniat baik tetapi berisiko menurunkan ketelitian. Memproses sesuai urutan sambil memberi kabar (3) tertib tetapi pasif. Menyuruh pemohon bertanya ke bank (2) melimpahkan masalah. Menghentikan layanan lain (1) merugikan warga lain dan melampaui wewenang. Urutan skor: B (5), D (4), E (3), A (2), C (1)."
+    },
+    {
+      "number": 3,
+      "category": "TKP",
+      "label": "TKP – Pelayanan Publik",
+      "question": "Anda petugas Disdukcapil kabupaten. Seorang ayah ingin mengganti nama anaknya di akta kelahiran dengan nama yang sama sekali berbeda karena alasan keluarga, dan ia ingin selesai minggu ini sebelum pendaftaran sekolah. Ketentuan administrasi kependudukan mensyaratkan penetapan pengadilan negeri untuk perubahan nama, sedangkan salah ketik cukup dibetulkan di Disdukcapil.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyerahkan lembar persyaratan perubahan nama dan memintanya membaca semua ketentuan di rumah.",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Mencatat perubahan itu sebagai pembetulan salah ketik agar nama anaknya berubah minggu ini.",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "Menyarankannya mendaftarkan anak dengan akta yang ada, lalu mengurus perubahan nama sesudahnya.",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Menyarankannya bertanya ke pengadilan negeri karena perubahan nama bukan urusan Disdukcapil.",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Menjelaskan bahwa perubahan nama perlu penetapan pengadilan, lalu merinci langkah dan dokumennya.",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Perubahan nama memang memerlukan penetapan pengadilan, sehingga petugas perlu menjelaskan hal itu dan merinci langkahnya agar ayah tidak salah jalan. Menyarankan memakai akta lama dulu (4) praktis tetapi tidak menjawab kebutuhannya secara tuntas. Memberi lembar syarat saja (3) pasif. Mengoper ke pengadilan tanpa penjelasan (2) menghindar. Mencatatnya sebagai salah ketik (1) memanipulasi prosedur. Urutan skor: E (5), C (4), A (3), D (2), B (1)."
+    },
+    {
+      "number": 4,
+      "category": "TKP",
+      "label": "TKP – Pelayanan Publik",
+      "question": "Seorang janda datang ke Disdukcapil untuk membuat akta kematian suaminya sebagai syarat klaim pensiun yang batasnya tinggal sepekan. Suaminya meninggal di rumah sakit kota lain, dan ia hanya membawa foto surat keterangan kematian di ponselnya. Ketentuan di kantor Anda membolehkan salinan bila keasliannya sudah dipastikan ke instansi penerbit. Rekan Anda menyarankan foto itu dicetak dan diterima saja.\nTindakan Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menjelaskan bahwa akta hanya diproses dengan surat asli dan memintanya kembali bila sudah ada.",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Mencetak foto surat itu dan memproses akta seperti biasa agar klaim pensiunnya tidak terlambat.",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "Menyarankannya meminta perpanjangan batas klaim ke kantor pensiun sambil menunggu surat asli.",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Memastikan keaslian surat itu ke rumah sakit penerbit, lalu memproses akta bila dinyatakan sah.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Menerima berkas lainnya dan meminta keluarganya mengirim surat asli lewat jasa kurir kilat.",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Aturan membolehkan salinan yang sudah diverifikasi, sehingga memastikan keaslian ke rumah sakit adalah jalan sah tercepat. Meminta surat asli dikirim kurir (4) aman tetapi lebih lambat dan membebani janda itu. Meminta kembali dengan surat asli (3) prosedural tetapi tidak memakai kelonggaran yang ada. Menyuruh meminta perpanjangan (2) melimpahkan. Mencetak foto tanpa verifikasi (1) mengabaikan ketentuan. Urutan skor: D (5), E (4), A (3), C (2), B (1)."
+    },
+    {
+      "number": 5,
+      "category": "TKP",
+      "label": "TKP – Pelayanan Publik",
+      "question": "Anda petugas administrasi rujukan di sebuah puskesmas. Seorang peserta JKN meminta dirujuk langsung ke rumah sakit swasta besar di kota karena dokter spesialis kenalannya praktik di sana. Dokter puskesmas menilai kondisinya bisa ditangani rumah sakit terdekat sesuai rujukan berjenjang. Pasien mulai berbicara keras dan mengancam akan mengadu ke media sosial.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menerbitkan rujukan sesuai penilaian dokter tanpa banyak berdebat dengan pasien tersebut.",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Menuliskan rujukan ke rumah sakit pilihan pasien agar keluhannya tidak tersebar di media sosial.",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "Meminta pasien berbicara dengan kepala puskesmas karena keputusan rujukan bukan wewenang Anda.",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Menjelaskan alur rujukan berjenjang dengan tenang dan menerbitkan rujukan sesuai penilaian dokter.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Menjelaskan alur rujukan dan menawarkan pertemuan ulang dengan dokter untuk membahas keluhannya.",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Rujukan berjenjang adalah aturan JKN, sehingga petugas menjelaskannya dengan tenang lalu tetap menerbitkan rujukan sesuai penilaian medis. Menawarkan pertemuan ulang dengan dokter (4) sopan tetapi menunda layanan yang sudah jelas. Menerbitkan rujukan tanpa penjelasan (3) benar tetapi kurang komunikatif. Mengoper ke kepala puskesmas (2) menghindar. Menuruti pilihan pasien karena takut viral (1) melanggar aturan. Urutan skor: D (5), E (4), A (3), C (2), B (1)."
+    },
+    {
+      "number": 6,
+      "category": "TKP",
+      "label": "TKP – Pelayanan Publik",
+      "question": "Anda pengelola data imunisasi di dinas kesehatan kabupaten. Cakupan imunisasi dasar di satu desa masih rendah menjelang evaluasi akhir tahun. Kepala desa meminta daftar nama, alamat, dan status imunisasi balita yang belum lengkap untuk diumumkan di grup WhatsApp warga agar orang tuanya segera datang. Atasan menyerahkan keputusan itu kepada Anda.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menolak permintaan kepala desa dengan sopan karena data kesehatan termasuk data pribadi.",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Mengirim pengumuman jadwal imunisasi kejar ke grup desa tanpa mencantumkan nama balita.",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Memberikan daftar itu kepada bidan desa untuk kunjungan rumah, bukan untuk diumumkan.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Mengirim daftar itu kepada kepala desa karena tujuannya mendukung program imunisasi pemerintah.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Meminta kepala desa mengajukan permohonan data secara tertulis kepada kepala dinas kesehatan.",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Status imunisasi adalah data kesehatan yang dilindungi UU 27/2022, tetapi cakupan juga harus dinaikkan. Menyerahkan daftar kepada bidan desa untuk kunjungan rumah mencapai keduanya. Pengumuman tanpa nama (4) aman tetapi kurang tepat sasaran. Menolak saja (3) melindungi data, tetapi tidak membantu cakupan. Menyuruh membuat surat ke kepala dinas (2) menunda. Mengirim daftar untuk diumumkan (1) membuka data pribadi anak. Urutan skor: C (5), B (4), A (3), E (2), D (1)."
+    },
+    {
+      "number": 7,
+      "category": "TKP",
+      "label": "TKP – Pelayanan Publik",
+      "question": "Anda operator penerimaan murid baru di sebuah SD negeri yang ditetapkan sebagai sekolah penyelenggara pendidikan inklusif. Seorang ibu mendaftarkan anaknya yang autis. Kepala sekolah ragu menerima karena belum ada guru pembimbing khusus, dan beberapa orang tua murid lain sudah menyatakan keberatan.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menunggu keputusan kepala sekolah sebelum menyampaikan hasil pendaftaran kepada ibu tersebut.",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Menolak pendaftaran secara halus agar tidak memicu protes dari orang tua murid yang lain.",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "Memproses pendaftaran anak itu dan menyampaikan kekhawatiran kepala sekolah kepada ibunya dengan jujur.",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Menyarankan ibu itu mendaftarkan anaknya ke sekolah luar biasa yang lebih siap menanganinya.",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Memproses pendaftaran sesuai ketentuan dan mengusulkan kepala sekolah meminta guru pembimbing ke dinas.",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Sekolah inklusif wajib menerima anak berkebutuhan khusus, dan kekurangan guru pembimbing diatasi lewat permintaan ke dinas. Memproses sambil menyampaikan kekhawatiran (4) jujur, tetapi tidak menyelesaikan kebutuhan pendampingan. Menunggu keputusan (3) pasif. Mengarahkan ke SLB (2) menghindari kewajiban. Menolak secara halus (1) diskriminatif. Urutan skor: E (5), C (4), A (3), D (2), B (1)."
+    },
+    {
+      "number": 8,
+      "category": "TKP",
+      "label": "TKP – Pelayanan Publik",
+      "question": "Anda petugas pengaduan di dinas pendidikan kota. Seorang orang tua melaporkan bahwa SMP negeri tempat anaknya bersekolah mewajibkan pembelian seragam di koperasi sekolah dengan harga jauh di atas pasar. Ia meminta identitasnya dirahasiakan karena takut anaknya diperlakukan berbeda. Kepala sekolah yang dilaporkan dikenal dekat dengan pimpinan Anda.\nTindakan Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyarankan orang tua itu membicarakannya dulu dengan komite sekolah sebelum mengadu ke dinas.",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "Mencatat aduan tanpa membuka identitas pelapor, lalu meneruskannya untuk diklarifikasi sesuai prosedur.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Menyampaikan aduan itu kepada pimpinan Anda lebih dulu karena ia mengenal kepala sekolah tersebut.",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Mencatat aduan itu dan menelepon kepala sekolah secara pribadi agar pungutan segera dihentikan.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Mencatat aduan dan menunggu laporan serupa dari orang tua lain sebelum menindaklanjutinya.",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Aduan harus diproses sesuai prosedur dan identitas pelapor dirahasiakan, apa pun kedekatan pihak yang dilaporkan. Menelepon kepala sekolah secara pribadi (4) cepat tetapi di luar jalur resmi. Menunggu laporan lain (3) menunda. Menyuruh ke komite dulu (2) melimpahkan. Mengandalkan kedekatan pimpinan (1) membuka konflik kepentingan dan membahayakan pelapor. Urutan skor: B (5), D (4), E (3), A (2), C (1)."
+    },
+    {
+      "number": 9,
+      "category": "TKP",
+      "label": "TKP – Pelayanan Publik",
+      "question": "Anda petugas pojok pajak di sebuah KPP Pratama pada 31 Maret, hari terakhir pelaporan SPT Tahunan orang pribadi. Seorang pedagang lansia meminta Anda mengisikan SPT-nya di aplikasi pajak daring. Ia menyerahkan kata sandinya dan berniat menunggu di luar karena antrean panjang. Belasan wajib pajak lain juga sedang menunggu bantuan.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menerima kata sandi itu dan mengisikan SPT-nya selagi ia menunggu di luar ruangan.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Memberinya panduan tertulis pengisian SPT agar ia bisa mengisinya sendiri di rumah malam ini.",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Memandunya mengisi sendiri di komputer layanan tanpa Anda memegang kata sandinya.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Memintanya datang ke konsultan pajak karena antrean bantuan hari ini sudah terlalu panjang.",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengisikan SPT-nya di hadapannya, lalu memintanya mengganti kata sandi setelah selesai.",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Kata sandi adalah kunci akun pajak pribadi, sehingga petugas cukup memandu wajib pajak mengisi sendiri di tempat. Mengisikan di hadapannya lalu meminta ganti sandi (4) cukup aman, tetapi petugas tetap memegang akses pribadi. Panduan tertulis untuk di rumah (3) berisiko terlambat. Menyuruh ke konsultan (2) melimpahkan. Mengisikan sementara ia di luar (1) melanggar kerahasiaan akun. Urutan skor: C (5), E (4), B (3), D (2), A (1)."
+    },
+    {
+      "number": 10,
+      "category": "TKP",
+      "label": "TKP – Pelayanan Publik",
+      "question": "Anda petugas pelayanan di badan pendapatan daerah. Seorang warga menunggak PBB rumahnya selama dua tahun karena lama dirawat di rumah sakit, dan dendanya kini cukup besar. Pemerintah daerah sedang membuka program penghapusan sanksi administratif sampai akhir bulan ini, tetapi ia tidak mengetahuinya. Ia datang hanya untuk menanyakan cara mencicil tunggakan.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membiarkannya membayar beserta denda penuh karena keterlambatan memang kesalahannya sendiri.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menginformasikan program penghapusan sanksi itu dan membantunya mengajukan permohonan hari ini.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Memintanya bertanya ke seksi penagihan karena urusan cicilan bukan tugas loket pelayanan.",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Menjelaskan tata cara mencicil tunggakan sesuai pertanyaannya, lalu memberinya brosur program.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Menjawab pertanyaan tentang cicilan dengan jelas karena hanya itu yang ia tanyakan kepada Anda.",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Petugas yang baik menyampaikan hak warga yang relevan meski tidak ditanyakan, lalu membantu memanfaatkannya selagi program berjalan. Menjelaskan cicilan sambil memberi brosur (4) informatif tetapi warga bisa terlewat tenggat. Menjawab sebatas pertanyaan (3) benar tetapi pasif. Mengoper ke seksi lain (2) menghindar. Membiarkan membayar denda penuh (1) merugikan warga. Urutan skor: B (5), D (4), E (3), C (2), A (1)."
+    },
+    {
+      "number": 11,
+      "category": "TKP",
+      "label": "TKP – Pelayanan Publik",
+      "question": "Anda petugas di kantor imigrasi. Tiga puluh calon jemaah umrah lansia dari sebuah desa datang bersama pengurus biro perjalanan tanpa jadwal antrean daring. Kuota hari itu sudah penuh, dan pengurus mendesak karena keberangkatan tinggal lima minggu. Kantor Anda sebenarnya punya layanan rombongan terjadwal yang diajukan lewat surat permohonan.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mencatat data rombongan dan berjanji menghubungi pengurus bila ada kuota yang dibatalkan.",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Menyarankan pengurus berkoordinasi dengan kepala kantor agar diberi kebijakan khusus hari ini.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Menjelaskan layanan rombongan terjadwal dan membantu pengurus menyusun permohonannya hari ini.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Menjelaskan bahwa kuota sudah penuh dan meminta setiap jemaah mendaftar antrean daring sendiri.",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "Melayani sebagian jemaah yang paling tua hari itu juga di luar kuota yang sudah ditetapkan.",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Layanan rombongan terjadwal adalah jalur resmi yang paling cocok, dan membantu menyusun permohonannya membuat masalah tuntas. Menunggu kuota batal (4) tidak pasti untuk tiga puluh orang. Menyuruh tiap lansia mendaftar daring sendiri (3) prosedural tetapi menyulitkan. Mendorong pengurus meminta kebijakan khusus (2) melimpahkan. Melayani di luar kuota (1) tidak adil bagi pemohon terjadwal. Urutan skor: C (5), A (4), D (3), B (2), E (1)."
+    },
+    {
+      "number": 12,
+      "category": "TKP",
+      "label": "TKP – Pelayanan Publik",
+      "question": "Anda petugas layanan penumpang di pelabuhan penyeberangan. Syahbandar menunda semua keberangkatan karena peringatan gelombang tinggi dari BMKG. Sopir-sopir truk sayur mendesak agar kapal tetap berangkat karena muatan mereka akan busuk, dan sebagian mulai memadati pintu loket. Belum ada kepastian kapan cuaca membaik.\nTindakan Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menjelaskan alasan keselamatan dan mengusulkan truk sayur didahulukan saat pelayaran dibuka.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Membujuk syahbandar memberangkatkan satu kapal khusus truk sayur dengan kecepatan rendah.",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "Meminta petugas keamanan menertibkan sopir yang memadati loket agar layanan lain tetap berjalan.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Meminta sopir menyampaikan keberatan langsung ke kantor syahbandar karena itu keputusannya.",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Menjelaskan alasan keselamatan penundaan dan memberikan kabar cuaca terbaru kepada sopir berkala.",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Keselamatan tidak bisa ditawar, tetapi kerugian sopir dapat dikurangi dengan mengusulkan prioritas muat bagi barang mudah busuk. Memberi kabar berkala (4) menenangkan tetapi belum mengurangi kerugian. Menertibkan lewat petugas keamanan (3) menjaga ketertiban tetapi tidak menjawab keluhan. Menyuruh ke syahbandar (2) melimpahkan. Membujuk kapal tetap berangkat (1) membahayakan nyawa. Urutan skor: A (5), E (4), C (3), D (2), B (1)."
+    },
+    {
+      "number": 13,
+      "category": "TKP",
+      "label": "TKP – Pelayanan Publik",
+      "question": "Anda staf BPBD yang menyusun jadwal distribusi air bersih saat kemarau panjang. Hanya ada dua truk tangki untuk sebelas dusun. Kepala Dusun Sumberrejo, yang letaknya di tepi jalan raya, meminta jatah dua kali lipat karena warganya paling sering mengeluh, sedangkan dusun di perbukitan tidak memiliki sumber air sama sekali.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menambah jatah Dusun Sumberrejo karena keluhan warganya paling sering muncul di media sosial.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menyampaikan permintaan kepala dusun itu kepada atasan dan menunggu keputusan pembagiannya.",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Membagi jatah sama rata untuk semua dusun dan menjelaskannya kepada kepala Dusun Sumberrejo.",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Menyusun jatah menurut data kebutuhan tiap dusun dan mengumumkan jadwalnya secara terbuka.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Meminta kepala dusun itu berkoordinasi dengan PDAM untuk mendapatkan tambahan pasokan air.",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Bantuan terbatas harus dibagi menurut kebutuhan nyata, dan jadwal yang terbuka mencegah kecurigaan. Membagi sama rata (4) tampak adil tetapi mengabaikan dusun yang tidak punya sumber air. Menunggu keputusan atasan (3) pasif. Menyuruh kepala dusun mencari ke PDAM (2) melimpahkan. Menambah jatah karena keluhan paling ramai (1) memihak dan merugikan dusun yang lebih membutuhkan. Urutan skor: D (5), C (4), B (3), E (2), A (1)."
+    },
+    {
+      "number": 14,
+      "category": "TKP",
+      "label": "TKP – Pelayanan Publik",
+      "question": "Anda petugas pusat pengendalian operasi BPBD kabupaten pada malam hari saat hujan lebat. Pesan berantai di grup WhatsApp menyebut tanggul sungai di Desa Karanganyar jebol, dan puluhan warga menelepon dengan panik. Tim lapangan terdekat baru bisa tiba di lokasi sekitar dua puluh menit lagi.\nTindakan Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Melaporkan pesan berantai itu kepada polisi siber agar penyebarnya segera ditelusuri dan ditindak.",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "Meminta perangkat desa memastikan kondisi tanggul, lalu mengumumkan hasilnya lewat kanal resmi.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Mencatat setiap telepon yang masuk dan meneruskannya kepada tim lapangan yang sedang menuju lokasi.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Meminta warga tetap tenang dan menunggu kabar resmi sampai tim lapangan tiba di lokasi tanggul.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Membantah kabar itu di grup warga sebagai hoaks agar kepanikan segera mereda malam itu juga.",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Kepastian kondisi tanggul adalah kebutuhan paling mendesak, dan perangkat desa bisa memastikannya lebih cepat daripada tim lapangan. Meminta warga tenang (4) baik tetapi belum memberi kepastian. Mencatat dan meneruskan telepon (3) prosedural. Melaporkan penyebar ke polisi (2) bukan prioritas saat warga terancam. Membantah tanpa memeriksa (1) berbahaya bila tanggul memang jebol. Urutan skor: B (5), D (4), C (3), A (2), E (1)."
+    },
+    {
+      "number": 15,
+      "category": "TKP",
+      "label": "TKP – Pelayanan Publik",
+      "question": "Anda petugas pool derek dinas perhubungan pada malam hari. Seorang dokter datang mengambil mobilnya yang diderek karena parkir di bahu jalan terlarang, sebab ia dipanggil rumah sakit untuk operasi darurat. Aturan mewajibkan bukti bayar retribusi derek sebelum kendaraan dilepas. Loket bank sudah tutup, tetapi pembayaran bisa dilakukan lewat kanal nontunai resmi.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memesankan taksi daring ke rumah sakit dan memintanya kembali mengurus mobil esok pagi.",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Menjelaskan aturan pembayaran dan mempersilakannya membayar sendiri sebelum mobil dilepas.",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Melepas mobilnya lebih dulu dan menerima uang tunai retribusi untuk disetorkan esok hari.",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Meminta dokter itu menghubungi kepala bidang untuk meminta izin pelepasan tanpa bukti bayar.",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Membantunya membayar lewat kanal nontunai resmi saat itu, lalu segera melepas mobilnya.",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Aturan tetap dijalankan, tetapi petugas membantu memakai kanal resmi agar dokter bisa segera berangkat. Memesankan taksi (4) peduli tetapi menunda penyelesaian urusan mobil. Menjelaskan aturan lalu membiarkan ia membayar sendiri (3) benar tetapi kurang membantu saat darurat. Menyuruh meminta izin kepala bidang (2) melimpahkan. Menerima uang tunai untuk disetor besok (1) melanggar tata kelola keuangan. Urutan skor: E (5), A (4), B (3), D (2), C (1)."
+    },
+    {
+      "number": 16,
+      "category": "TKP",
+      "label": "TKP – Pelayanan Publik",
+      "question": "Anda staf unit kebijakan di sebuah kementerian yang sedang menyusun rancangan peraturan menteri tentang layanan transportasi bagi penyandang disabilitas. Masa konsultasi publik ditutup kemarin. Pagi ini sebuah organisasi penyandang disabilitas mengirim masukan berisi temuan lapangan penting, sementara tim penyusun baru akan membahas rancangan lusa.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membalas dengan ucapan terima kasih dan menyimpan masukannya untuk revisi peraturan berikutnya.",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Menjelaskan kepada organisasi itu bahwa masa konsultasi sudah ditutup sesuai jadwal yang diumumkan.",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Meneruskan masukan itu ke tim penyusun dengan catatan diterima terlambat agar dipertimbangkan.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Menanyakan kepada atasan apakah masukan terlambat boleh diterima, lalu menunggu jawabannya.",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Memasukkan isi masukan itu langsung ke draf karena substansinya Anda nilai sangat penting.",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Rancangan belum dibahas, sehingga masukan penting dari kelompok yang paling terdampak masih layak dipertimbangkan, asalkan tim penyusun tahu bahwa masukan itu terlambat. Menyimpan untuk revisi berikutnya (4) sopan tetapi melewatkan kesempatan. Menolak karena tenggat (3) prosedural dan kaku. Menunggu jawaban atasan (2) menunda. Mengubah draf sendiri (1) melampaui wewenang. Urutan skor: C (5), A (4), B (3), D (2), E (1)."
+    },
+    {
+      "number": 17,
+      "category": "TKP",
+      "label": "TKP – Pelayanan Publik",
+      "question": "Anda staf unit data di sebuah kementerian. Seorang peneliti melaporkan bahwa tabel jumlah sekolah per kabupaten di portal data resmi tertukar antara dua kabupaten. Perbaikan data harus disetujui walidata dan biasanya makan waktu dua minggu, padahal tabel itu sering diunduh pemerintah daerah untuk perencanaan anggaran.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengajukan perbaikan kepada walidata sesuai prosedur biasa dan berterima kasih kepada peneliti.",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Langsung mengganti angka di portal tanpa menunggu persetujuan walidata agar data segera benar.",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "Memeriksa laporan itu dan mengajukan perbaikan kepada walidata dengan tanda prioritas tinggi.",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Memeriksa laporan itu dan memasang catatan peringatan di halaman tabel selama perbaikan diproses.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Meminta peneliti itu melapor melalui kanal pengaduan resmi agar laporannya tercatat di sistem.",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Selama perbaikan resmi berjalan, pengguna harus diberi tahu agar tidak memakai angka yang salah untuk anggaran. Mengajukan perbaikan prioritas (4) baik, tetapi pengguna tetap mengunduh data keliru selama menunggu. Mengikuti prosedur biasa (3) benar tetapi lambat. Menyuruh peneliti melapor ulang (2) membebani pelapor. Mengubah angka tanpa persetujuan (1) melanggar tata kelola data. Urutan skor: D (5), C (4), A (3), E (2), B (1)."
+    },
+    {
+      "number": 18,
+      "category": "TKP",
+      "label": "TKP – Pelayanan Publik",
+      "question": "Anda petugas informasi di sebuah pengadilan negeri. Seorang saksi korban berusia 70 tahun sudah menunggu sejak pukul 09.00, padahal sidangnya dijadwalkan pukul 10.00. Kini pukul 13.30 dan sidang belum dimulai karena majelis hakim masih menangani perkara lain. Ia kelelahan dan bertanya apakah sebaiknya pulang saja.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mempersilakannya pulang dan berjanji menyampaikan kepada majelis bahwa ia tidak bisa menunggu.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Mengantarnya ke ruang tunggu yang lebih nyaman dan menyediakan air minum selama ia menunggu.",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Menjelaskan bahwa jadwal sidang memang sering bergeser dan memintanya bersabar sedikit lagi.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Menyarankannya bertanya sendiri kepada jaksa penuntut umum yang menghadirkannya sebagai saksi.",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Menanyakan perkiraan waktu sidang kepada panitera pengganti dan menyampaikannya kepada saksi.",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Kebutuhan utama saksi adalah kepastian, dan petugas informasi bisa memperolehnya dari panitera pengganti. Menyediakan ruang tunggu nyaman (4) peduli tetapi belum menjawab pertanyaannya. Memintanya bersabar (3) sopan tetapi tanpa informasi baru. Menyuruh bertanya ke jaksa (2) melimpahkan. Mempersilakan pulang (1) melampaui wewenang dan bisa mengganggu jalannya perkara. Urutan skor: E (5), B (4), C (3), D (2), A (1)."
+    },
+    {
+      "number": 19,
+      "category": "TKP",
+      "label": "TKP – Pelayanan Publik",
+      "question": "Anda petugas layanan kunjungan di lembaga pemasyarakatan yang menerapkan transaksi nontunai bagi warga binaan. Seorang nenek datang dari desa membawa uang tunai Rp200.000 untuk cucunya. Ia tidak punya rekening bank maupun ponsel, dan memohon agar Anda saja yang menitipkan uang itu. Lapas menyediakan loket setoran resmi yang menerima uang tunai untuk rekening virtual warga binaan.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengantarnya ke loket setoran resmi dan membantunya mengisi formulir setoran.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Menerima uang itu dan berjanji menyetorkannya ke rekening cucunya sepulang dinas.",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "Menjelaskan aturan nontunai dan memberi tahu letak loket setoran resmi kepadanya.",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Memintanya membawa pulang uang itu dan menunggu cucunya menelepon keluarga.",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Menyarankannya menitipkan uang kepada kerabat yang punya rekening untuk ditransfer.",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Loket setoran resmi memungkinkan nenek itu menyetor tunai sendiri, dan pendampingan petugas memastikan setorannya benar. Hanya menunjukkan letak loket (4) benar tetapi kurang membantu lansia. Menyarankan lewat kerabat (3) memperpanjang urusan. Menyuruh membawa pulang uang (2) menghindar. Menerima uang secara pribadi (1) melanggar aturan transaksi di lapas. Urutan skor: A (5), C (4), E (3), D (2), B (1)."
+    },
+    {
+      "number": 20,
+      "category": "TKP",
+      "label": "TKP – Pelayanan Publik",
+      "question": "Anda petugas pusat informasi pariwisata di sebuah kota tujuan wisata. Seorang turis asal Jerman melapor bahwa tasnya yang berisi paspor hilang di pasar, padahal ia harus terbang pulang lusa. Ia tidak bisa berbahasa Indonesia, tampak panik, dan bertanya apa yang harus ia lakukan lebih dulu.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menemaninya melapor ke kantor polisi terdekat dan memberinya kontak perwakilan negaranya.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Memberinya brosur layanan darurat wisatawan yang memuat nomor polisi dan kantor imigrasi.",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Membuatkan surat keterangan kehilangan dari kantor Anda agar bisa ditunjukkan di bandara.",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Menjelaskan langkahnya dalam bahasa Inggris dan menuliskan alamat polisi serta kedutaannya.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Menyarankannya langsung ke kantor imigrasi karena urusan paspor adalah kewenangan imigrasi.",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Turis yang panik dan terkendala bahasa membutuhkan pendampingan ke polisi untuk laporan kehilangan, lalu kontak perwakilan negaranya untuk dokumen pengganti. Menjelaskan dan menuliskan alamat (4) informatif tetapi ia tetap sendirian. Memberi brosur (3) pasif. Mengarahkan ke imigrasi lebih dulu (2) keliru urutan. Membuat surat kehilangan sendiri (1) melampaui wewenang. Urutan skor: A (5), D (4), B (3), E (2), C (1)."
+    }
+  ]
+}

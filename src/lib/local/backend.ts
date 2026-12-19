@@ -31,7 +31,7 @@ import type {
   ThresholdStatus,
   User,
 } from "../types";
-import { bank, MATERI, type BankQuestion } from "./bank";
+import { bank, MATERI, type BankPracticeSet, type BankQuestion } from "./bank";
 import { hashPassword, randomHex, uuid, verifyPassword } from "./crypto";
 import { getDb, serialized, type SqlValue } from "./db";
 
@@ -463,6 +463,8 @@ async function packages(token: string): Promise<{ packages: PackageItem[] }> {
         description: p.description,
         duration_seconds: p.duration_seconds,
         question_count: p.question_count,
+        number: p.number,
+        level: p.level,
         attempts: Number(st?.n ?? 0),
         exam_in_progress: running.has(p.id),
         last_score: last ? rowScore(last) : null,
@@ -677,10 +679,12 @@ async function leaderboard(token: string, packageId: string, scope: LeaderboardS
 
 // --- Latihan intensif -----------------------------------------------------------------
 
-function practiceView(s: { slug: string; category: Category; title: string; description: string | null; total: number }): PracticeSetView {
-  const m = MATERI[s.slug];
+function practiceView(s: BankPracticeSet): PracticeSetView {
+  const m = MATERI[s.materi];
   return {
     slug: s.slug,
+    materi: s.materi,
+    level: s.level,
     category: s.category,
     group: m?.group ?? "",
     name: m?.name ?? s.title,

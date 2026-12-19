@@ -1,0 +1,572 @@
+{
+  "set": {
+    "slug": "tiu-figural-matriks",
+    "title": "TIU Figural · Penalaran Matriks (Mudah)",
+    "description": "Memahami pola dari berbagai perspektif dalam susunan matriks gambar.",
+    "free_count": 5,
+    "sort_order": 43,
+    "level": "mudah"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TIU",
+      "label": "TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks bilangan pada gambar. Bilangan yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/1-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "18",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "23",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "72",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "14",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "16",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Pada matriks ini setiap baris membentuk deret dengan selisih tetap. Baris ketiga: 6 dan 12, sehingga bilangan yang hilang adalah 18."
+    },
+    {
+      "number": 2,
+      "category": "TIU",
+      "label": "TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/2-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/2-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/2-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/2-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/2-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/2-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: D. Pada setiap baris, banyak garis di kolom ketiga sama dengan jumlah garis di dua kolom sebelumnya. Baris ketiga: 3 + 4 = 7 garis."
+    },
+    {
+      "number": 3,
+      "category": "TIU",
+      "label": "TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks bilangan pada gambar. Bilangan yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/3-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "4",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "14",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "9",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "3",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "5",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Pada matriks ini setiap baris membentuk deret dengan selisih tetap. Baris ketiga: 1 dan 3, sehingga bilangan yang hilang adalah 5."
+    },
+    {
+      "number": 4,
+      "category": "TIU",
+      "label": "TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan banyak bintang pada matriks gambar berikut. Banyak bintang yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/4-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "1",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "3",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "6",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "5",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "2",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Pada setiap baris, banyak bintang di kolom ketiga sama dengan jumlah bintang di dua kolom sebelumnya. Baris ketiga: 1 dan 2 bintang, sehingga kolom ketiga berisi 3 bintang."
+    },
+    {
+      "number": 5,
+      "category": "TIU",
+      "label": "TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/5-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/5-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/5-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/5-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/5-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/5-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: A. Pada setiap baris, banyak garis di kolom ketiga sama dengan jumlah garis di dua kolom sebelumnya. Baris ketiga: 2 + 2 = 4 garis."
+    },
+    {
+      "number": 6,
+      "category": "TIU",
+      "label": "TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks bilangan pada gambar. Bilangan yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/6-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "12",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "8",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "4",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "6",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "10",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Pada matriks ini bilangan ketiga pada setiap baris adalah hasil kali dua bilangan sebelumnya. Baris ketiga: 4 dan 2, sehingga bilangan yang hilang adalah 8."
+    },
+    {
+      "number": 7,
+      "category": "TIU",
+      "label": "TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan banyak bintang pada matriks gambar berikut. Banyak bintang yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/7-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "4",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "5",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "3",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "1",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "2",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Pada setiap baris, banyak bintang di kolom ketiga sama dengan jumlah bintang di dua kolom sebelumnya. Baris ketiga: 1 dan 2 bintang, sehingga kolom ketiga berisi 3 bintang."
+    },
+    {
+      "number": 8,
+      "category": "TIU",
+      "label": "TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/8-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/8-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/8-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/8-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/8-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/8-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: A. Pada setiap baris, banyak garis di kolom ketiga sama dengan jumlah garis di dua kolom sebelumnya. Baris ketiga: 1 + 4 = 5 garis."
+    },
+    {
+      "number": 9,
+      "category": "TIU",
+      "label": "TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks bilangan pada gambar. Bilangan yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/9-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "16",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "13",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "12",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "27",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "10",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Pada matriks ini bilangan ketiga pada setiap baris adalah jumlah dua bilangan sebelumnya. Baris ketiga: 3 dan 9, sehingga bilangan yang hilang adalah 12."
+    },
+    {
+      "number": 10,
+      "category": "TIU",
+      "label": "TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan banyak bintang pada matriks gambar berikut. Banyak bintang yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/10-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "6",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "2",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "3",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "4",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "5",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Pada setiap baris, banyak bintang di kolom ketiga sama dengan jumlah bintang di dua kolom sebelumnya. Baris ketiga: 2 dan 2 bintang, sehingga kolom ketiga berisi 4 bintang."
+    },
+    {
+      "number": 11,
+      "category": "TIU",
+      "label": "TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/11-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/11-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/11-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/11-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/11-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/11-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: B. Pada setiap baris, banyak garis di kolom ketiga sama dengan jumlah garis di dua kolom sebelumnya. Baris ketiga: 1 + 1 = 2 garis."
+    },
+    {
+      "number": 12,
+      "category": "TIU",
+      "label": "TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks bilangan pada gambar. Bilangan yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/12-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "63",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "16",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "11",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "13",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "15",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Pada matriks ini setiap baris membentuk deret dengan selisih tetap. Baris ketiga: 7 dan 9, sehingga bilangan yang hilang adalah 11."
+    },
+    {
+      "number": 13,
+      "category": "TIU",
+      "label": "TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/13-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/13-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/13-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/13-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/13-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/13-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: E. Pada setiap baris, banyak garis di kolom ketiga sama dengan jumlah garis di dua kolom sebelumnya. Baris ketiga: 3 + 3 = 6 garis."
+    },
+    {
+      "number": 14,
+      "category": "TIU",
+      "label": "TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/14-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/14-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/14-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/14-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/14-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/14-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: D. Pada setiap baris, banyak garis di kolom ketiga sama dengan jumlah garis di dua kolom sebelumnya. Baris ketiga: 1 + 4 = 5 garis."
+    },
+    {
+      "number": 15,
+      "category": "TIU",
+      "label": "TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/15-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/15-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/15-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/15-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/15-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-mudah/15-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: E. Pada setiap baris, banyak garis di kolom ketiga sama dengan jumlah garis di dua kolom sebelumnya. Baris ketiga: 1 + 3 = 4 garis."
+    }
+  ]
+}

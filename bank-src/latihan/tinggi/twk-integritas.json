@@ -1,0 +1,862 @@
+{
+  "set": {
+    "slug": "twk-integritas",
+    "title": "TWK · Integritas (Tinggi)",
+    "description": "Keselarasan pikiran, perkataan, dan tindakan berdasarkan kejujuran, tanggung jawab, dan keteguhan moral.",
+    "free_count": 5,
+    "sort_order": 6,
+    "level": "tinggi"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "dr. Ratih, kepala puskesmas di sebuah kabupaten, didatangi anggota DPRD yang meminta kerabatnya didahulukan dalam program operasi katarak gratis. Antrean disusun berdasarkan tingkat keparahan dan waktu pendaftaran. Anggota DPRD itu mengisyaratkan bahwa usulan anggaran puskesmas bisa dipersulit pada pembahasan berikutnya. dr. Ratih tetap memakai urutan yang berlaku dan menjelaskan alasannya secara terbuka kepada anggota DPRD tersebut.\n\nPasangan nilai antikorupsi yang PALING mendasari keputusan dr. Ratih adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "disiplin dan mandiri, karena ia bekerja tanpa bergantung pada DPRD",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "tanggung jawab dan peduli, karena ia menjaga mutu layanan operasi gratis",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "jujur dan kerja keras, karena ia tetap melayani semua pasien tanpa lelah",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "adil dan berani, karena ia menolak perlakuan istimewa meski ditekan",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "peduli dan sederhana, karena ia mengutamakan pasien yang tidak mampu",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Inti kasus adalah tekanan untuk memberi perlakuan istimewa. Menolak mendahulukan kerabat dan tetap memakai urutan medis mencerminkan nilai adil, sedangkan bertahan di bawah ancaman terhadap anggaran mencerminkan nilai berani. Peduli, sederhana, mandiri, kerja keras, dan tanggung jawab mungkin juga tampak, tetapi tidak menjelaskan alasan utama keputusannya."
+    },
+    {
+      "number": 2,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Pak Bram, kepala bagian umum yang berwenang menandatangani berita acara serah terima pekerjaan, sedang membangun rumah. Direktur perusahaan rekanan yang sedang mengerjakan renovasi gedung kantornya menawarkan pinjaman Rp150 juta tanpa bunga dengan tenor lima tahun, lengkap dengan perjanjian tertulis. Pak Bram berpendapat pinjaman itu bukan hadiah karena uangnya akan dikembalikan utuh.\n\nAnalisis yang paling tepat berdasarkan ketentuan gratifikasi dalam UU Pemberantasan Tindak Pidana Korupsi adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "bukan gratifikasi karena ada perjanjian tertulis dan dikembalikan utuh",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "pinjaman tanpa bunga dari rekanan termasuk gratifikasi terkait jabatan",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "tergolong suap hanya jika nilainya melebihi nilai kontrak renovasi",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "bukan gratifikasi selama tenor dan jumlah cicilan tercatat jelas",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "baru menjadi gratifikasi bila Pak Bram gagal melunasi tepat waktu",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Penjelasan Pasal 12B UU Pemberantasan Tindak Pidana Korupsi mengartikan gratifikasi secara luas, antara lain uang, barang, rabat, komisi, pinjaman tanpa bunga, tiket perjalanan, dan fasilitas lainnya. Manfaatnya terletak pada bunga yang tidak dibayar, dan pemberinya adalah rekanan yang pekerjaannya bergantung pada tanda tangan Pak Bram. Perjanjian tertulis, pelunasan, atau pencatatan cicilan tidak mengubah sifat pemberian itu."
+    },
+    {
+      "number": 3,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Saat arisan keluarga, istri seorang pemeriksa pajak menerima tas bermerek dari pemilik perusahaan yang sedang diperiksa suaminya. Pemberi menyebut tas itu hadiah ulang tahun untuk sang istri, bukan untuk suaminya. Pemeriksa pajak itu berdalih ia tidak menerima apa pun karena hadiah diberikan kepada istrinya yang bukan pegawai negeri, dalam acara di luar kantor.\n\nPenilaian yang paling tepat terhadap dalih pemeriksa pajak tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "tepat, karena diberikan dalam acara sosial di luar lingkungan kantor",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "tepat, asalkan tas itu tidak dicatat sebagai harta dalam LHKPN suami",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "keliru hanya jika tas itu kelak dipakai dalam acara kedinasan suami",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "tepat, karena penerimanya istri yang tidak berstatus pegawai negeri",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "keliru, karena pemberian itu tetap berkaitan dengan jabatan suaminya",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Gratifikasi dinilai dari hubungannya dengan jabatan, bukan dari nama penerima atau tempat pemberian. Pemberian kepada anggota keluarga dari pihak yang sedang diperiksa pegawai itu tetap terkait jabatannya, sehingga harus ditolak atau dilaporkan kepada KPK paling lambat 30 hari kerja. Status istri, lokasi arisan, cara pemakaian, dan pencatatan di LHKPN tidak menghapus keterkaitan itu."
+    },
+    {
+      "number": 4,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Dr. Sinta adalah kepala bidang pemeriksaan di balai pengawas obat yang rutin memeriksa pabrik farmasi di wilayahnya. Salah satu perusahaan yang pabriknya akan ia periksa bulan depan mengundangnya menjadi narasumber berbayar dalam pelatihan internal tentang cara produksi obat yang baik. Honor yang ditawarkan sesuai standar pasar, dan materinya bersifat umum. Atasannya belum mengetahui undangan itu.\n\nLangkah yang paling tepat bagi Dr. Sinta adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menerima asalkan honor yang diterima dilaporkan dalam SPT tahunan pribadinya",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "mengungkapkan undangan kepada atasan agar potensi benturannya dinilai dulu",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "menolak lalu melaporkan perusahaan itu karena dianggap berupaya menyuapnya",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "menerima karena materinya bersifat umum dan bermanfaat bagi mutu produksi obat",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "menerima tanpa honor agar keterlibatannya tidak lagi tergolong gratifikasi",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Hubungan sebagai narasumber berbayar bagi pihak yang akan diperiksa menimbulkan potensi benturan kepentingan. Langkah pertama yang tepat adalah mengungkapkannya kepada atasan agar dinilai dan diputuskan sesuai ketentuan. Menerima karena materinya umum atau karena honornya dilaporkan dalam SPT mengabaikan konflik itu. Menerima tanpa honor tetap menimbulkan kedekatan dengan pihak yang diperiksa, sedangkan menuduh suap tanpa dasar berlebihan."
+    },
+    {
+      "number": 5,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Menjelang ujian CAT seleksi CPNS, Raka ditawari \"paket kelulusan\" oleh seseorang yang mengaku dapat mengatur hasil ujian. Pembayaran baru dilakukan setelah pengumuman, dan hanya jika Raka dinyatakan lulus. Teman-temannya menganggap tawaran itu tidak berisiko karena Raka tidak rugi apa pun jika gagal.\n\nSikap dan alasan yang paling tepat bagi Raka adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menolak, karena kelulusan yang diatur merusak seleksi berbasis merit",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "menolak, karena nilai CAT tampil langsung sehingga tawaran itu pasti penipuan",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "menerima, asalkan Raka tetap belajar sungguh-sungguh menghadapi ujian",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "menerima, karena pembayaran baru dilakukan jika Raka benar-benar lulus",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "menolak, tetapi merahasiakannya agar tidak terseret pemeriksaan panitia",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Yang menentukan adalah alasan integritasnya: seleksi ASN dibangun di atas sistem merit, sehingga upaya membeli kelulusan merusak keadilan bagi peserta lain, apa pun skema pembayarannya. Alasan bahwa tawaran itu pasti penipuan benar secara praktis, tetapi menjadikan penolakan sekadar soal untung rugi. Merahasiakan tawaran membiarkan praktik itu menjerat peserta lain, padahal sebaiknya dilaporkan kepada panitia."
+    },
+    {
+      "number": 6,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Hasil analisis LHKPN menunjukkan kekayaan seorang pejabat administrator naik sekitar Rp4 miliar dalam dua tahun, padahal penghasilan resminya sekitar Rp300 juta per tahun. Saat diklarifikasi, ia menyatakan tambahan harta itu berasal dari \"hibah keluarga\", tetapi tidak dapat menunjukkan dokumen pendukung. Ia juga menegaskan bahwa LHKPN-nya selalu diserahkan tepat waktu.\n\nPernyataan berikut yang TIDAK tepat terkait kasus tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "LHKPN yang diserahkan tepat waktu membebaskan pejabat dari klarifikasi hartanya",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "penjelasan asal-usul harta semestinya didukung dokumen yang dapat diverifikasi",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "kenaikan harta yang jauh melampaui penghasilan perlu dijelaskan asal-usulnya",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "LHKPN dapat menjadi bahan awal menelusuri ketidakwajaran harta pejabat",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "kewajiban melaporkan harta bertujuan mencegah dan mendeteksi korupsi sejak dini",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. LHKPN adalah instrumen transparansi untuk mencegah dan mendeteksi korupsi. Ketepatan waktu penyerahan hanya memenuhi kewajiban administratif dan tidak membebaskan pejabat dari klarifikasi bila kekayaannya tidak wajar dibandingkan penghasilannya. Pernyataan lain benar: LHKPN dapat menjadi bahan awal penelusuran, dan penjelasan asal-usul harta perlu didukung dokumen yang dapat diverifikasi."
+    },
+    {
+      "number": 7,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Nadia, staf keuangan sebuah rumah sakit daerah, menemukan kuitansi pembelian obat yang tidak pernah diterima gudang. Ia ragu melapor melalui saluran pengaduan internal karena pejabat yang diduga terlibat duduk dalam tim pengelola saluran itu. Seorang rekan menyarankan agar bukti tersebut langsung diunggah ke media sosial supaya viral dan segera ditindak.\n\nLangkah yang paling tepat bagi Nadia adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "melapor ke pengawas berwenang di luar rumah sakit, misalnya inspektorat",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "menyimpan bukti sampai pejabat tersebut dimutasi agar laporannya lebih aman",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "tetap melapor ke saluran internal karena prosedur rumah sakit mewajibkannya",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "mengonfrontasi pejabat itu secara langsung agar ia mengembalikan kerugiannya",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "mengunggah bukti ke media sosial agar muncul tekanan publik untuk menindak",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Ketika saluran internal tidak independen, pelapor dapat memakai saluran resmi lain yang berwenang, misalnya aparat pengawas internal pemerintah daerah atau KPK, dengan menyertakan bukti. Saluran internal yang melibatkan terlapor berisiko membocorkan identitas pelapor. Mengunggah ke media sosial dapat merusak pembuktian dan menimbulkan risiko hukum, menunda membuka peluang penghilangan bukti, dan konfrontasi langsung bukan mekanisme penindakan."
+    },
+    {
+      "number": 8,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Dalam seleksi terbuka jabatan pimpinan tinggi pratama di sebuah kabupaten, ipar bupati masuk tiga besar setelah memperoleh nilai wawancara jauh di atas peserta lain, lalu dipilih bupati. Belakangan terungkap dua anggota panitia seleksi menerima arahan lisan dari bupati sebelum wawancara. Panitia berdalih seluruh tahapan seleksi terbuka telah dijalankan sesuai jadwal dan diumumkan secara resmi.\n\nAnalisis yang paling tepat terhadap kasus tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "nepotisme dapat dihindari cukup dengan mengumumkan hubungan keluarga itu",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "tahapan yang lengkap tidak menghapus nepotisme jika penilaiannya diarahkan",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "tidak ada nepotisme karena seleksi terbuka telah dijalankan sesuai tahapan",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "tidak ada nepotisme karena bupati berwenang memilih satu dari tiga besar",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "nepotisme terjadi hanya bila ipar bupati tidak memenuhi syarat administrasi",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Sistem merit menuntut penilaian berdasarkan kualifikasi, kompetensi, dan kinerja. Arahan bupati kepada panitia membuat penilaian tidak objektif dan menguntungkan kerabatnya, sehingga terjadi nepotisme walaupun tahapan formal telah dilalui. Kewenangan memilih dari tiga besar hanya sah jika penilaian sebelumnya bersih, dan pengumuman hubungan keluarga tidak memperbaiki penilaian yang telah diarahkan."
+    },
+    {
+      "number": 9,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Saat menyusun laporan triwulan ke dinas provinsi, staf gudang farmasi sebuah dinas kesehatan menemukan selisih stok vaksin yang belum dapat dijelaskan. Kepala bidang meminta selisih itu tidak dicantumkan dengan alasan staf harus \"loyal menjaga nama baik instansi\", dan berjanji akan menelusurinya sendiri tanpa batas waktu yang jelas.\n\nPemahaman yang paling tepat mengenai nilai dasar ASN dalam situasi tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "loyal dan akuntabel sama-sama terpenuhi jika temuan dilaporkan tahun berikutnya",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "loyal tertuju pada negara dan aturan, sehingga tak membenarkan menutupi temuan",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "akuntabel cukup dipenuhi dengan mencatat temuan itu dalam arsip internal bidang",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "loyal kepada pimpinan didahulukan, sedangkan temuan diselesaikan di internal",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "harmonis menuntut staf menghindari konflik dengan atasan dalam urusan laporan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Nilai Loyal berarti setia kepada Pancasila, UUD 1945, NKRI, dan pemerintahan yang sah, termasuk menjaga nama baik instansi dengan cara yang benar, bukan dengan menutupi masalah. Nilai Akuntabel menuntut laporan yang jujur dan cermat. Mencatat temuan hanya di arsip internal atau menundanya sampai tahun berikutnya tetap membuat laporan tidak benar, dan keharmonisan tidak boleh dibayar dengan ketidakjujuran."
+    },
+    {
+      "number": 10,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Seorang kepala kantor mengetahui bahwa salah satu bawahannya terbukti melakukan pelanggaran disiplin yang ancamannya hukuman disiplin sedang. Karena bawahan itu dikenal berprestasi dan ia ingin menjaga suasana kerja, kepala kantor yang berwenang menghukum memutuskan tidak menjatuhkan hukuman apa pun dan hanya memberi nasihat secara pribadi.\n\nAnalisis yang paling tepat berdasarkan PP Nomor 94 Tahun 2021 tentang Disiplin PNS adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "kepala kantor berwenang mengganti hukuman dengan pembinaan karena bawahan berprestasi",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "kepala kantor cukup mencatat pelanggaran itu dalam penilaian kinerja tahunan",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "kepala kantor wajib menyerahkan perkara itu ke pengadilan tata usaha negara",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "kepala kantor dapat dijatuhi hukuman disiplin yang sama dengan bawahannya",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "kepala kantor tidak salah karena penjatuhan hukuman bersifat pilihan bagi atasan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. PP 94/2021 mewajibkan pejabat yang berwenang menghukum menjatuhkan hukuman disiplin kepada PNS yang terbukti melanggar. Pejabat yang tidak menjatuhkan hukuman disiplin dapat dijatuhi hukuman disiplin yang sama dengan yang seharusnya dijatuhkan kepada bawahannya. Prestasi bukan alasan menghapus hukuman, catatan kinerja tidak menggantikan hukuman, dan perkara disiplin bukan kewenangan PTUN pada tahap ini."
+    },
+    {
+      "number": 11,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Pejabat pembuat komitmen sebuah rumah sakit daerah menyusun spesifikasi teknis alat CT scan setelah beberapa kali bertemu distributor satu merek. Spesifikasi itu memuat dimensi, kode komponen, dan fitur yang hanya dimiliki merek tersebut, sehingga penyedia merek lain tidak dapat menawar. Ia beralasan rumah sakit membutuhkan alat terbaik, dan para dokter spesialis menyukai merek itu.\n\nAnalisis yang paling tepat terhadap penyusunan spesifikasi tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "spesifikasi itu sah asalkan harga merek tersebut di bawah harga perkiraan sendiri",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "spesifikasi itu bermasalah hanya jika distributor memberi imbalan kepada PPK",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "spesifikasi yang mengarah ke satu merek membatasi persaingan secara tidak sah",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "spesifikasi itu sah karena PPK berwenang menentukan kebutuhan teknis alat",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "spesifikasi itu dapat dipertahankan apabila dokter spesialis menyetujui mereknya",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Ketentuan pengadaan barang/jasa pemerintah melarang spesifikasi teknis yang mengarah pada merek atau produk tertentu, karena hal itu mematikan persaingan sehat. Pertemuan berulang dengan distributor juga menandakan benturan kepentingan. Kewenangan PPK menyusun spesifikasi harus dipakai berdasarkan kebutuhan fungsi, bukan merek. Harga yang wajar atau preferensi dokter tidak menghapus pelanggaran, dan pelanggaran tidak bergantung pada adanya imbalan."
+    },
+    {
+      "number": 12,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Pak Yusuf menempati rumah dinas milik pemerintah provinsi. Karena anaknya kuliah di luar kota, ia menyewakan paviliun rumah dinas itu kepada dua mahasiswa dan memakai seluruh uang sewanya untuk mengecat dan memperbaiki atap rumah tersebut. Ia merasa tindakannya justru menguntungkan negara karena rumah dinas menjadi terawat tanpa membebani anggaran.\n\nPenilaian yang paling tepat terhadap tindakan Pak Yusuf adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "dibenarkan karena penghuni rumah dinas berhak mengatur pemanfaatan ruangnya",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "dibenarkan asalkan mahasiswa penyewa berasal dari keluarga kurang mampu",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "tetap melanggar karena BMN disewakan tanpa mekanisme dan izin yang sah",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "melanggar hanya jika uang sewa melebihi biaya perawatan rumah dinas itu",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "dibenarkan karena uang sewa dipakai untuk merawat rumah milik negara itu",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Penyewaan barang milik negara atau daerah hanya dapat dilakukan melalui mekanisme pemanfaatan yang sah oleh pejabat yang berwenang, dan hasilnya masuk ke kas negara atau daerah. Penghuni rumah dinas hanya berhak menempati, bukan menyewakan. Niat merawat rumah, besar kecilnya uang sewa, atau kondisi ekonomi penyewa tidak mengubah fakta bahwa aset negara dimanfaatkan tanpa kewenangan."
+    },
+    {
+      "number": 13,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Andre, pegawai yang sedang menjalani tugas belajar magister atas biaya instansi, membayar jasa joki untuk menuliskan bab pembahasan tesisnya. Ia mengolah data penelitian sendiri, tetapi seluruh analisis dan argumen dalam bab itu ditulis orang lain atas namanya. Ijazah magister tersebut nantinya akan dipakai untuk pengembangan kariernya di instansi.\n\nPernyataan yang PALING tepat mengenai perbuatan Andre adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "baru melanggar jika tesisnya terdeteksi oleh alat pemeriksa kemiripan teks",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "hanya menjadi urusan kampus sehingga tidak terkait dengan integritas ASN",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "dapat ditoleransi karena data penelitian tetap diolah sendiri oleh Andre",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "dapat dibenarkan apabila beban kerja kantor menyita waktu menulis tesisnya",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "ketidakjujuran akademik yang juga mencederai integritasnya sebagai ASN",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Menyerahkan penulisan analisis kepada orang lain lalu mengakuinya sebagai karya sendiri adalah ketidakjujuran akademik. Karena tugas belajar dibiayai instansi dan ijazahnya dipakai untuk karier, perbuatan itu juga merugikan instansi dan melanggar integritas ASN. Mengolah data sendiri tidak menutupi bagian yang dijokikan, pelanggaran tidak bergantung pada alat deteksi, dan beban kerja bukan pembenaran."
+    },
+    {
+      "number": 14,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Insentif fiskal sebuah daerah dihitung antara lain dari penurunan angka stunting. Menjelang pengumpulan data, dinas kesehatan meminta kader posyandu mendahulukan pengukuran ulang balita yang sebelumnya berstatus normal, sedangkan pengukuran balita berisiko ditunda sampai setelah batas pelaporan. Semua angka yang dicatat memang sesuai hasil penimbangan di lapangan.\n\nAnalisis yang paling tepat terhadap kebijakan tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "kebijakan itu sekadar kekeliruan metode yang cukup diperbaiki tahun depan",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "kebijakan itu sah selama balita berisiko tetap diukur sebelum akhir tahun",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "kebijakan itu sah karena tidak ada angka yang ditulis berbeda dari hasil ukur",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "pemilihan sasaran yang disengaja tetap merupakan manipulasi data kinerja",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "manipulasi hanya terjadi bila kader mengubah angka berat badan balita",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Manipulasi data tidak hanya berupa mengubah angka. Memilih sasaran pengukuran secara sengaja agar hasilnya tampak membaik juga menyesatkan, karena gambaran yang dilaporkan tidak mencerminkan kondisi sebenarnya dan dipakai untuk memperoleh insentif. Karena kebijakan itu disengaja, ia bukan sekadar kekeliruan metode, dan pengukuran yang menyusul setelah batas pelaporan tidak memperbaiki laporan yang sudah menyesatkan."
+    },
+    {
+      "number": 15,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Komite sebuah SMP negeri menetapkan \"sumbangan pembangunan\" sebesar Rp750 ribu per siswa yang wajib dilunasi sebelum rapor dibagikan. Nama siswa yang belum melunasi ditempel di papan pengumuman sekolah. Ketua komite menegaskan bahwa besaran itu sudah disepakati dalam rapat orang tua dan seluruh penggunaannya akan dilaporkan secara terbuka.\n\nAnalisis yang paling tepat terhadap kebijakan komite tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "tergolong pungutan hanya bagi orang tua yang tidak hadir dalam rapat komite",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "tetap sumbangan asalkan laporan penggunaannya diumumkan kepada orang tua",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "tetap sumbangan karena besarannya telah disepakati dalam rapat orang tua siswa",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "tetap sumbangan karena uangnya dipakai untuk membangun fasilitas sekolah",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "tergolong pungutan karena jumlah dan tenggatnya ditetapkan secara wajib",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Sumbangan bersifat sukarela dan tidak ditentukan jumlah maupun jangka waktunya. Bila jumlah dan tenggat ditetapkan, pembayarannya dikaitkan dengan layanan seperti pembagian rapor, dan siswa yang belum membayar diumumkan, sifatnya sudah menjadi pungutan yang memaksa. Komite sekolah tidak boleh melakukan pungutan. Kesepakatan rapat, tujuan pembangunan, atau laporan terbuka tidak mengubah sifat memaksa tersebut."
+    },
+    {
+      "number": 16,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Dalam diskusi kantor, seorang pegawai berpendapat: \"Memberi uang terima kasih kepada petugas adalah bentuk sopan santun yang sudah menjadi kebiasaan masyarakat kita. Selama layanan sudah selesai dan nilainya kecil, pemberian itu justru mempererat hubungan pemerintah dengan warga dan tidak merugikan siapa pun.\"\n\nKelemahan paling mendasar dari argumen tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "mengabaikan bahwa kebiasaan itu memicu harapan imbalan dan layanan timpang",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "tidak membedakan kemampuan ekonomi warga yang mampu dan kurang mampu",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "tidak menyertakan data survei kepuasan masyarakat terhadap layanan instansi",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "tidak menjelaskan apakah uang itu dibagi kepada seluruh petugas di unit kerja",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "tidak menyebutkan batas nilai uang terima kasih yang dapat dianggap wajar",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Argumen itu memandang pemberian hanya sebagai peristiwa tunggal yang tidak merugikan. Padahal kebiasaan memberi imbalan membuat petugas berharap menerimanya lagi, warga yang tidak memberi berisiko dilayani berbeda, dan pelayanan yang seharusnya sama bagi semua menjadi tidak setara. Batas nilai, pembagian uang, kemampuan warga, atau data survei bukan kelemahan inti, karena tidak menyentuh dampak terhadap keadilan layanan."
+    },
+    {
+      "number": 17,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Dua bulan sebelum pilkada, seorang camat yang juga kerabat bupati petahana menjadwalkan penyaluran bantuan pangan bersamaan dengan kunjungan petahana ke desa-desa. Karung bantuan ditempeli stiker bergambar wajah petahana. Camat berdalih bantuan itu program resmi pemerintah daerah, anggarannya sah, dan penerimanya sesuai data yang berlaku.\n\nAnalisis yang paling tepat terhadap tindakan camat tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "program resmi tetap disalahgunakan bila penyalurannya menguntungkan calon",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "melanggar hanya jika penerima bantuan diminta berjanji memilih petahana",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "tidak melanggar karena petahana masih menjabat dan berhak meninjau programnya",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "melanggar semata-mata karena camat itu memiliki hubungan kerabat dengan petahana",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "tidak melanggar karena bantuan berasal dari anggaran resmi dan tepat sasaran",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Netralitas ASN dilanggar ketika kewenangan dan program pemerintah diatur sedemikian rupa sehingga menguntungkan calon tertentu, misalnya lewat jadwal penyaluran dan stiker bergambar petahana. Sahnya anggaran dan ketepatan sasaran tidak menghapus penyalahgunaan itu. Pelanggaran tidak menunggu adanya janji memilih, dan hubungan kerabat hanya memperburuk keadaan, bukan inti pelanggarannya."
+    },
+    {
+      "number": 18,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Sebuah kantor pelayanan mengejar predikat Wilayah Birokrasi Bersih dan Melayani (WBBM). Kantor itu merenovasi ruang tunggu, membuat video profil, dan menyiapkan seluruh dokumen bukti dukung dengan rapi. Namun, survei terhadap pengguna layanan menunjukkan warga masih mengeluhkan keberadaan calo dan permintaan biaya tidak resmi di loket tertentu.\n\nEvaluasi yang paling tepat terhadap upaya kantor tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "kantor sebaiknya menunda survei sampai dokumen bukti dukung diperbarui",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "kantor cukup menambah renovasi fisik agar persepsi pengguna ikut membaik",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "predikat menuntut perubahan yang dirasakan warga, bukan hanya dokumen lengkap",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "kantor layak meraih predikat karena seluruh bukti dukung telah tersusun lengkap",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "keluhan warga dapat dikesampingkan karena renovasi menunjukkan kesungguhan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Penilaian zona integritas tidak berhenti pada kelengkapan dokumen. Hasil survei persepsi antikorupsi dan kualitas pelayanan dari pengguna layanan menjadi ukuran apakah perubahan benar-benar dirasakan. Keluhan tentang calo dan biaya tidak resmi menunjukkan perubahan belum nyata. Menambah renovasi atau menunda survei hanya memperbaiki tampilan, bukan akar masalahnya."
+    },
+    {
+      "number": 19,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Dalam sebuah perkara korupsi, seorang terdakwa yang ditetapkan sebagai justice collaborator mendapat tuntutan pidana yang jauh lebih ringan daripada terdakwa lain. Sebagian warganet memprotes dan menilai keringanan itu sama saja dengan \"mengampuni koruptor\". Penegak hukum menjelaskan bahwa keterangannya membuat penyidik dapat menjerat pejabat yang menjadi otak perkara.\n\nPernyataan yang paling tepat mengenai dasar pemberian keringanan tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "keringanan diberikan kepada setiap terdakwa yang mengaku bersalah di sidang",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "keringanan itu menggantikan pidana sehingga ia bebas dari hukuman penjara",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "perannya sebagai pelaku utama membuat kerja samanya paling bernilai",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "ia telah mengembalikan seluruh kerugian negara sebelum persidangan dimulai",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "keterangannya membantu membongkar pelaku yang lebih besar dalam perkara itu",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Justice collaborator adalah saksi pelaku, bukan pelaku utama, yang bekerja sama dengan penegak hukum dan memberikan keterangan signifikan untuk membongkar perkara serta pelaku yang lebih besar. Penghargaannya berupa keringanan, bukan pembebasan dari pidana. Pengakuan bersalah saja atau pengembalian kerugian negara belum memenuhi syarat itu, dan pelaku utama justru tidak dapat menjadi justice collaborator."
+    },
+    {
+      "number": 20,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Seorang warga mengajukan permohonan tertulis kepada PPID sebuah dinas untuk memperoleh rincian realisasi anggaran pemeliharaan jalan. Setelah 20 hari kerja, PPID tidak memberikan jawaban apa pun, padahal UU Nomor 14 Tahun 2008 mengatur batas waktu pemberitahuan tertulis paling lambat 10 hari kerja dan dapat diperpanjang paling lama 7 hari kerja.\n\nLangkah hukum yang paling tepat ditempuh warga tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "langsung menggugat dinas itu ke PTUN karena PPID telah melewati batas waktu",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "mengajukan keberatan kepada atasan PPID, lalu sengketa ke Komisi Informasi",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "melaporkan PPID ke KPK karena dianggap menyembunyikan informasi anggaran",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "menunggu jawaban PPID karena undang-undang tidak menetapkan sanksi keterlambatan",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "mengajukan sengketa ke Komisi Informasi tanpa perlu menempuh tahap keberatan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. UU Keterbukaan Informasi Publik mengatur bahwa pemohon dapat mengajukan keberatan kepada atasan PPID, antara lain bila permintaannya tidak ditanggapi. Jika tanggapan atas keberatan tidak memuaskan, pemohon dapat mengajukan sengketa informasi ke Komisi Informasi. Keberatan adalah tahap yang harus ditempuh lebih dahulu, sehingga langsung ke Komisi Informasi, PTUN, atau KPK tidak tepat, sedangkan menunggu tanpa batas merugikan hak pemohon."
+    },
+    {
+      "number": 21,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Seorang petugas pendaftaran puskesmas merekam warga yang marah di loket karena antrean panjang, lalu mengunggah videonya ke media sosial dengan keterangan \"edukasi agar warga sabar\". Dalam video itu terlihat wajah dan nama warga tersebut, serta layar komputer yang menampilkan diagnosis penyakitnya. Video itu cepat viral dan banyak dikomentari.\n\nAnalisis yang paling tepat terhadap tindakan petugas tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "bermasalah hanya jika warga yang direkam kemudian menyatakan keberatan",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "dibenarkan karena tujuannya mengedukasi warga lain agar tertib mengantre",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "melanggar etika ASN dan pelindungan data pribadi, termasuk data kesehatan",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "dibenarkan karena kejadian berlangsung di ruang publik yang dapat dilihat siapa pun",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "cukup diperbaiki dengan menambahkan permintaan maaf pada keterangan video",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Data kesehatan termasuk data pribadi yang bersifat spesifik menurut UU Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi, sehingga menyebarkannya tanpa dasar yang sah adalah pelanggaran. Mempermalukan warga di media sosial juga bertentangan dengan etika pelayanan ASN. Tujuan edukasi atau lokasi kejadian di ruang publik tidak membenarkan penyebaran itu, dan pelanggaran tidak menunggu keberatan warga."
+    },
+    {
+      "number": 22,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Konvensi PBB Antikorupsi (UNCAC), yang diratifikasi Indonesia melalui UU Nomor 7 Tahun 2006, mengenal perbuatan perdagangan pengaruh (trading in influence). Perbuatan ini berbeda dengan suap biasa karena pihak yang menerima keuntungan tidak harus memegang kewenangan atas keputusan yang diincar oleh pemberi.\n\nDi antara situasi berikut, yang paling tepat menggambarkan perdagangan pengaruh adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "pejabat memaksa rekanan membayar uang agar tagihannya segera dicairkan",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "pejabat mengangkat anaknya sebagai staf tanpa melalui proses seleksi terbuka",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "mantan pejabat dibayar untuk memengaruhi koleganya yang masih menjabat",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "pejabat menerima hadiah dari pemohon yang izinnya sedang ia proses sendiri",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "pejabat dan rekanan bersepakat menaikkan harga dalam kontrak pengadaan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Perdagangan pengaruh terjadi ketika seseorang menerima keuntungan sebagai imbalan atas penggunaan pengaruhnya terhadap pejabat lain yang berwenang. Mantan pejabat yang \"menjual\" kedekatannya dengan kolega yang masih menjabat memenuhi pola itu. Hadiah kepada pejabat yang memproses izin sendiri adalah gratifikasi atau suap, mengangkat anak adalah nepotisme, memaksa rekanan adalah pemerasan, dan kesepakatan menaikkan harga adalah kolusi."
+    },
+    {
+      "number": 23,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Sebuah pemerintah kota menerapkan presensi daring berbasis lokasi, dan tunjangan kinerja dihitung antara lain dari data presensi itu. Inspektorat menemukan beberapa pegawai memakai aplikasi lokasi palsu agar tercatat hadir di kantor, padahal mereka berada di rumah atau mengurus usaha pribadi. Sebagian pegawai berdalih pekerjaan mereka tetap selesai tepat waktu.\n\nAnalisis yang paling tepat terhadap perbuatan para pegawai tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "dapat dibenarkan apabila atasan langsung mengetahui dan menyetujuinya",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "menjadi tanggung jawab pengelola aplikasi yang gagal mencegah pemalsuan",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "sah karena kinerja ASN diukur dari hasil kerja, bukan dari kehadiran fisik",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "manipulasi kehadiran yang membuat tunjangan kinerja dibayarkan tanpa hak",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "hanya pelanggaran teknis karena aplikasi presensi tersebut mudah dibobol",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Memalsukan lokasi presensi adalah kecurangan yang sama dengan titip absen, yaitu korupsi waktu. Karena tunjangan kinerja dihitung dari data itu, pegawai juga menerima pembayaran yang bukan haknya. Hasil kerja yang selesai tidak membenarkan pemalsuan selama aturan mewajibkan kehadiran, kelemahan aplikasi tidak memindahkan tanggung jawab pelaku, dan persetujuan atasan justru menambah pihak yang melanggar."
+    },
+    {
+      "number": 24,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Inspektorat menemukan kasus berulang pencairan uang persediaan tanpa bukti yang lengkap di beberapa satuan kerja. Dalam semua kasus, bendahara memegang sendiri fungsi pencatatan, penyimpanan uang tunai, dan pembuatan laporan. Pimpinan ingin memilih satu kebijakan yang paling langsung menekan unsur kesempatan dalam teori segitiga kecurangan (fraud triangle).\n\nKebijakan yang paling tepat dipilih adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "memberi penghargaan kepada satuan kerja dengan serapan anggaran tertinggi",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "mewajibkan seluruh pegawai menandatangani pakta integritas setiap tahun",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "menaikkan tunjangan bendahara agar tekanan keuangan pribadinya berkurang",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "mengadakan ceramah moral rutin agar pegawai tidak membenarkan kecurangan",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "memisahkan fungsi bendahara dan mewajibkan transaksi nontunai terekam",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Unsur kesempatan muncul dari lemahnya pengendalian, seperti satu orang yang memegang seluruh fungsi keuangan dan transaksi tunai yang sulit dilacak. Pemisahan fungsi dan transaksi nontunai yang terekam langsung menutup celah itu. Menaikkan tunjangan menyasar unsur tekanan, ceramah moral dan pakta integritas menyasar rasionalisasi, sedangkan penghargaan serapan anggaran tidak berkaitan dengan pengendalian."
+    },
+    {
+      "number": 25,
+      "category": "TWK",
+      "label": "TWK – Integritas",
+      "question": "Pemerintah kabupaten menyalurkan hibah Rp500 juta kepada sebuah yayasan yang baru berdiri tiga bulan. Alamat yayasan sama dengan rumah seorang anggota DPRD yang mengusulkan hibah tersebut, dan proposalnya disetujui tanpa verifikasi lapangan karena \"sudah masuk usulan resmi\". Anggota DPRD itu tidak tercatat sebagai pengurus yayasan.\n\nEvaluasi yang paling tepat terhadap penyaluran hibah tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "hibah itu sah asalkan yayasan menyerahkan laporan pertanggungjawaban tepat waktu",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "hibah itu sah karena diusulkan anggota DPRD melalui mekanisme usulan resmi",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "hibah cukup diaudit setelah dananya habis agar penyaluran tidak terhambat",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "hibah tanpa verifikasi kelayakan penerima berisiko fiktif dan sarat kepentingan",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "hibah bermasalah hanya jika anggota DPRD tersebut tercatat sebagai pengurus",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Pengelolaan hibah menuntut verifikasi kelayakan dan keberadaan penerima sebelum dana disalurkan. Yayasan yang baru berdiri, alamat yang sama dengan rumah pengusul, dan tiadanya verifikasi lapangan adalah tanda bahaya hibah fiktif atau hibah untuk kepentingan pribadi. Usulan resmi tidak menggantikan verifikasi, laporan belakangan tidak memperbaiki penyaluran yang keliru, dan konflik kepentingan tidak bergantung pada nama di susunan pengurus."
+    }
+  ]
+}

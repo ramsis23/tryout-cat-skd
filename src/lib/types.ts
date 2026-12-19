@@ -2,6 +2,16 @@
 
 export type Category = "TWK" | "TIU" | "TKP";
 
+/** Tingkat kesulitan paket tryout & set latihan. */
+export type Level = "mudah" | "menengah" | "tinggi";
+
+/** practice = jumlah soal per set latihan pada tingkat tersebut. */
+export const LEVELS: { id: Level; name: string; hint: string; practice: number }[] = [
+  { id: "mudah", name: "Mudah", hint: "Pemanasan: pola dasar & kisi-kisi", practice: 15 },
+  { id: "menengah", name: "Menengah", hint: "Setara rata-rata SKD sesungguhnya", practice: 20 },
+  { id: "tinggi", name: "Tinggi", hint: "HOTS: kasus panjang & banyak langkah", practice: 25 },
+];
+
 export interface User {
   id: string;
   full_name: string;
@@ -23,6 +33,8 @@ export interface PackageItem {
   description: string | null;
   duration_seconds: number;
   question_count: number;
+  number: number;
+  level: Level;
   /** Jumlah pengerjaan yang sudah selesai. */
   attempts: number;
   exam_in_progress: boolean;
@@ -201,6 +213,9 @@ export interface AnswerSnapshot {
 
 export interface PracticeSetView {
   slug: string;
+  /** Slug materi kisi-kisi (sama untuk ketiga tingkat). */
+  materi: string;
+  level: Level;
   category: Category;
   /** Verbal | Numerik | Figural (khusus TIU). */
   group: string;

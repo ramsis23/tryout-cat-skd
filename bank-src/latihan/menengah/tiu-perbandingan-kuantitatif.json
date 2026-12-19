@@ -1,0 +1,692 @@
+{
+  "set": {
+    "slug": "tiu-perbandingan-kuantitatif",
+    "title": "TIU Numerik · Perbandingan Kuantitatif (Menengah)",
+    "description": "Menarik kesimpulan dari dua atau tiga data kuantitatif.",
+    "free_count": 5,
+    "sort_order": 32,
+    "level": "menengah"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TIU",
+      "label": "TIU – Numerik Perbandingan Kuantitatif",
+      "question": "$x^2 - 6x + 8 = 0$\n$y = 5$\n\nHubungan yang tepat antara $x$ dan $y$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$x > y$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$x < y$",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "$x = y$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$x = 2y$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Hubungan $x$ dan $y$ tidak dapat ditentukan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. $x^2 - 6x + 8 = 0 \\Rightarrow (x - 2)(x - 4) = 0$, jadi $x = 2$ atau $x = 4$. Kedua nilai lebih kecil dari $y = 5$, sehingga $x < y$."
+    },
+    {
+      "number": 2,
+      "category": "TIU",
+      "label": "TIU – Numerik Perbandingan Kuantitatif",
+      "question": "$x$ = rata-rata dari 17, 22, 26, 29\n$y$ = rata-rata dari 10, 12, 13, 16, 17\n\nHubungan yang tepat antara $x$ dan $y$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$x > y$",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "$x < y$",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "$x = y$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$x = 2y$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Hubungan $x$ dan $y$ tidak dapat ditentukan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. $x = \\dfrac{94}{4} = 23{,}5$ dan $y = \\dfrac{68}{5} = 13{,}6$. Jadi $x > y$."
+    },
+    {
+      "number": 3,
+      "category": "TIU",
+      "label": "TIU – Numerik Perbandingan Kuantitatif",
+      "question": "$x$ = luas lingkaran berjari-jari 7 cm $\\left(\\pi = \\dfrac{22}{7}\\right)$\n$y$ = luas persegi dengan panjang sisi 11 cm\n\nHubungan yang tepat antara $x$ dan $y$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$x > y$",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "$x < y$",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "$x = y$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$x = 2y$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Hubungan $x$ dan $y$ tidak dapat ditentukan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. $x = \\dfrac{22}{7} \\times 7^2 = 154$ cm² dan $y = 11^2 = 121$ cm², sehingga $x > y$."
+    },
+    {
+      "number": 4,
+      "category": "TIU",
+      "label": "TIU – Numerik Perbandingan Kuantitatif",
+      "question": "$x$ adalah bilangan bulat yang memenuhi $4x + 3 > 23$ dan $4x - 5 \\le 19$\n$y = 6$\n\nHubungan yang tepat antara $x$ dan $y$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$x > y$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$x < y$",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "$x = y$",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "$x = 2y$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Hubungan $x$ dan $y$ tidak dapat ditentukan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. $4x + 3 > 23 \\Rightarrow x > 5$ dan $4x - 5 \\le 19 \\Rightarrow x \\le 6$, jadi $x \\in \\{6\\}$. Satu-satunya nilai $x = 6 = y$."
+    },
+    {
+      "number": 5,
+      "category": "TIU",
+      "label": "TIU – Numerik Perbandingan Kuantitatif",
+      "question": "$x = (0{,}3)^2$\n$y = \\sqrt{0{,}36}$\n\nHubungan yang tepat antara $x$ dan $y$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$x > y$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$x < y$",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "$x = y$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$x = 2y$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Hubungan $x$ dan $y$ tidak dapat ditentukan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. $x = 0{,}3 \\times 0{,}3 = 0{,}09$ dan $y = 0{,}6$ karena $(0{,}6)^2 = 0{,}36$. Jadi $x < y$."
+    },
+    {
+      "number": 6,
+      "category": "TIU",
+      "label": "TIU – Numerik Perbandingan Kuantitatif",
+      "question": "Diketahui:\n$P = 64\\%$ dari 60\n$Q = 2^{5}$\n$R = \\dfrac{1}{8}$ dari 248\n\nHubungan yang tepat antara P, Q, dan R adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$P < R < Q$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$Q < R < P$",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "$R < Q < P$",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "$R < P < Q$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "$P < Q < R$",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. $P = 64\\% \\times 60 = 38{,}4$, $Q = 2^{5} = 32$, $R = \\dfrac{1}{8} \\times 248 = 31$. Jadi R < Q < P."
+    },
+    {
+      "number": 7,
+      "category": "TIU",
+      "label": "TIU – Numerik Perbandingan Kuantitatif",
+      "question": "$3x + 3y = 18$\n$2x - 2y = 0$\n\nHubungan yang tepat antara $x$ dan $y$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$x > y$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$x < y$",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "$x = y$",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "$x = 2y$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Hubungan $x$ dan $y$ tidak dapat ditentukan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Selesaikan kedua persamaan (eliminasi/substitusi): $x = 3$ dan $y = 3$. Periksa: $3(3) + 3(3) = 18$ dan $2(3) - 2(3) = 0$. Jadi $x = y$."
+    },
+    {
+      "number": 8,
+      "category": "TIU",
+      "label": "TIU – Numerik Perbandingan Kuantitatif",
+      "question": "$x^2 - 5x + 6 = 0$\n$y = -1$\n\nHubungan yang tepat antara $x$ dan $y$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$x > y$",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "$x < y$",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "$x = y$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$x = 2y$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Hubungan $x$ dan $y$ tidak dapat ditentukan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. $x^2 - 5x + 6 = 0 \\Rightarrow (x - 2)(x - 3) = 0$, jadi $x = 2$ atau $x = 3$. Kedua nilai lebih besar dari $y = -1$, sehingga $x > y$."
+    },
+    {
+      "number": 9,
+      "category": "TIU",
+      "label": "TIU – Numerik Perbandingan Kuantitatif",
+      "question": "$x$ = rata-rata dari 15, 18, 22, 24\n$y$ = rata-rata dari 11, 16, 21, 26, 31\n\nHubungan yang tepat antara $x$ dan $y$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$x > y$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$x < y$",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "$x = y$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$x = 2y$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Hubungan $x$ dan $y$ tidak dapat ditentukan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. $x = \\dfrac{79}{4} = 19{,}75$ dan $y = \\dfrac{105}{5} = 21$. Jadi $x < y$."
+    },
+    {
+      "number": 10,
+      "category": "TIU",
+      "label": "TIU – Numerik Perbandingan Kuantitatif",
+      "question": "$x$ adalah bilangan bulat yang memenuhi $3x + 1 > 22$ dan $2x - 9 \\le 7$\n$y = 7$\n\nHubungan yang tepat antara $x$ dan $y$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$x > y$",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "$x < y$",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "$x = y$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$x = 2y$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Hubungan $x$ dan $y$ tidak dapat ditentukan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. $3x + 1 > 22 \\Rightarrow x > 7$ dan $2x - 9 \\le 7 \\Rightarrow x \\le 8$, jadi $x \\in \\{8\\}$. Semua nilai $x$ lebih besar dari $y = 7$, sehingga $x > y$."
+    },
+    {
+      "number": 11,
+      "category": "TIU",
+      "label": "TIU – Numerik Perbandingan Kuantitatif",
+      "question": "$x = (0{,}5)^2$\n$y = \\sqrt{0{,}36}$\n\nHubungan yang tepat antara $x$ dan $y$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$x > y$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$x < y$",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "$x = y$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$x = 2y$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Hubungan $x$ dan $y$ tidak dapat ditentukan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. $x = 0{,}5 \\times 0{,}5 = 0{,}25$ dan $y = 0{,}6$ karena $(0{,}6)^2 = 0{,}36$. Jadi $x < y$."
+    },
+    {
+      "number": 12,
+      "category": "TIU",
+      "label": "TIU – Numerik Perbandingan Kuantitatif",
+      "question": "Diketahui:\n$P = 3\\sqrt{361}$\n$Q = 0{,}2 \\times 265$\n$R = $ rata-rata dari 78, 106, dan 23\n\nHubungan yang tepat antara P, Q, dan R adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$R < P < Q$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$Q < P < R$",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "$P < R < Q$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$P < Q < R$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "$R < Q < P$",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. $P = 3 \\times 19 = 57$, $Q = 0{,}2 \\times 265 = 53$, $R = \\dfrac{78 + 106 + 23}{3} = 69$. Jadi Q < P < R."
+    },
+    {
+      "number": 13,
+      "category": "TIU",
+      "label": "TIU – Numerik Perbandingan Kuantitatif",
+      "question": "$4x + 3y = 49$\n$4x - 3y = 7$\n\nHubungan yang tepat antara $x$ dan $y$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$x > y$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$x < y$",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "$x = y$",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "$x = 2y$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Hubungan $x$ dan $y$ tidak dapat ditentukan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Selesaikan kedua persamaan (eliminasi/substitusi): $x = 7$ dan $y = 7$. Periksa: $4(7) + 3(7) = 49$ dan $4(7) - 3(7) = 7$. Jadi $x = y$."
+    },
+    {
+      "number": 14,
+      "category": "TIU",
+      "label": "TIU – Numerik Perbandingan Kuantitatif",
+      "question": "$x^2 - 12x + 35 = 0$\n$y = 7$\n\nHubungan yang tepat antara $x$ dan $y$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$x > y$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$x < y$",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "$x = y$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$x = 2y$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Hubungan $x$ dan $y$ tidak dapat ditentukan",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. $x^2 - 12x + 35 = 0 \\Rightarrow (x - 5)(x - 7) = 0$, jadi $x = 5$ atau $x = 7$. Untuk $y = 7$, salah satu nilai $x$ sama dengan $y$ dan nilai lainnya tidak, sehingga hubungannya tidak dapat ditentukan."
+    },
+    {
+      "number": 15,
+      "category": "TIU",
+      "label": "TIU – Numerik Perbandingan Kuantitatif",
+      "question": "$x$ = rata-rata dari 18, 20, 21, 24\n$y$ = rata-rata dari 7, 12, 15, 20, 24\n\nHubungan yang tepat antara $x$ dan $y$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$x > y$",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "$x < y$",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "$x = y$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$x = 2y$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Hubungan $x$ dan $y$ tidak dapat ditentukan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. $x = \\dfrac{83}{4} = 20{,}75$ dan $y = \\dfrac{78}{5} = 15{,}6$. Jadi $x > y$."
+    },
+    {
+      "number": 16,
+      "category": "TIU",
+      "label": "TIU – Numerik Perbandingan Kuantitatif",
+      "question": "$x$ = keliling lingkaran berjari-jari 21 cm $\\left(\\pi = \\dfrac{22}{7}\\right)$\n$y$ = keliling persegi dengan panjang sisi 32 cm\n\nHubungan yang tepat antara $x$ dan $y$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$x > y$",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "$x < y$",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "$x = y$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$x = 2y$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Hubungan $x$ dan $y$ tidak dapat ditentukan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. $x = 2 \\times \\dfrac{22}{7} \\times 21 = 132$ cm dan $y = 4 \\times 32 = 128$ cm, sehingga $x > y$."
+    },
+    {
+      "number": 17,
+      "category": "TIU",
+      "label": "TIU – Numerik Perbandingan Kuantitatif",
+      "question": "$x$ adalah bilangan bulat yang memenuhi $4x + 8 > 44$ dan $2x - 6 \\le 18$\n$y = 13$\n\nHubungan yang tepat antara $x$ dan $y$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$x > y$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$x < y$",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "$x = y$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$x = 2y$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Hubungan $x$ dan $y$ tidak dapat ditentukan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. $4x + 8 > 44 \\Rightarrow x > 9$ dan $2x - 6 \\le 18 \\Rightarrow x \\le 12$, jadi $x \\in \\{10, 11, 12\\}$. Semua nilai $x$ lebih kecil dari $y = 13$, sehingga $x < y$."
+    },
+    {
+      "number": 18,
+      "category": "TIU",
+      "label": "TIU – Numerik Perbandingan Kuantitatif",
+      "question": "$x = (0{,}3)^2$\n$y = \\sqrt{0{,}64}$\n\nHubungan yang tepat antara $x$ dan $y$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$x > y$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$x < y$",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "$x = y$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$x = 2y$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Hubungan $x$ dan $y$ tidak dapat ditentukan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. $x = 0{,}3 \\times 0{,}3 = 0{,}09$ dan $y = 0{,}8$ karena $(0{,}8)^2 = 0{,}64$. Jadi $x < y$."
+    },
+    {
+      "number": 19,
+      "category": "TIU",
+      "label": "TIU – Numerik Perbandingan Kuantitatif",
+      "question": "Diketahui:\n$P = 3\\sqrt{625}$\n$Q = $ rata-rata dari 109, 72, dan 41\n$R = 3^{4}$\n\nHubungan yang tepat antara P, Q, dan R adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$Q < P < R$",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "$P < R < Q$",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "$R < P < Q$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$P < Q < R$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "$Q < R < P$",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. $P = 3 \\times 25 = 75$, $Q = \\dfrac{109 + 72 + 41}{3} = 74$, $R = 3^{4} = 81$. Jadi Q < P < R."
+    },
+    {
+      "number": 20,
+      "category": "TIU",
+      "label": "TIU – Numerik Perbandingan Kuantitatif",
+      "question": "$3x + y = 26$\n$2x - y = 4$\n\nHubungan yang tepat antara $x$ dan $y$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$x > y$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$x < y$",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "$x = y$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$x = 2y$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Hubungan $x$ dan $y$ tidak dapat ditentukan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Selesaikan kedua persamaan (eliminasi/substitusi): $x = 6$ dan $y = 8$. Periksa: $3(6) + 1(8) = 26$ dan $2(6) - 1(8) = 4$. Jadi $x < y$."
+    }
+  ]
+}

@@ -1,0 +1,812 @@
+{
+  "set": {
+    "slug": "tiu-figural-matriks",
+    "title": "TIU Figural · Penalaran Matriks (Menengah)",
+    "description": "Memahami pola dari berbagai perspektif dalam susunan matriks gambar.",
+    "free_count": 5,
+    "sort_order": 44,
+    "level": "menengah"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TIU",
+      "label": "TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/1-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/1-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/1-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/1-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/1-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/1-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: B. Setiap baris dan setiap kolom memuat tepat satu segi lima, satu lingkaran, dan satu belah ketupat (semuanya putih). Bentuk yang belum ada pada baris dan kolom tanda tanya adalah segi lima."
+    },
+    {
+      "number": 2,
+      "category": "TIU",
+      "label": "TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/2-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/2-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/2-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/2-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/2-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/2-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: B. Banyak lingkaran hitam sama dengan nomor kolom, sedangkan banyak lingkaran putih sama dengan nomor baris. Sel tanda tanya berada di baris 2 kolom 3, sehingga berisi 3 lingkaran hitam dan 2 lingkaran putih."
+    },
+    {
+      "number": 3,
+      "category": "TIU",
+      "label": "TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/3-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/3-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/3-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/3-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/3-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/3-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: E. Pada setiap baris, banyak garis di kolom ketiga sama dengan selisih banyak garis kolom pertama dan kolom kedua. Baris ketiga: 8 − 3 = 5 garis."
+    },
+    {
+      "number": 4,
+      "category": "TIU",
+      "label": "TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/4-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/4-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/4-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/4-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/4-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/4-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: D. Pada setiap baris, gambar ketiga adalah gabungan kotak hitam gambar pertama dan gambar kedua (kotak hitam keduanya ditumpuk). Baris ketiga digabungkan dengan cara yang sama."
+    },
+    {
+      "number": 5,
+      "category": "TIU",
+      "label": "TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/5-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/5-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/5-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/5-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/5-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/5-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: B. Setiap baris dan setiap kolom memuat tepat satu lingkaran, satu belah ketupat, dan satu segi lima (semuanya putih). Bentuk yang belum ada pada baris dan kolom tanda tanya adalah segi lima."
+    },
+    {
+      "number": 6,
+      "category": "TIU",
+      "label": "TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/6-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/6-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/6-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/6-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/6-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/6-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: A. Pada setiap baris, banyak garis di kolom ketiga sama dengan selisih banyak garis kolom pertama dan kolom kedua. Baris ketiga: 10 − 5 = 5 garis."
+    },
+    {
+      "number": 7,
+      "category": "TIU",
+      "label": "TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/7-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/7-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/7-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/7-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/7-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/7-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: D. Pada setiap baris, gambar ketiga adalah gabungan kotak hitam gambar pertama dan gambar kedua (kotak hitam keduanya ditumpuk). Baris ketiga digabungkan dengan cara yang sama."
+    },
+    {
+      "number": 8,
+      "category": "TIU",
+      "label": "TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/8-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/8-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/8-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/8-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/8-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/8-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: E. Setiap baris dan setiap kolom memuat tepat satu lingkaran, satu segi enam, dan satu segi lima (semuanya hitam). Bentuk yang belum ada pada baris dan kolom tanda tanya adalah segi lima."
+    },
+    {
+      "number": 9,
+      "category": "TIU",
+      "label": "TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/9-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/9-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/9-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/9-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/9-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/9-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: E. Banyak lingkaran hitam sama dengan nomor kolom, sedangkan banyak lingkaran putih sama dengan nomor baris. Sel tanda tanya berada di baris 3 kolom 2, sehingga berisi 2 lingkaran hitam dan 3 lingkaran putih."
+    },
+    {
+      "number": 10,
+      "category": "TIU",
+      "label": "TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/10-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/10-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/10-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/10-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/10-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/10-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: A. Pada setiap baris, banyak garis di kolom ketiga sama dengan selisih banyak garis kolom pertama dan kolom kedua. Baris ketiga: 10 − 6 = 4 garis."
+    },
+    {
+      "number": 11,
+      "category": "TIU",
+      "label": "TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/11-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/11-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/11-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/11-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/11-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/11-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: C. Pada setiap baris, gambar ketiga adalah gabungan kotak hitam gambar pertama dan gambar kedua (kotak hitam keduanya ditumpuk). Baris ketiga digabungkan dengan cara yang sama."
+    },
+    {
+      "number": 12,
+      "category": "TIU",
+      "label": "TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/12-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/12-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/12-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/12-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/12-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/12-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: A. Setiap baris dan setiap kolom memuat tepat satu segi enam, satu segi lima, dan satu segitiga (semuanya putih). Bentuk yang belum ada pada baris dan kolom tanda tanya adalah segi enam."
+    },
+    {
+      "number": 13,
+      "category": "TIU",
+      "label": "TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/13-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/13-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/13-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/13-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/13-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/13-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: D. Banyak lingkaran hitam sama dengan nomor kolom, sedangkan banyak lingkaran putih sama dengan nomor baris. Sel tanda tanya berada di baris 3 kolom 3, sehingga berisi 3 lingkaran hitam dan 3 lingkaran putih."
+    },
+    {
+      "number": 14,
+      "category": "TIU",
+      "label": "TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/14-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/14-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/14-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/14-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/14-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/14-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: C. Pada setiap baris, banyak garis di kolom ketiga sama dengan selisih banyak garis kolom pertama dan kolom kedua. Baris ketiga: 8 − 5 = 3 garis."
+    },
+    {
+      "number": 15,
+      "category": "TIU",
+      "label": "TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/15-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/15-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/15-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/15-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/15-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/15-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: B. Pada setiap baris, gambar ketiga adalah gabungan kotak hitam gambar pertama dan gambar kedua (kotak hitam keduanya ditumpuk). Baris ketiga digabungkan dengan cara yang sama."
+    },
+    {
+      "number": 16,
+      "category": "TIU",
+      "label": "TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/16-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/16-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/16-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/16-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/16-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/16-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: C. Setiap baris dan setiap kolom memuat tepat satu lingkaran, satu segitiga, dan satu segi enam (semuanya hitam). Bentuk yang belum ada pada baris dan kolom tanda tanya adalah segi enam."
+    },
+    {
+      "number": 17,
+      "category": "TIU",
+      "label": "TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/17-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/17-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/17-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/17-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/17-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/17-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: D. Banyak lingkaran hitam sama dengan nomor baris, sedangkan banyak lingkaran putih sama dengan nomor kolom. Sel tanda tanya berada di baris 3 kolom 2, sehingga berisi 3 lingkaran hitam dan 2 lingkaran putih."
+    },
+    {
+      "number": 18,
+      "category": "TIU",
+      "label": "TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/18-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/18-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/18-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/18-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/18-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/18-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: E. Pada setiap baris, banyak garis di kolom ketiga sama dengan selisih banyak garis kolom pertama dan kolom kedua. Baris ketiga: 5 − 4 = 1 garis."
+    },
+    {
+      "number": 19,
+      "category": "TIU",
+      "label": "TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/19-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/19-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/19-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/19-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/19-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/19-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: A. Pada setiap baris, gambar ketiga adalah gabungan kotak hitam gambar pertama dan gambar kedua (kotak hitam keduanya ditumpuk). Baris ketiga digabungkan dengan cara yang sama."
+    },
+    {
+      "number": 20,
+      "category": "TIU",
+      "label": "TIU – Figural Penalaran Matriks",
+      "question": "[Figural – penalaran matriks] Perhatikan matriks gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/20-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/20-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/20-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/20-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/20-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-matriks-menengah/20-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: C. Setiap baris dan setiap kolom memuat tepat satu segi enam, satu segitiga, dan satu segi lima (semuanya hitam). Bentuk yang belum ada pada baris dan kolom tanda tanya adalah segitiga."
+    }
+  ]
+}

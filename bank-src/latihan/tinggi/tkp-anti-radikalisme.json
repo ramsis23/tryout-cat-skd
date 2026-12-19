@@ -1,0 +1,862 @@
+{
+  "set": {
+    "slug": "tkp-anti-radikalisme",
+    "title": "TKP · Anti-Radikalisme (Tinggi)",
+    "description": "Bertindak bijak, menolak kekerasan dan pemaksaan kehendak, serta menerima perbedaan yang tidak bertentangan dengan ideologi bangsa.",
+    "free_count": 5,
+    "sort_order": 63,
+    "level": "tinggi"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TKP",
+      "label": "TKP – Anti-Radikalisme",
+      "question": "Anda dokter umum ASN di sebuah puskesmas. Seorang remaja 17 tahun datang dengan luka bakar di kedua tangan dan mengaku terluka saat \"bereksperimen\" bersama teman-teman kajiannya. Ketika Anda membersihkan lukanya, ponselnya menampilkan pesan grup berisi daftar bahan kimia dan rencana \"aksi\" di sebuah rumah ibadah pada akhir pekan. Ibunya memohon agar hal itu tidak diceritakan kepada siapa pun karena takut anaknya ditangkap. Rekan senior mengingatkan bahwa menjaga rahasia pasien adalah kewajiban profesi.\nSikap Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Melaporkan rencana serangan itu kepada kepala puskesmas untuk diteruskan ke kepolisian pada hari ini.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Merawat luka pasien sampai tuntas lalu meminta ibunya membawa anak itu ke psikolog dan tokoh agama.",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Menyimpan informasi itu sepenuhnya demi kerahasiaan pasien dan kepercayaan keluarga terhadap puskesmas.",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Merujuk pasien ke rumah sakit daerah agar penanganan luka dan keputusan atas temuan diambil di sana.",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Mencatat temuan itu dalam rekam medis dan menyampaikannya bila kelak ada permintaan resmi dari aparat.",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Anti-Radikalisme. Skor 5: kerahasiaan pasien tidak mutlak ketika ada ancaman nyata terhadap nyawa orang lain, sehingga rencana serangan harus sampai kepada aparat melalui pimpinan sebelum akhir pekan. Skor 4: merawat dan mengarahkan ke psikolog serta tokoh agama berguna bagi remaja itu, tetapi tidak mencegah serangan yang direncanakan kelompoknya. Skor 3: mencatat dan menunggu permintaan aparat prosedural tetapi pasif. Skor 2: merujuk ke rumah sakit melimpahkan keputusan yang mendesak. Skor 1: merahasiakan sepenuhnya tampak etis secara profesi, tetapi membiarkan publik terancam. Urutan skor: A (5), B (4), E (3), D (2), C (1)."
+    },
+    {
+      "number": 2,
+      "category": "TKP",
+      "label": "TKP – Anti-Radikalisme",
+      "question": "Anda petugas pusat pengendalian operasi BPBD kabupaten. Gempa besar memutus jaringan seluler di tiga kecamatan, sementara radio BPBD hanya menjangkau satu di antaranya. Seorang relawan senior menawarkan jaringan radio komunitas yang menjangkau ketiga kecamatan, padahal Anda tahu pengelolanya kerap menyiarkan ceramah yang menyebut pemerintah thaghut dan menolak bantuan negara. Kepala pelaksana sedang meninjau lokasi dan sulit dihubungi, sedangkan informasi jalur evakuasi harus segera sampai ke warga.\nTindakan Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menunggu arahan kepala pelaksana tentang penggunaan radio komunitas itu sebelum memutuskan apa pun.",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Memakai radio itu khusus untuk siaran evakuasi yang naskahnya dibacakan langsung oleh petugas BPBD.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Menyerahkan penyebaran informasi evakuasi kepada relawan senior itu karena ia mengenal pengelolanya.",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Menolak tawaran radio itu sepenuhnya agar BPBD tidak dianggap bekerja sama dengan kelompok tersebut.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Meminta bantuan radio amatir dan TNI setempat memperluas jangkauan meski butuh beberapa jam lagi.",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Anti-Radikalisme. Skor 5: keselamatan warga diutamakan, tetapi isi siaran tetap dikendalikan BPBD sehingga jaringan itu tidak menjadi corong paham anti-pemerintah. Skor 4: mencari jalur alternatif lewat radio amatir dan TNI baik, tetapi terlalu lambat untuk informasi evakuasi. Skor 3: menunggu arahan pimpinan yang sulit dihubungi bersifat pasif di saat genting. Skor 2: menyerahkan siaran kepada relawan melepas kendali atas isi pesan. Skor 1: menolak sepenuhnya tampak berhati-hati, tetapi membiarkan dua kecamatan tanpa informasi evakuasi. Urutan skor: B (5), E (4), A (3), C (2), D (1)."
+    },
+    {
+      "number": 3,
+      "category": "TKP",
+      "label": "TKP – Anti-Radikalisme",
+      "question": "Anda account representative di sebuah kantor pelayanan pajak. Saat meneliti laporan keuangan sebuah yayasan wajib pajak, Anda menemukan transfer rutin bernilai besar ke rekening atas nama orang yang namanya sama dengan nama dalam daftar terduga teroris yang diumumkan resmi. Data identitas lain belum dapat Anda cocokkan. Rekan satu seksi menyarankan Anda langsung menelepon bendahara yayasan untuk menanyakan penerima transfer itu, sementara kepala seksi sedang mengikuti diklat selama sepekan.\nLangkah Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mencocokkan sendiri identitas penerima melalui media sosial dan sumber terbuka sebelum melapor.",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Menunggu kepala seksi kembali dari diklat lalu membahas temuan itu bersamanya secara tertutup.",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Menyampaikan temuan itu tertulis kepada kepala kantor tanpa menghubungi pihak yayasan lebih dulu.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Menelepon bendahara yayasan untuk meminta penjelasan tentang penerima transfer sesuai saran rekan.",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengirim permintaan klarifikasi resmi yang menyebut dugaan pendanaan terorisme kepada pengurus yayasan.",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Anti-Radikalisme. Skor 5: dugaan pendanaan terorisme perlu ditangani pimpinan melalui jalur resmi, dan menahan diri untuk tidak menghubungi yayasan mencegah informasi bocor kepada pihak yang diduga terlibat. Skor 4: menjaga kerahasiaan sudah benar, tetapi menunda sepekan padahal kepala kantor ada. Skor 3: menelusuri sendiri lewat sumber terbuka tidak efektif dan bisa keliru. Skor 2: menelepon bendahara terdengar wajar, tetapi berisiko membocorkan penelusuran. Skor 1: surat klarifikasi yang menyebut dugaan terorisme tampak resmi, tetapi justru memperingatkan pihak terkait. Urutan skor: C (5), B (4), A (3), D (2), E (1)."
+    },
+    {
+      "number": 4,
+      "category": "TKP",
+      "label": "TKP – Anti-Radikalisme",
+      "question": "Anda verifikator program bantuan alat dan mesin pertanian di dinas pertanian kabupaten. Salah satu kelompok tani pengusul dipimpin seorang mantan narapidana terorisme yang telah bebas, mengikuti program deradikalisasi, dan kini aktif memajukan desanya. Kelompok itu memenuhi seluruh syarat teknis. Seorang anggota DPRD meminta kelompok itu dicoret karena khawatir bantuan disalahgunakan, padahal pedoman program tidak memuat larangan bagi mantan narapidana.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menunda verifikasi kelompok itu sampai ada surat keterangan resmi dari aparat tentang ketuanya.",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "Meminta kepala bidang memutuskan karena permintaan anggota DPRD itu menyangkut pertimbangan politik.",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Mencoret kelompok itu demi menghindari polemik, lalu mengalihkan kuotanya kepada kelompok tani lain.",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Menetapkan kelompok itu lolos verifikasi sesuai pedoman dan mencatat dasar penilaiannya lengkap.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Meloloskan kelompok itu dengan syarat penyuluh mendampingi pemanfaatan bantuan selama setahun pertama.",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Anti-Radikalisme. Skor 5: verifikasi mengikuti pedoman yang berlaku, dan catatan penilaian yang lengkap menjadi dasar kuat bila keputusan dipersoalkan; ini juga mendukung reintegrasi mantan narapidana. Skor 4: pendampingan terdengar bijak, tetapi syarat tambahan khusus bagi kelompok ini memperlakukannya berbeda tanpa dasar aturan. Skor 3: melempar keputusan kepada kepala bidang menghindari kewenangan verifikator. Skor 2: meminta surat dari aparat menunda tanpa dasar pedoman. Skor 1: mencoret kelompok tampak meredam polemik, tetapi diskriminatif dan melanggar pedoman. Urutan skor: D (5), E (4), B (3), A (2), C (1)."
+    },
+    {
+      "number": 5,
+      "category": "TKP",
+      "label": "TKP – Anti-Radikalisme",
+      "question": "Anda analis kebijakan di sebuah kementerian yang ditugasi menyusun instrumen deteksi dini paparan radikalisme bagi pegawai. Atasan meminta Anda memasukkan indikator penampilan, seperti panjang jenggot, jenis celana, dan penggunaan cadar, karena dianggap mudah diamati. Kajian yang Anda baca menunjukkan bahwa indikator yang andal adalah perilaku, seperti ajakan kekerasan dan penolakan terhadap konstitusi. Draf instrumen harus diserahkan kepada pimpinan unit dua hari lagi.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memasukkan seluruh indikator penampilan sesuai permintaan karena atasan yang bertanggung jawab atas isinya.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Meminta atasan menugaskan analis lain karena Anda tidak sependapat dengan indikator yang diminta.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Memasukkan indikator penampilan sebagai pelengkap berbobot rendah di samping indikator perilaku.",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Mengikuti permintaan atasan dan menuliskan catatan keberatan Anda di lampiran draf instrumen itu.",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "Menyusun draf berbasis indikator perilaku dan melampirkan kajian pendukungnya sebelum tenggat.",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Anti-Radikalisme. Skor 5: instrumen yang adil harus mengukur perilaku yang benar-benar menunjukkan paparan radikalisme, dan kajian pendukung memberi atasan dasar untuk menerima usulan itu sebelum tenggat. Skor 4: bobot rendah mengurangi dampak, tetapi tetap menjadikan penampilan sebagai dasar kecurigaan. Skor 3: mencatat keberatan di lampiran prosedural, tetapi instrumen yang keliru tetap jadi. Skor 2: meminta diganti analis lain menghindari tanggung jawab. Skor 1: menuruti seluruh permintaan tampak patuh, tetapi menghasilkan instrumen diskriminatif. Urutan skor: E (5), C (4), D (3), B (2), A (1)."
+    },
+    {
+      "number": 6,
+      "category": "TKP",
+      "label": "TKP – Anti-Radikalisme",
+      "question": "Anda pengelola database kependudukan di Dinas Dukcapil kabupaten. Seseorang yang mengaku anggota satuan antiteror menelepon dan meminta Anda segera mengirimkan data kartu keluarga dan alamat seorang terduga teroris melalui aplikasi pesan karena operasi sedang berlangsung. Ia menyebut nama atasannya dan terdengar sangat mendesak. Pemberian data kependudukan kepada lembaga lain diatur melalui perjanjian kerja sama dan permintaan resmi, sedangkan kepala dinas sedang rapat.\nTindakan Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta penelepon menyampaikan permintaan resmi melalui jalur kerja sama sebelum data diberikan.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Mengirim data yang diminta karena keselamatan publik dalam operasi antiteror lebih penting daripada prosedur.",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "Menyarankan penelepon meminta data itu langsung ke kantor kecamatan tempat terduga tinggal.",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Memverifikasi identitas penelepon dengan menelepon balik nomor kantor yang tercantum di situs resminya.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Menghubungi kepala dinas di ruang rapat untuk meminta izin sebelum mengirimkan data kepada penelepon.",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Anti-Radikalisme. Skor 5: data pribadi hanya boleh diberikan melalui jalur resmi, dan aparat yang sah memiliki saluran itu, sehingga keamanan data dan kepentingan operasi sama-sama terjaga. Skor 4: menelepon balik nomor resmi bijak untuk mencegah penipuan, tetapi belum memenuhi syarat permintaan resmi. Skor 3: meminta izin kepala dinas untuk mengirim lewat aplikasi pesan tetap melanggar mekanisme. Skor 2: mengarahkan ke kecamatan melempar masalah. Skor 1: mengirim data demi keselamatan publik terdengar mulia, tetapi membuka celah penyalahgunaan data pribadi. Urutan skor: A (5), D (4), E (3), C (2), B (1)."
+    },
+    {
+      "number": 7,
+      "category": "TKP",
+      "label": "TKP – Anti-Radikalisme",
+      "question": "Anda guru BK di sebuah SMA negeri. Seorang siswa kelas XII membuat meme dengan aplikasi AI generatif yang mengolok-olok ibadah pemeluk agama lain, dan meme itu viral di media sosial siswa. Orang tua siswa dari agama yang diolok menuntut pelaku dikeluarkan, sedangkan orang tua pelaku menyebutnya sekadar candaan. Ujian akhir tinggal dua minggu, dan kepala sekolah meminta Anda mengusulkan penanganan dalam rapat besok.\nUsulan Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menunggu reaksi di media sosial mereda lebih dulu sebelum sekolah memutuskan sanksi bagi pelaku.",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Menyerahkan kasus itu kepada kedua keluarga agar diselesaikan secara kekeluargaan di luar sekolah.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Skorsing singkat bagi pelaku setelah ujian akhir selesai agar persiapan ujiannya tidak terganggu.",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Pembinaan pelaku yang mencakup permintaan maaf terbuka dan dialog dengan siswa yang tersinggung.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Mengeluarkan pelaku dari sekolah agar tuntutan orang tua terpenuhi dan kasus itu segera selesai.",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Anti-Radikalisme. Skor 5: pembinaan dengan permintaan maaf dan dialog memulihkan hubungan antarsiswa sekaligus menumbuhkan sikap toleran pada pelaku, tanpa mengorbankan hak pendidikannya. Skor 4: skorsing memberi efek jera, tetapi tidak menyentuh pemahaman pelaku dan pemulihan korban. Skor 3: menunggu media sosial mereda bersifat pasif. Skor 2: menyerahkan kepada keluarga melepas tanggung jawab sekolah. Skor 1: mengeluarkan pelaku tampak tegas, tetapi berlebihan dan menutup peluang pembinaan menjelang ujian. Urutan skor: D (5), C (4), A (3), B (2), E (1)."
+    },
+    {
+      "number": 8,
+      "category": "TKP",
+      "label": "TKP – Anti-Radikalisme",
+      "question": "Anda pengawas sekolah di dinas pendidikan kabupaten yang membina beberapa SMP swasta. Seorang guru matematika di salah satu sekolah binaan diketahui masih aktif mengisi kajian organisasi yang telah dibubarkan pemerintah karena bertentangan dengan Pancasila. Prestasi mengajarnya baik dan belum ada laporan ia menyampaikan paham itu di kelas. Pengangkatan dan pemberhentian guru di sekolah itu menjadi kewenangan yayasan, dan ketua yayasan adalah kerabat guru tersebut.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta kepala sekolah menonaktifkan guru itu mulai pekan depan atas nama rekomendasi pengawas sekolah.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menyampaikan temuan itu resmi kepada kepala dinas agar dinas menyurati yayasan sesuai kewenangannya.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Mencatat temuan itu dalam laporan pengawasan rutin karena belum ada pelanggaran yang terjadi di kelas.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengajak kepala sekolah memantau materi ajar dan interaksi guru itu dengan siswa selama satu semester.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Menyerahkan sepenuhnya urusan guru itu kepada yayasan karena pemberhentian guru adalah kewenangannya.",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Anti-Radikalisme. Skor 5: keterlibatan aktif dalam organisasi yang dibubarkan perlu ditangani lembaga yang berwenang, dan surat resmi dinas menekan yayasan bertindak meski ketuanya kerabat guru itu. Skor 4: pemantauan bersama kepala sekolah berguna, tetapi tidak menyentuh keterlibatan guru dalam organisasi itu. Skor 3: mencatat dalam laporan rutin terlalu pasif. Skor 2: menyerahkan kepada yayasan yang memiliki konflik kepentingan sama dengan menghindar. Skor 1: menonaktifkan guru lewat kepala sekolah tampak tegas, tetapi melampaui kewenangan pengawas. Urutan skor: B (5), D (4), C (3), E (2), A (1)."
+    },
+    {
+      "number": 9,
+      "category": "TKP",
+      "label": "TKP – Anti-Radikalisme",
+      "question": "Anda lurah di sebuah kelurahan padat di kota besar. Dua hari setelah bom bunuh diri di kota lain yang pelakunya berasal dari sebuah suku, beberapa ketua RT menggagas deklarasi menolak pendatang baru dari suku itu dan meminta Anda ikut menandatanganinya. Ratusan warga dari suku tersebut sudah lama tinggal dan berdagang di wilayah Anda, dan sebagian mulai menerima ancaman. Polsek menyatakan tidak ada indikasi jaringan teror di wilayah Anda.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menandatangani deklarasi dengan catatan hanya berlaku sementara sampai situasi keamanan kembali normal.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menolak menandatangani deklarasi itu sambil menjelaskan kepada para ketua RT informasi dari polsek.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Menyetujui pengetatan pendataan bagi semua pendatang baru tanpa menyebut suku tertentu.",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Meminta camat memutuskan sikap kelurahan karena deklarasi itu digagas oleh banyak ketua RT sekaligus.",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "Menunda jawaban atas deklarasi itu sampai situasi pascaledakan di kota lain mereda.",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Anti-Radikalisme. Skor 5: menghukum satu suku atas perbuatan seorang pelaku adalah diskriminasi, dan penjelasan berbasis informasi polsek membantu para ketua RT memahami alasan penolakan. Skor 4: pendataan umum tidak diskriminatif, tetapi tidak menjawab ancaman terhadap warga suku itu. Skor 3: menyerahkan sikap kepada camat menghindari kewenangan lurah. Skor 2: menunda jawaban membiarkan ketegangan berkembang. Skor 1: menandatangani \"sementara\" tampak kompromistis, tetapi melegitimasi diskriminasi. Urutan skor: B (5), C (4), D (3), E (2), A (1)."
+    },
+    {
+      "number": 10,
+      "category": "TKP",
+      "label": "TKP – Anti-Radikalisme",
+      "question": "Anda kepala seksi ketenteraman di kantor kecamatan. Sebuah panitia akan menggelar pengajian akbar dengan penceramah yang tahun lalu terekam memuji kelompok teror luar negeri, tetapi belum pernah diproses hukum. Izin keramaian sudah terbit dari kepolisian. Kelompok warga lain mengumumkan akan menggelar aksi tandingan di lokasi yang sama, dan camat meminta saran Anda untuk rapat koordinasi besok pagi.\nSaran Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengimbau kelompok penolak membatalkan aksi tandingan agar pengajian akbar dapat berjalan lancar.",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "Kecamatan tidak perlu terlibat karena izin keramaian sepenuhnya merupakan kewenangan kepolisian.",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Rapat bersama panitia, kelompok penolak, dan polsek untuk menyepakati pengamanan dan isi ceramah.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Meminta panitia membatalkan pengajian karena acara itu berpotensi memicu bentrokan antarkelompok warga.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Meminta kepolisian meninjau ulang izin keramaian itu berdasarkan rekaman ceramah pada tahun lalu.",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Anti-Radikalisme. Skor 5: mempertemukan semua pihak bersama polsek mencegah bentrokan dan memberi batas yang jelas agar ceramah tidak memuat dukungan pada terorisme. Skor 4: meminta peninjauan izin sah, tetapi belum mencegah bentrokan dua kelompok di lapangan. Skor 3: menyatakan bukan urusan kecamatan tampak taat kewenangan, tetapi pasif terhadap ketertiban wilayah. Skor 2: hanya menekan pihak penolak berat sebelah. Skor 1: meminta pembatalan pengajian melampaui kewenangan kecamatan atas acara yang sudah berizin. Urutan skor: C (5), E (4), B (3), A (2), D (1)."
+    },
+    {
+      "number": 11,
+      "category": "TKP",
+      "label": "TKP – Anti-Radikalisme",
+      "question": "Anda petugas imigrasi di bandara yang ditugasi menerima kepulangan sebelas WNI deportan dari negara yang berbatasan dengan wilayah konflik. Mereka diduga pernah mencoba bergabung dengan kelompok teror. Sesuai prosedur, mereka harus diserahterimakan kepada tim gabungan untuk menjalani asesmen. Di area kedatangan, keluarga mendesak agar anak-anak dan para ibu boleh langsung dibawa pulang, sementara beberapa wartawan sudah menunggu di luar.\nTindakan Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta tim gabungan menyiapkan ruang tunggu khusus bagi keluarga dan mempercepat asesmen anak-anak.",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Menjelaskan kepada keluarga bahwa semua deportan wajib diasesmen dan memberi kontak tim gabungan.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Mengizinkan anak-anak dan para ibu dibawa pulang lebih dulu karena mereka kemungkinan hanya ikut suami.",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Meminta keluarga menunggu di luar terminal bersama wartawan sampai proses serah terima selesai.",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Menyerahkan para deportan kepada tim gabungan tanpa memberi penjelasan apa pun kepada keluarga.",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Anti-Radikalisme. Skor 5: prosedur asesmen tetap dijalankan untuk semua deportan, dan keluarga mendapat penjelasan serta saluran informasi sehingga desakan mereda. Skor 4: meminta ruang tunggu dan percepatan asesmen manusiawi, tetapi keluarga belum memahami alasan prosedurnya. Skor 3: serah terima tanpa penjelasan sesuai prosedur tetapi mengabaikan keluarga. Skor 2: menyuruh keluarga menunggu bersama wartawan menghindari tanggung jawab dan mengundang sorotan. Skor 1: melepas anak dan ibu tampak berbelas kasih, tetapi melanggar prosedur dan mengabaikan kemungkinan indoktrinasi. Urutan skor: B (5), A (4), E (3), D (2), C (1)."
+    },
+    {
+      "number": 12,
+      "category": "TKP",
+      "label": "TKP – Anti-Radikalisme",
+      "question": "Anda pegawai layanan pelanggan di kantor pengelola bandara. Video viral memperlihatkan seorang petugas pemeriksa keamanan menahan seorang perempuan bercadar selama setengah jam dan menggeledah tasnya berulang kali di depan umum tanpa temuan apa pun. Warganet terbelah antara yang menyebutnya diskriminatif dan yang menilainya wajar demi keamanan. Perempuan itu mengirim keluhan resmi, dan atasan meminta Anda menyusun tanggapan hari ini.\nTanggapan yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membela tindakan petugas karena kewaspadaan terhadap ancaman teror di bandara wajib diutamakan.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Meminta maaf atas ketidaknyamanan penumpang itu dan menyampaikan bahwa kasusnya diperiksa internal.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Menunggu hasil pemeriksaan internal selesai lebih dulu agar isi tanggapan tidak keliru atau terburu-buru.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Menyarankan atasan agar petugas keamanan itu sendiri yang menanggapi keluhan penumpang tersebut.",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Menjelaskan bahwa pemeriksaan tambahan dapat dikenakan kepada siapa pun tanpa membahas kasus tersebut.",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Anti-Radikalisme. Skor 5: tanggapan mengakui pengalaman buruk penumpang dan memastikan dugaan perlakuan diskriminatif diperiksa, tanpa mendahului hasil pemeriksaan. Skor 4: penjelasan umum benar, tetapi mengabaikan keluhan spesifik dan terkesan mengelak. Skor 3: menunggu hasil pemeriksaan tampak hati-hati, tetapi melewatkan tenggat yang diminta atasan. Skor 2: menyerahkan kepada petugas yang dikeluhkan tidak tepat. Skor 1: membela petugas terdengar mengutamakan keamanan, tetapi membenarkan pelabelan berdasarkan penampilan. Urutan skor: B (5), E (4), C (3), D (2), A (1)."
+    },
+    {
+      "number": 13,
+      "category": "TKP",
+      "label": "TKP – Anti-Radikalisme",
+      "question": "Anda staf dinas perhubungan yang mengawasi kontrak iklan di halte bus kota. Sebuah ormas memasang iklan berbayar berisi ajakan meninggalkan demokrasi dan \"kembali kepada hukum Tuhan sebagai satu-satunya dasar negara\". Kontrak dengan vendor iklan memuat klausul bahwa materi iklan tidak boleh bertentangan dengan Pancasila, dan biaya tayang sebulan sudah dibayar lunas. Vendor berdalih iklan itu sekadar dakwah dan mengancam menuntut bila iklan diturunkan.\nTindakan Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mencopot sendiri iklan itu malam ini juga bersama petugas halte tanpa pemberitahuan kepada vendor.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Meminta bagian hukum dinas mengkaji klausul kontrak sebelum mengambil sikap atas ancaman vendor.",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Membiarkan iklan tayang sampai masa kontrak sebulan habis lalu tidak memperpanjang kerja sama itu.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Meneruskan persoalan itu kepada Satpol PP karena penertiban reklame bukan urusan bidang perhubungan.",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Meminta vendor menurunkan iklan itu sesuai klausul kontrak dan mencatat pelanggarannya tertulis.",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Anti-Radikalisme. Skor 5: kontrak sudah memberi dasar yang jelas, sehingga meminta penurunan iklan dengan catatan tertulis menegakkan aturan sekaligus siap menghadapi gugatan. Skor 4: kajian bagian hukum bijak, tetapi klausulnya sudah tegas dan iklan terus tayang selama kajian. Skor 3: menunggu kontrak habis membiarkan ajakan anti-Pancasila tayang sebulan. Skor 2: melempar ke Satpol PP menghindari tanggung jawab pengawas kontrak. Skor 1: mencopot sendiri tampak tegas, tetapi melanggar prosedur kontrak dan membuka celah gugatan. Urutan skor: E (5), B (4), C (3), D (2), A (1)."
+    },
+    {
+      "number": 14,
+      "category": "TKP",
+      "label": "TKP – Anti-Radikalisme",
+      "question": "Anda petugas pengamanan di sebuah lembaga pemasyarakatan yang memiliki blok khusus narapidana terorisme. Anda melihat seorang rekan senior yang dikenal dekat dengan pimpinan menyelipkan dua ponsel ke dalam kiriman makanan untuk blok itu. Beberapa hari kemudian unit intelijen lapas menemukan video propaganda baru yang diunggah dari dalam lapas. Rekan itu mengajak Anda bicara dan meminta Anda diam karena ia hanya \"membantu keluarga napi berkomunikasi\".\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta penempatan ke blok lain agar tidak terseret persoalan rekan senior yang dekat dengan pimpinan.",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "Menyampaikan informasi itu kepada unit intelijen lapas secara tidak resmi agar mereka menyelidikinya.",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Menegur rekan senior itu secara pribadi dan memintanya berhenti tanpa melibatkan pihak lain.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Melaporkan kejadian yang Anda lihat kepada kepala pengamanan disertai rincian kiriman tersebut.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Menyita sendiri ponsel dari blok narapidana terorisme saat jaga malam tanpa sepengetahuan atasan.",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Anti-Radikalisme. Skor 5: penyelundupan ponsel yang dipakai menyebar propaganda adalah pelanggaran berat, dan laporan resmi dengan rincian memungkinkan penindakan meski pelakunya dekat dengan pimpinan. Skor 4: informasi kepada unit intelijen membantu, tetapi jalur tidak resmi lemah sebagai dasar tindakan. Skor 3: teguran pribadi tidak menghentikan propaganda yang sudah beredar. Skor 2: meminta pindah blok menghindari masalah. Skor 1: menyita sendiri tampak berani, tetapi melampaui prosedur dan membahayakan diri serta barang bukti. Urutan skor: D (5), B (4), C (3), A (2), E (1)."
+    },
+    {
+      "number": 15,
+      "category": "TKP",
+      "label": "TKP – Anti-Radikalisme",
+      "question": "Anda staf tata usaha di bidang pidana umum sebuah kejaksaan negeri. Seorang saksi kunci perkara terorisme datang ke kantor dan mengaku menerima pesan ancaman pembunuhan dari orang yang mengaku simpatisan terdakwa. Ia mengatakan akan menolak bersaksi di sidang lusa bila tidak ada jaminan keamanan. Jaksa penuntut umum perkara itu sedang bersidang di ruang lain hingga sore, dan saksi meminta kepastian hari ini.\nTindakan Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta saksi kembali besok pagi agar dapat bertemu langsung dengan jaksa penuntut umum perkaranya.",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Mencatat keterangan saksi dan bukti pesan ancaman lalu menyerahkannya kepada jaksa seusai sidang sore.",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Menyampaikan ancaman itu kepada kepala seksi pidana umum agar perlindungan saksi segera diproses hari ini.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Menjamin kepada saksi bahwa kejaksaan pasti melindunginya agar ia tetap bersedia hadir pada sidang lusa.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Menyarankan saksi melapor sendiri ke kepolisian karena ancaman pidana bukan wewenang tata usaha.",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Anti-Radikalisme. Skor 5: pejabat yang berwenang ada di kantor, sehingga ancaman bisa segera ditindaklanjuti dengan permohonan perlindungan saksi sebelum sidang lusa. Skor 4: mencatat keterangan dan bukti sudah tertib, tetapi menunda penanganan sampai sore. Skor 3: meminta saksi kembali besok pasif dan berisiko ia mundur. Skor 2: menyuruh saksi melapor sendiri melepas tanggung jawab instansi. Skor 1: memberi jaminan pasti tampak menenangkan, tetapi melampaui wewenang staf tata usaha. Urutan skor: C (5), B (4), A (3), E (2), D (1)."
+    },
+    {
+      "number": 16,
+      "category": "TKP",
+      "label": "TKP – Anti-Radikalisme",
+      "question": "Anda petugas pengawas limbah di dinas lingkungan hidup kota. Saat memeriksa tempat penampungan sementara di sebuah permukiman, Anda menemukan beberapa jeriken berbau kimia menyengat, potongan pipa besi, kabel, dan buku catatan berisi sketsa rangkaian. Seorang warga menyebut barang itu dibuang penghuni rumah kontrakan di dekatnya yang jarang bergaul. Petugas angkut sampah sudah siap memuatnya ke truk karena jadwal pengangkutan padat.\nTindakan Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta ketua RT memeriksa penghuni rumah kontrakan itu sebelum dinas mengambil langkah lebih lanjut.",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "Membuka jeriken dan memeriksa catatan itu untuk memastikan barang tersebut benar-benar berbahaya.",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "Melaporkan temuan itu ke kepolisian dan meminta petugas angkut tidak memindahkan satu barang pun.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Mengangkut barang itu terpisah ke gudang dinas agar dapat diperiksa dengan aman pada hari berikutnya.",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "Memotret seluruh barang itu sebagai bukti lalu mengirimkannya kepada kepala bidang untuk diputuskan.",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Anti-Radikalisme. Skor 5: kombinasi bahan kimia, pipa, kabel, dan sketsa rangkaian adalah indikasi bahan peledak, sehingga aparat harus segera menangani di tempat tanpa barang dipindahkan. Skor 4: memotret dan melapor ke kepala bidang tertib, tetapi memperlambat penanganan oleh pihak berwenang. Skor 3: mengangkut ke gudang tampak hati-hati, tetapi berbahaya dan merusak lokasi temuan. Skor 2: menyerahkan kepada ketua RT melimpahkan risiko kepada warga. Skor 1: membuka jeriken sendiri tampak teliti, tetapi membahayakan nyawa dan barang bukti. Urutan skor: C (5), E (4), D (3), A (2), B (1)."
+    },
+    {
+      "number": 17,
+      "category": "TKP",
+      "label": "TKP – Anti-Radikalisme",
+      "question": "Anda kepala seksi promosi di dinas pariwisata provinsi yang menyiapkan festival budaya internasional. Sebuah perusahaan menawarkan menjadi sponsor utama yang menutup separuh anggaran. Sehari sebelum penandatanganan, beredar unggahan di media sosial yang menuduh pemilik perusahaan itu menyumbang dana kepada ormas yang telah dibubarkan, tetapi tuduhan itu belum dikonfirmasi pihak mana pun. Kepala dinas meminta rekomendasi Anda besok pagi karena panitia membutuhkan kepastian dana.\nRekomendasi Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tetap menandatangani kontrak dengan klausul pemutusan bila tuduhan itu kelak terbukti benar.",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Menyerahkan keputusan sponsor kepada panitia festival karena merekalah yang mengelola anggaran.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Menunda penandatanganan sampai status perusahaan itu diklarifikasi melalui instansi yang berwenang.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Membatalkan sponsor itu segera agar nama baik dinas tidak ikut terseret tuduhan yang sedang beredar.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Menandatangani sesuai jadwal karena tuduhan di media sosial belum tentu benar dan dana dibutuhkan.",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Anti-Radikalisme. Skor 5: informasi belum lengkap, sehingga menunda sebentar sambil meminta klarifikasi kepada instansi berwenang mencegah risiko tanpa menghakimi perusahaan. Skor 4: klausul pemutusan melindungi dinas, tetapi kontrak tetap terikat sebelum fakta jelas. Skor 3: menandatangani sesuai jadwal mengabaikan risiko yang perlu dicek. Skor 2: menyerahkan kepada panitia melempar keputusan strategis. Skor 1: membatalkan seketika tampak menjaga nama baik, tetapi menghukum berdasarkan tuduhan yang belum terbukti. Urutan skor: C (5), A (4), E (3), B (2), D (1)."
+    },
+    {
+      "number": 18,
+      "category": "TKP",
+      "label": "TKP – Anti-Radikalisme",
+      "question": "Anda anggota tim pengelola layanan chatbot berbasis AI generatif milik sebuah kementerian. Tangkapan layar yang viral menunjukkan chatbot itu, setelah dipancing dengan pertanyaan berulang, menghasilkan jawaban yang membenarkan kekerasan terhadap kelompok agama tertentu. Layanan itu dipakai ribuan warga setiap hari untuk informasi perizinan. Atasan ingin mematikan layanan sepenuhnya, sedangkan vendor menyatakan perbaikan filter butuh tiga hari.\nUsulan Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyerahkan keputusan kepada vendor karena merekalah yang paling memahami cara kerja sistem itu.",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "Mengunggah klarifikasi bahwa jawaban itu rekayasa pengguna sehingga layanan aman dipakai seperti biasa.",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "Mematikan seluruh layanan selama tiga hari sesuai rencana atasan sampai vendor selesai memperbaiki.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Menjalankan layanan seperti biasa dengan pemantauan manual atas percakapan sampai filter diperbaiki.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Menonaktifkan sementara fitur tanya bebas dan membatasi layanan pada menu informasi perizinan.",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Anti-Radikalisme. Skor 5: membatasi layanan pada menu terstruktur menutup celah konten kekerasan sekaligus menjaga layanan perizinan bagi ribuan warga. Skor 4: pemantauan manual menunjukkan tanggung jawab, tetapi celahnya tetap terbuka dan tidak sanggup mengawasi semua percakapan. Skor 3: mematikan total aman, tetapi merugikan warga yang membutuhkan informasi. Skor 2: menyerahkan kepada vendor melepaskan tanggung jawab instansi. Skor 1: menyebut rekayasa pengguna tampak menenangkan publik, tetapi menyangkal masalah nyata. Urutan skor: E (5), D (4), C (3), A (2), B (1)."
+    },
+    {
+      "number": 19,
+      "category": "TKP",
+      "label": "TKP – Anti-Radikalisme",
+      "question": "Anda koordinator dapur umum BPBD di lokasi banjir yang menampung sekitar 600 pengungsi. Sebuah komunitas relawan yang menyumbang hampir separuh logistik ternyata membagikan makanan hanya ke tenda-tenda pengungsi yang seagama dengan mereka. Pengungsi lain mulai mengeluh dan suasana memanas. Ketua komunitas menyatakan bantuan itu milik mereka sehingga mereka berhak menentukan penerimanya, dan mengancam menarik seluruh bantuan bila diatur.\nTindakan Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta komunitas itu menyalurkan bantuan lewat dapur umum agar dibagikan rata sesuai daftar pengungsi.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Memenuhi kebutuhan tenda yang tidak kebagian dari stok BPBD sambil membiarkan komunitas membagi sendiri.",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Melaporkan keluhan pengungsi kepada kepala pelaksana dan menunggu arahan tentang komunitas relawan itu.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengambil alih seluruh logistik komunitas itu untuk dibagikan petugas BPBD tanpa persetujuan mereka.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Membiarkan komunitas membagikan bantuan sesuai keinginannya agar logistik mereka tidak sampai ditarik.",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Anti-Radikalisme. Skor 5: di pengungsian yang dikelola BPBD, bantuan harus dibagikan tanpa membedakan agama, dan penyaluran lewat dapur umum menjaga keadilan tanpa menolak niat baik komunitas. Skor 4: menutup kekurangan dari stok BPBD meredam keluhan, tetapi membiarkan praktik diskriminatif berlanjut. Skor 3: melapor lalu menunggu pasif saat suasana memanas. Skor 2: membiarkan demi logistik mengorbankan prinsip keadilan. Skor 1: mengambil alih tanpa persetujuan tampak adil, tetapi melanggar hak pemberi bantuan. Urutan skor: A (5), B (4), C (3), E (2), D (1)."
+    },
+    {
+      "number": 20,
+      "category": "TKP",
+      "label": "TKP – Anti-Radikalisme",
+      "question": "Anda kepala ruang perawatan di rumah sakit umum daerah. Setelah ledakan bom di pusat kota, ruang Anda merawat empat korban luka sekaligus terduga pelaku yang terluka parah dan dijaga polisi. Dua perawat menolak merawat terduga pelaku karena salah satu korban adalah kerabat mereka, dan perawat lain ikut ragu. Tenaga di ruang itu terbatas, sementara kondisi terduga pelaku mulai memburuk.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mendahulukan seluruh korban dan menangani terduga pelaku setelah semua korban selesai dirawat.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Meminta polisi memindahkan terduga pelaku ke rumah sakit lain agar tidak menimbulkan ketegangan.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Merawat terduga pelaku sendiri sambil meminta tenaga tambahan dari ruang perawatan yang lain.",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Menugaskan perawat yang tidak memiliki hubungan dengan korban untuk merawat terduga pelaku sesuai standar.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Melaporkan penolakan para perawat itu kepada bidang keperawatan dan menunggu keputusan penugasan.",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Anti-Radikalisme. Skor 5: setiap pasien berhak dirawat sesuai kondisi medisnya, dan menugaskan perawat tanpa konflik kepentingan menghormati perasaan perawat yang berduka sekaligus menjaga standar layanan. Skor 4: merawat sendiri menunjukkan tanggung jawab, tetapi mengabaikan fungsi Anda mengatur seluruh ruang. Skor 3: melapor lalu menunggu pasif saat kondisi pasien memburuk. Skor 2: memindahkan pasien kritis menghindari masalah dan berisiko. Skor 1: mendahulukan korban terdengar adil, tetapi menelantarkan pasien berdasarkan statusnya, bukan kondisi medisnya. Urutan skor: D (5), C (4), E (3), B (2), A (1)."
+    },
+    {
+      "number": 21,
+      "category": "TKP",
+      "label": "TKP – Anti-Radikalisme",
+      "question": "Anda staf kantor kecamatan yang menjadi admin grup percakapan tokoh masyarakat se-kecamatan. Menjelang bulan puasa, seorang anggota grup mengumumkan rencana \"sweeping\" ke warung makan dan tempat hiburan yang buka siang hari, dan sebagian anggota menyatakan siap ikut. Pemerintah daerah memang menerbitkan surat edaran jam operasional tempat hiburan, tetapi penertiban menjadi tugas Satpol PP. Camat sedang cuti dan baru kembali sepekan lagi.\nTindakan Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mencatat nama anggota yang menyatakan siap ikut untuk dilaporkan kepada camat setelah ia kembali.",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Mengingatkan di grup bahwa penertiban adalah tugas Satpol PP dan aksi sweeping warga melanggar hukum.",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Mengusulkan agar warga ikut mendampingi Satpol PP supaya penertiban berjalan tertib dan tetap sah.",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Menyampaikan rencana itu kepada sekretaris camat agar polsek dan Satpol PP segera dilibatkan mencegahnya.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Mengeluarkan anggota yang mengumumkan rencana itu dari grup agar ajakannya tidak menyebar lebih luas.",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Anti-Radikalisme. Skor 5: aksi main hakim sendiri perlu dicegah oleh aparat yang berwenang, dan sekretaris camat dapat menggerakkan polsek dan Satpol PP sebelum aksi terjadi. Skor 4: mengingatkan di grup benar, tetapi belum tentu menghentikan rencana. Skor 3: mencatat lalu menunggu camat terlalu lambat. Skor 2: mengeluarkan anggota hanya memindahkan ajakan ke tempat lain. Skor 1: melibatkan warga dalam penertiban tampak menengahi, tetapi melegitimasi tindakan sweeping oleh massa. Urutan skor: D (5), B (4), A (3), E (2), C (1)."
+    },
+    {
+      "number": 22,
+      "category": "TKP",
+      "label": "TKP – Anti-Radikalisme",
+      "question": "Anda kepala sekolah sebuah SD negeri. Seorang orang tua melapor bahwa guru agama honorer di sekolah Anda mengajarkan bahwa menghormat bendera itu dosa, berdasarkan cerita anaknya. Laporan itu menyebar di grup orang tua dan sebagian menuntut guru itu diberhentikan hari ini. Anda belum pernah menerima keluhan lain tentang guru tersebut, dan ia sedang izin sakit selama dua hari.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Melaporkan keluhan itu kepada dinas pendidikan dan menunggu arahan tentang status guru tersebut.",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Meminta komite sekolah menenangkan para orang tua sampai guru itu kembali dari izin sakitnya.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Memberhentikan guru honorer itu hari ini agar kepercayaan orang tua terhadap sekolah tetap terjaga.",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Memanggil guru itu begitu ia kembali bekerja untuk meminta penjelasan atas laporan orang tua tersebut.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Menelusuri laporan itu melalui keterangan beberapa siswa dan materi ajar sebelum mengambil keputusan.",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Anti-Radikalisme. Skor 5: laporan berasal dari cerita satu anak, sehingga perlu diverifikasi dengan keterangan siswa lain dan materi ajar agar keputusan adil dan berdasar. Skor 4: meminta penjelasan guru penting, tetapi tanpa data pembanding hasilnya sulit dinilai. Skor 3: melapor ke dinas lalu menunggu pasif atas urusan yang menjadi kewenangan sekolah. Skor 2: meminta komite menenangkan orang tua menghindari pokok masalah. Skor 1: memberhentikan hari itu tampak tanggap, tetapi menghukum tanpa verifikasi. Urutan skor: E (5), D (4), A (3), B (2), C (1)."
+    },
+    {
+      "number": 23,
+      "category": "TKP",
+      "label": "TKP – Anti-Radikalisme",
+      "question": "Anda pegawai bagian kepegawaian di sebuah kementerian. Seorang pejabat meminta Anda memasukkan nama seorang analis ke daftar pegawai yang dipantau karena dianggap terpapar radikalisme. Alasannya, analis itu menulis artikel opini di media nasional yang mengkritik keras sebuah kebijakan kementerian, meski tulisannya tidak menolak Pancasila maupun mengajak kekerasan. Pejabat itu meminta daftar diperbarui sore ini sebelum dikirim ke tim pembina.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menjelaskan kepada pejabat itu bahwa kritik kebijakan tanpa penolakan konstitusi tidak memenuhi kriteria.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Memasukkan nama analis itu dengan catatan bahwa dasar pemantauannya perlu dikaji ulang tim pembina.",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Meminta pejabat itu mengirim permintaan tertulis beserta alasannya sebelum nama analis dimasukkan.",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Memasukkan nama analis itu sesuai permintaan karena tim pembina nantinya akan menilai kebenarannya.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Meminta pejabat itu menyampaikan sendiri permintaannya langsung kepada tim pembina tanpa melalui Anda.",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Anti-Radikalisme. Skor 5: kritik terhadap kebijakan adalah hak warga negara dan bukan radikalisme, sehingga permintaan itu perlu ditolak dengan merujuk kriteria yang berlaku. Skor 4: meminta permintaan tertulis menambah akuntabilitas, tetapi membuka jalan bagi pencantuman yang tidak berdasar. Skor 3: mencantumkan dengan catatan tetap memberi stigma. Skor 2: melempar kepada tim pembina menghindari tanggung jawab. Skor 1: menuruti permintaan tampak patuh, tetapi menyalahgunakan daftar pemantauan untuk membungkam kritik. Urutan skor: A (5), C (4), B (3), E (2), D (1)."
+    },
+    {
+      "number": 24,
+      "category": "TKP",
+      "label": "TKP – Anti-Radikalisme",
+      "question": "Anda pranata komputer di sebuah pengadilan negeri. Pukul tujuh pagi, laman layanan perkara daring pengadilan diretas dan tampilan depannya diganti dengan video propaganda kelompok teror. Sidang pertama dijadwalkan pukul sembilan, dan banyak pihak berperkara perlu melihat jadwal di laman itu. Atasan Anda belum tiba, sedangkan beberapa rekan menyarankan menunggu tim teknis pusat yang baru bisa menangani siang hari.\nTindakan Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menonaktifkan sementara akses publik ke laman itu sesuai prosedur penanganan insiden keamanan siber.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Menunggu tim teknis pusat menangani peretasan itu agar tidak ada langkah keliru dari pihak Anda.",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Mengunggah tangkapan layar peretasan ke media sosial pengadilan agar publik tidak tertipu laman itu.",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Memberi tahu pihak berperkara satu per satu melalui telepon bahwa laman pengadilan sedang bermasalah.",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Menghapus video itu dari tampilan depan dan memulihkan halaman dari cadangan terakhir yang tersedia.",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Anti-Radikalisme. Skor 5: menutup akses publik sesuai prosedur insiden menghentikan penyebaran propaganda sekaligus menjaga jejak digital untuk diperiksa tim pusat. Skor 4: memulihkan dari cadangan tampak cepat, tetapi celah peretasan masih terbuka dan bukti bisa hilang. Skor 3: menunggu hingga siang membiarkan propaganda tayang berjam-jam. Skor 2: menelepon satu per satu tidak menyentuh masalah utama. Skor 1: mengunggah tangkapan layar tampak transparan, tetapi justru ikut menyebarkan propaganda. Urutan skor: A (5), E (4), B (3), D (2), C (1)."
+    },
+    {
+      "number": 25,
+      "category": "TKP",
+      "label": "TKP – Anti-Radikalisme",
+      "question": "Anda penyuluh pajak di sebuah kantor pelayanan pajak. Seorang rekan mengedarkan petisi daring di kalangan pegawai yang menolak penempatan kepala kantor baru karena ia berbeda agama dengan mayoritas pegawai. Petisi itu sudah ditandatangani puluhan orang, termasuk beberapa rekan dekat Anda, dan rencananya dikirim ke kantor wilayah lusa. Rekan itu mendesak Anda ikut menandatangani agar suara pegawai terlihat solid.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Melaporkan petisi itu kepada kepala seksi agar pimpinan menanganinya sebelum dikirim lusa.",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Menandatangani petisi itu karena menyampaikan aspirasi secara kolektif adalah hak setiap pegawai.",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "Menolak menandatangani petisi itu tanpa memberi penjelasan agar hubungan dengan rekan tetap terjaga.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengatakan kepada rekan bahwa Anda akan memikirkannya dulu sampai petisi itu terkirim lusa.",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Menolak menandatangani petisi itu dengan menjelaskan bahwa jabatan ASN ditentukan berdasarkan merit.",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Anti-Radikalisme. Skor 5: penolakan disertai penjelasan tentang sistem merit menjawab langsung ajakan diskriminatif itu dan dapat membuka pikiran rekan. Skor 4: melapor kepada pimpinan membantu penanganan, tetapi tidak menanggapi desakan rekan secara langsung. Skor 3: menolak tanpa penjelasan aman bagi diri sendiri, tetapi pasif. Skor 2: mengulur waktu adalah sikap menghindar. Skor 1: menandatangani dengan alasan hak aspirasi terdengar demokratis, tetapi ikut menolak pejabat berdasarkan agama. Urutan skor: E (5), A (4), C (3), D (2), B (1)."
+    }
+  ]
+}

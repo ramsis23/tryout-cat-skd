@@ -8,7 +8,19 @@ import { RequireAuth } from "@/components/auth/RequireAuth";
 import { Alert, Spinner, buttonClass } from "@/components/ui";
 import { errorMessage } from "@/lib/api";
 import { getPracticeList, practiceProgress } from "@/lib/practice-storage";
-import type { PracticeList, PracticeSetView, User } from "@/lib/types";
+import { LEVELS, type Level, type PracticeList, type PracticeSetView, type User } from "@/lib/types";
+
+const LEVEL_KEY = "catskd.latihan.tingkat";
+
+function savedLevel(): Level {
+  try {
+    const v = window.localStorage.getItem(LEVEL_KEY);
+    if (v === "mudah" || v === "menengah" || v === "tinggi") return v;
+  } catch {
+    /* abaikan */
+  }
+  return "mudah";
+}
 
 export default function PracticeListPage() {
   return (
@@ -40,6 +52,15 @@ function PracticeIndex({ user, token }: { user: User; token: string }) {
   const [data, setData] = useState<PracticeList | null>(null);
   const [progress, setProgress] = useState<Record<string, number>>({});
   const [error, setError] = useState<string | null>(null);
+  const [level, setLevelState] = useState<Level>(savedLevel);
+  const setLevel = (l: Level) => {
+    setLevelState(l);
+    try {
+      window.localStorage.setItem(LEVEL_KEY, l);
+    } catch {
+      /* abaikan */
+    }
+  };
 
   useEffect(() => {
     let cancelled = false;
@@ -55,7 +76,8 @@ function PracticeIndex({ user, token }: { user: User; token: string }) {
     };
   }, [token, user.id]);
 
-  const groups = useMemo(() => sections(data?.sets ?? []), [data]);
+  const levelSets = useMemo(() => (data?.sets ?? []).filter((s) => s.level === level), [data, level]);
+  const groups = useMemo(() => sections(levelSets), [levelSets]);
   const totals = useMemo(() => {
     const sets = data?.sets ?? [];
     return { all: sets.reduce((n, s) => n + s.total, 0), sets: sets.length };
@@ -84,8 +106,32 @@ function PracticeIndex({ user, token }: { user: User; token: string }) {
       {data && (
         <>
           <Alert tone="success" className="mb-6">
-            {totals.all} soal latihan dalam {totals.sets} materi, semuanya bisa dikerjakan offline. Progres tersimpan di perangkat ini.
+            {totals.all} soal latihan dalam {totals.sets} set (21 materi × 3 tingkat), semuanya bisa dikerjakan offline. Progres
+            tersimpan di perangkat ini.
           </Alert>
+
+          <div role="tablist" aria-label="Tingkat latihan" className="mb-6 grid gap-2 sm:grid-cols-3">
+            {LEVELS.map((l) => {
+              const active = l.id === level;
+              return (
+                <button
+                  key={l.id}
+                  role="tab"
+                  aria-selected={active}
+                  onClick={() => setLevel(l.id)}
+                  className={`rounded-xl px-4 py-3 text-left ring-1 transition ${
+                    active ? "bg-blue-700 text-white ring-blue-700 shadow" : "bg-white text-slate-700 ring-slate-200 hover:ring-blue-300"
+                  }`}
+                >
+                  <div className="font-bold">
+                    {l.name}
+                    <span className="font-normal opacity-80"> · {l.practice} soal per materi</span>
+                  </div>
+                  <div className={`text-xs ${active ? "text-blue-100" : "text-slate-500"}`}>{l.hint}</div>
+                </button>
+              );
+            })}
+          </div>
 
           {groups.length === 0 && <Alert>Belum ada set latihan yang aktif.</Alert>}
 

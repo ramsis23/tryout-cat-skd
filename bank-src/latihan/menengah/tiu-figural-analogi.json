@@ -1,0 +1,812 @@
+{
+  "set": {
+    "slug": "tiu-figural-analogi",
+    "title": "TIU Figural · Analogi (Menengah)",
+    "description": "Menerapkan hubungan antara dua gambar pada pasangan gambar lain.",
+    "free_count": 5,
+    "sort_order": 41,
+    "level": "menengah"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TIU",
+      "label": "TIU – Figural Analogi",
+      "question": "[Figural – analogi] Perhatikan hubungan gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/1-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/1-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/1-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/1-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/1-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/1-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: C. Gambar kedua adalah pencerminan gambar pertama terhadap garis tegak (kiri menjadi kanan, baris tidak berubah). Pola ketiga dicerminkan dengan cara yang sama."
+    },
+    {
+      "number": 2,
+      "category": "TIU",
+      "label": "TIU – Figural Analogi",
+      "question": "[Figural – analogi] Perhatikan hubungan gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/2-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/2-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/2-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/2-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/2-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/2-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: E. Gambar kedua adalah gambar pertama yang diputar 90° searah jarum jam. Anak panah ketiga yang menghadap ke kiri juga diputar 90° searah jarum jam sehingga menghadap ke atas."
+    },
+    {
+      "number": 3,
+      "category": "TIU",
+      "label": "TIU – Figural Analogi",
+      "question": "[Figural – analogi] Perhatikan hubungan gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/3-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/3-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/3-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/3-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/3-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/3-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: B. Bentuk dan warnanya tetap, lalu ditambahkan titik hitam di tengahnya. Jadi segitiga putih menjadi segitiga putih bertitik."
+    },
+    {
+      "number": 4,
+      "category": "TIU",
+      "label": "TIU – Figural Analogi",
+      "question": "[Figural – analogi] Perhatikan hubungan gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/4-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/4-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/4-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/4-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/4-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/4-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: D. Gambar kedua adalah pencerminan gambar pertama terhadap garis tegak (kiri menjadi kanan, baris tidak berubah). Pola ketiga dicerminkan dengan cara yang sama."
+    },
+    {
+      "number": 5,
+      "category": "TIU",
+      "label": "TIU – Figural Analogi",
+      "question": "[Figural – analogi] Perhatikan hubungan gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/5-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/5-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/5-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/5-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/5-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/5-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: C. Gambar kedua adalah gambar pertama yang diputar 90° searah jarum jam tanpa mengubah warna. Segitiga ketiga diputar dengan cara yang sama."
+    },
+    {
+      "number": 6,
+      "category": "TIU",
+      "label": "TIU – Figural Analogi",
+      "question": "[Figural – analogi] Perhatikan hubungan gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/6-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/6-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/6-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/6-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/6-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/6-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: D. Bentuk dan warnanya tetap, lalu ditambahkan titik hitam di tengahnya. Jadi segi lima putih menjadi segi lima putih bertitik."
+    },
+    {
+      "number": 7,
+      "category": "TIU",
+      "label": "TIU – Figural Analogi",
+      "question": "[Figural – analogi] Perhatikan hubungan gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/7-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/7-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/7-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/7-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/7-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/7-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: B. Dari gambar pertama ke kedua terjadi dua perubahan: segitiga diputar 90° berlawanan arah jarum jam dan warnanya dibalik. Segitiga ketiga diputar dengan arah yang sama dan warnanya juga dibalik."
+    },
+    {
+      "number": 8,
+      "category": "TIU",
+      "label": "TIU – Figural Analogi",
+      "question": "[Figural – analogi] Perhatikan hubungan gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/8-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/8-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/8-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/8-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/8-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/8-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: A. Gambar kedua adalah pencerminan gambar pertama terhadap garis tegak (kiri menjadi kanan, baris tidak berubah). Pola ketiga dicerminkan dengan cara yang sama."
+    },
+    {
+      "number": 9,
+      "category": "TIU",
+      "label": "TIU – Figural Analogi",
+      "question": "[Figural – analogi] Perhatikan hubungan gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/9-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/9-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/9-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/9-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/9-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/9-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: E. Gambar kedua adalah gambar pertama yang diputar 90° berlawanan arah jarum jam tanpa mengubah warna. Segitiga ketiga diputar dengan cara yang sama."
+    },
+    {
+      "number": 10,
+      "category": "TIU",
+      "label": "TIU – Figural Analogi",
+      "question": "[Figural – analogi] Perhatikan hubungan gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/10-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/10-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/10-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/10-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/10-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/10-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: A. Bentuk dan warnanya tetap, lalu ditambahkan titik hitam di tengahnya. Jadi persegi putih menjadi persegi putih bertitik."
+    },
+    {
+      "number": 11,
+      "category": "TIU",
+      "label": "TIU – Figural Analogi",
+      "question": "[Figural – analogi] Perhatikan hubungan gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/11-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/11-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/11-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/11-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/11-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/11-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: C. Dari gambar pertama ke kedua terjadi dua perubahan: segitiga diputar 90° berlawanan arah jarum jam dan warnanya dibalik. Segitiga ketiga diputar dengan arah yang sama dan warnanya juga dibalik."
+    },
+    {
+      "number": 12,
+      "category": "TIU",
+      "label": "TIU – Figural Analogi",
+      "question": "[Figural – analogi] Perhatikan hubungan gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/12-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/12-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/12-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/12-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/12-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/12-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: D. Gambar kedua adalah pencerminan gambar pertama terhadap garis tegak (kiri menjadi kanan, baris tidak berubah). Pola ketiga dicerminkan dengan cara yang sama."
+    },
+    {
+      "number": 13,
+      "category": "TIU",
+      "label": "TIU – Figural Analogi",
+      "question": "[Figural – analogi] Perhatikan hubungan gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/13-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/13-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/13-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/13-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/13-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/13-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: C. Gambar kedua adalah gambar pertama yang diputar 180° searah jarum jam. Anak panah ketiga yang menghadap ke kanan juga diputar 180° searah jarum jam sehingga menghadap ke kiri."
+    },
+    {
+      "number": 14,
+      "category": "TIU",
+      "label": "TIU – Figural Analogi",
+      "question": "[Figural – analogi] Perhatikan hubungan gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/14-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/14-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/14-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/14-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/14-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/14-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: A. Bentuk dan warnanya tetap, lalu ditambahkan titik hitam di tengahnya. Jadi segi lima putih menjadi segi lima putih bertitik."
+    },
+    {
+      "number": 15,
+      "category": "TIU",
+      "label": "TIU – Figural Analogi",
+      "question": "[Figural – analogi] Perhatikan hubungan gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/15-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/15-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/15-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/15-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/15-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/15-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: D. Dari gambar pertama ke kedua terjadi dua perubahan: segitiga diputar 90° searah jarum jam dan warnanya dibalik. Segitiga ketiga diputar dengan arah yang sama dan warnanya juga dibalik."
+    },
+    {
+      "number": 16,
+      "category": "TIU",
+      "label": "TIU – Figural Analogi",
+      "question": "[Figural – analogi] Perhatikan hubungan gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/16-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/16-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/16-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/16-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/16-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/16-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: A. Gambar kedua adalah pencerminan gambar pertama terhadap garis tegak (kiri menjadi kanan, baris tidak berubah). Pola ketiga dicerminkan dengan cara yang sama."
+    },
+    {
+      "number": 17,
+      "category": "TIU",
+      "label": "TIU – Figural Analogi",
+      "question": "[Figural – analogi] Perhatikan hubungan gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/17-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/17-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/17-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/17-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/17-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/17-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: E. Gambar kedua adalah gambar pertama yang diputar 90° berlawanan arah jarum jam. Anak panah ketiga yang menghadap ke kiri atas juga diputar 90° berlawanan arah jarum jam sehingga menghadap ke kiri bawah."
+    },
+    {
+      "number": 18,
+      "category": "TIU",
+      "label": "TIU – Figural Analogi",
+      "question": "[Figural – analogi] Perhatikan hubungan gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/18-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/18-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/18-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/18-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/18-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/18-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: B. Bentuk dan warnanya tetap, lalu ditambahkan titik hitam di tengahnya. Jadi belah ketupat putih menjadi belah ketupat putih bertitik."
+    },
+    {
+      "number": 19,
+      "category": "TIU",
+      "label": "TIU – Figural Analogi",
+      "question": "[Figural – analogi] Perhatikan hubungan gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/19-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/19-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/19-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/19-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/19-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/19-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: B. Dari gambar pertama ke kedua terjadi dua perubahan: segitiga diputar 90° searah jarum jam dan warnanya dibalik. Segitiga ketiga diputar dengan arah yang sama dan warnanya juga dibalik."
+    },
+    {
+      "number": 20,
+      "category": "TIU",
+      "label": "TIU – Figural Analogi",
+      "question": "[Figural – analogi] Perhatikan hubungan gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/20-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/20-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/20-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/20-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/20-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-analogi-menengah/20-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: E. Gambar kedua adalah pencerminan gambar pertama terhadap garis tegak (kiri menjadi kanan, baris tidak berubah). Pola ketiga dicerminkan dengan cara yang sama."
+    }
+  ]
+}

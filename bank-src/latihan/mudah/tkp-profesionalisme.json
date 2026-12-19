@@ -1,0 +1,522 @@
+{
+  "set": {
+    "slug": "tkp-profesionalisme",
+    "title": "TKP · Profesionalisme (Mudah)",
+    "description": "Keahlian, akuntabilitas, integritas, dan komitmen dalam bekerja.",
+    "free_count": 5,
+    "sort_order": 58,
+    "level": "mudah"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TKP",
+      "label": "TKP – Profesionalisme",
+      "question": "Anda staf Dinas Lingkungan Hidup yang baru ditugasi menyusun laporan pemantauan kualitas air sungai, tugas yang belum pernah Anda kerjakan. Laporan itu harus diserahkan kepada kepala bidang dalam lima hari kerja.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta kepala bidang menambah tenggat karena tugas ini masih baru bagi Anda.",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Mengerjakan laporan sebisanya sambil mencari contoh format di internet.",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Meminta rekan yang pernah menyusunnya mengerjakan bagian yang paling sulit.",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Menyalin laporan periode lalu dan hanya mengganti tanggal serta angka utamanya.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Menyusun jadwal kerja lima hari dengan berpedoman pada laporan periode lalu.",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Profesionalisme. Tugas baru dihadapi dengan belajar dari acuan yang tersedia dan merencanakan waktu agar tenggat terpenuhi. Meminta perpanjangan sejak awal atau melimpahkan bagian sulit kepada rekan menunjukkan sikap menghindar. Urutan skor: E (5), B (4), A (3), C (2), D (1)."
+    },
+    {
+      "number": 2,
+      "category": "TKP",
+      "label": "TKP – Profesionalisme",
+      "question": "Anda staf Badan Pengelolaan Keuangan Daerah. Setelah laporan realisasi anggaran triwulan diserahkan kepada atasan, Anda menyadari ada angka belanja yang salah ketik sehingga totalnya keliru.\nTindakan Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyampaikan bahwa kekeliruan itu berasal dari data yang dikirim bidang lain.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Mengganti berkas laporan di folder bersama dengan versi yang sudah dibetulkan.",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Menunggu masukan atasan dan baru membetulkan angka itu jika ia memintanya.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Segera memberi tahu atasan dan menyerahkan laporan yang sudah dibetulkan.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Membiarkannya karena selisihnya kecil dan tidak mengubah kesimpulan laporan.",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Profesionalisme. Bertanggung jawab atas kesalahan sendiri berarti segera memberi tahu atasan, yang mungkin sudah memakai laporan itu, dan menyerahkan versi yang benar. Mengganti berkas diam-diam membuat atasan tidak tahu ada perubahan. Urutan skor: D (5), B (4), C (3), E (2), A (1)."
+    },
+    {
+      "number": 3,
+      "category": "TKP",
+      "label": "TKP – Profesionalisme",
+      "question": "Kepala dinas pendidikan meminta Anda merekap data guru honorer secara manual dari berkas kertas. Menurut Anda, data yang sama sudah tersedia di Dapodik sehingga cara manual akan memakan waktu jauh lebih lama.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Merekap secara manual sesuai perintah tanpa menyampaikan pendapat apa pun.",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Menunda rekap sambil berharap atasan sendiri menyadari datanya sudah tersedia.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Langsung memakai data Dapodik tanpa memberi tahu atasan karena hasilnya sama.",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Mengusulkan pemakaian data Dapodik kepada atasan, lalu mengikuti keputusannya.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Merekap secara manual sesuai perintah sambil mencatat selisihnya dengan Dapodik.",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Profesionalisme. Pegawai profesional berani menyampaikan alternatif yang lebih efisien secara santun, tetapi tetap menghormati keputusan pimpinan. Memakai data lain tanpa izin melampaui kewenangan. Urutan skor: D (5), E (4), A (3), B (2), C (1)."
+    },
+    {
+      "number": 4,
+      "category": "TKP",
+      "label": "TKP – Profesionalisme",
+      "question": "Anda analis data di sebuah kementerian. Dalam minggu yang sama Anda harus menyelesaikan bahan paparan menteri, rekap survei kepuasan layanan, dan pemutakhiran dasbor internal.\nCara Anda mengelola pekerjaan itu adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mendahulukan pekerjaan yang paling mudah agar daftar tugas cepat berkurang.",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "Menyusun urutan pengerjaan berdasarkan urgensi dan dampak setiap pekerjaan.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Mengerjakan lebih dulu pekerjaan dengan tenggat terdekat, lalu yang berikutnya.",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Mengerjakan pekerjaan yang paling disukai dan menunda sisanya ke minggu depan.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Mengerjakan ketiganya bergantian sedikit demi sedikit setiap hari kerja.",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Profesionalisme. Prioritas yang baik mempertimbangkan urgensi sekaligus dampak pekerjaan, bukan hanya tenggat atau tingkat kemudahan. Dengan begitu bahan yang paling menentukan tidak terbengkalai. Urutan skor: B (5), C (4), E (3), A (2), D (1)."
+    },
+    {
+      "number": 5,
+      "category": "TKP",
+      "label": "TKP – Profesionalisme",
+      "question": "Anda petugas di kantor imigrasi. Seorang pejabat dari instansi lain meminta paspor anaknya diproses hari itu tanpa wawancara karena ia mengaku sudah lama mengenal kepala kantor.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menanyakan kepada atasan apakah permintaan pejabat itu boleh dipenuhi.",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Mempersilakannya menghubungi kepala kantor dulu bila tetap ingin dikecualikan.",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Memprosesnya hari itu juga dengan harapan kelak mendapat bantuan darinya.",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Memproses berkasnya tanpa wawancara karena ia mengenal kepala kantor.",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Menjelaskan dengan sopan bahwa wawancara wajib bagi setiap pemohon paspor.",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Profesionalisme. Prosedur berlaku sama bagi semua pemohon tanpa memandang jabatan atau kedekatan dengan pimpinan. Menjelaskannya dengan sopan menjaga pelayanan tetap adil dan tidak menyinggung pemohon. Urutan skor: E (5), B (4), A (3), D (2), C (1)."
+    },
+    {
+      "number": 6,
+      "category": "TKP",
+      "label": "TKP – Profesionalisme",
+      "question": "Anda petugas rekam medis di puskesmas. Dalam rapat bulanan, kepala puskesmas menegur Anda di depan rekan karena banyak berkas pasien yang terlambat diinput ke sistem.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menerima teguran dengan tenang dan mencari cara agar input tidak lagi tertunda.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Menjelaskan di depan rekan bahwa keterlambatan terjadi karena jaringan sering putus.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Diam selama rapat dan kembali bekerja seperti biasa setelahnya.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Menemui kepala puskesmas seusai rapat untuk menanyakan berkas yang bermasalah.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Menyindir bahwa unit lain juga sering terlambat tetapi tidak pernah ditegur.",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Profesionalisme. Teguran atas hasil kerja disikapi dengan tenang dan diarahkan pada perbaikan. Membela diri di depan forum atau membandingkan dengan unit lain tidak menyelesaikan keterlambatan input. Urutan skor: A (5), D (4), C (3), B (2), E (1)."
+    },
+    {
+      "number": 7,
+      "category": "TKP",
+      "label": "TKP – Profesionalisme",
+      "question": "Anda guru PNS di sebuah SMP negeri. Sebuah lembaga bimbingan belajar menawari Anda mengajar setiap Selasa dan Kamis pukul 10.00–12.00, bertepatan dengan jadwal mengajar Anda di sekolah.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menolak tawaran itu karena jadwalnya bertabrakan dengan jam mengajar di sekolah.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Menerimanya dan meminta rekan mengisi kelas Anda pada jam yang bertabrakan.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Menerimanya dan meninggalkan sekolah diam-diam pada jam yang bertabrakan.",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Menawarkan kepada lembaga itu untuk mengajar pada sore hari setelah jam sekolah.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Meminta saran rekan guru lain sebelum memberi jawaban kepada lembaga itu.",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Profesionalisme. Jam kerja adalah kewajiban ASN yang tidak boleh dikorbankan untuk pekerjaan sampingan. Menawar jadwal sore masih mungkin, tetapi tetap perlu dipastikan tidak mengganggu tugas dan tidak menimbulkan konflik kepentingan. Urutan skor: A (5), D (4), E (3), B (2), C (1)."
+    },
+    {
+      "number": 8,
+      "category": "TKP",
+      "label": "TKP – Profesionalisme",
+      "question": "Anda ketua tim penyusun peta rawan banjir di BPBD kabupaten. Dalam rapat, kepala pelaksana memuji Anda atas peta itu, padahal analisis utamanya dikerjakan oleh rekan Anda, Sari.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menerima pujian itu karena sebagai ketua tim Anda yang bertanggung jawab.",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "Mengucapkan terima kasih secara pribadi kepada Sari setelah rapat selesai.",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Menerima pujian itu tanpa menanggapinya dan melanjutkan agenda rapat.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Menjelaskan proses penyusunan peta seolah-olah Anda yang menganalisisnya.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Menyampaikan dalam rapat itu bahwa analisis utamanya hasil kerja Sari.",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Profesionalisme. Mengakui kontribusi rekan secara terbuka di forum yang sama adalah wujud kejujuran dan keadilan dalam tim. Terima kasih pribadi baik, tetapi pimpinan tetap tidak tahu siapa yang bekerja. Urutan skor: E (5), B (4), C (3), A (2), D (1)."
+    },
+    {
+      "number": 9,
+      "category": "TKP",
+      "label": "TKP – Profesionalisme",
+      "question": "Anda ditunjuk menjadi anggota pokja pemilihan pengadaan bus sekolah di dinas perhubungan. Setelah daftar peserta keluar, salah satu penyedia ternyata perusahaan milik kakak ipar Anda.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta kakak ipar Anda menarik perusahaannya dari pemilihan ini.",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Memberi kakak ipar Anda gambaran kriteria penilaian sebelum dokumen dibuka.",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "Menyatakan konflik kepentingan itu kepada atasan dan mundur dari pokja.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Tetap bertugas tanpa memberi tahu siapa pun karena hubungannya hanya ipar.",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Tetap bertugas di pokja dan berjanji menilai seluruh penyedia secara netral.",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Profesionalisme. Hubungan keluarga dengan peserta pemilihan adalah konflik kepentingan yang wajib diungkapkan. Mundur dari pokja menjaga proses tetap bersih tanpa merugikan hak penyedia untuk ikut bersaing. Urutan skor: C (5), A (4), E (3), D (2), B (1)."
+    },
+    {
+      "number": 10,
+      "category": "TKP",
+      "label": "TKP – Profesionalisme",
+      "question": "Anda staf kantor kecamatan yang menangani surat rekomendasi. Anda menemukan bahwa templat digital bisa memangkas waktu penyelesaian surat dari dua hari menjadi setengah hari, tetapi cara ini belum tercantum dalam SOP.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyimpan ide itu karena khawatir usulan dari staf biasa akan ditolak.",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "Menyampaikan ide templat digital itu secara lisan kepada atasan saat rapat.",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Mengusulkan perubahan SOP kepada camat dengan perbandingan waktu layanan.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Meminta seluruh rekan langsung memakai templat itu tanpa persetujuan camat.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Memakai templat itu diam-diam untuk surat yang Anda tangani sendiri.",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Profesionalisme. Perbaikan cara kerja perlu diajukan melalui jalur resmi dengan bukti manfaat agar dapat ditetapkan dalam SOP. Menerapkannya tanpa persetujuan, sendiri maupun bersama rekan, melangkahi kewenangan pimpinan. Urutan skor: C (5), B (4), E (3), A (2), D (1)."
+    },
+    {
+      "number": 11,
+      "category": "TKP",
+      "label": "TKP – Profesionalisme",
+      "question": "Anda staf di sebuah kejaksaan negeri. Atasan meminta Anda menandatangani daftar hadir bimbingan teknis yang tidak Anda ikuti agar laporan pertanggungjawaban kegiatan terlihat lengkap.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta waktu untuk berpikir sambil berharap atasan tidak menagihnya lagi.",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Menandatanganinya dan ikut mengumpulkan tanda tangan rekan yang tidak hadir.",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "Menolak dengan alasan sedang sibuk supaya tidak berselisih dengan atasan.",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Menolak dengan sopan karena Anda memang tidak hadir dalam kegiatan itu.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Menandatanganinya karena khawatir penilaian kinerja Anda akan terpengaruh.",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Profesionalisme. Menandatangani daftar hadir palsu adalah pemalsuan dokumen pertanggungjawaban. Menolak secara sopan dengan alasan yang jujur lebih baik daripada mengelak dengan alasan sibuk. Urutan skor: D (5), C (4), A (3), E (2), B (1)."
+    },
+    {
+      "number": 12,
+      "category": "TKP",
+      "label": "TKP – Profesionalisme",
+      "question": "Anda dipindahkan dari bagian kepegawaian ke bidang pariwisata yang mengelola promosi destinasi dan media sosial dinas. Bidang itu sangat berbeda dari pengalaman Anda selama delapan tahun.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menerima penugasan tetapi hanya mengerjakan tugas yang mirip pekerjaan lama.",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Menerima penugasan itu dan segera mempelajari program kerja bidang baru.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Mengajukan permohonan agar dikembalikan ke bagian kepegawaian secepatnya.",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Menolak surat pindah karena penempatan itu tidak sesuai dengan keahlian Anda.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Menerima penugasan sambil meminta pelatihan khusus sebelum memegang pekerjaan.",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Profesionalisme. ASN siap ditempatkan sesuai kebutuhan organisasi. Mempelajari program kerja unit baru sejak hari pertama membuat adaptasi cepat, sedangkan menunggu pelatihan menunda kontribusi. Urutan skor: B (5), E (4), A (3), C (2), D (1)."
+    },
+    {
+      "number": 13,
+      "category": "TKP",
+      "label": "TKP – Profesionalisme",
+      "question": "Anda kepala subseksi di lembaga pemasyarakatan dan harus mengisi penilaian kinerja bawahan. Salah satunya teman dekat Anda sejak kuliah yang beberapa kali terlambat menyerahkan laporan pembinaan warga binaan.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menilai sesuai capaian kerjanya tanpa membicarakannya dengan yang bersangkutan.",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Menilai sesuai bukti capaian kerjanya dan memberi umpan balik untuk perbaikan.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Meminta pejabat lain yang menilainya agar Anda tidak merasa canggung.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Memberinya nilai tertinggi karena ia teman dekat yang selama ini membantu Anda.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Menaikkan sedikit nilainya agar hubungan pertemanan kalian tetap terjaga.",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Profesionalisme. Penilaian kinerja harus objektif berdasarkan bukti dan disertai pembinaan agar kinerja membaik. Menyerahkan penilaian kepada pejabat lain menghindari tanggung jawab yang melekat pada jabatan. Urutan skor: B (5), A (4), C (3), E (2), D (1)."
+    },
+    {
+      "number": 14,
+      "category": "TKP",
+      "label": "TKP – Profesionalisme",
+      "question": "Anda staf di kantor otoritas bandar udara. Seorang kepala bidang lain meminta Anda membantu menyusun laporan kegiatannya selama tiga hari, padahal atasan langsung Anda sudah memberi tenggat pekerjaan lain pada minggu yang sama.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membahas permintaan itu dengan atasan langsung untuk menata prioritas.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Mengerjakan permintaan itu tanpa memberi tahu atasan langsung Anda.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Meminta kepala bidang itu berbicara sendiri dengan atasan langsung Anda.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Menerima permintaan itu dan mengerjakannya setelah tugas dari atasan selesai.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Menolaknya karena permintaan itu tidak datang dari atasan langsung Anda.",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Profesionalisme. Atasan langsung perlu tahu beban kerja Anda agar prioritas dapat diatur tanpa mengorbankan tugas utama. Menolak mentah-mentah atau diam-diam mengerjakan sama-sama mengabaikan tertib organisasi. Urutan skor: A (5), D (4), C (3), B (2), E (1)."
+    },
+    {
+      "number": 15,
+      "category": "TKP",
+      "label": "TKP – Profesionalisme",
+      "question": "Anda staf Bapenda kabupaten. Target penerimaan pajak hotel dan restoran yang ditangani unit Anda hanya tercapai 78 persen, padahal tim sudah bekerja lembur hampir setiap minggu.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menerima hasil itu sebagai hal wajar karena kondisi ekonomi sedang lesu.",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Mengevaluasi bagian pekerjaan Anda sendiri dan memperbaikinya pada tahun depan.",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Menelusuri penyebab kekurangan target bersama tim berdasarkan data capaian.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Menyebut wajib pajak yang menunggak sebagai satu-satunya penyebab kegagalan.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Mengusulkan agar target tahun depan diturunkan supaya lebih mudah dicapai.",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Profesionalisme. Target yang tidak tercapai perlu dievaluasi bersama berdasarkan data agar perbaikannya menyentuh akar masalah. Mencari kambing hitam atau sekadar menurunkan target tidak memperbaiki kinerja. Urutan skor: C (5), B (4), A (3), E (2), D (1)."
+    }
+  ]
+}

@@ -1,0 +1,862 @@
+{
+  "set": {
+    "slug": "tiu-berhitung",
+    "title": "TIU Numerik · Berhitung (Tinggi)",
+    "description": "Kemampuan hitung sederhana.",
+    "free_count": 5,
+    "sort_order": 27,
+    "level": "tinggi"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $\\dfrac{2^{9} \\times 2^{9}}{4^{6}}$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "12",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "64",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "68",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "32",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "128",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. $4^{6} = (2^2)^{6} = 2^{12}$. Dengan sifat $a^m \\times a^n = a^{m+n}$ dan $a^m : a^n = a^{m-n}$: $2^{9 + 9 - 12} = 2^{6} = 64$."
+    },
+    {
+      "number": 2,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Nilai dari $\\left(\\dfrac{1}{16}\\right)^{-\\frac{1}{2}} \\times 125^{\\frac{2}{3}} + 81^{\\frac{3}{4}}$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "73",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "56",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "123",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "127",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "208",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. $\\left(\\dfrac{1}{16}\\right)^{-\\frac{1}{2}} = 4$, $125^{\\frac{2}{3}} = 25$, dan $81^{\\frac{3}{4}} = 27$. Jadi $4 \\times 25 + 27 = 127$."
+    },
+    {
+      "number": 3,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Jika $15\\%$ dari suatu bilangan adalah 99, maka $40\\%$ dari bilangan tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "264",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "274",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "363",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "660",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "39",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Bilangan $= 99 : 15\\% = 660$. Jadi $40\\% \\times 660 = 264$."
+    },
+    {
+      "number": 4,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $0{,}125 \\times 72 + \\dfrac{2}{3} \\times 12 - (2{,}5)^2$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$10{,}75$",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "$17$",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "$12$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$11$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "$23{,}25$",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. $0{,}125 \\times 72 = 9$, $\\dfrac{2}{3} \\times 12 = 8$, dan $(2{,}5)^2 = 6{,}25$. Jadi $9 + 8 - 6{,}25 = 10{,}75$."
+    },
+    {
+      "number": 5,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Jika $3x + 11 = 2x + 18$, maka nilai $2x^2 + 6x$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "176",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "56",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "140",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "154",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "168",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. $3x - 2x = 18 - 11 \\Rightarrow x = 7$. Jadi $2x^2 + 6x = 2(7)^2 + 6(7) = 140$."
+    },
+    {
+      "number": 6,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Nilai dari $2 \\times \\dfrac{\\frac{1}{4} + \\frac{1}{6}}{\\frac{1}{4} - \\frac{1}{6}}$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$11$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$10$",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "$5$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$20$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "$\\dfrac{2}{5}$",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Pembilang $= \\dfrac{6 + 4}{24} = \\dfrac{10}{24}$ dan penyebut $= \\dfrac{6 - 4}{24} = \\dfrac{2}{24}$. Hasil bagi $= \\dfrac{10}{2} = 5$, dikali 2 menjadi $10$."
+    },
+    {
+      "number": 7,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $\\dfrac{3^{5} \\times 3^{7}}{9^{5}}$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "12",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "6",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "9",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "27",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "3",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. $9^{5} = (3^2)^{5} = 3^{10}$. Dengan sifat $a^m \\times a^n = a^{m+n}$ dan $a^m : a^n = a^{m-n}$: $3^{5 + 7 - 10} = 3^{2} = 9$."
+    },
+    {
+      "number": 8,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Nilai dari $\\left(\\dfrac{1}{16}\\right)^{-\\frac{1}{2}} \\times 125^{\\frac{2}{3}} + 9^{\\frac{3}{2}}$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "52",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "129",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "127",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "73",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "208",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. $\\left(\\dfrac{1}{16}\\right)^{-\\frac{1}{2}} = 4$, $125^{\\frac{2}{3}} = 25$, dan $9^{\\frac{3}{2}} = 27$. Jadi $4 \\times 25 + 27 = 127$."
+    },
+    {
+      "number": 9,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Jika $85\\%$ dari suatu bilangan adalah 408, maka $55\\%$ dari bilangan tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "264",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "672",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "378",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "254",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "224",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Bilangan $= 408 : 85\\% = 480$. Jadi $55\\% \\times 480 = 264$."
+    },
+    {
+      "number": 10,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $0{,}125 \\times 72 + \\dfrac{2}{3} \\times 27 - (3{,}5)^2$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$39{,}25$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$15$",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "$20$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$27$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "$14{,}75$",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. $0{,}125 \\times 72 = 9$, $\\dfrac{2}{3} \\times 27 = 18$, dan $(3{,}5)^2 = 12{,}25$. Jadi $9 + 18 - 12{,}25 = 14{,}75$."
+    },
+    {
+      "number": 11,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Jika $5x + 13 = 2x + 40$, maka nilai $3x^2 - 7x$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "180",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "164",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "306",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "136",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "230",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. $5x - 2x = 40 - 13 \\Rightarrow 3x = 27 \\Rightarrow x = 9$. Jadi $3x^2 - 7x = 3(9)^2 - 7(9) = 180$."
+    },
+    {
+      "number": 12,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $\\dfrac{3^{3} \\times 3^{7}}{9^{4}}$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "729",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "3",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "15",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "6",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "9",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. $9^{4} = (3^2)^{4} = 3^{8}$. Dengan sifat $a^m \\times a^n = a^{m+n}$ dan $a^m : a^n = a^{m-n}$: $3^{3 + 7 - 8} = 3^{2} = 9$."
+    },
+    {
+      "number": 13,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Nilai dari $\\left(\\dfrac{1}{9}\\right)^{-\\frac{1}{2}} \\times 125^{\\frac{2}{3}} + 9^{\\frac{3}{2}}$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "48",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "55",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "156",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "102",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "98",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. $\\left(\\dfrac{1}{9}\\right)^{-\\frac{1}{2}} = 3$, $125^{\\frac{2}{3}} = 25$, dan $9^{\\frac{3}{2}} = 27$. Jadi $3 \\times 25 + 27 = 102$."
+    },
+    {
+      "number": 14,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Jika $35\\%$ dari suatu bilangan adalah 189, maka $150\\%$ dari bilangan tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "800",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "283",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "810",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "304",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "540",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Bilangan $= 189 : 35\\% = 540$. Jadi $150\\% \\times 540 = 810$."
+    },
+    {
+      "number": 15,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $0{,}375 \\times 24 + \\dfrac{3}{5} \\times 30 - (2{,}5)^2$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$33{,}25$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$20{,}75$",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "$27$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$22$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "$21$",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. $0{,}375 \\times 24 = 9$, $\\dfrac{3}{5} \\times 30 = 18$, dan $(2{,}5)^2 = 6{,}25$. Jadi $9 + 18 - 6{,}25 = 20{,}75$."
+    },
+    {
+      "number": 16,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Jika $5x + 19 = x + 67$, maka nilai $x^2 - 4x$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "96",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "192",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "117",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "120",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "106",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. $5x - x = 67 - 19 \\Rightarrow 4x = 48 \\Rightarrow x = 12$. Jadi $x^2 - 4x = (12)^2 - 4(12) = 96$."
+    },
+    {
+      "number": 17,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $\\dfrac{2^{3} \\times 2^{8}}{4^{3}}$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "10",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "28",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "64",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "16",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "32",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. $4^{3} = (2^2)^{3} = 2^{6}$. Dengan sifat $a^m \\times a^n = a^{m+n}$ dan $a^m : a^n = a^{m-n}$: $2^{3 + 8 - 6} = 2^{5} = 32$."
+    },
+    {
+      "number": 18,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Nilai dari $\\left(\\dfrac{1}{16}\\right)^{-\\frac{1}{2}} \\times 8^{\\frac{2}{3}} + 9^{\\frac{3}{2}}$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "41",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "35",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "31",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "43",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "124",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. $\\left(\\dfrac{1}{16}\\right)^{-\\frac{1}{2}} = 4$, $8^{\\frac{2}{3}} = 4$, dan $9^{\\frac{3}{2}} = 27$. Jadi $4 \\times 4 + 27 = 43$."
+    },
+    {
+      "number": 19,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Jika $15\\%$ dari suatu bilangan adalah 15, maka $75\\%$ dari bilangan tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "100",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "90",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "75",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "11",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "65",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Bilangan $= 15 : 15\\% = 100$. Jadi $75\\% \\times 100 = 75$."
+    },
+    {
+      "number": 20,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $0{,}875 \\times 40 + \\dfrac{2}{3} \\times 36 - (3{,}5)^2$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$59$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$46{,}75$",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "$71{,}25$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$47$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "$52$",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. $0{,}875 \\times 40 = 35$, $\\dfrac{2}{3} \\times 36 = 24$, dan $(3{,}5)^2 = 12{,}25$. Jadi $35 + 24 - 12{,}25 = 46{,}75$."
+    },
+    {
+      "number": 21,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Jika $6x + 11 = 3x + 20$, maka nilai $x^2 - 4x$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "3",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "-4",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "-13",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "0",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "-3",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. $6x - 3x = 20 - 11 \\Rightarrow 3x = 9 \\Rightarrow x = 3$. Jadi $x^2 - 4x = (3)^2 - 4(3) = -3$."
+    },
+    {
+      "number": 22,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $\\dfrac{3^{4} \\times 3^{8}}{9^{5}}$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "27",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "9",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "12",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "3",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "6",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. $9^{5} = (3^2)^{5} = 3^{10}$. Dengan sifat $a^m \\times a^n = a^{m+n}$ dan $a^m : a^n = a^{m-n}$: $3^{4 + 8 - 10} = 3^{2} = 9$."
+    },
+    {
+      "number": 23,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Jika $15\\%$ dari suatu bilangan adalah 51, maka $125\\%$ dari bilangan tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "476",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "161",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "63",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "425",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "430",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Bilangan $= 51 : 15\\% = 340$. Jadi $125\\% \\times 340 = 425$."
+    },
+    {
+      "number": 24,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $0{,}625 \\times 120 + \\dfrac{3}{4} \\times 12 - (1{,}5)^2$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$84$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$82$",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "$81$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$81{,}75$",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "$86{,}25$",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. $0{,}625 \\times 120 = 75$, $\\dfrac{3}{4} \\times 12 = 9$, dan $(1{,}5)^2 = 2{,}25$. Jadi $75 + 9 - 2{,}25 = 81{,}75$."
+    },
+    {
+      "number": 25,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Jika $3x + 11 = x + 19$, maka nilai $x^2 + 6x$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "27",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "26",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "48",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "-8",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "40",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. $3x - x = 19 - 11 \\Rightarrow 2x = 8 \\Rightarrow x = 4$. Jadi $x^2 + 6x = (4)^2 + 6(4) = 40$."
+    }
+  ]
+}

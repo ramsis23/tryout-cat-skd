@@ -1,0 +1,862 @@
+{
+  "set": {
+    "slug": "tkp-sosial-budaya",
+    "title": "TKP · Sosial Budaya (Tinggi)",
+    "description": "Hubungan sosial yang positif dengan menghargai keragaman latar belakang.",
+    "free_count": 5,
+    "sort_order": 54,
+    "level": "tinggi"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda kepala seksi ketenteraman dan ketertiban di sebuah kantor kecamatan. Sebuah jemaat kecil mengajukan pendirian gereja, dan berkasnya, termasuk daftar pengguna dan dukungan warga sekitar, sudah memenuhi syarat peraturan bersama menteri. Rekomendasi FKUB kabupaten belum keluar karena pengurusnya baru berganti. Seratusan warga dari desa tetangga berunjuk rasa menolak, dan seorang anggota DPRD meminta camat \"menunda dulu demi kondusivitas\". Camat meminta saran Anda sebelum rapat esok pagi.\nSaran Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyarankan camat mengarahkan jemaat beribadah di rumah warga dulu sampai penolakan mereda.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menyarankan camat menggelar dialog antara jemaat dan warga sekitar sebelum FKUB bersidang.",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Menyarankan camat menunggu rekomendasi FKUB terbit tanpa mengambil langkah lain di kecamatan.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Menyarankan camat meminta FKUB kabupaten segera membahas berkas jemaat yang telah lengkap.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Menyarankan camat menunda fasilitasi sampai suasana kondusif sesuai permintaan anggota DPRD.",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Skor 5: berkas sudah memenuhi syarat, sehingga yang dibutuhkan adalah kepastian proses di FKUB sebagai lembaga yang berwenang memberi rekomendasi. Dialog dengan warga sekitar (4) baik untuk kerukunan, tetapi dapat dimaknai sebagai syarat tambahan. Menunggu tanpa langkah apa pun (3) pasif. Menunda demi permintaan anggota DPRD (2) tunduk pada tekanan politik. Mengarahkan jemaat beribadah di rumah warga (1) tampak menenangkan, tetapi membatasi hak beribadah kelompok yang syaratnya sudah lengkap. Urutan skor: D (5), B (4), C (3), E (2), A (1)."
+    },
+    {
+      "number": 2,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda petugas Dukcapil kabupaten yang memimpin tim jemput bola perekaman KTP-el ke sebuah komunitas adat terpencil di pedalaman hutan. Tetua adat mengizinkan perekaman, tetapi meminta alat elektronik tidak dibawa masuk ke wilayah kampung karena dilarang adat. Batas wilayah adat berjarak sekitar dua kilometer dari permukiman, dan sebagian warga lansia sulit berjalan sejauh itu. Tim harus kembali besok sore, dan kunjungan berikutnya baru dianggarkan tahun depan. Tanpa KTP-el, warga sulit mengakses bantuan sosial dan layanan kesehatan.\nLangkah Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mendirikan titik perekaman di batas wilayah adat dan meminta warga datang sesuai kemampuannya.",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Mengusulkan tambahan anggaran kunjungan kepada kepala dinas agar perekaman dilakukan bertahap.",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Meminta tetua adat mengizinkan alat masuk sekali ini karena jadwal kunjungan sangat terbatas.",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Mendirikan titik perekaman di batas wilayah adat dengan jadwal penjemputan bagi warga lansia.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Membawa alat masuk ke kampung bersama aparat desa karena perekaman KTP-el adalah program negara.",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Skor 5: larangan adat dihormati, sementara warga lansia tetap terlayani lewat penjemputan dalam waktu yang tersedia. Titik perekaman tanpa penjemputan (4) menghormati adat, tetapi lansia yang paling rentan bisa tertinggal. Mengusulkan tambahan anggaran (3) wajar, tetapi tidak memanfaatkan kunjungan yang sedang berlangsung. Meminta pengecualian kepada tetua (2) menekan adat demi kenyamanan tim. Masuk bersama aparat desa (1) terkesan tegas, tetapi melanggar adat dan merusak kepercayaan komunitas. Urutan skor: D (5), A (4), B (3), C (2), E (1)."
+    },
+    {
+      "number": 3,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda kepala puskesmas di sebuah kecamatan yang cakupan imunisasi campak-rubela anaknya baru 55 persen, dan minggu lalu dua anak dirawat karena campak. Sebagian orang tua menolak imunisasi karena beredar pesan bahwa vaksinnya haram, padahal majelis ulama telah menerbitkan fatwa yang membolehkan penggunaannya. Kepala dinas meminta imunisasi di sekolah minggu depan dan menyarankan agar siswa tetap diimunisasi cukup dengan persetujuan sekolah. Ulama di kecamatan itu sendiri belum pernah dilibatkan dalam sosialisasi.\nLangkah yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengimunisasi semua siswa dengan persetujuan sekolah sesuai saran kepala dinas agar cakupan naik.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menunda imunisasi sekolah sampai penolakan orang tua mereda agar tidak terjadi keributan.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Mengajak ulama setempat menyampaikan fatwa yang membolehkan vaksin itu dalam pengajian warga.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Menjalankan imunisasi sekolah sesuai jadwal hanya bagi siswa yang orang tuanya sudah setuju.",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "Menyebarkan salinan fatwa dan penjelasan medis ke grup orang tua siswa sebelum imunisasi sekolah.",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Skor 5: keraguan warga bersumber dari soal keagamaan, sehingga ulama setempat adalah penyampai yang paling dipercaya untuk meluruskannya. Menyebarkan fatwa lewat grup (4) membantu, tetapi pesan tertulis mudah kalah oleh pesan berantai. Imunisasi hanya bagi yang setuju (3) benar secara prosedur, tetapi cakupan tetap rendah. Menunda imunisasi (2) membiarkan risiko wabah. Imunisasi dengan persetujuan sekolah saja (1) menaikkan cakupan, tetapi mengabaikan hak persetujuan orang tua. Urutan skor: C (5), E (4), D (3), B (2), A (1)."
+    },
+    {
+      "number": 4,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda nutrisionis dinas kesehatan kabupaten yang mengelola pemberian makanan tambahan berbasis pangan lokal bagi ibu hamil kurang energi kronis. Menu yang dikontrak dengan katering desa banyak memakai ikan laut, sumber protein termurah di daerah itu. Ternyata di dua desa, ibu hamil memegang pantangan adat makan ikan karena diyakini membuat bayi berbau amis, sehingga banyak paket dibuang. Kontrak masih berjalan tiga bulan, dan perubahan menu memerlukan adendum yang disetujui pejabat pembuat komitmen.\nLangkah yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta bidan desa menjelaskan manfaat ikan bagi kehamilan kepada ibu hamil di dua desa itu.",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Mengajukan adendum menu pengganti ikan berupa telur dan kacang-kacangan bagi kedua desa itu.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Meneruskan menu sesuai kontrak sambil mencatat jumlah paket yang dibuang sebagai bahan evaluasi.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Meminta katering desa langsung mengganti ikan dengan telur tanpa menunggu persetujuan adendum.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Menghentikan pengiriman paket ke dua desa itu sampai menu baru disepakati bersama warga.",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Skor 5: adendum menyesuaikan menu dengan budaya setempat lewat jalur yang sah, sehingga gizi ibu hamil segera terpenuhi. Edukasi oleh bidan (4) baik untuk jangka panjang, tetapi mengubah pantangan butuh waktu sementara paket terus terbuang. Melanjutkan kontrak sambil mencatat (3) pasif. Menghentikan pengiriman (2) justru memutus asupan gizi. Meminta katering langsung mengganti menu (1) tampak cepat, tetapi melanggar prosedur kontrak. Urutan skor: B (5), A (4), C (3), E (2), D (1)."
+    },
+    {
+      "number": 5,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda wakil kepala sekolah bidang kesiswaan di sebuah SMA negeri. Kepala sekolah berencana mewajibkan doa dan pembacaan kitab suci agama mayoritas selama 15 menit sebelum pelajaran bagi seluruh siswa, dan komite sekolah mendukungnya. Tiga orang tua siswa beragama lain menyampaikan keberatan kepada Anda dan berencana mengadu ke dinas pendidikan. Kepala sekolah meminta Anda menyusun petunjuk pelaksanaannya pekan ini.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyusun petunjuk sesuai arahan dan membebaskan siswa beragama lain dari kewajiban mengikutinya.",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Menyusun petunjuk sesuai arahan karena kegiatan itu sudah mendapat dukungan komite sekolah.",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "Meminta orang tua menyampaikan keberatannya langsung kepada kepala sekolah dan komite sekolah.",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Menyusun petunjuk pelaksanaan yang menyediakan pembinaan sesuai agama masing-masing siswa.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Menyampaikan keberatan orang tua kepada kepala sekolah sebelum menyusun petunjuk pelaksanaan.",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Skor 5: tujuan pembinaan karakter tetap berjalan, dan setiap siswa dibina sesuai agamanya tanpa ada yang dipaksa. Menyampaikan keberatan kepada kepala sekolah (4) benar, tetapi belum menawarkan rancangan jalan keluar. Membebaskan siswa beragama lain (3) menghindari paksaan, tetapi membuat mereka terpinggirkan setiap pagi. Melempar keberatan kembali kepada orang tua (2) menghindari tanggung jawab. Mengikuti arahan karena didukung komite (1) memaksakan praktik agama tertentu kepada semua siswa. Urutan skor: D (5), E (4), A (3), C (2), B (1)."
+    },
+    {
+      "number": 6,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda kepala seksi kurikulum di dinas pendidikan kabupaten. Bupati menetapkan muatan lokal bahasa daerah suku asli di seluruh SD untuk melestarikan bahasa yang penuturnya terus berkurang. Di tiga kecamatan bekas transmigrasi, mayoritas siswa berasal dari suku lain, dan orang tua memprotes karena anak mereka kesulitan sehingga nilai rapor turun. Guru bahasa daerah juga belum tersedia di sana, dan evaluasi kebijakan baru dijadwalkan dua tahun lagi.\nLangkah Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyusun materi pengenalan bahasa daerah bertingkat dengan penilaian khusus bagi siswa nonpenutur.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Membebaskan sekolah di tiga kecamatan itu dari muatan lokal tanpa menunggu keputusan bupati.",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "Menjalankan kebijakan seperti adanya sambil menunggu evaluasi resmi dua tahun mendatang.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Mengusulkan kepada kepala dinas agar evaluasi kebijakan di tiga kecamatan itu dipercepat tahun ini.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Meminta orang tua menyampaikan protes langsung kepada bupati sebagai penetap kebijakan itu.",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Skor 5: kebijakan pelestarian bahasa tetap dijalankan, tetapi materi dan penilaiannya disesuaikan dengan siswa nonpenutur sesuai kewenangan seksi kurikulum. Mempercepat evaluasi (4) masuk akal, tetapi siswa tetap kesulitan selama menunggu. Menjalankan apa adanya (3) pasif terhadap masalah nyata. Mengarahkan orang tua ke bupati (2) melempar tanggung jawab. Membebaskan sekolah dari muatan lokal (1) tampak membela siswa, tetapi melampaui kewenangan dan mengabaikan kebijakan bupati. Urutan skor: A (5), D (4), C (3), E (2), B (1)."
+    },
+    {
+      "number": 7,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda verifikator proposal hibah di badan pengelolaan keuangan dan aset daerah. Tahun ini tersedia anggaran hibah renovasi rumah ibadah, dan 40 proposal masuk dari masjid, gereja, pura, dan wihara. Seorang pejabat di sekretariat daerah berpesan agar proposal dari masjid-masjid di daerah pemilihan anggota DPRD tertentu didahulukan karena \"sudah dijanjikan\". Anggaran hanya cukup untuk sekitar separuh proposal, dan hasil verifikasi harus diserahkan dalam sepuluh hari.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta pejabat itu menuangkan arahan prioritasnya secara tertulis sebelum verifikasi dilanjutkan.",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Mendahulukan proposal yang dipesankan selama proposal itu memenuhi syarat administrasi minimal.",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "Menyampaikan pesan pejabat itu kepada atasan dan menunggu arahan sebelum melanjutkan verifikasi.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Membagi anggaran menurut jumlah pemeluk tiap agama agar semua kelompok mendapat bagian.",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Memverifikasi semua proposal dengan kriteria tertulis yang sama tanpa melihat asal pengusulnya.",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Skor 5: kriteria tertulis yang sama menjamin hibah adil bagi semua rumah ibadah dan bebas dari kepentingan politik. Meminta arahan tertulis (4) menunjukkan kehati-hatian, tetapi masih membuka ruang bagi prioritas titipan. Menunggu arahan atasan (3) aman, tetapi menghambat pekerjaan yang dasarnya sudah jelas. Membagi menurut jumlah pemeluk (2) terdengar adil, tetapi mengabaikan kebutuhan renovasi yang sebenarnya. Mendahulukan proposal titipan (1) melanggar asas keadilan meskipun syarat administrasinya terpenuhi. Urutan skor: E (5), A (4), C (3), D (2), B (1)."
+    },
+    {
+      "number": 8,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda staf humas di sebuah kantor pelayanan pajak. Menjelang Imlek, rekan Anda membuat poster ucapan dengan bantuan AI generatif dan langsung mengunggahnya ke akun media sosial kantor. Dalam dua jam, warganet menyoroti bahwa poster itu memuat aksara dan ornamen yang keliru serta tercampur dengan simbol perayaan lain. Kepala kantor sedang rapat di kantor wilayah hingga sore, dan unggahan itu sudah dibagikan ratusan kali.\nTindakan pertama yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyiapkan poster pengganti yang diperiksa tokoh komunitas Tionghoa sebelum unggahan lama diturunkan.",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Menunggu kepala kantor selesai rapat untuk memutuskan apakah unggahan itu perlu diturunkan.",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Menonaktifkan kolom komentar pada unggahan itu agar kritik warganet tidak semakin meluas.",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Membalas komentar warganet dengan penjelasan bahwa poster itu buatan AI, bukan buatan pegawai.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Menurunkan unggahan itu segera dengan pernyataan maaf singkat di akun media sosial kantor.",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Skor 5: menurunkan unggahan dan meminta maaf segera menghentikan penyebaran kekeliruan yang menyinggung komunitas yang sedang merayakan. Menyiapkan poster pengganti yang diperiksa (4) teliti, tetapi unggahan keliru terus beredar selama menunggu. Menunggu kepala kantor (3) membiarkan kerusakan meluas. Menutup kolom komentar (2) terkesan menghindari kritik. Menyalahkan AI (1) tampak menjelaskan, tetapi lepas tangan dari tanggung jawab kantor atas isi unggahannya. Urutan skor: E (5), A (4), B (3), C (2), D (1)."
+    },
+    {
+      "number": 9,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda pejabat pengawasan di sebuah kantor imigrasi di daerah tujuan wisata. Seorang WNA pemegang izin tinggal kunjungan mengunggah video dirinya memanjat batu yang dikeramatkan masyarakat adat, dan video itu viral. Puluhan warga adat mendatangi penginapannya dan menuntut ia dideportasi hari itu juga. Tindakan administratif keimigrasian memerlukan pemeriksaan, berita acara, dan keputusan pejabat berwenang, sementara WNA itu mengaku tidak tahu batu tersebut dikeramatkan.\nTindakan Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyarankan warga adat melapor ke kepolisian karena perbuatan WNA itu bukan urusan imigrasi.",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "Meminta polisi mengamankan penginapan dan menunggu kepastian proses hukum dari kepolisian.",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Mempertemukan WNA itu dengan tetua adat untuk meminta maaf sebelum pemeriksaan keimigrasian.",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Menjanjikan kepada warga adat bahwa WNA itu dideportasi hari ini agar massa segera bubar.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Membawa WNA itu ke kantor imigrasi untuk diperiksa sesuai prosedur tindakan administratif.",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Skor 5: membawa WNA ke kantor menjauhkannya dari massa dan memastikan keputusan diambil lewat pemeriksaan yang sah sesuai kewenangan imigrasi. Mempertemukan dengan tetua adat (4) menghargai adat, tetapi berisiko di tengah massa yang marah dan menunda prosedur. Menunggu proses kepolisian (3) pasif padahal pelanggaran izin tinggal adalah ranah imigrasi. Melempar urusan ke kepolisian (2) menghindari kewenangan sendiri. Menjanjikan deportasi (1) meredakan massa sesaat, tetapi mendahului hasil pemeriksaan. Urutan skor: E (5), C (4), B (3), A (2), D (1)."
+    },
+    {
+      "number": 10,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda petugas di kantor penyelenggara pelabuhan penyeberangan. Setiap tahun, ribuan peziarah menyeberang ke sebuah pulau untuk tradisi ziarah makam ulama besar pada hari yang sama. Tahun ini pengurus ziarah meminta kapal diizinkan memuat penumpang melebihi kapasitas karena peziarah enggan menunggu trip berikutnya dan khawatir terlambat mengikuti doa bersama. Operator kapal sanggup menambah dua trip bila diberi tahu sehari sebelumnya, dan permintaan itu Anda terima dua hari sebelum hari ziarah.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta operator menambah dua trip kapal dengan jadwal yang disesuaikan dengan waktu doa bersama peziarah.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Meneruskan permintaan pengurus ziarah kepada kepala kantor dan menunggu keputusannya besok.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Mengizinkan muatan sedikit melebihi kapasitas khusus hari ziarah dengan tambahan pelampung.",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Menjelaskan kepada pengurus ziarah bahwa batas muatan kapal tidak dapat dilonggarkan sama sekali.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Mengumumkan imbauan agar peziarah datang lebih awal supaya terbagi ke trip yang tersedia.",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Skor 5: tambahan trip yang mengikuti waktu doa bersama menjawab kekhawatiran peziarah tanpa mengorbankan keselamatan, dan waktunya masih cukup untuk memberi tahu operator. Menegaskan batas muatan (4) benar, tetapi belum memberi jalan keluar. Imbauan datang lebih awal (3) membantu sedikit, tetapi kapasitas tetap kurang. Meneruskan lalu menunggu (2) berisiko melewati batas waktu pemberitahuan operator. Melonggarkan muatan (1) tampak menghormati tradisi, tetapi membahayakan nyawa penumpang. Urutan skor: A (5), D (4), E (3), B (2), C (1)."
+    },
+    {
+      "number": 11,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda kepala seksi rehabilitasi dan rekonstruksi di BPBD kabupaten. Kajian geologi menetapkan sebuah kampung adat yang rusak akibat longsor sebagai zona merah, dan pemerintah menyiapkan hunian tetap di lahan delapan kilometer dari kampung itu. Tetua adat menolak pindah karena tanah leluhur, makam, dan rumah adat mereka ada di sana, sementara sebagian warga muda bersedia pindah. Anggaran hunian tetap harus dikontrakkan dalam dua bulan, dan musim hujan berikutnya tinggal lima bulan lagi.\nLangkah yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membangun ulang rumah di kampung lama dengan perkuatan tebing karena itu kehendak masyarakat adat.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Memberi warga waktu memutuskan hingga musim hujan sambil menyiapkan jalur evakuasi di kampung.",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Menawarkan rancangan hunian tetap yang memuat rumah adat dan akses ziarah rutin ke makam leluhur.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Membangun hunian bagi warga yang bersedia pindah sambil terus berdialog dengan para tetua adat.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Menyerahkan keputusan relokasi kepada pemerintah desa karena menyangkut tanah ulayat warga adat.",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Skor 5: rancangan yang memuat rumah adat dan akses ke makam menjawab alasan utama penolakan, sehingga seluruh komunitas berpeluang pindah bersama sebelum musim hujan. Membangun bagi yang bersedia saja (4) realistis, tetapi berisiko memecah komunitas adat. Memberi waktu hingga musim hujan (3) terlalu lama untuk zona merah dan tenggat kontrak. Menyerahkan ke pemerintah desa (2) melimpahkan tanggung jawab BPBD. Membangun ulang di kampung lama (1) tampak menghormati adat, tetapi menempatkan warga di zona berbahaya. Urutan skor: C (5), D (4), B (3), E (2), A (1)."
+    },
+    {
+      "number": 12,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda koordinator penanganan korban meninggal di posko BPBD setelah banjir bandang. Sebanyak 23 jenazah ditemukan, dan tujuh di antaranya belum teridentifikasi oleh tim DVI kepolisian. Keluarga korban berasal dari beragam agama dan adat yang menghendaki jenazah segera dimakamkan dengan tata cara masing-masing. Dinas kesehatan mengingatkan risiko kesehatan bila pemakaman tertunda lama, sementara sejumlah tokoh masyarakat mendesak semua jenazah dimakamkan massal hari ini.\nKeputusan Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyerahkan keputusan waktu pemakaman kepada dinas kesehatan karena menyangkut risiko penyakit.",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "Memakamkan semua jenazah secara massal hari ini dengan doa lintas agama sesuai desakan tokoh.",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "Menyerahkan jenazah yang teridentifikasi kepada keluarga, sedangkan tujuh lainnya menunggu tim DVI.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Meminta tokoh agama tiap komunitas menentukan sendiri tata cara pemakaman bagi kelompoknya.",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "Menunda semua pemakaman sampai tim DVI selesai mengidentifikasi ketujuh jenazah yang tersisa.",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Skor 5: keluarga yang jenazahnya sudah dikenali dapat segera memakamkan sesuai agama dan adatnya, sementara identifikasi tujuh jenazah lain tetap terjaga. Menunda semua pemakaman (4) menjaga identifikasi, tetapi membebani keluarga yang sudah pasti. Menyerahkan tata cara kepada tokoh agama (3) menghormati keragaman, tetapi tidak menjawab soal jenazah tak dikenal. Melimpahkan keputusan ke dinas kesehatan (2) menghindari peran koordinator. Pemakaman massal (1) tampak cepat dan rukun, tetapi menghilangkan hak keluarga mengenali dan memakamkan kerabatnya. Urutan skor: C (5), E (4), D (3), A (2), B (1)."
+    },
+    {
+      "number": 13,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda kepala bidang angkutan di dinas perhubungan kota. Pemerintah kota menetapkan kawasan alun-alun dan keraton sebagai kawasan bebas kendaraan bermotor mulai bulan depan, dan wali kota meminta kawasan itu \"bersih dan modern\". Sekitar 60 kusir delman, sebagian besar lansia, khawatir dilarang beroperasi, padahal delman sudah menjadi ikon budaya kota sekaligus sumber nafkah mereka. Dinas lingkungan hidup juga mengeluhkan kotoran kuda di jalur pedestrian.\nLangkah yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Merancang jalur dan pangkalan khusus delman dengan kewajiban kantong kotoran di setiap kereta.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Melarang delman masuk kawasan itu dan menawarkan pelatihan alih profesi bagi para kusir.",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "Mengarahkan para kusir mengurus izin operasi delman langsung ke dinas pariwisata kota.",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Mengusulkan kepada wali kota agar delman tetap beroperasi seperti biasa di kawasan tersebut.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Mendata seluruh kusir delman dan menunggu peraturan wali kota tentang kawasan itu diterbitkan.",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Skor 5: jalur khusus dan kantong kotoran menjaga delman sebagai ikon budaya dan nafkah kusir, sekaligus menjawab tuntutan kawasan yang bersih. Meminta delman beroperasi seperti biasa (4) membela kusir, tetapi mengabaikan keluhan kebersihan. Mendata lalu menunggu (3) pasif. Mengarahkan ke dinas pariwisata (2) melempar urusan angkutan yang menjadi tugas Anda. Melarang dengan pelatihan alih profesi (1) tampak modern dan peduli, tetapi menghapus warisan budaya dan nafkah kusir lansia. Urutan skor: A (5), D (4), E (3), C (2), B (1)."
+    },
+    {
+      "number": 14,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda analis di dinas perhubungan provinsi yang mengelola layanan bus rapid transit. Komunitas penyandang disabilitas mengadukan bahwa separuh halte belum memiliki ram, dan seorang pengguna kursi roda terjatuh pekan lalu. Anggaran perbaikan seluruh halte baru tersedia tahun depan, sedangkan sisa dana pemeliharaan tahun ini hanya sekitar seperlima kebutuhan. Kepala dinas meminta usulan dalam seminggu, dan media lokal mulai memberitakan kejadian itu.\nUsulan Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyusun klarifikasi kepada media bahwa perbaikan halte sudah direncanakan tahun depan.",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "Memakai sisa dana pemeliharaan untuk ram di halte yang paling sering dipakai kursi roda.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Memasukkan seluruh perbaikan halte ke anggaran tahun depan dengan prioritas paling tinggi.",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Menggeser anggaran program lain ke perbaikan halte tanpa menunggu proses perubahan anggaran.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Memasang pengumuman di halte tanpa ram agar penyandang disabilitas memakai halte lain.",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Skor 5: dana yang tersedia langsung dipakai untuk titik yang paling berisiko bagi pengguna kursi roda, sesuai aturan anggaran. Memprioritaskan di anggaran tahun depan (4) perlu, tetapi tidak menolong pengguna tahun ini. Pengumuman halte alternatif (3) informatif, tetapi tetap membatasi akses. Klarifikasi ke media (2) mengutamakan citra daripada keselamatan. Menggeser anggaran tanpa prosedur (1) tampak sigap, tetapi melanggar aturan pengelolaan keuangan. Urutan skor: B (5), C (4), E (3), A (2), D (1)."
+    },
+    {
+      "number": 15,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda analis di unit data dan statistik sebuah kementerian. Hasil survei menunjukkan angka kemiskinan sebuah kelompok suku di satu provinsi jauh lebih tinggi daripada kelompok lain. Seorang pejabat daerah meminta tabel itu tidak dipublikasikan karena khawatir memicu stigma dan sentimen antarsuku menjelang pilkada. Di sisi lain, data itu dibutuhkan untuk menyasar program pemberdayaan, dan jadwal rilis resmi tinggal dua minggu.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meneruskan permintaan pejabat daerah itu kepada pimpinan tanpa memberikan pertimbangan.",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "Mengusulkan agar tabel suku hanya dibagikan kepada kementerian teknis yang membutuhkannya.",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Menggabungkan kategori suku itu ke kelompok lain agar perbedaan angkanya tidak terlihat lagi.",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Menunda bagian tabel suku dari rilis sampai pilkada selesai tanpa mengubah data yang lain.",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "Menyiapkan rilis sesuai jadwal dengan catatan metodologi dan narasi faktor strukturalnya.",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Skor 5: rilis tepat jadwal menjaga integritas data, sedangkan catatan metodologi dan narasi faktor struktural mencegah angka itu dibaca sebagai stigma. Membatasi peredaran ke kementerian teknis (4) hati-hati, tetapi mengurangi transparansi. Menunda tabel karena pilkada (3) membiarkan pertimbangan politik memengaruhi jadwal statistik. Meneruskan tanpa pertimbangan (2) melepas tanggung jawab analis. Menggabungkan kategori (1) tampak meredam konflik, tetapi memanipulasi data. Urutan skor: E (5), B (4), D (3), A (2), C (1)."
+    },
+    {
+      "number": 16,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda perancang kebijakan di biro sumber daya manusia sebuah kementerian yang menyusun pedoman kegiatan hari besar keagamaan di lingkungan kantor. Draf awal tim hanya mengatur perayaan dua hari besar agama mayoritas dengan anggaran kantor, sementara pegawai beragama lain biasanya merayakan secara swadaya. Sekretaris jenderal ingin pedoman disahkan bulan ini, dan anggaran kegiatan tahun depan sudah dikunci pada pagu yang sama dengan tahun ini.\nLangkah Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menambahkan pasal yang mengizinkan kegiatan agama lain diajukan bila masih ada sisa anggaran.",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Merevisi draf agar setiap agama pegawai mendapat porsi kegiatan adil dalam pagu yang sama.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Mengusulkan semua kegiatan hari besar keagamaan dihapus dari anggaran kantor demi keadilan.",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Mempertahankan draf karena perayaan agama mayoritas melibatkan jumlah pegawai paling banyak.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Mengesahkan draf sesuai jadwal dan mencatat masukan keberagaman untuk revisi tahun depan.",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Skor 5: revisi dalam pagu yang sama membuat pedoman adil bagi semua pegawai tanpa menambah anggaran dan tetap tepat waktu. Pasal sisa anggaran (4) membuka peluang, tetapi menempatkan agama lain sebagai prioritas kedua. Mengesahkan lalu mencatat masukan (3) menunda keadilan setahun. Menghapus semua kegiatan (2) terdengar netral, tetapi menghindari persoalan dan merugikan semua pegawai. Mempertahankan draf karena jumlah (1) mendiskriminasi pegawai beragama lain. Urutan skor: B (5), A (4), E (3), C (2), D (1)."
+    },
+    {
+      "number": 17,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda kepala regu pengamanan di sebuah lembaga pemasyarakatan. Seorang warga binaan penganut kepercayaan lokal meminta izin melakukan ritual malam bulan purnama dengan membakar dupa di kamar hunian. Aturan keamanan melarang api di blok hunian, dan beberapa petugas menganggap permintaan itu mengada-ada karena kepercayaannya jarang dikenal. Kepala seksi pembinaan sedang cuti, sedangkan purnama jatuh tiga hari lagi dan kepala lapas ada di kantor.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengizinkan ritual di kamar hunian tanpa dupa sebagai jalan tengah antara keyakinan dan aturan.",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Meminta warga binaan menunggu kepala seksi pembinaan kembali dari cuti untuk memutuskannya.",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Mengusulkan kepada kepala lapas tempat ritual di area terbuka yang diawasi petugas jaga.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Menyarankan warga binaan mengikuti kegiatan ibadah lain yang sudah terjadwal di lapas.",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengizinkan dupa di kamar hunian khusus malam itu dengan pengawasan petugas di depan pintu.",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Skor 5: area terbuka yang diawasi memungkinkan ritual berlangsung tanpa melanggar larangan api di blok hunian, dan keputusannya dibawa kepada pimpinan yang ada di kantor. Ritual tanpa dupa (4) kompromi yang wajar, tetapi menghilangkan unsur penting ritual tanpa mencari jalan lain. Menunggu kepala seksi (3) membuat purnama terlewat. Menyarankan ibadah lain (2) mengabaikan keyakinan warga binaan. Mengizinkan dupa di kamar (1) tampak toleran, tetapi melanggar aturan keamanan. Urutan skor: C (5), A (4), B (3), D (2), E (1)."
+    },
+    {
+      "number": 18,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda jaksa di sebuah kejaksaan negeri yang menangani perkara pencurian tiga tandan sawit senilai Rp150 ribu oleh seorang buruh tani. Pelaku baru pertama kali berbuat, sudah mengembalikan barang, dan lembaga adat setempat telah menjatuhkan sanksi adat yang diterima kedua pihak. Korban, seorang pengusaha kebun, awalnya bersedia berdamai, tetapi kini ragu setelah didesak rekan-rekannya agar \"memberi efek jera\". Pimpinan meminta sikap atas berkas itu pekan ini.\nLangkah yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menyerahkan kelanjutan perkara kepada pimpinan karena tekanan terhadap korban di luar kendali.",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "Melimpahkan perkara ke pengadilan dengan tuntutan ringan yang mempertimbangkan sanksi adat.",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Menghentikan penuntutan karena sanksi adat sudah diterima meskipun korban belum menyatakan setuju.",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Memfasilitasi pertemuan perdamaian korban dan pelaku bersama tokoh adat sesuai pedoman restoratif.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Menunggu korban menyatakan sikap akhirnya secara tertulis sebelum menentukan kelanjutan perkara.",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Skor 5: pertemuan perdamaian bersama tokoh adat memberi korban ruang memutuskan secara bebas, sesuai syarat keadilan restoratif yang menuntut persetujuan korban. Tuntutan ringan (4) proporsional, tetapi melewatkan peluang penyelesaian yang sudah diterima adat. Menunggu pernyataan tertulis (3) pasif. Menyerahkan kepada pimpinan (2) menghindari tugas jaksa. Menghentikan penuntutan tanpa persetujuan korban (1) tampak berpihak pada yang lemah, tetapi melanggar syarat yang berlaku. Urutan skor: D (5), B (4), E (3), A (2), C (1)."
+    },
+    {
+      "number": 19,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda kepala seksi pengendalian kebakaran di dinas lingkungan hidup provinsi. Sebuah kabupaten berstatus siaga darurat kebakaran hutan dan lahan, dan gubernur melarang segala bentuk pembakaran. Masyarakat adat peladang di hulu sungai menyatakan tetap akan membuka ladang dengan membakar secara terbatas sesuai kearifan lokal, karena tanpa itu musim tanam padi ladang mereka terlewat. Peraturan lingkungan hidup memang memberi ruang bagi pembakaran terbatas berbasis kearifan lokal, tetapi status siaga membuat risikonya jauh lebih besar.\nLangkah Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menawarkan bantuan alat dan tenaga untuk membuka ladang tanpa bakar selama masa siaga.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Menyerahkan pengawasan ladang warga adat kepada pemerintah kabupaten dan aparat desa.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Meminta aparat menangkap setiap peladang yang membakar tanpa pengecualian selama siaga.",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Menyampaikan larangan gubernur kepada warga adat dan mencatat siapa yang tetap membakar.",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "Mendampingi pembakaran terbatas dengan sekat bakar dan regu pemadam di setiap ladang.",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Skor 5: bantuan membuka ladang tanpa bakar menjaga musim tanam masyarakat adat sekaligus mematuhi larangan selama siaga darurat. Mendampingi pembakaran terbatas (4) menghargai kearifan lokal, tetapi tetap berisiko tinggi saat siaga dan bertentangan dengan larangan gubernur. Menyampaikan larangan lalu mencatat (3) prosedural tetapi tidak menolong peladang. Menyerahkan pengawasan (2) melepas tanggung jawab. Menangkap tanpa pengecualian (1) tampak tegas, tetapi mengkriminalisasi warga adat tanpa memberi jalan keluar. Urutan skor: A (5), E (4), D (3), B (2), C (1)."
+    },
+    {
+      "number": 20,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda perencana di dinas pertanian kabupaten yang mengelola proyek modernisasi irigasi berupa pintu air otomatis berbasis sensor. Wilayah proyek mencakup sebuah subak yang selama ratusan tahun membagi air melalui kesepakatan adat di bawah pimpinan seorang pekaseh. Pekaseh khawatir sistem otomatis menghapus peran musyawarah subak dan jadwal upacara yang terkait pengairan. Proyek dibiayai pinjaman dengan tenggat pemasangan enam bulan, dan kontraktor sudah siap bekerja.\nLangkah yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengeluarkan wilayah subak dari proyek agar tidak timbul konflik dengan pekaseh dan anggotanya.",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "Mengatur sistem pintu air agar jadwal pembagian air tetap diputuskan melalui musyawarah anggota subak.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Mengajak pekaseh meninjau proyek serupa di daerah lain agar ia melihat manfaat sistem otomatis.",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Meminta kepala desa mengarahkan anggota subak menerima sistem otomatis karena proyek sudah sah.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Melanjutkan pemasangan sesuai kontrak dan membahas peran subak setelah sistem selesai dipasang.",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Skor 5: teknologi dipasang sesuai tenggat, tetapi keputusan pembagian air tetap di tangan musyawarah subak sehingga kearifan lokal tidak tergeser. Studi banding (4) membuka wawasan, tetapi belum menjawab kekhawatiran tentang hilangnya peran subak. Membahas peran subak setelah pemasangan (3) terlambat. Mengeluarkan subak dari proyek (2) menghindari masalah dan membuang manfaat proyek. Mengarahkan lewat kepala desa (1) tampak efektif, tetapi memaksakan kehendak kepada lembaga adat. Urutan skor: B (5), C (4), E (3), A (2), D (1)."
+    },
+    {
+      "number": 21,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda kepala bidang pengembangan destinasi di dinas pariwisata kabupaten yang menyiapkan festival budaya tahunan. Sponsor utama meminta tari sakral yang biasanya hanya dipentaskan dalam upacara adat ditampilkan di panggung utama karena paling menarik bagi wisatawan mancanegara. Tetua adat keberatan, tetapi sebagian penari muda bersedia tampil karena honornya besar. Kontrak sponsor hanya menyebut \"pertunjukan budaya unggulan\" tanpa merinci jenis tarian, dan festival tinggal tiga minggu.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta tetua adat dan penari muda bermusyawarah sendiri untuk memutuskan pementasan tari itu.",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Menunda keputusan susunan acara sampai sponsor dan tetua adat mencapai kesepakatan sendiri.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Menjelaskan kepada sponsor bahwa tari sakral tidak dipentaskan dan mempersilakan memilih tarian lain.",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Mementaskan tari sakral itu oleh penari muda yang bersedia karena kontrak sponsor harus dipenuhi.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Menawarkan kepada sponsor tari kreasi yang dikembangkan dari tari itu atas restu tetua adat.",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Skor 5: tari kreasi atas restu tetua adat menjaga kesakralan tari asli sambil memenuhi kontrak yang tidak merinci jenis tarian. Menolak dan mempersilakan sponsor memilih (4) menjaga adat, tetapi tidak menawarkan pertunjukan unggulan yang setara. Menyerahkan kepada tetua dan penari (3) melepas peran dinas sebagai penyelenggara. Menunda keputusan (2) membahayakan persiapan festival. Mementaskan tari sakral (1) tampak memenuhi kontrak, tetapi melecehkan nilai adat. Urutan skor: E (5), C (4), A (3), B (2), D (1)."
+    },
+    {
+      "number": 22,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda sekretaris kelurahan di kawasan padat dekat sebuah kampus. Setelah perkelahian antara pemuda setempat dan beberapa mahasiswa asal satu daerah, ketua RT meminta kelurahan menyerahkan daftar nama, alamat, dan nomor telepon semua mahasiswa dari daerah itu yang tinggal di wilayahnya. Ia berencana \"mendata ulang\" lalu meminta mereka pindah. Polisi sudah menangani pelaku perkelahian, dan pengurus paguyuban mahasiswa meminta jaminan keamanan kepada kelurahan.\nSikap Anda terhadap permintaan ketua RT adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mempertemukan ketua RT dan paguyuban mahasiswa untuk menyepakati cara menjaga keamanan.",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Menyerahkan daftar nama tanpa nomor telepon agar ketua RT dapat mendata ulang lebih tertib.",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "Meneruskan permintaan ketua RT kepada lurah untuk diputuskan karena menyangkut keamanan.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Menolak menyerahkan daftar itu karena data pribadi tidak boleh dipakai untuk mengusir.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Meminta ketua RT menunggu hasil penyelidikan polisi sebelum kelurahan memutuskannya.",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Skor 5: data pribadi hanya boleh dipakai sesuai tujuan pengumpulannya, dan memakainya untuk mengusir satu kelompok daerah adalah diskriminasi. Mempertemukan kedua pihak (4) baik untuk keamanan, tetapi belum menjawab permintaan data yang bermasalah. Meneruskan kepada lurah (3) aman, tetapi menunda sikap yang dasarnya jelas. Meminta ketua RT menunggu penyelidikan (2) memberi kesan permintaan itu bisa dipenuhi kemudian. Menyerahkan sebagian data (1) tampak kompromi, tetapi tetap membuka jalan pengusiran. Urutan skor: D (5), A (4), C (3), E (2), B (1)."
+    },
+    {
+      "number": 23,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda staf perencanaan di kantor kecamatan yang menyiapkan musyawarah perencanaan pembangunan tingkat kecamatan. Daftar undangan dari desa-desa hampir seluruhnya berisi kepala desa, ketua BPD, dan tokoh laki-laki, sedangkan kelompok perempuan dan penyandang disabilitas tidak terwakili. Beberapa kepala desa menganggap kepentingan mereka sudah tercakup dalam usulan desa. Musrenbang digelar sepuluh hari lagi, dan kapasitas aula kecamatan hanya 120 orang.\nLangkah Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menambah undangan perempuan dan disabilitas dengan memotong jatah desa tanpa izin camat.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Mengusulkan kepada camat kuota undangan wakil perempuan dan penyandang disabilitas tiap desa.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Mengundang organisasi perempuan dan disabilitas tingkat kabupaten sebagai peninjau musrenbang.",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Meminta kepala desa memastikan usulan desa sudah memuat kebutuhan perempuan dan disabilitas.",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "Mencatat ketimpangan peserta di laporan musrenbang sebagai bahan perbaikan tahun depan.",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Skor 5: kuota per desa memberi suara langsung kepada kelompok yang selama ini tidak hadir, dan keputusan diambil oleh camat yang berwenang atas undangan. Peninjau tingkat kabupaten (4) menambah perspektif, tetapi tidak mewakili warga desa dan tidak punya hak suara. Meminta kepala desa memastikan usulan (3) mengandalkan pihak yang menganggap masalahnya sudah beres. Mencatat untuk tahun depan (2) menunda. Memotong jatah tanpa izin (1) tampak berpihak, tetapi melampaui kewenangan. Urutan skor: B (5), C (4), D (3), E (2), A (1)."
+    },
+    {
+      "number": 24,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda dokter jaga laki-laki di instalasi gawat darurat sebuah puskesmas rawat inap pada malam hari. Seorang perempuan datang dengan nyeri perut hebat dan perdarahan, tetapi suaminya menolak istrinya diperiksa dokter laki-laki karena alasan keyakinan. Dokter perempuan dan bidan jaga sedang menangani persalinan di ruang lain dan baru bisa datang sekitar 30 menit lagi. Tekanan darah pasien mulai turun, sedangkan perawat perempuan tersedia di IGD.\nTindakan Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memeriksa pasien didampingi perawat perempuan setelah menjelaskan kegawatannya kepada suami.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Meminta suami menandatangani surat penolakan tindakan lalu menunggu dokter perempuan datang.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Meminta bidan jaga meninggalkan persalinan sebentar untuk memeriksa pasien itu lebih dulu.",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Merujuk pasien ke rumah sakit kabupaten berjarak satu jam agar ditangani dokter perempuan.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Memasang infus dan memantau tanda vital sambil menunggu dokter perempuan selesai bertugas.",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Skor 5: penjelasan tentang kegawatan dan pendampingan perawat perempuan menghormati keyakinan keluarga sekaligus menyelamatkan pasien yang kondisinya memburuk. Memanggil bidan dari persalinan (4) menghormati keyakinan, tetapi membahayakan pasien lain. Infus sambil menunggu (3) menstabilkan sementara, tetapi diagnosis tertunda. Surat penolakan lalu menunggu (2) melindungi petugas, bukan pasien. Merujuk sejauh satu jam (1) tampak menghormati permintaan suami, tetapi berisiko fatal. Urutan skor: A (5), C (4), E (3), B (2), D (1)."
+    },
+    {
+      "number": 25,
+      "category": "TKP",
+      "label": "TKP – Sosial Budaya",
+      "question": "Anda panitia konsultasi publik daring tentang rancangan peraturan menteri mengenai layanan transportasi di sebuah kementerian. Dua hari sebelum acara, sebuah organisasi tunarungu memberi tahu bahwa anggotanya akan hadir dan meminta juru bahasa isyarat. Anggaran acara sudah habis untuk sewa platform, dan atasan menyarankan cukup mengaktifkan takarir otomatis. Takarir otomatis sering keliru untuk istilah teknis dan tidak menangkap pertanyaan peserta secara utuh.\nLangkah Anda yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengaktifkan takarir otomatis sesuai saran atasan dan membuka kanal masukan tertulis setelah acara.",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Meminta organisasi tunarungu mengirim pendapat tertulis saja karena anggaran juru bahasa tidak ada.",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "Meminta bantuan juru bahasa isyarat dari unit layanan disabilitas di lingkungan internal kementerian.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Menjadwalkan sesi terpisah khusus bagi organisasi tunarungu setelah konsultasi publik selesai.",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengaktifkan takarir otomatis dan menyiapkan notulis yang merangkum diskusi bagi peserta tunarungu.",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Sosial Budaya. Skor 5: juru bahasa isyarat dari unit internal memenuhi hak peserta tunarungu untuk berpartisipasi penuh tanpa anggaran tambahan. Takarir dengan notulis (4) membantu, tetapi rangkuman tidak memungkinkan peserta bertanya secara langsung. Takarir dan kanal tertulis (3) mengikuti saran atasan, tetapi partisipasi tetap terbatas. Sesi terpisah (2) memisahkan peserta tunarungu dari forum utama. Meminta pendapat tertulis saja (1) tampak praktis, tetapi menutup partisipasi setara. Urutan skor: C (5), E (4), A (3), D (2), B (1)."
+    }
+  ]
+}

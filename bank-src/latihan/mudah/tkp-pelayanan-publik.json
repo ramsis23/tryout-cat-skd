@@ -1,0 +1,522 @@
+{
+  "set": {
+    "slug": "tkp-pelayanan-publik",
+    "title": "TKP · Pelayanan Publik (Mudah)",
+    "description": "Memberikan pelayanan terbaik: ramah, cekatan, tanpa pamrih, dan terus memperbaiki kualitas layanan.",
+    "free_count": 5,
+    "sort_order": 46,
+    "level": "mudah"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TKP",
+      "label": "TKP – Pelayanan Publik",
+      "question": "Anda petugas loket di kantor kelurahan. Seorang warga lanjut usia kebingungan mengisi formulir surat keterangan domisili, sementara antrean di belakangnya mulai memanjang.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memintanya mengisi formulir di meja informasi, lalu kembali mengantre.",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Meminta rekan melayani antrean, sementara Anda membantunya mengisi formulir.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Menyarankannya datang lagi esok pagi bersama anggota keluarga yang bisa membantu.",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Menjelaskan cara pengisian secara singkat, lalu memanggil pemohon berikutnya di antrean.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Memintanya menepi dulu agar antrean di belakangnya tidak terhambat.",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Lansia termasuk kelompok yang berhak atas perlakuan khusus. Meminta rekan menangani antrean sambil mendampingi lansia memenuhi kebutuhannya tanpa menelantarkan pemohon lain. Urutan skor: B (5), D (4), A (3), C (2), E (1)."
+    },
+    {
+      "number": 2,
+      "category": "TKP",
+      "label": "TKP – Pelayanan Publik",
+      "question": "Seorang ibu marah karena akta kelahiran anaknya di Disdukcapil belum terbit, padahal sudah lewat tiga hari dari janji layanan. Setelah dicek, berkasnya ternyata terselip di unit Anda.\nTindakan Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta maaf dan memberikan perkiraan waktu penyelesaian yang baru kepadanya.",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Memintanya menunggu kabar lanjutan melalui pesan singkat dari kantor.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Mengakui kekeliruan unit dengan jujur dan menyelesaikan akta itu saat itu juga.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Menjelaskan bahwa berkas yang masuk bulan ini memang sedang sangat banyak.",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "Menyebut keterlambatan terjadi karena data yang ia isi kurang jelas.",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Kesalahan ada di pihak unit, sehingga sikap akuntabel adalah mengakuinya dengan jujur dan langsung menuntaskan akta tersebut, bukan sekadar menjanjikan waktu baru atau mencari alasan. Urutan skor: C (5), A (4), D (3), B (2), E (1)."
+    },
+    {
+      "number": 3,
+      "category": "TKP",
+      "label": "TKP – Pelayanan Publik",
+      "question": "Anda petugas pendaftaran di sebuah puskesmas. Seorang tetangga Anda datang dan meminta didaftarkan lebih dulu tanpa mengambil nomor antrean karena harus segera kembali bekerja.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Langsung mendaftarkannya karena ia tetangga yang Anda kenal dengan baik.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menerima kartunya tetapi baru memprosesnya setelah antrean pagi selesai.",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Menolak dan menyarankannya memakai pendaftaran daring untuk kunjungan berikutnya.",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Menyelipkan pendaftarannya di sela antrean tanpa sepengetahuan pasien lain.",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Menolak dengan sopan karena semua pasien dilayani menurut nomor antrean.",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Pelayanan publik wajib adil dan tidak membeda-bedakan. Menolak dengan sopan sambil menjelaskan aturan antrean menjaga hak pasien lain tanpa merusak hubungan baik dengan tetangga. Urutan skor: E (5), C (4), B (3), D (2), A (1)."
+    },
+    {
+      "number": 4,
+      "category": "TKP",
+      "label": "TKP – Pelayanan Publik",
+      "question": "Aplikasi pembayaran pajak kendaraan di kantor Samsat tiba-tiba tidak bisa diakses saat ruang tunggu penuh. Tim TI menyatakan perbaikan membutuhkan sekitar satu jam.\nTindakan Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengarahkan warga ke biro jasa di luar kantor yang biasanya lebih cepat menyelesaikan.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menunggu sistem pulih tanpa menyampaikan informasi apa pun kepada warga yang menunggu.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Meminta warga yang tidak sempat menunggu untuk kembali lagi esok hari ke kantor Samsat.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Melaporkan gangguan kepada atasan dan meminta warga menunggu dengan sabar di ruang tunggu.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Mengumumkan gangguan dan perkiraan waktunya, lalu mencatat berkas secara manual.",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Warga berhak tahu apa yang terjadi dan berapa lama menunggu. Mencatat berkas secara manual membuat layanan tetap berjalan sehingga antrean tidak menumpuk ketika sistem pulih. Urutan skor: E (5), D (4), C (3), B (2), A (1)."
+    },
+    {
+      "number": 5,
+      "category": "TKP",
+      "label": "TKP – Pelayanan Publik",
+      "question": "Seorang lulusan mengeluh karena laman dinas pendidikan menyebut legalisasi ijazah cukup dengan fotokopi, sedangkan petugas loket meminta ijazah asli. Ia harus pulang mengambil ijazahnya.\nTindakan Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menganggap keluhan itu sepele karena ia bisa bertanya sebelum datang.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menyarankannya agar selalu mengikuti persyaratan yang disampaikan oleh petugas loket.",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Meminta maaf dan menjelaskan persyaratan yang benar kepada lulusan tersebut.",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Memintanya menyampaikan keluhan itu secara langsung kepada bagian humas dinas pendidikan.",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Memastikan aturan yang berlaku, lalu meminta laman dinas segera diperbaiki.",
+          "score": 5
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Informasi layanan harus sama di semua kanal. Memastikan aturan yang berlaku lalu meminta laman diperbaiki menyelesaikan akar masalah sehingga warga lain tidak mengalami hal serupa. Urutan skor: E (5), C (4), B (3), D (2), A (1)."
+    },
+    {
+      "number": 6,
+      "category": "TKP",
+      "label": "TKP – Pelayanan Publik",
+      "question": "Seorang penyandang tunanetra datang sendirian ke kantor imigrasi untuk memperpanjang paspor. Berkasnya lengkap, tetapi ia tidak bisa membaca formulir dan petunjuk alur layanan.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mendampinginya di tiap tahap dan membacakan formulir sebelum ia menandatanganinya.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Melayaninya sama seperti pemohon lain tanpa penyesuaian apa pun.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Memprioritaskan antreannya lalu meminta satpam mengantarnya ke ruang foto.",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Mengisi dan menandatangani formulirnya sendiri agar layanan lebih cepat.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Memintanya menunggu sampai ada keluarga yang dapat mendampinginya.",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Penyandang disabilitas berhak atas pendampingan dalam layanan. Membacakan formulir dan mendampingi di setiap tahap memastikan ia memahami dan menyetujui sendiri isi permohonannya. Urutan skor: A (5), C (4), E (3), B (2), D (1)."
+    },
+    {
+      "number": 7,
+      "category": "TKP",
+      "label": "TKP – Pelayanan Publik",
+      "question": "Hasil survei kepuasan masyarakat di kantor kecamatan menunjukkan nilai terendah pada kecepatan layanan izin usaha mikro. Anda salah satu petugas yang menangani layanan tersebut.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Berusaha bekerja lebih cepat setiap kali memproses berkas izin usaha mikro.",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Menelusuri tahap terlama bersama tim, lalu mengusulkan perbaikan alur.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Menganggap survei itu belum mewakili pendapat semua pelaku usaha di kecamatan.",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Mengabaikan hasil survei karena Anda merasa sudah bekerja sesuai prosedur.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Menunggu arahan camat tentang tindak lanjut hasil survei kepuasan tersebut.",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Survei kepuasan adalah bahan perbaikan. Mencari tahap yang paling memperlambat lalu mengusulkan perbaikan alur memberi dampak lebih luas daripada sekadar bekerja lebih cepat seorang diri. Urutan skor: B (5), A (4), E (3), C (2), D (1)."
+    },
+    {
+      "number": 8,
+      "category": "TKP",
+      "label": "TKP – Pelayanan Publik",
+      "question": "Anda petugas uji kendaraan bermotor di dinas perhubungan. Seorang pemilik angkot menawarkan uang agar hasil uji berkala kendaraannya keluar hari ini tanpa mengantre.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menolak uang itu dan langsung memasukkan kendaraannya ke antrean uji.",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Menerima uang itu sebagai uang lelah dan mendahulukan kendaraannya.",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "Menolak uang itu dan menjelaskan jadwal uji sesuai standar pelayanan.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Menolak uang itu tetapi menyarankannya memakai biro jasa yang lebih cepat.",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "Menerima uang itu lalu berniat mengembalikannya setelah hasil uji keluar.",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Uang dari pengguna layanan termasuk gratifikasi atau suap. Menolak sambil menjelaskan jadwal sesuai standar pelayanan memberi kepastian kepada pemilik angkot tanpa memberi perlakuan istimewa. Urutan skor: C (5), A (4), D (3), E (2), B (1)."
+    },
+    {
+      "number": 9,
+      "category": "TKP",
+      "label": "TKP – Pelayanan Publik",
+      "question": "Seorang penumpang mengunggah keluhan dengan kata-kata kasar di akun media sosial pelabuhan karena loket tiket dibuka terlambat. Anda adalah petugas yang mengelola akun tersebut.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menghapus unggahan itu dan memblokir akun penumpang agar tidak memancing komentar.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Meneruskan unggahan itu kepada kepala unit agar ia yang menentukan tanggapannya.",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Membalas dengan santun dan menanyakan rincian kejadian untuk ditindaklanjuti.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Membiarkan unggahan itu sampai penumpang tersebut datang langsung ke kantor.",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "Membalas unggahan itu dengan menjelaskan bahwa penumpang juga datang terlambat.",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Keluhan, sekalipun kasar, tetap masukan. Pengelola akun resmi berwenang menanggapi dengan santun dan menggali rinciannya agar bisa ditindaklanjuti, bukan berdebat atau menghapus keluhan. Urutan skor: C (5), B (4), D (3), E (2), A (1)."
+    },
+    {
+      "number": 10,
+      "category": "TKP",
+      "label": "TKP – Pelayanan Publik",
+      "question": "Seorang warga datang kedua kalinya ke badan pendapatan daerah untuk mengajukan pengurangan PBB, dan berkasnya masih belum lengkap. Ia mengaku tidak paham syarat yang sebelumnya hanya dijelaskan secara lisan.\nTindakan Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menunjukkan dokumen yang kurang dan memintanya segera melengkapinya.",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Memberikan daftar syarat tertulis dan menandai dokumen yang masih kurang.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Memintanya membaca papan informasi persyaratan di dekat pintu masuk.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Menerima berkas itu apa adanya agar warga tidak perlu datang ketiga kalinya.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Menolak berkasnya tanpa penjelasan karena syarat sudah pernah disampaikan.",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Penjelasan lisan mudah terlupa. Daftar tertulis yang menandai kekurangan berkas mencegah warga bolak-balik lagi, sedangkan menerima berkas tidak lengkap justru melanggar ketentuan. Urutan skor: B (5), A (4), C (3), E (2), D (1)."
+    },
+    {
+      "number": 11,
+      "category": "TKP",
+      "label": "TKP – Pelayanan Publik",
+      "question": "Anda staf tata usaha di sebuah SMP negeri. Anda melihat seorang rekan sering menunda layanan surat pindah bagi orang tua yang menurutnya bersikap kurang ramah.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengingatkannya secara pribadi agar semua orang tua dilayani dengan setara.",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Membiarkannya karena cara melayani adalah tanggung jawab pribadi rekan Anda sendiri.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Ikut menunda layanan bagi orang tua yang bersikap kurang ramah.",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Menegurnya secara pribadi, lalu melapor ke kepala sekolah bila berulang.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Mengambil alih berkas orang tua yang layanannya ditunda oleh rekan Anda tersebut.",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Menunda layanan karena rasa tidak suka adalah diskriminasi. Teguran pribadi yang disusul laporan bila berulang adalah langkah bertahap yang menghentikan masalah, bukan hanya menutupinya. Urutan skor: D (5), A (4), E (3), B (2), C (1)."
+    },
+    {
+      "number": 12,
+      "category": "TKP",
+      "label": "TKP – Pelayanan Publik",
+      "question": "Anda bertugas di meja layanan informasi publik sebuah kementerian. Seorang mahasiswa menanyakan cara memperoleh data ekspor yang dikelola direktorat lain, dan Anda belum mengetahui prosedurnya.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memberikan alamat surel direktorat terkait supaya ia dapat menanyakannya sendiri ke sana.",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Mengatakan bahwa pertanyaan itu bukan tanggung jawab meja Anda.",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "Mengantar mahasiswa itu ke direktorat terkait dan mengenalkannya kepada petugas.",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Menanyakan prosedurnya ke direktorat terkait, lalu menjelaskannya kepada mahasiswa itu.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Menjawab sebisanya berdasarkan perkiraan prosedur di unit Anda.",
+          "score": 2
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Meja informasi publik bertugas memastikan pemohon mendapat jawaban yang benar. Mencari tahu langsung ke direktorat terkait lalu menjelaskannya lebih tuntas daripada mengoper atau menebak. Urutan skor: D (5), C (4), A (3), E (2), B (1)."
+    },
+    {
+      "number": 13,
+      "category": "TKP",
+      "label": "TKP – Pelayanan Publik",
+      "question": "Anda petugas posko BPBD setelah gempa. Seorang pria meminta salinan daftar pengungsi lengkap dengan NIK dan alamat untuk mencari kerabatnya yang belum ditemukan.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Memberikan salinan daftar lengkap itu karena tujuannya mencari keluarga.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Memintanya mengisi formulir orang hilang agar petugas posko menelusurinya.",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Memintanya meminta izin tertulis lebih dulu kepada kepala pelaksana BPBD.",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Mencarikan nama kerabatnya tanpa menyerahkan data pengungsi lain.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Menyarankannya menanyakan langsung ke posko pengungsian satu per satu.",
+          "score": 3
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. NIK dan alamat adalah data pribadi yang dilindungi UU 27/2022. Mencarikan nama kerabat di daftar memenuhi kebutuhan pria itu tanpa membuka data ratusan pengungsi lain. Urutan skor: D (5), B (4), E (3), C (2), A (1)."
+    },
+    {
+      "number": 14,
+      "category": "TKP",
+      "label": "TKP – Pelayanan Publik",
+      "question": "Ketua sebuah kelompok tani bertanya mengapa proposal bantuan traktor kelompoknya ditolak dinas pertanian. Anda petugas yang memegang hasil verifikasi proposal tersebut.\nSikap Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menjelaskan alasan penolakan beserta syarat untuk pengajuan berikutnya.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Menyatakan bahwa keputusan itu sudah final dan tidak dapat dibahas.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Memintanya membaca kembali surat pemberitahuan hasil verifikasi dengan saksama.",
+          "score": 3
+        },
+        {
+          "key": "D",
+          "text": "Menjelaskan alasan penolakan secara singkat sesuai catatan hasil verifikasi.",
+          "score": 4
+        },
+        {
+          "key": "E",
+          "text": "Menyarankannya mendekati pejabat dinas agar proposal berikutnya lolos.",
+          "score": 1
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Warga berhak atas penjelasan keputusan yang menyangkut dirinya. Menjelaskan alasan beserta syarat untuk pengajuan berikutnya membuat kelompok tani tahu apa yang harus diperbaiki. Urutan skor: A (5), D (4), C (3), B (2), E (1)."
+    },
+    {
+      "number": 15,
+      "category": "TKP",
+      "label": "TKP – Pelayanan Publik",
+      "question": "Beberapa pengelola homestay mengeluh bahwa formulir pendaftaran usaha di dinas pariwisata meminta data yang sama berulang kali. Banyak dari mereka akhirnya salah mengisi dan harus mengulang.\nTindakan Anda adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mencatat bagian yang berulang dan mengusulkan penyederhanaan formulir ke atasan.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Mengatakan bahwa pelaku usaha lain tidak pernah mengeluhkan formulir itu.",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "Meminta mereka menuliskan keluhan itu di kotak saran yang ada di lobi.",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Menjelaskan bahwa formulir sudah baku sehingga tetap harus diisi lengkap.",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "Membantu mereka mengisi formulir dan menyampaikan keluhan itu secara lisan ke atasan.",
+          "score": 4
+        }
+      ],
+      "explanation": "Aspek: Pelayanan Publik. Keluhan yang berulang menandakan masalah pada prosedur. Mencatat bagian yang tumpang-tindih lalu mengusulkan penyederhanaan memperbaiki layanan bagi semua pemohon berikutnya. Urutan skor: A (5), E (4), D (3), C (2), B (1)."
+    }
+  ]
+}

@@ -1,0 +1,812 @@
+{
+  "set": {
+    "slug": "tiu-figural-serial",
+    "title": "TIU Figural · Serial (Menengah)",
+    "description": "Melihat pola hubungan dalam rangkaian gambar.",
+    "free_count": 5,
+    "sort_order": 38,
+    "level": "menengah"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TIU",
+      "label": "TIU – Figural Serial",
+      "question": "[Figural – serial] Perhatikan pola gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/1-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/1-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/1-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/1-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/1-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/1-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: E. Ada dua aturan: segitiga berputar 90° berlawanan arah jarum jam pada setiap langkah, dan warnanya berselang hitam–putih. Gambar kelima harus berwarna hitam dengan posisi hasil putaran berikutnya."
+    },
+    {
+      "number": 2,
+      "category": "TIU",
+      "label": "TIU – Figural Serial",
+      "question": "[Figural – serial] Perhatikan pola gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/2-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/2-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/2-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/2-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/2-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/2-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: B. Perhatikan kotak hitam yang bergerak di sepanjang tepi kisi. Kotak pertama bergeser 1 kotak searah jarum jam, sedangkan kotak kedua bergeser 2 kotak berlawanan arah jarum jam pada setiap langkah. Gambar berikutnya diperoleh dengan menggeser keduanya sekali lagi."
+    },
+    {
+      "number": 3,
+      "category": "TIU",
+      "label": "TIU – Figural Serial",
+      "question": "[Figural – serial] Perhatikan pola gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/3-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/3-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/3-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/3-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/3-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/3-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: C. Besar putaran bertambah setiap langkah: 45°, 90°, 135°, lalu 180° (berlawanan arah jarum jam). Gambar keempat menghadap ke kanan bawah, sehingga setelah diputar 180° menghadap ke kiri atas."
+    },
+    {
+      "number": 4,
+      "category": "TIU",
+      "label": "TIU – Figural Serial",
+      "question": "[Figural – serial] Perhatikan pola gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/4-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/4-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/4-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/4-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/4-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/4-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: E. Perhatikan kotak hitam yang bergerak di sepanjang tepi kisi. Kotak pertama bergeser 3 kotak searah jarum jam, sedangkan kotak kedua bergeser 2 kotak berlawanan arah jarum jam pada setiap langkah. Gambar berikutnya diperoleh dengan menggeser keduanya sekali lagi."
+    },
+    {
+      "number": 5,
+      "category": "TIU",
+      "label": "TIU – Figural Serial",
+      "question": "[Figural – serial] Perhatikan pola gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/5-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/5-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/5-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/5-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/5-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/5-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: A. Besar putaran bertambah setiap langkah: 45°, 90°, 135°, lalu 180° (searah jarum jam). Gambar keempat menghadap ke kanan bawah, sehingga setelah diputar 180° menghadap ke kiri atas."
+    },
+    {
+      "number": 6,
+      "category": "TIU",
+      "label": "TIU – Figural Serial",
+      "question": "[Figural – serial] Perhatikan pola gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/6-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/6-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/6-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/6-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/6-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/6-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: E. Perhatikan kotak hitam yang bergerak di sepanjang tepi kisi. Kotak pertama bergeser 1 kotak searah jarum jam, sedangkan kotak kedua bergeser 1 kotak berlawanan arah jarum jam pada setiap langkah. Gambar berikutnya diperoleh dengan menggeser keduanya sekali lagi."
+    },
+    {
+      "number": 7,
+      "category": "TIU",
+      "label": "TIU – Figural Serial",
+      "question": "[Figural – serial] Perhatikan pola gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/7-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/7-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/7-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/7-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/7-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/7-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: D. Besar putaran bertambah setiap langkah: 45°, 90°, 135°, lalu 180° (searah jarum jam). Gambar keempat menghadap ke kiri, sehingga setelah diputar 180° menghadap ke kanan."
+    },
+    {
+      "number": 8,
+      "category": "TIU",
+      "label": "TIU – Figural Serial",
+      "question": "[Figural – serial] Perhatikan pola gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/8-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/8-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/8-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/8-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/8-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/8-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: A. Ada dua aturan: segitiga berputar 90° berlawanan arah jarum jam pada setiap langkah, dan warnanya berselang hitam–putih. Gambar kelima harus berwarna hitam dengan posisi hasil putaran berikutnya."
+    },
+    {
+      "number": 9,
+      "category": "TIU",
+      "label": "TIU – Figural Serial",
+      "question": "[Figural – serial] Perhatikan pola gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/9-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/9-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/9-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/9-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/9-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/9-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: D. Perhatikan kotak hitam yang bergerak di sepanjang tepi kisi. Kotak pertama bergeser 3 kotak searah jarum jam, sedangkan kotak kedua bergeser 2 kotak berlawanan arah jarum jam pada setiap langkah. Gambar berikutnya diperoleh dengan menggeser keduanya sekali lagi."
+    },
+    {
+      "number": 10,
+      "category": "TIU",
+      "label": "TIU – Figural Serial",
+      "question": "[Figural – serial] Perhatikan pola gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/10-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/10-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/10-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/10-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/10-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/10-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: B. Ada dua aturan: segitiga berputar 90° berlawanan arah jarum jam pada setiap langkah, dan warnanya berselang hitam–putih. Gambar kelima harus berwarna putih dengan posisi hasil putaran berikutnya."
+    },
+    {
+      "number": 11,
+      "category": "TIU",
+      "label": "TIU – Figural Serial",
+      "question": "[Figural – serial] Perhatikan pola gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/11-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/11-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/11-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/11-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/11-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/11-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: D. Perhatikan kotak hitam yang bergerak di sepanjang tepi kisi. Kotak pertama bergeser 3 kotak searah jarum jam, sedangkan kotak kedua bergeser 1 kotak berlawanan arah jarum jam pada setiap langkah. Gambar berikutnya diperoleh dengan menggeser keduanya sekali lagi."
+    },
+    {
+      "number": 12,
+      "category": "TIU",
+      "label": "TIU – Figural Serial",
+      "question": "[Figural – serial] Perhatikan pola gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/12-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/12-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/12-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/12-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/12-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/12-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: C. Besar putaran bertambah setiap langkah: 45°, 90°, 135°, lalu 180° (berlawanan arah jarum jam). Gambar keempat menghadap ke kiri, sehingga setelah diputar 180° menghadap ke kanan."
+    },
+    {
+      "number": 13,
+      "category": "TIU",
+      "label": "TIU – Figural Serial",
+      "question": "[Figural – serial] Perhatikan pola gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/13-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/13-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/13-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/13-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/13-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/13-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: A. Ada dua aturan: segitiga berputar 90° berlawanan arah jarum jam pada setiap langkah, dan warnanya berselang hitam–putih. Gambar kelima harus berwarna hitam dengan posisi hasil putaran berikutnya."
+    },
+    {
+      "number": 14,
+      "category": "TIU",
+      "label": "TIU – Figural Serial",
+      "question": "[Figural – serial] Perhatikan pola gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/14-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/14-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/14-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/14-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/14-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/14-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: A. Perhatikan kotak hitam yang bergerak di sepanjang tepi kisi. Kotak pertama bergeser 3 kotak searah jarum jam, sedangkan kotak kedua bergeser 1 kotak berlawanan arah jarum jam pada setiap langkah. Gambar berikutnya diperoleh dengan menggeser keduanya sekali lagi."
+    },
+    {
+      "number": 15,
+      "category": "TIU",
+      "label": "TIU – Figural Serial",
+      "question": "[Figural – serial] Perhatikan pola gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/15-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/15-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/15-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/15-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/15-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/15-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: E. Perhatikan kotak hitam yang bergerak di sepanjang tepi kisi. Kotak pertama bergeser 3 kotak searah jarum jam, sedangkan kotak kedua bergeser 1 kotak berlawanan arah jarum jam pada setiap langkah. Gambar berikutnya diperoleh dengan menggeser keduanya sekali lagi."
+    },
+    {
+      "number": 16,
+      "category": "TIU",
+      "label": "TIU – Figural Serial",
+      "question": "[Figural – serial] Perhatikan pola gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/16-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/16-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/16-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/16-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/16-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/16-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: B. Ada dua aturan: segitiga berputar 90° searah jarum jam pada setiap langkah, dan warnanya berselang hitam–putih. Gambar kelima harus berwarna putih dengan posisi hasil putaran berikutnya."
+    },
+    {
+      "number": 17,
+      "category": "TIU",
+      "label": "TIU – Figural Serial",
+      "question": "[Figural – serial] Perhatikan pola gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/17-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/17-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/17-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/17-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/17-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/17-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: B. Perhatikan kotak hitam yang bergerak di sepanjang tepi kisi. Kotak pertama bergeser 3 kotak searah jarum jam, sedangkan kotak kedua bergeser 1 kotak berlawanan arah jarum jam pada setiap langkah. Gambar berikutnya diperoleh dengan menggeser keduanya sekali lagi."
+    },
+    {
+      "number": 18,
+      "category": "TIU",
+      "label": "TIU – Figural Serial",
+      "question": "[Figural – serial] Perhatikan pola gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/18-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/18-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/18-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/18-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/18-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/18-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: C. Perhatikan kotak hitam yang bergerak di sepanjang tepi kisi. Kotak pertama bergeser 3 kotak searah jarum jam, sedangkan kotak kedua bergeser 1 kotak berlawanan arah jarum jam pada setiap langkah. Gambar berikutnya diperoleh dengan menggeser keduanya sekali lagi."
+    },
+    {
+      "number": 19,
+      "category": "TIU",
+      "label": "TIU – Figural Serial",
+      "question": "[Figural – serial] Perhatikan pola gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/19-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/19-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/19-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/19-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/19-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/19-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: D. Perhatikan kotak hitam yang bergerak di sepanjang tepi kisi. Kotak pertama bergeser 1 kotak searah jarum jam, sedangkan kotak kedua bergeser 2 kotak berlawanan arah jarum jam pada setiap langkah. Gambar berikutnya diperoleh dengan menggeser keduanya sekali lagi."
+    },
+    {
+      "number": 20,
+      "category": "TIU",
+      "label": "TIU – Figural Serial",
+      "question": "[Figural – serial] Perhatikan pola gambar berikut. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
+      "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/20-soal.svg",
+      "options": [
+        {
+          "key": "A",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/20-a.svg"
+        },
+        {
+          "key": "B",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/20-b.svg"
+        },
+        {
+          "key": "C",
+          "text": "",
+          "score": 5,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/20-c.svg"
+        },
+        {
+          "key": "D",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/20-d.svg"
+        },
+        {
+          "key": "E",
+          "text": "",
+          "score": 0,
+          "image_url": "/soal/figural/latihan-tiu-figural-serial-menengah/20-e.svg"
+        }
+      ],
+      "explanation": "Jawaban benar: C. Perhatikan kotak hitam yang bergerak di sepanjang tepi kisi. Kotak pertama bergeser 2 kotak searah jarum jam, sedangkan kotak kedua bergeser 2 kotak berlawanan arah jarum jam pada setiap langkah. Gambar berikutnya diperoleh dengan menggeser keduanya sekali lagi."
+    }
+  ]
+}

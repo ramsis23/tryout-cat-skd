@@ -1,0 +1,522 @@
+{
+  "set": {
+    "slug": "tiu-berhitung",
+    "title": "TIU Numerik · Berhitung (Mudah)",
+    "description": "Kemampuan hitung sederhana.",
+    "free_count": 5,
+    "sort_order": 25,
+    "level": "mudah"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $1{,}5 \\times 1{,}2 - 1{,}5$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "3,3",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "0,2",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "0,4",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "0,3",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "16,5",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. $1{,}5 \\times 1{,}2 = 1{,}8$, lalu $1{,}8 - 1{,}5 = 0{,}3$."
+    },
+    {
+      "number": 2,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $0{,}6 \\times 35 + \\dfrac{5}{6} \\times 60$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "71",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "121",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "260",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "33",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "74",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. $0{,}6 = \\dfrac{3}{5}$, sehingga $0{,}6 \\times 35 = 21$. Lalu $\\dfrac{5}{6} \\times 60 = 50$. Jumlahnya $21 + 50 = 71$."
+    },
+    {
+      "number": 3,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Nilai dari $\\dfrac{3}{5}$ dari $40\\%$ dari $200$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "48",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "96",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "80",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "52",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "120",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. $40\\%$ dari $200$ adalah $80$. Lalu $\\dfrac{3}{5} \\times 80 = 48$."
+    },
+    {
+      "number": 4,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $25\\% \\times 340 + 0{,}2 \\times 125$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "60",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "135",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "210",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "110",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "102",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. $25\\% \\times 340 = 85$ dan $0{,}2 \\times 125 = 25$, sehingga $85 + 25 = 110$."
+    },
+    {
+      "number": 5,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $-17 + 15 : (-5) \\times 3 - (-11)$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$-37$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$-9$",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "$3$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$-15$",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "$-12$",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Kerjakan pembagian dan perkalian lebih dahulu dari kiri: $15 : (-5) = -3$, lalu $-3 \\times 3 = -9$. Kemudian $-17 + (-9) - (-11) = -17 - 9 + 11 = -15$."
+    },
+    {
+      "number": 6,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $0{,}75 \\times 1{,}2 - 0{,}75$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "1,65",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "0,25",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "8,25",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "0,05",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "0,15",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. $0{,}75 \\times 1{,}2 = 0{,}9$, lalu $0{,}9 - 0{,}75 = 0{,}15$."
+    },
+    {
+      "number": 7,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $0{,}4 \\times 65 + \\dfrac{3}{4} \\times 20$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "275",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "47",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "41",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "32",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "56",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. $0{,}4 = \\dfrac{2}{5}$, sehingga $0{,}4 \\times 65 = 26$. Lalu $\\dfrac{3}{4} \\times 20 = 15$. Jumlahnya $26 + 15 = 41$."
+    },
+    {
+      "number": 8,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Nilai dari $\\dfrac{2}{3}$ dari $75\\%$ dari $108$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "59",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "54",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "72",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "108",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "81",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. $75\\%$ dari $108$ adalah $81$. Lalu $\\dfrac{2}{3} \\times 81 = 54$."
+    },
+    {
+      "number": 9,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $60\\% \\times 260 + 1{,}5 \\times 38$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "213",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "194",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "209",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "1.617",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "270",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. $60\\% \\times 260 = 156$ dan $1{,}5 \\times 38 = 57$, sehingga $156 + 57 = 213$."
+    },
+    {
+      "number": 10,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $-18 + 42 : (-6) \\times 2 - (-8)$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$-40$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$0$",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "$-30$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$4$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "$-24$",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Kerjakan pembagian dan perkalian lebih dahulu dari kiri: $42 : (-6) = -7$, lalu $-7 \\times 2 = -14$. Kemudian $-18 + (-14) - (-8) = -18 - 14 + 8 = -24$."
+    },
+    {
+      "number": 11,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $1{,}5 \\times 3{,}2 - 0{,}25$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "4,65",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "47,75",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "4,45",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "5,05",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "4,55",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. $1{,}5 \\times 3{,}2 = 4{,}8$, lalu $4{,}8 - 0{,}25 = 4{,}55$."
+    },
+    {
+      "number": 12,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $0{,}125 \\times 32 + \\dfrac{4}{7} \\times 28$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "36",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "20",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "23",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "11",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "56",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. $0{,}125 = \\dfrac{1}{8}$, sehingga $0{,}125 \\times 32 = 4$. Lalu $\\dfrac{4}{7} \\times 28 = 16$. Jumlahnya $4 + 16 = 20$."
+    },
+    {
+      "number": 13,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Nilai dari $\\dfrac{3}{5}$ dari $120\\%$ dari $300$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "180",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "216",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "432",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "360",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "174",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. $120\\%$ dari $300$ adalah $360$. Lalu $\\dfrac{3}{5} \\times 360 = 216$."
+    },
+    {
+      "number": 14,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $35\\% \\times 320 + 1{,}5 \\times 56$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "28",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "192",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "196",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "1.204",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "280",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. $35\\% \\times 320 = 112$ dan $1{,}5 \\times 56 = 84$, sehingga $112 + 84 = 196$."
+    },
+    {
+      "number": 15,
+      "category": "TIU",
+      "label": "TIU – Numerik Berhitung",
+      "question": "Hasil dari $-16 + 15 : (-5) \\times 4 - (-10)$ adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$6$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$-38$",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "$-18$",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "$-24$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "$-9$",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Kerjakan pembagian dan perkalian lebih dahulu dari kiri: $15 : (-5) = -3$, lalu $-3 \\times 4 = -12$. Kemudian $-16 + (-12) - (-10) = -16 - 12 + 10 = -18$."
+    }
+  ]
+}

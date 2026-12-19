@@ -5,7 +5,10 @@
 //   public/bank/index.json              daftar paket tryout (tanpa soal)
 //   public/bank/paket/<id>.json         satu paket lengkap: soal, bobot opsi, pembahasan
 //   public/bank/latihan/index.json      daftar set latihan intensif
-//   public/bank/latihan/<slug>.json     satu set latihan lengkap
+//   public/bank/latihan/<slug>.json     satu set latihan lengkap (slug = <materi>-<tingkat>)
+//
+// Sumber: bank-src/paket/<tingkat>/paket_NN.json dan bank-src/latihan/<tingkat>/<materi>.json
+// (tingkat: mudah, menengah, tinggi).
 //
 // Gambar figural (/soal/figural/...) disalin dari bank-src/soal.
 // Pemelihara monorepo: perbarui bank-src/ dengan `npm run bank:sync`.
@@ -72,20 +75,26 @@ rmSync(out, { recursive: true, force: true });
 mkdirSync(join(out, "paket"), { recursive: true });
 mkdirSync(join(out, "latihan"), { recursive: true });
 
+const LEVELS = ["mudah", "menengah", "tinggi"];
+const levelFiles = (dir) =>
+  LEVELS.flatMap((lv) => {
+    const d = join(src, dir, lv);
+    if (!existsSync(d)) return [];
+    return readdirSync(d)
+      .filter((f) => f.endsWith(".json"))
+      .sort()
+      .map((f) => ({ level: lv, file: join(d, f) }));
+  });
+
 // 2) Paket tryout
-const paketFiles = [
-  join(src, "sample_paket_1.json"),
-  ...readdirSync(join(src, "paket"))
-    .filter((f) => f.endsWith(".json"))
-    .sort()
-    .map((f) => join(src, "paket", f)),
-];
 const packages = [];
-for (const f of paketFiles) {
-  const d = readJSON(f);
+for (const { level, file } of levelFiles("paket")) {
+  const d = readJSON(file);
   const p = d.package;
-  if (!p?.id || !Array.isArray(d.questions)) throw new Error(`${f}: format paket tidak valid`);
+  if (!p?.id || !Array.isArray(d.questions)) throw new Error(`${file}: format paket tidak valid`);
   if (p.is_active === false) continue;
+  if (p.level && p.level !== level) throw new Error(`${file}: tingkat ${p.level} tidak sesuai folder ${level}`);
+  if (!Number.isInteger(p.number)) throw new Error(`${file}: nomor paket tidak ada`);
   d.questions.forEach((q) => validateQuestion(q, p.title));
   const questions = d.questions.map(cleanQuestion).sort((a, b) => a.number - b.number);
   const info = {
@@ -95,6 +104,8 @@ for (const f of paketFiles) {
     duration_seconds: p.duration_seconds,
     question_count: questions.length,
     sort_order: p.sort_order ?? packages.length + 1,
+    number: p.number,
+    level,
   };
   packages.push(info);
   writeJSON(join(out, "paket", `${info.id}.json`), { package: info, questions });
@@ -104,14 +115,16 @@ writeJSON(join(out, "index.json"), { packages });
 
 // 3) Latihan intensif
 const sets = [];
-for (const f of readdirSync(join(src, "latihan")).filter((x) => x.endsWith(".json")).sort()) {
-  const d = readJSON(join(src, "latihan", f));
+for (const { level, file } of levelFiles("latihan")) {
+  const d = readJSON(file);
   const s = d.set;
-  if (!s?.slug || !Array.isArray(d.questions)) throw new Error(`${f}: format set latihan tidak valid`);
+  if (!s?.slug || !Array.isArray(d.questions)) throw new Error(`${file}: format set latihan tidak valid`);
   d.questions.forEach((q) => validateQuestion(q, s.title));
   const questions = d.questions.map(cleanQuestion).sort((a, b) => a.number - b.number);
   const info = {
-    slug: s.slug,
+    slug: `${s.slug}-${level}`,
+    materi: s.slug,
+    level,
     category: questions[0]?.category ?? s.slug.slice(0, 3).toUpperCase(),
     title: s.title,
     description: s.description ?? null,

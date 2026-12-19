@@ -1,0 +1,692 @@
+{
+  "set": {
+    "slug": "tiu-soal-cerita",
+    "title": "TIU Numerik · Soal Cerita (Menengah)",
+    "description": "Analisis kuantitatif dari informasi dalam cerita.",
+    "free_count": 5,
+    "sort_order": 35,
+    "level": "menengah"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Rata-rata nilai 35 peserta kelas A adalah 72, sedangkan rata-rata nilai peserta kelas B adalah 80. Jika rata-rata nilai gabungan kedua kelas adalah 73, banyak peserta kelas B adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "35 orang",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "22 orang",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "245 orang",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "5 orang",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "7 orang",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. $35 \\times 72 + n \\times 80 = (35 + n) \\times 73 \\Rightarrow 35 \\times (73 - 72) = n \\times (80 - 73) \\Rightarrow n = 5$ orang."
+    },
+    {
+      "number": 2,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Tono berangkat pukul 06.00 dengan sepeda motor berkecepatan tetap 60 km/jam. Hana berangkat dari tempat yang sama pukul 06.30 melalui rute yang sama dengan kecepatan tetap 80 km/jam. Hana akan menyusul Tono pada ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "pukul 07.30",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "pukul 07.00",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "pukul 09.00",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "pukul 08.30",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "pukul 08.00",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Saat Hana berangkat, Tono sudah menempuh 60 × 0,5 jam = 30 km. Selisih kecepatan 20 km/jam, sehingga waktu menyusul = 30 : 20 = 1,5 jam (90 menit). Jadi Hana menyusul pukul 08.00."
+    },
+    {
+      "number": 3,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Zahra dapat menyelesaikan pengecatan sebuah ruangan dalam 24 hari, sedangkan Eko dapat menyelesaikan pekerjaan yang sama dalam 12 hari. Jika mereka bekerja bersama-sama, pekerjaan tersebut selesai dalam waktu ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "10 hari",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "8 hari",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "11 hari",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "18 hari",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "12 hari",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Dalam sehari mereka menyelesaikan $\\dfrac{1}{24} + \\dfrac{1}{12} = \\dfrac{1}{24} + \\dfrac{2}{24} = \\dfrac{3}{24} = \\dfrac{1}{8}$ bagian pekerjaan. Jadi seluruh pekerjaan selesai dalam 8 hari."
+    },
+    {
+      "number": 4,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Sebuah kotak berisi 3 bola merah, 4 bola biru, dan 4 bola hijau. Dua bola diambil sekaligus secara acak. Peluang terambil keduanya bola merah adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$\\dfrac{1}{5}$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$\\dfrac{4}{55}$",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "$\\dfrac{9}{121}$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$\\dfrac{3}{55}$",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "$\\dfrac{3}{11}$",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Banyak cara mengambil 2 bola merah $= C(3,2) = 3$. Banyak cara mengambil 2 bola dari 11 bola $= C(11,2) = 55$. Peluangnya $\\dfrac{3}{55} = \\dfrac{3}{55}$."
+    },
+    {
+      "number": 5,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Perbandingan umur Budi dan Andi saat ini adalah 2 : 1. 10 tahun lagi, perbandingan umur mereka menjadi 11 : 8. Umur Budi saat ini adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "12 tahun",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "8 tahun",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "6 tahun",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "22 tahun",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "16 tahun",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Misalkan umur sekarang $2k$ dan $1k$. Maka $\\dfrac{2k + 10}{1k + 10} = \\dfrac{11}{8}$, sehingga $8(2k + 10) = 11(1k + 10)$ dan diperoleh $k = 6$. Umur Budi sekarang $2 \\times 6 = 12$ tahun."
+    },
+    {
+      "number": 6,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Sebanyak 3 liter larutan gula berkadar 40% dicampur dengan 2 liter larutan gula berkadar 5%. Kadar gula pada larutan campuran adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "45%",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "22%",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "26%",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "24%",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "19%",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Gula pada larutan pertama 3 × 40% = 1,2 liter dan pada larutan kedua 2 × 5% = 0,1 liter. Kadar campuran = (1,2 + 0,1) : 5 = 26%."
+    },
+    {
+      "number": 7,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Rata-rata nilai 18 peserta kelas A adalah 73, sedangkan rata-rata nilai peserta kelas B adalah 86. Jika rata-rata nilai gabungan kedua kelas adalah 80, banyak peserta kelas B adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "23 orang",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "30 orang",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "18 orang",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "15 orang",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "21 orang",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. $18 \\times 73 + n \\times 86 = (18 + n) \\times 80 \\Rightarrow 18 \\times (80 - 73) = n \\times (86 - 80) \\Rightarrow n = 21$ orang."
+    },
+    {
+      "number": 8,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Nur berangkat pukul 07.00 dengan sepeda motor berkecepatan tetap 45 km/jam. Yusuf berangkat dari tempat yang sama pukul 07.30 melalui rute yang sama dengan kecepatan tetap 60 km/jam. Yusuf akan menyusul Nur pada ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "pukul 08.30",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "pukul 09.00",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "pukul 09.30",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "pukul 10.00",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "pukul 08.00",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Saat Yusuf berangkat, Nur sudah menempuh 45 × 0,5 jam = 22,5 km. Selisih kecepatan 15 km/jam, sehingga waktu menyusul = 22,5 : 15 = 1,5 jam (90 menit). Jadi Yusuf menyusul pukul 09.00."
+    },
+    {
+      "number": 9,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Hana dapat menyelesaikan pengecatan sebuah ruangan dalam 12 hari, sedangkan Wati dapat menyelesaikan pekerjaan yang sama dalam 4 hari. Jika mereka bekerja bersama-sama, pekerjaan tersebut selesai dalam waktu ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "1 hari",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "2 hari",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "8 hari",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "4 hari",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "3 hari",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Dalam sehari mereka menyelesaikan $\\dfrac{1}{12} + \\dfrac{1}{4} = \\dfrac{1}{12} + \\dfrac{3}{12} = \\dfrac{4}{12} = \\dfrac{1}{3}$ bagian pekerjaan. Jadi seluruh pekerjaan selesai dalam 3 hari."
+    },
+    {
+      "number": 10,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Sebuah kotak berisi 3 bola merah, 3 bola biru, dan 3 bola hijau. Dua bola diambil sekaligus secara acak. Peluang terambil keduanya bola merah adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$\\dfrac{1}{3}$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$\\dfrac{1}{9}$",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "$\\dfrac{1}{12}$",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "$\\dfrac{1}{4}$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "$\\dfrac{1}{18}$",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Banyak cara mengambil 2 bola merah $= C(3,2) = 3$. Banyak cara mengambil 2 bola dari 9 bola $= C(9,2) = 36$. Peluangnya $\\dfrac{3}{36} = \\dfrac{1}{12}$."
+    },
+    {
+      "number": 11,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Perbandingan umur Irfan dan Kiki saat ini adalah 5 : 2. 4 tahun lagi, perbandingan umur mereka menjadi 13 : 6. Umur Irfan saat ini adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "18 tahun",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "14 tahun",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "39 tahun",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "35 tahun",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "33 tahun",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Misalkan umur sekarang $5k$ dan $2k$. Maka $\\dfrac{5k + 4}{2k + 4} = \\dfrac{13}{6}$, sehingga $6(5k + 4) = 13(2k + 4)$ dan diperoleh $k = 7$. Umur Irfan sekarang $5 \\times 7 = 35$ tahun."
+    },
+    {
+      "number": 12,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Sebanyak 4 liter larutan gula berkadar 25% dicampur dengan 6 liter larutan gula berkadar 20%. Kadar gula pada larutan campuran adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "45%",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "22%",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "23%",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "24%",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "21%",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Gula pada larutan pertama 4 × 25% = 1 liter dan pada larutan kedua 6 × 20% = 1,2 liter. Kadar campuran = (1 + 1,2) : 10 = 22%."
+    },
+    {
+      "number": 13,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Sebuah mobil menempuh perjalanan dari kota P ke kota Q dengan kecepatan rata-rata 45 km/jam dan kembali dari Q ke P melalui jalan yang sama dengan kecepatan rata-rata 90 km/jam. Kecepatan rata-rata untuk seluruh perjalanan pulang-pergi adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "60 km/jam",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "58 km/jam",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "75 km/jam",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "64 km/jam",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "67 km/jam",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Misalkan jarak P–Q $= s$. Waktu total $= \\dfrac{s}{45} + \\dfrac{s}{90}$. Kecepatan rata-rata $= \\dfrac{2s}{\\text{waktu total}} = \\dfrac{2 \\times 45 \\times 90}{45 + 90} = 60$ km/jam. Bukan rata-rata biasa $\\dfrac{45 + 90}{2}$, karena waktu tempuh kedua arah berbeda."
+    },
+    {
+      "number": 14,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Rata-rata nilai 21 peserta kelas A adalah 68, sedangkan rata-rata nilai peserta kelas B adalah 81. Jika rata-rata nilai gabungan kedua kelas adalah 74, banyak peserta kelas B adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "21 orang",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "28 orang",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "22 orang",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "18 orang",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "24 orang",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. $21 \\times 68 + n \\times 81 = (21 + n) \\times 74 \\Rightarrow 21 \\times (74 - 68) = n \\times (81 - 74) \\Rightarrow n = 18$ orang."
+    },
+    {
+      "number": 15,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Hana berangkat pukul 07.00 dengan sepeda motor berkecepatan tetap 45 km/jam. Oki berangkat dari tempat yang sama pukul 08.30 melalui rute yang sama dengan kecepatan tetap 60 km/jam. Oki akan menyusul Hana pada ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "pukul 13.00",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "pukul 13.30",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "pukul 11.30",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "pukul 14.30",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "pukul 12.30",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Saat Oki berangkat, Hana sudah menempuh 45 × 1,5 jam = 67,5 km. Selisih kecepatan 15 km/jam, sehingga waktu menyusul = 67,5 : 15 = 4,5 jam (270 menit). Jadi Oki menyusul pukul 13.00."
+    },
+    {
+      "number": 16,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Fajar dapat menyelesaikan pengecatan sebuah ruangan dalam 20 hari, sedangkan Kiki dapat menyelesaikan pekerjaan yang sama dalam 30 hari. Jika mereka bekerja bersama-sama, pekerjaan tersebut selesai dalam waktu ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "19 hari",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "12 hari",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "10 hari",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "25 hari",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "11 hari",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Dalam sehari mereka menyelesaikan $\\dfrac{1}{20} + \\dfrac{1}{30} = \\dfrac{3}{60} + \\dfrac{2}{60} = \\dfrac{5}{60} = \\dfrac{1}{12}$ bagian pekerjaan. Jadi seluruh pekerjaan selesai dalam 12 hari."
+    },
+    {
+      "number": 17,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Sebuah kotak berisi 6 bola merah, 3 bola biru, dan 1 bola hijau. Dua bola diambil sekaligus secara acak. Peluang terambil keduanya bola merah adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$\\dfrac{2}{15}$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$\\dfrac{3}{5}$",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "$\\dfrac{1}{3}$",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "$\\dfrac{16}{45}$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "$\\dfrac{5}{9}$",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Banyak cara mengambil 2 bola merah $= C(6,2) = 15$. Banyak cara mengambil 2 bola dari 10 bola $= C(10,2) = 45$. Peluangnya $\\dfrac{15}{45} = \\dfrac{1}{3}$."
+    },
+    {
+      "number": 18,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Perbandingan umur Gita dan Putri saat ini adalah 5 : 3. 2 tahun lagi, perbandingan umur mereka menjadi 11 : 7. Umur Gita saat ini adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "20 tahun",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "14 tahun",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "16 tahun",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "22 tahun",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "12 tahun",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Misalkan umur sekarang $5k$ dan $3k$. Maka $\\dfrac{5k + 2}{3k + 2} = \\dfrac{11}{7}$, sehingga $7(5k + 2) = 11(3k + 2)$ dan diperoleh $k = 4$. Umur Gita sekarang $5 \\times 4 = 20$ tahun."
+    },
+    {
+      "number": 19,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Sebanyak 3 liter larutan gula berkadar 5% dicampur dengan 6 liter larutan gula berkadar 20%. Kadar gula pada larutan campuran adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "12%",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "10%",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "15%",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "25%",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "14%",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Gula pada larutan pertama 3 × 5% = 0,15 liter dan pada larutan kedua 6 × 20% = 1,2 liter. Kadar campuran = (0,15 + 1,2) : 9 = 15%."
+    },
+    {
+      "number": 20,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Rata-rata nilai 16 peserta kelas A adalah 63, sedangkan rata-rata nilai peserta kelas B adalah 73. Jika rata-rata nilai gabungan kedua kelas adalah 69, banyak peserta kelas B adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "10 orang",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "16 orang",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "20 orang",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "32 orang",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "24 orang",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. $16 \\times 63 + n \\times 73 = (16 + n) \\times 69 \\Rightarrow 16 \\times (69 - 63) = n \\times (73 - 69) \\Rightarrow n = 24$ orang."
+    }
+  ]
+}

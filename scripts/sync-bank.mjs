@@ -18,15 +18,21 @@ if (!existsSync(scripts) || !existsSync(soal)) {
   process.exit(1);
 }
 
-rmSync(dest, { recursive: true, force: true });
-mkdirSync(join(dest, "paket"), { recursive: true });
-mkdirSync(join(dest, "latihan"), { recursive: true });
+const LEVELS = ["mudah", "menengah", "tinggi"];
 
-cpSync(join(scripts, "sample_paket_1.json"), join(dest, "sample_paket_1.json"));
+rmSync(dest, { recursive: true, force: true });
 for (const dir of ["paket", "latihan"]) {
-  for (const f of readdirSync(join(scripts, dir)).filter((x) => x.endsWith(".json"))) {
-    cpSync(join(scripts, dir, f), join(dest, dir, f));
+  for (const lv of LEVELS) {
+    const from = join(scripts, dir, lv);
+    if (!existsSync(from)) continue;
+    mkdirSync(join(dest, dir, lv), { recursive: true });
+    for (const f of readdirSync(from).filter((x) => x.endsWith(".json"))) cpSync(join(from, f), join(dest, dir, lv, f));
   }
 }
-cpSync(soal, join(dest, "soal"), { recursive: true });
+// Gambar figural hanya milik paket/latihan bertingkat: <tingkat>-pNN dan latihan-<slug>-<tingkat>.
+const fig = join(soal, "figural");
+const lvRe = new RegExp(`^(?:(?:${LEVELS.join("|")})-p\\d\\d|latihan-.+-(?:${LEVELS.join("|")}))$`);
+for (const d of readdirSync(fig).filter((x) => lvRe.test(x))) {
+  cpSync(join(fig, d), join(dest, "soal", "figural", d), { recursive: true });
+}
 console.log("bank-src diperbarui dari monorepo. Jalankan `npm run bank` untuk memvalidasi.");

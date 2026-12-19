@@ -1,0 +1,692 @@
+{
+  "set": {
+    "slug": "twk-bahasa-indonesia",
+    "title": "TWK · Bahasa Indonesia (Menengah)",
+    "description": "Pengetahuan kebahasaan dan kemampuan berbahasa Indonesia yang baik dan benar.",
+    "free_count": 5,
+    "sort_order": 14,
+    "level": "menengah"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TWK",
+      "label": "TWK – Bahasa Indonesia",
+      "question": "Seorang pengelola media sosial kantor kecamatan menyiapkan beberapa unggahan. Sebelum diunggah, kepala seksi memintanya memeriksa penulisan huruf kapital pada sapaan, nama jabatan, dan nama geografi sesuai EYD Edisi V.\n\nKalimat yang penulisan huruf kapitalnya tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Warga bergotong royong membersihkan Sungai di belakang pasar.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Kapal patroli itu menyeberangi selat Sunda menuju Pulau Sumatra.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Kita wajib menghormati Bapak dan Ibu kita di rumah masing-masing.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Rapat itu dipimpin oleh Gubernur yang baru dilantik bulan lalu.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "\"Kapan Ibu akan meninjau posyandu?\" tanya Camat Sutrisno.",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Kata \"Ibu\" yang dipakai sebagai sapaan dan nama jabatan yang diikuti nama orang (Camat Sutrisno) ditulis dengan huruf kapital. Kata \"sungai\" yang tidak diikuti nama, jabatan \"gubernur\" yang tidak diikuti nama orang atau tempat, serta \"bapak\" dan \"ibu\" yang bukan sapaan ditulis dengan huruf kecil. Sebaliknya, \"Selat Sunda\" adalah nama geografi sehingga kata \"selat\" harus berhuruf kapital."
+    },
+    {
+      "number": 2,
+      "category": "TWK",
+      "label": "TWK – Bahasa Indonesia",
+      "question": "Seorang pranata komputer menulis panduan singkat penggunaan aplikasi presensi daring. Atasannya meminta agar tanda koma pada kalimat majemuk bertingkat dan setelah ungkapan penghubung antarkalimat ditulis sesuai EYD Edisi V.\n\nKalimat yang penggunaan tanda komanya tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Aktifkan GPS pada ponsel Anda, jika lokasi tidak terdeteksi.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Jika lokasi tidak terdeteksi, aktifkan GPS pada ponsel Anda.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Presensi gagal tercatat. Oleh karena itu pegawai harus mengulanginya.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Pegawai harus memotret wajah, agar presensi dapat diverifikasi.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Aplikasi itu cepat tetapi, sering gagal saat sinyal ponsel lemah.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Tanda koma dipakai jika anak kalimat mendahului induk kalimat, seperti \"Jika lokasi tidak terdeteksi, ...\". Jika induk kalimat berada di depan, tanda koma tidak dipakai, sehingga kalimat yang diakhiri \"jika ...\" dan \"agar ...\" keliru. Ungkapan \"Oleh karena itu\" harus diikuti tanda koma, dan tanda koma diletakkan sebelum \"tetapi\", bukan sesudahnya."
+    },
+    {
+      "number": 3,
+      "category": "TWK",
+      "label": "TWK – Bahasa Indonesia",
+      "question": "Sekretariat panitia menyusun pembagian tugas untuk acara peringatan Hari Sumpah Pemuda di kantor. Pembagian itu ditulis dalam satu kalimat panjang yang memuat beberapa klausa setara tanpa kata penghubung.\n\nKalimat yang penggunaan tanda titik komanya tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Seksi acara menyusun; rangkaian upacara; seksi konsumsi menyiapkan; makanan; seksi dokumentasi merekam kegiatan.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Seksi acara menyusun rangkaian upacara; seksi konsumsi menyiapkan makanan; dan; seksi dokumentasi merekam kegiatan.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Seksi acara menyusun rangkaian upacara; seksi konsumsi menyiapkan makanan; seksi dokumentasi merekam kegiatan.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Seksi acara; menyusun rangkaian upacara, seksi konsumsi menyiapkan makanan, seksi dokumentasi; merekam kegiatan.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Seksi acara menyusun rangkaian upacara, seksi konsumsi; menyiapkan makanan, seksi dokumentasi merekam kegiatan.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Tanda titik koma dipakai sebagai pengganti kata penghubung untuk memisahkan klausa setara dalam satu kalimat majemuk. Titik koma diletakkan di antara klausa yang utuh, bukan di antara subjek dan predikat atau di antara predikat dan objek, dan tidak diletakkan di kedua sisi kata \"dan\"."
+    },
+    {
+      "number": 4,
+      "category": "TWK",
+      "label": "TWK – Bahasa Indonesia",
+      "question": "Seorang analis kepegawaian menyusun ringkasan hasil evaluasi kinerja triwulan untuk dibaca pimpinan. Ringkasan itu harus memakai kata baku sesuai KBBI.\n\nKalimat yang seluruh katanya baku adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Penilaian dilakukan secara obyektif oleh tim yang independen.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Jadual evaluasi berikutnya ditetapkan pada pekan kedua Maret.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Beberapa pegawai menerima sertifikat dan ijin belajar lanjutan.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Data itu dikelompokkan menurut katagori jabatan pegawai.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Hakikat evaluasi ini adalah memperbaiki kualitas layanan.",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Kalimat tentang hakikat evaluasi seluruhnya memakai kata baku: hakikat, evaluasi, kualitas, dan layanan. Kalimat lain memuat kata tidak baku: katagori (baku: kategori), obyektif (baku: objektif), ijin (baku: izin), dan jadual (baku: jadwal)."
+    },
+    {
+      "number": 5,
+      "category": "TWK",
+      "label": "TWK – Bahasa Indonesia",
+      "question": "Dalam rapat persiapan musyawarah perencanaan pembangunan, sekretaris kelurahan membacakan draf undangan. Seorang peserta mengusulkan agar kalimat undangan dibuat hemat, yaitu tanpa kata bersinonim yang berurutan dan tanpa penjamakan ganda.\n\nKalimat yang sudah memenuhi prinsip kehematan adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Undangan ini disampaikan demi untuk kelancaran musyawarah.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Para ketua RT diundang hadir dalam musyawarah tersebut.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Acara musyawarah akan dimulai sejak dari pukul 09.00 WIB.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Para hadirin dimohon agar supaya datang sebelum acara dimulai.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Para ketua-ketua RT diundang hadir dalam musyawarah tersebut.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Kata \"para\" sudah menyatakan jamak sehingga tidak perlu diikuti bentuk ulang \"ketua-ketua\". \"Hadirin\" juga sudah bermakna jamak, sedangkan pasangan \"agar supaya\", \"sejak dari\", dan \"demi untuk\" berisi kata yang fungsinya sama sehingga cukup dipakai salah satunya."
+    },
+    {
+      "number": 6,
+      "category": "TWK",
+      "label": "TWK – Bahasa Indonesia",
+      "question": "Laporan tahunan sebuah dinas sosial memuat kalimat yang merinci tahapan program pemberdayaan. Penyunting meminta agar unsur perincian dalam kalimat itu sejajar bentuknya, misalnya sama-sama berupa kata benda berimbuhan pe-an.\n\nKalimat yang memenuhi syarat kesejajaran adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Program itu meliputi pendataan, melatih, dan pendampingan warga.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Program itu meliputi pendataan, pelatihan, dan pendampingan warga.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Program itu meliputi kegiatan mendata, pelatihan, dan mendampingi warga.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Program itu meliputi pendataan, pelatihan, dan didampingi oleh warga.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Program itu meliputi data, dilatih, serta pendampingan bagi warga.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Unsur perincian yang sejajar harus berbentuk sama. Pendataan, pelatihan, dan pendampingan sama-sama kata benda berimbuhan pe-an. Pada kalimat lain, bentuk kata benda dicampur dengan kata kerja aktif (melatih, mendata, mendampingi), kata kerja pasif (didampingi, dilatih), atau kata dasar (data)."
+    },
+    {
+      "number": 7,
+      "category": "TWK",
+      "label": "TWK – Bahasa Indonesia",
+      "question": "Pembawa acara sebuah seminar daring menyiapkan beberapa kalimat untuk membuka dan memandu acara. Panitia meminta agar kalimat yang dipakai tidak hanya baku, tetapi juga logis maknanya.\n\nKalimat yang logis adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Peserta yang tidak dapat hadir diharap mengisi daftar hadir di lokasi.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Bagi peserta yang membawa telepon genggam harap dimatikan sekarang.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Untuk mempersingkat waktu, acara ini langsung kami mulai sekarang.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Waktu dan tempat kami persilakan kepada Kepala Badan Kepegawaian.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Acara berikutnya adalah sambutan Kepala Badan Kepegawaian Daerah.",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Kalimat tentang acara sambutan bermakna logis. \"Waktu dan tempat\" tidak dapat dipersilakan karena yang dipersilakan adalah orang, waktu tidak dapat dipersingkat, kalimat tentang telepon genggam justru bermakna peserta yang dimatikan, dan peserta yang tidak hadir mustahil mengisi daftar hadir di lokasi."
+    },
+    {
+      "number": 8,
+      "category": "TWK",
+      "label": "TWK – Bahasa Indonesia",
+      "question": "Bacalah paragraf berikut.\n\n(1) Banyak pekerja harian tidak sempat mengurus dokumen kependudukan karena jam layanan kantor bertepatan dengan jam kerja mereka. (2) Untuk menjawab masalah itu, sebuah dinas kependudukan membuka layanan sore hingga pukul 19.00 dua kali sepekan. (3) Petugas dibagi menjadi dua giliran sehingga jam kerja mereka tidak bertambah. (4) Dalam tiga bulan, jumlah pemohon dari kalangan pekerja harian naik hampir dua kali lipat.\n\nIde pokok paragraf tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "petugas dibagi menjadi dua giliran agar jam kerja tidak bertambah",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "jam layanan kantor pemerintah perlu diperpanjang setiap hari kerja",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "jumlah pemohon pekerja harian naik dua kali lipat dalam tiga bulan",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "layanan sore dibuka agar pekerja harian dapat mengurus dokumen",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "pekerja harian terlalu sibuk sehingga jarang mengurus dokumen",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Kalimat (1) memaparkan masalah, kalimat (2) memuat gagasan pokok berupa pembukaan layanan sore, dan kalimat (3) serta (4) menjelaskan cara pelaksanaan dan hasilnya. Pembagian giliran dan kenaikan jumlah pemohon hanya rincian, sedangkan perpanjangan jam layanan setiap hari tidak disebut dalam paragraf."
+    },
+    {
+      "number": 9,
+      "category": "TWK",
+      "label": "TWK – Bahasa Indonesia",
+      "question": "Bacalah paragraf berikut.\n\n(1) Sebuah kabupaten memasang 40 sensor ketinggian air di sungai utama pada awal 2025. (2) Data sensor dikirim setiap sepuluh menit ke ruang kendali BPBD. (3) Pada musim hujan berikutnya, peringatan dini dapat dikirim kepada warga rata-rata dua jam sebelum air meluap. (4) Jumlah warga yang harus dievakuasi dalam keadaan darurat turun dibandingkan dengan tahun sebelumnya, padahal curah hujan relatif sama.\n\nSimpulan yang paling tepat dari paragraf tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "peringatan dini berbasis sensor membuat evakuasi darurat berkurang",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "pemasangan sensor ketinggian air mampu mencegah banjir di kabupaten itu",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "evakuasi darurat berkurang karena curah hujan tahun itu lebih rendah",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "warga tidak perlu lagi dievakuasi karena sensor memberi peringatan dini",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "setiap kabupaten di Indonesia wajib memasang sensor di sungai utamanya",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Paragraf menunjukkan bahwa peringatan yang datang dua jam lebih awal membuat evakuasi darurat berkurang, padahal curah hujan tidak berubah. Sensor tidak mencegah banjir, curah hujan tidak turun, paragraf tidak membahas kewajiban semua kabupaten, dan evakuasi hanya berkurang, tidak hilang sama sekali."
+    },
+    {
+      "number": 10,
+      "category": "TWK",
+      "label": "TWK – Bahasa Indonesia",
+      "question": "Bacalah paragraf berikut.\n\n(1) Literasi keuangan membantu pegawai muda mengelola penghasilan secara lebih bijak. (2) Pegawai yang memahami anggaran rumah tangga cenderung menyisihkan sebagian gajinya untuk tabungan dan dana darurat. (3) Mereka juga lebih waspada terhadap tawaran pinjaman daring ilegal yang menjanjikan dana cepat. (4) Layanan pinjaman daring berkembang pesat seiring meluasnya penggunaan telepon pintar. (5) Karena itu, pelatihan literasi keuangan layak menjadi bagian dari pembekalan calon ASN.\n\nKalimat yang tidak padu (sumbang) dalam paragraf tersebut adalah kalimat ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "(1)",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "(2)",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "(3)",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "(4)",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "(5)",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Gagasan paragraf adalah manfaat literasi keuangan bagi pegawai muda. Kalimat (4) membahas perkembangan layanan pinjaman daring, bukan manfaat literasi keuangan, sehingga merusak kepaduan. Kalimat (3) tetap padu karena menjelaskan manfaat berupa kewaspadaan terhadap pinjaman ilegal."
+    },
+    {
+      "number": 11,
+      "category": "TWK",
+      "label": "TWK – Bahasa Indonesia",
+      "question": "Dalam draf laporan kinerja, seorang pegawai menulis beberapa kata serapan berakhiran -itas. Kepala subbagian meminta agar penulisannya disesuaikan dengan kaidah penyerapan unsur asing dalam EYD Edisi V dan KBBI.\n\nKalimat yang seluruh kata serapannya baku adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kualitas layanan dinilai berdasarkan hasil survey terbaru.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Efektivitas program diukur melalui survei kepuasan warga.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Produktifitas pegawai meningkat setelah pelatihan teknis.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Aktifitas pelatihan dilaporkan melalui sistem daring baru.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Efektifitas program diukur melalui survei kepuasan warga.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Kata sifat berakhiran -if yang mendapat akhiran -itas berubah menjadi -ivitas: efektivitas, aktivitas, dan produktivitas. Kata \"survey\" juga harus ditulis \"survei\". Hanya kalimat tentang efektivitas program yang seluruh kata serapannya baku."
+    },
+    {
+      "number": 12,
+      "category": "TWK",
+      "label": "TWK – Bahasa Indonesia",
+      "question": "Perhatikan kalimat berikut.\n\"Dalam forum konsultasi publik itu, perwakilan nelayan mengangkat persoalan sulitnya memperoleh solar bersubsidi.\"\n\nKata \"mengangkat\" dalam kalimat tersebut memiliki makna yang sama dengan kata yang sama pada kalimat ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tim dokter mengangkat tumor dari tubuh pasien tersebut.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Petugas mengangkat karung beras bantuan ke atas truk.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Media lokal mengangkat kisah guru honorer di pulau itu.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Keluarga itu mengangkat anak yatim dari desa sebelah.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Bupati mengangkat lima pejabat baru di lingkungan pemda.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Dalam kalimat soal, \"mengangkat\" berarti mengemukakan atau menampilkan suatu persoalan untuk dibicarakan, sama dengan media yang mengangkat kisah guru honorer. Pada kalimat lain maknanya berbeda: menetapkan dalam jabatan, menaikkan benda, mengadopsi anak, dan mengeluarkan jaringan tubuh melalui operasi."
+    },
+    {
+      "number": 13,
+      "category": "TWK",
+      "label": "TWK – Bahasa Indonesia",
+      "question": "Seorang kepala desa yang baru dilantik berasal dari luar daerah. Pada bulan pertama, ia mempelajari adat setempat, mengikuti tata cara musyawarah adat, dan menyesuaikan jadwal kegiatan desa dengan kalender upacara adat warga.\n\nPeribahasa yang paling tepat menggambarkan sikap kepala desa tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "bagai air di daun talas",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "berat sama dipikul, ringan sama dijinjing",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "di mana bumi dipijak, di situ langit dijunjung",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "lain padang lain belalang, lain lubuk lain ikannya",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "sedia payung sebelum hujan",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. \"Di mana bumi dipijak, di situ langit dijunjung\" berarti menghormati dan mengikuti adat tempat tinggal, sesuai sikap kepala desa. \"Lain padang lain belalang\" hanya menyatakan bahwa adat tiap daerah berbeda, bukan sikap menyesuaikan diri. Peribahasa lain bermakna gotong royong, berjaga-jaga, dan tidak tetap pendirian."
+    },
+    {
+      "number": 14,
+      "category": "TWK",
+      "label": "TWK – Bahasa Indonesia",
+      "question": "Seorang pengadministrasi umum menyusun surat undangan rapat koordinasi kepada para camat. Bagian penutup surat itu masih perlu disunting agar sesuai dengan kaidah bahasa Indonesia baku dan tidak bermakna ganda.\n\nKalimat penutup surat yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Atas perhatian dan kehadirannya diucapkan terima kasih.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Atas perhatiannya, kami ucapkan banyak terima kasih.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Atas perhatian Saudara-saudara sekalian, terima kasih banyak.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Atas perhatian Saudara, kami mengucapkan terima kasih.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Demikian, atas perhatian Saudara kami ucapkan terimakasih.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Kalimat penutup surat dinas harus jelas sasarannya, baku, dan hemat. Bentuk \"perhatiannya\" bermakna ganda karena tidak jelas merujuk kepada siapa, kalimat tanpa pelaku membuat penutup terasa tidak lengkap, \"terima kasih\" ditulis terpisah, dan \"Saudara-saudara sekalian ... terima kasih banyak\" bernada lisan dan boros."
+    },
+    {
+      "number": 15,
+      "category": "TWK",
+      "label": "TWK – Bahasa Indonesia",
+      "question": "Bendahara pengeluaran menyiapkan kuitansi dan berita acara serah terima barang. Dalam dokumen resmi seperti itu, nilai uang perlu ditulis dengan angka dan huruf sekaligus agar tidak mudah diubah.\n\nPenulisan nilai uang yang sesuai dengan EYD Edisi V adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rp1.250.000,00 (satu juta dua ratus lima puluh ribu rupiah)",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Rp1.250.000,00 (satu juta, dua ratus lima puluh ribu rupiah)",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Rp 1.250.000,00 (satu juta dua ratus lima puluh ribu rupiah)",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Rp.1.250.000,00 (satu juta dua ratus lima puluh ribu rupiah)",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Rp1,250,000.00 (satu juta dua ratus lima puluh ribu rupiah)",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Lambang Rp ditulis tanpa titik dan tanpa spasi sebelum angka. Dalam bahasa Indonesia, tanda titik memisahkan ribuan dan tanda koma memisahkan desimal, sehingga format bahasa Inggris (1,250,000.00) tidak tepat. Bilangan dalam huruf ditulis tanpa tanda koma di dalamnya."
+    },
+    {
+      "number": 16,
+      "category": "TWK",
+      "label": "TWK – Bahasa Indonesia",
+      "question": "Petugas imigrasi menulis informasi layanan paspor di laman kantornya. Draf informasi itu memuat kata depan di dan ke serta imbuhan di- dan ke- yang penulisannya perlu diperiksa sesuai EYD Edisi V.\n\nKalimat yang penulisan kata depan dan imbuhannya tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pemohon yang akan pergi keluar negeri wajib memiliki paspor.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Pemohon dapat melihat jadwal wawancara disamping loket utama.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Pemohon yang akan pergi ke luar negeri wajib memiliki paspor.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Paspor yang rusak harus di ganti di kantor imigrasi terdekat.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Berkas permohonan dikirimkan kekantor melalui laman resmi.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. \"Ke\" pada \"ke luar negeri\" adalah kata depan penunjuk arah sehingga ditulis terpisah; bentuk serangkai \"keluar\" adalah kata kerja yang berarti meninggalkan suatu tempat. Awalan di- ditulis serangkai (diganti), sedangkan kata depan ditulis terpisah: ke kantor dan di samping."
+    },
+    {
+      "number": 17,
+      "category": "TWK",
+      "label": "TWK – Bahasa Indonesia",
+      "question": "Lengkapilah paragraf berikut.\n\"Pemerintah desa telah menyediakan tempat sampah terpilah di setiap dusun. ... sebagian warga masih mencampur sampah organik dan anorganik dalam satu kantong. Karena itu, kader lingkungan akan berkeliling memberi contoh cara memilah sampah.\"\n\nKonjungsi antarkalimat yang paling tepat untuk mengisi bagian rumpang adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Akan tetapi,",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Oleh karena itu,",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Dengan demikian,",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Selain itu,",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Akibatnya,",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Kalimat pertama menyatakan fasilitas sudah tersedia, sedangkan kalimat kedua menyatakan warga belum memilah sampah. Hubungannya pertentangan sehingga dipakai \"Akan tetapi\". \"Oleh karena itu\", \"Dengan demikian\", dan \"Akibatnya\" menyatakan akibat atau simpulan, sedangkan \"Selain itu\" menyatakan penambahan."
+    },
+    {
+      "number": 18,
+      "category": "TWK",
+      "label": "TWK – Bahasa Indonesia",
+      "question": "Bagian protokol menyiapkan naskah sambutan kepala daerah untuk forum kerja sama antardaerah. Naskah itu memuat bentuk terikat dan gabungan kata yang harus ditulis sesuai EYD Edisi V.\n\nKalimat yang penulisannya sudah tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lembaga nirlaba ikut menanda tangani kerja sama itu.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Lembaga non pemerintah ikut menandatangani kerjasama itu.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Forum antar-provinsi ini membahas pemulihan pasca-bencana.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Forum antarprovinsi ini membahas pemulihan pascabencana.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Forum antar provinsi ini membahas pemulihan pasca bencana.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Bentuk terikat seperti antar-, pasca-, non-, dan nir- ditulis serangkai dengan kata yang mengikutinya tanpa tanda hubung: antarprovinsi, pascabencana, nonpemerintah, nirlaba. Gabungan kata yang mendapat awalan dan akhiran sekaligus ditulis serangkai (menandatangani), sedangkan \"kerja sama\" tetap ditulis terpisah."
+    },
+    {
+      "number": 19,
+      "category": "TWK",
+      "label": "TWK – Bahasa Indonesia",
+      "question": "Bacalah paragraf berikut.\n\n(1) Pada 2026, Kecamatan Sukamaju meresmikan dua puluh titik akses internet gratis di balai warga. (2) Setiap titik dapat dipakai pukul 07.00–21.00. (3) Menurut catatan kecamatan, rata-rata 300 warga memakai layanan itu setiap hari. (4) Program tersebut merupakan terobosan terbaik yang pernah dilakukan pemerintah kecamatan. (5) Sebagian besar penggunanya adalah pelajar dan pelaku usaha kecil.\n\nKalimat yang berisi opini adalah kalimat ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "(5)",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "(1)",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "(2)",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "(3)",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "(4)",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Kalimat (4) memuat penilaian subjektif \"terobosan terbaik\" yang tidak dapat dibuktikan secara objektif. Kalimat lain berisi fakta yang dapat diperiksa, yaitu waktu peresmian, jam layanan, jumlah pengguna menurut catatan kecamatan, dan kelompok pengguna."
+    },
+    {
+      "number": 20,
+      "category": "TWK",
+      "label": "TWK – Bahasa Indonesia",
+      "question": "Seorang menteri dijadwalkan menyampaikan pidato resmi dalam sebuah forum internasional di luar negeri. Staf khusus mengusulkan agar pidato langsung dibawakan dalam bahasa Inggris karena seluruh peserta forum memahami bahasa tersebut.\n\nBerdasarkan UU Nomor 24 Tahun 2009, tanggapan yang paling tepat atas usulan tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kurang tepat, sebab pidato resmi pejabat negara di luar negeri wajib berbahasa Indonesia",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Tepat, asalkan naskah pidato diterjemahkan ke bahasa Indonesia setelah acara",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Tepat, sebab kewajiban itu hanya berlaku bagi pidato Presiden dan Wakil Presiden",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Tepat, sebab kewajiban berbahasa Indonesia hanya berlaku bagi pidato di dalam negeri",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Kurang tepat, sebab pidato di forum internasional wajib memakai bahasa tuan rumah",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. UU 24/2009 mewajibkan bahasa Indonesia dalam pidato resmi Presiden, Wakil Presiden, dan pejabat negara yang lain, baik di dalam maupun di luar negeri. Menteri termasuk pejabat negara, sehingga kewajiban itu tidak terbatas pada Presiden dan Wakil Presiden atau pidato di dalam negeri. Terjemahan sesudah acara tidak memenuhi kewajiban itu, dan undang-undang tidak mewajibkan bahasa tuan rumah."
+    }
+  ]
+}

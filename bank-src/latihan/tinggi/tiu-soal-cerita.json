@@ -1,0 +1,862 @@
+{
+  "set": {
+    "slug": "tiu-soal-cerita",
+    "title": "TIU Numerik · Soal Cerita (Tinggi)",
+    "description": "Analisis kuantitatif dari informasi dalam cerita.",
+    "free_count": 5,
+    "sort_order": 36,
+    "level": "tinggi"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Jarak kota P dan kota Q adalah 370 km. Andi berangkat dari P menuju Q pukul 08.15 dengan kecepatan tetap 45 km/jam. Wati berangkat dari Q menuju P 60 menit kemudian dengan kecepatan tetap 55 km/jam melalui jalan yang sama. Mereka akan berpapasan pada ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "pukul 12.30",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "pukul 13.00",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "pukul 11.57",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "pukul 11.30",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "pukul 12.00",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Saat Wati berangkat, Andi sudah menempuh 45 km sehingga sisa jarak 325 km. Keduanya mendekat dengan kecepatan 45 + 55 = 100 km/jam, jadi bertemu setelah 325 : 100 jam = 195 menit, yaitu pukul 12.30."
+    },
+    {
+      "number": 2,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Rata-rata nilai 25 peserta kelas A adalah 62, sedangkan rata-rata nilai peserta kelas B adalah 70. Jika rata-rata nilai gabungan kedua kelas adalah 65, banyak peserta kelas B adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "25 orang",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "41 orang",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "27 orang",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "13 orang",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "15 orang",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. $25 \\times 62 + n \\times 70 = (25 + n) \\times 65 \\Rightarrow 25 \\times (65 - 62) = n \\times (70 - 65) \\Rightarrow n = 15$ orang."
+    },
+    {
+      "number": 3,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Dari 8 pegawai pria dan 4 pegawai wanita akan dipilih 4 orang untuk menjadi panitia. Jika panitia harus memuat paling sedikit satu wanita, banyak cara memilih panitia adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "415",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "495",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "494",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "660",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "425",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Semua cara memilih 4 dari 12 orang: C(12,4) = 495. Cara tanpa wanita (semua pria): C(8,4) = 70. Jadi 495 − 70 = 425."
+    },
+    {
+      "number": 4,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Sebanyak 3 liter larutan gula berkadar 10% dicampur dengan 12 liter larutan gula berkadar 30%. Kadar gula pada larutan campuran adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "26%",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "40%",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "20%",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "25%",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "14%",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Gula pada larutan pertama 3 × 10% = 0,3 liter dan pada larutan kedua 12 × 30% = 3,6 liter. Kadar campuran = (0,3 + 3,6) : 15 = 26%."
+    },
+    {
+      "number": 5,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Sebuah bak air dapat diisi penuh oleh pipa A dalam 10 jam dan oleh pipa B dalam 15 jam. Bak yang penuh dapat dikosongkan oleh pipa C dalam 22 jam. Jika bak dalam keadaan kosong dan ketiga pipa dibuka bersamaan, bak akan penuh dalam waktu ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "8 jam 15 menit",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "9 jam 15 menit",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "8 jam 45 menit",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "7 jam 15 menit",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "6 jam",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Dalam satu jam bak terisi $\\dfrac{1}{10} + \\dfrac{1}{15} - \\dfrac{1}{22} = \\dfrac{33 + 22 - 15}{330} = \\dfrac{4}{33}$ bagian. Jadi bak penuh dalam $\\dfrac{33}{4}$ jam = 8 jam 15 menit."
+    },
+    {
+      "number": 6,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Sebuah kotak berisi 4 bola merah, 4 bola biru, dan 3 bola hijau. Dua bola diambil sekaligus secara acak. Peluang terambil keduanya bola merah adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$\\dfrac{6}{55}$",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "$\\dfrac{7}{55}$",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "$\\dfrac{4}{55}$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$\\dfrac{4}{11}$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "$\\dfrac{3}{10}$",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Banyak cara mengambil 2 bola merah $= C(4,2) = 6$. Banyak cara mengambil 2 bola dari 11 bola $= C(11,2) = 55$. Peluangnya $\\dfrac{6}{55} = \\dfrac{6}{55}$."
+    },
+    {
+      "number": 7,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Wati dapat menyelesaikan suatu pekerjaan dalam 6 hari, sedangkan Nur dalam 27 hari. Mereka bekerja bersama selama 2 hari, kemudian Wati berhenti dan sisa pekerjaan diselesaikan Nur sendiri. Pekerjaan itu selesai seluruhnya setelah ... sejak mulai dikerjakan.",
+      "options": [
+        {
+          "key": "A",
+          "text": "16 hari",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "19 hari",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "18 hari",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "27 hari",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "29 hari",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Selama 2 hari, Wati mengerjakan $\\dfrac{2}{6}$ bagian, sedangkan Nur bekerja sejak awal sampai selesai. Jika selesai dalam $t$ hari: $\\dfrac{2}{6} + \\dfrac{t}{27} = 1$, sehingga $t = 27 - 9 = 18$ hari."
+    },
+    {
+      "number": 8,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Seorang pedagang membeli barang seharga Rp90.000. Ia memasang harga 60% di atas harga beli, kemudian memberi diskon 25% dari harga yang dipasang. Hasil penjualan barang tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Untung 15%",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Untung 35%",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Untung 25%",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Untung 20%",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Impas",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Harga pasang = 160% × Rp90.000 = Rp144.000. Harga jual = 75% × Rp144.000 = Rp108.000. Dibanding harga beli Rp90.000, hasilnya untung 20% (bukan 60% − 25%)."
+    },
+    {
+      "number": 9,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Jarak kota P dan kota Q adalah 380 km. Made berangkat dari P menuju Q pukul 07.00 dengan kecepatan tetap 50 km/jam. Hana berangkat dari Q menuju P 60 menit kemudian dengan kecepatan tetap 70 km/jam melalui jalan yang sama. Mereka akan berpapasan pada ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "pukul 10.10",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "pukul 10.45",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "pukul 09.45",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "pukul 11.00",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "pukul 10.30",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Saat Hana berangkat, Made sudah menempuh 50 km sehingga sisa jarak 330 km. Keduanya mendekat dengan kecepatan 50 + 70 = 120 km/jam, jadi bertemu setelah 330 : 120 jam = 165 menit, yaitu pukul 10.45."
+    },
+    {
+      "number": 10,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Rata-rata nilai 20 peserta kelas A adalah 71, sedangkan rata-rata nilai peserta kelas B adalah 77. Jika rata-rata nilai gabungan kedua kelas adalah 75, banyak peserta kelas B adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "10 orang",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "40 orang",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "42 orang",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "50 orang",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "20 orang",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. $20 \\times 71 + n \\times 77 = (20 + n) \\times 75 \\Rightarrow 20 \\times (75 - 71) = n \\times (77 - 75) \\Rightarrow n = 40$ orang."
+    },
+    {
+      "number": 11,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Dari 6 pegawai pria dan 5 pegawai wanita akan dipilih tim yang terdiri atas 3 pria dan 2 wanita. Banyak cara memilih tim tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "462",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "200",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "205",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "30",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "100",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Memilih 3 pria dari 6: C(6,3) = 20. Memilih 2 wanita dari 5: C(5,2) = 10. Banyak cara = 20 × 10 = 200."
+    },
+    {
+      "number": 12,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Sebanyak 8 liter larutan gula berkadar 15% dicampur dengan 6 liter larutan gula berkadar 50%. Kadar gula pada larutan campuran adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "28%",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "65%",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "30%",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "35%",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "32%",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Gula pada larutan pertama 8 × 15% = 1,2 liter dan pada larutan kedua 6 × 50% = 3 liter. Kadar campuran = (1,2 + 3) : 14 = 30%."
+    },
+    {
+      "number": 13,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Sebuah bak air dapat diisi penuh oleh pipa A dalam 6 jam dan oleh pipa B dalam 3 jam. Bak yang penuh dapat dikosongkan oleh pipa C dalam 10 jam. Jika bak dalam keadaan kosong dan ketiga pipa dibuka bersamaan, bak akan penuh dalam waktu ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "2 jam",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "2 jam 30 menit",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "3 jam",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "1 jam 30 menit",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "3 jam 30 menit",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Dalam satu jam bak terisi $\\dfrac{1}{6} + \\dfrac{1}{3} - \\dfrac{1}{10} = \\dfrac{5 + 10 - 3}{30} = \\dfrac{2}{5}$ bagian. Jadi bak penuh dalam $\\dfrac{5}{2}$ jam = 2 jam 30 menit."
+    },
+    {
+      "number": 14,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Sebuah kotak berisi 6 bola merah, 5 bola biru, dan 3 bola hijau. Dua bola diambil sekaligus secara acak. Peluang terambil keduanya bola merah adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$\\dfrac{6}{91}$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$\\dfrac{16}{91}$",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "$\\dfrac{5}{13}$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$\\dfrac{15}{91}$",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "$\\dfrac{9}{49}$",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Banyak cara mengambil 2 bola merah $= C(6,2) = 15$. Banyak cara mengambil 2 bola dari 14 bola $= C(14,2) = 91$. Peluangnya $\\dfrac{15}{91} = \\dfrac{15}{91}$."
+    },
+    {
+      "number": 15,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Zahra dapat menyelesaikan suatu pekerjaan dalam 9 hari, sedangkan Fajar dalam 27 hari. Mereka bekerja bersama selama 5 hari, kemudian Zahra berhenti dan sisa pekerjaan diselesaikan Fajar sendiri. Pekerjaan itu selesai seluruhnya setelah ... sejak mulai dikerjakan.",
+      "options": [
+        {
+          "key": "A",
+          "text": "6 hari",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "7 hari",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "14 hari",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "12 hari",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "27 hari",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Selama 5 hari, Zahra mengerjakan $\\dfrac{5}{9}$ bagian, sedangkan Fajar bekerja sejak awal sampai selesai. Jika selesai dalam $t$ hari: $\\dfrac{5}{9} + \\dfrac{t}{27} = 1$, sehingga $t = 27 - 15 = 12$ hari."
+    },
+    {
+      "number": 16,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Seorang pedagang membeli barang seharga Rp230.000. Ia memasang harga 30% di atas harga beli, kemudian memberi diskon 30% dari harga yang dipasang. Hasil penjualan barang tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Untung 1%",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Untung 30%",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Impas",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Rugi 9%",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Rugi 14%",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Harga pasang = 130% × Rp230.000 = Rp299.000. Harga jual = 70% × Rp299.000 = Rp209.300. Dibanding harga beli Rp230.000, hasilnya rugi 9% (bukan 30% − 30%)."
+    },
+    {
+      "number": 17,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Jarak kota P dan kota Q adalah 290 km. Lina berangkat dari P menuju Q pukul 09.15 dengan kecepatan tetap 60 km/jam. Irfan berangkat dari Q menuju P 60 menit kemudian dengan kecepatan tetap 55 km/jam melalui jalan yang sama. Mereka akan berpapasan pada ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "pukul 12.15",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "pukul 11.15",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "pukul 12.45",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "pukul 12.00",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "pukul 11.46",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Saat Irfan berangkat, Lina sudah menempuh 60 km sehingga sisa jarak 230 km. Keduanya mendekat dengan kecepatan 60 + 55 = 115 km/jam, jadi bertemu setelah 230 : 115 jam = 120 menit, yaitu pukul 12.15."
+    },
+    {
+      "number": 18,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Rata-rata nilai 36 peserta kelas A adalah 69, sedangkan rata-rata nilai peserta kelas B adalah 83. Jika rata-rata nilai gabungan kedua kelas adalah 71, banyak peserta kelas B adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "36 orang",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "24 orang",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "4 orang",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "216 orang",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "6 orang",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. $36 \\times 69 + n \\times 83 = (36 + n) \\times 71 \\Rightarrow 36 \\times (71 - 69) = n \\times (83 - 71) \\Rightarrow n = 6$ orang."
+    },
+    {
+      "number": 19,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Dari 6 pegawai pria dan 3 pegawai wanita akan dipilih 3 orang untuk menjadi panitia. Jika panitia harus memuat paling sedikit satu wanita, banyak cara memilih panitia adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "45",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "54",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "83",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "64",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "84",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Semua cara memilih 3 dari 9 orang: C(9,3) = 84. Cara tanpa wanita (semua pria): C(6,3) = 20. Jadi 84 − 20 = 64."
+    },
+    {
+      "number": 20,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Sebanyak 8 liter larutan gula berkadar 15% dicampur dengan 12 liter larutan gula berkadar 20%. Kadar gula pada larutan campuran adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "17%",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "19%",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "35%",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "16%",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "18%",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Gula pada larutan pertama 8 × 15% = 1,2 liter dan pada larutan kedua 12 × 20% = 2,4 liter. Kadar campuran = (1,2 + 2,4) : 20 = 18%."
+    },
+    {
+      "number": 21,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Sebuah bak air dapat diisi penuh oleh pipa A dalam 4 jam dan oleh pipa B dalam 10 jam. Bak yang penuh dapat dikosongkan oleh pipa C dalam 12 jam. Jika bak dalam keadaan kosong dan ketiga pipa dibuka bersamaan, bak akan penuh dalam waktu ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "4 jam 45 menit",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "2 jam 45 menit",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "3 jam 45 menit",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "4 jam 15 menit",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "2 jam 51 menit",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Dalam satu jam bak terisi $\\dfrac{1}{4} + \\dfrac{1}{10} - \\dfrac{1}{12} = \\dfrac{15 + 6 - 5}{60} = \\dfrac{4}{15}$ bagian. Jadi bak penuh dalam $\\dfrac{15}{4}$ jam = 3 jam 45 menit."
+    },
+    {
+      "number": 22,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Sebuah kotak berisi 4 bola merah, 5 bola biru, dan 4 bola hijau. Dua bola diambil sekaligus secara acak. Peluang terambil keduanya bola merah adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "$\\dfrac{1}{4}$",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "$\\dfrac{1}{13}$",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "$\\dfrac{2}{39}$",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "$\\dfrac{4}{13}$",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "$\\dfrac{7}{78}$",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Banyak cara mengambil 2 bola merah $= C(4,2) = 6$. Banyak cara mengambil 2 bola dari 13 bola $= C(13,2) = 78$. Peluangnya $\\dfrac{6}{78} = \\dfrac{1}{13}$."
+    },
+    {
+      "number": 23,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Dewi dapat menyelesaikan suatu pekerjaan dalam 18 hari, sedangkan Tono dalam 30 hari. Mereka bekerja bersama selama 3 hari, kemudian Dewi berhenti dan sisa pekerjaan diselesaikan Tono sendiri. Pekerjaan itu selesai seluruhnya setelah ... sejak mulai dikerjakan.",
+      "options": [
+        {
+          "key": "A",
+          "text": "30 hari",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "23 hari",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "11 hari",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "33 hari",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "25 hari",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Selama 3 hari, Dewi mengerjakan $\\dfrac{3}{18}$ bagian, sedangkan Tono bekerja sejak awal sampai selesai. Jika selesai dalam $t$ hari: $\\dfrac{3}{18} + \\dfrac{t}{30} = 1$, sehingga $t = 30 - 5 = 25$ hari."
+    },
+    {
+      "number": 24,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Seorang pedagang membeli barang seharga Rp290.000. Ia memasang harga 20% di atas harga beli, kemudian memberi diskon 25% dari harga yang dipasang. Hasil penjualan barang tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rugi 15%",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Rugi 5%",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Rugi 10%",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Rugi 25%",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Untung 10%",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Harga pasang = 120% × Rp290.000 = Rp348.000. Harga jual = 75% × Rp348.000 = Rp261.000. Dibanding harga beli Rp290.000, hasilnya rugi 10% (bukan 20% − 25%)."
+    },
+    {
+      "number": 25,
+      "category": "TIU",
+      "label": "TIU – Numerik Soal Cerita",
+      "question": "Jarak kota P dan kota Q adalah 350 km. Eko berangkat dari P menuju Q pukul 08.00 dengan kecepatan tetap 60 km/jam. Wati berangkat dari Q menuju P 60 menit kemudian dengan kecepatan tetap 60 km/jam melalui jalan yang sama. Mereka akan berpapasan pada ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "pukul 10.25",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "pukul 10.55",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "pukul 11.25",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "pukul 11.10",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "pukul 11.55",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Saat Wati berangkat, Eko sudah menempuh 60 km sehingga sisa jarak 290 km. Keduanya mendekat dengan kecepatan 60 + 60 = 120 km/jam, jadi bertemu setelah 290 : 120 jam = 145 menit, yaitu pukul 11.25."
+    }
+  ]
+}

@@ -1,0 +1,862 @@
+{
+  "set": {
+    "slug": "tiu-silogisme",
+    "title": "TIU Verbal · Silogisme (Tinggi)",
+    "description": "Bernalar deduktif dari premis-premis untuk menarik satu kesimpulan yang pasti benar.",
+    "free_count": 5,
+    "sort_order": 18,
+    "level": "tinggi"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Setiap proposal penelitian yang lolos seleksi administrasi dinilai oleh reviewer internal atau reviewer eksternal.\nPremis 2: Semua proposal yang dinilai reviewer eksternal disertai ringkasan berbahasa Inggris.\nPremis 3: Proposal Tim Riset Mangrove tidak disertai ringkasan berbahasa Inggris.\nPremis 4: Proposal Tim Riset Mangrove lolos seleksi administrasi.\n\nKesimpulan yang PASTI benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Semua proposal yang dinilai reviewer internal tanpa ringkasan bahasa Inggris.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Proposal Tim Riset Mangrove belum dapat dinilai oleh reviewer mana pun.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Proposal Tim Riset Mangrove dinilai reviewer internal dan eksternal.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Proposal Tim Riset Mangrove dinilai oleh reviewer internal.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Proposal berringkasan bahasa Inggris pasti dinilai reviewer eksternal.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Kontraposisi premis 2: proposal tanpa ringkasan berbahasa Inggris tidak dinilai reviewer eksternal. Karena proposal Tim Riset Mangrove lolos administrasi (premis 4), menurut premis 1 ia dinilai reviewer internal. Penilaian ganda bertentangan dengan premis 2, sedangkan pernyataan bahwa proposal berringkasan bahasa Inggris pasti dinilai reviewer eksternal adalah pembalikan premis yang tidak sah."
+    },
+    {
+      "number": 2,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Semua apotek mitra program obat penyakit kronis buka hingga pukul 21.00.\nPremis 2: Tidak ada apotek yang buka hingga pukul 21.00 yang tutup pada hari libur nasional.\nPremis 3: Sebagian apotek di Kecamatan Sumberjo adalah apotek mitra program obat penyakit kronis.\n\nPernyataan berikut yang PASTI SALAH adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tidak ada apotek mitra program obat kronis yang tutup saat libur nasional.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Sebagian apotek di Kecamatan Sumberjo tutup pada hari libur nasional.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Semua apotek di Kecamatan Sumberjo tutup pada hari libur nasional.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Sebagian apotek yang buka saat libur nasional ada di Kecamatan Sumberjo.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Semua apotek yang buka pada hari libur nasional adalah apotek mitra.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Apotek mitra buka hingga pukul 21.00 (premis 1), sehingga tidak tutup pada hari libur nasional (premis 2). Sebagian apotek Sumberjo adalah apotek mitra, jadi pasti ada apotek Sumberjo yang buka saat libur; pernyataan \"semua apotek Sumberjo tutup\" pasti salah. Dua pernyataan terakhir pasti benar, sedangkan \"sebagian apotek Sumberjo tutup\" dan \"semua yang buka adalah mitra\" tidak dapat dipastikan."
+    },
+    {
+      "number": 3,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Jika server utama mati, sistem otomatis beralih ke server cadangan.\nPremis 2: Jika sistem beralih ke server cadangan, kecepatan akses turun separuh.\nPremis 3: Server utama mati atau sedang menjalani pemeliharaan terjadwal.\nPremis 4: Hari ini kecepatan akses tidak turun separuh.\n\nPernyataan berikut yang TIDAK dapat dipastikan kebenarannya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hari ini server utama tidak dalam keadaan mati.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Jika server utama mati, kecepatan akses pengguna sistem pasti turun separuh.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Jika server utama tidak mati, sistem tidak beralih ke server cadangan.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Hari ini server utama sedang menjalani pemeliharaan terjadwal.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Hari ini sistem tidak beralih ke server cadangan.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Dari premis 4 dan 2 (modus tollens), sistem tidak beralih ke server cadangan; dari premis 1, server utama tidak mati; dari premis 3, server sedang dipelihara. Rantai premis 1 dan 2 juga memastikan \"jika server mati, kecepatan turun separuh\". Pernyataan \"jika server tidak mati, sistem tidak beralih\" adalah kesalahan mengingkari anteseden: sistem bisa saja beralih karena sebab lain."
+    },
+    {
+      "number": 4,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Semua sekolah penerima bantuan laboratorium komputer telah terhubung internet serat optik.\nPremis 2: Semua sekolah yang terhubung internet serat optik menyelenggarakan asesmen secara mandiri.\nPremis 3: Sebagian sekolah yang menyelenggarakan asesmen secara mandiri meminjamkan ruangannya kepada sekolah lain.\nPremis 4: SMP Tunas Bangsa adalah penerima bantuan laboratorium komputer.\n\nKesimpulan yang PALING tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "SMP Tunas Bangsa pasti menggelar asesmen mandiri, tetapi belum pasti meminjamkan ruangan.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Semua sekolah yang meminjamkan ruangannya kepada sekolah lain adalah penerima bantuan laboratorium.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "SMP Tunas Bangsa terhubung serat optik, tetapi belum tentu menggelar asesmen mandiri.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "SMP Tunas Bangsa tidak meminjamkan ruangan karena laboratoriumnya dipakai sendiri.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "SMP Tunas Bangsa meminjamkan ruangannya kepada sekolah lain saat asesmen nasional berlangsung.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Premis 4, 1, dan 2 membentuk rantai: SMP Tunas Bangsa terhubung serat optik sehingga pasti menyelenggarakan asesmen mandiri. Premis 3 hanya menyebut \"sebagian\" penyelenggara asesmen mandiri yang meminjamkan ruangan, jadi belum pasti SMP Tunas Bangsa termasuk di dalamnya. Pernyataan yang meragukan asesmen mandiri keliru, sedangkan alasan \"dipakai sendiri\" tidak ada di premis."
+    },
+    {
+      "number": 5,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Hanya pegawai yang memiliki sertifikat pengadaan aktif yang dapat ditunjuk menjadi anggota pokja pemilihan.\nPremis 2: Tidak ada pegawai yang sedang menjalani hukuman disiplin yang memiliki sertifikat pengadaan aktif.\nPremis 3: Sebagian staf Bagian Umum sedang menjalani hukuman disiplin.\n\nKesimpulan yang PASTI benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Semua pemilik sertifikat pengadaan aktif pernah menjadi anggota pokja.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Semua staf Bagian Umum dapat ditunjuk menjadi anggota pokja pemilihan.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Sebagian staf Bagian Umum tidak dapat ditunjuk menjadi anggota pokja.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Tidak ada staf Bagian Umum yang dapat ditunjuk menjadi anggota pokja.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Sebagian staf Bagian Umum memiliki sertifikat pengadaan yang masih aktif.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Staf yang sedang dihukum disiplin tidak memiliki sertifikat aktif (premis 2), padahal sertifikat aktif adalah syarat mutlak menjadi anggota pokja (premis 1). Jadi sebagian staf Bagian Umum tidak dapat ditunjuk. \"Hanya A yang dapat B\" tidak berarti semua A pasti B, dan staf lain yang tidak dihukum belum tentu memiliki sertifikat, sehingga \"tidak ada\" pun tidak pasti."
+    },
+    {
+      "number": 6,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Jika nilai rapor calon siswa memenuhi syarat dan berkasnya diunggah lengkap, ia diterima melalui jalur prestasi.\nPremis 2: Setiap calon siswa yang tidak diterima melalui jalur prestasi mendaftar jalur domisili atau jalur afirmasi.\nPremis 3: Raka tidak mendaftar jalur afirmasi.\nPremis 4: Nilai rapor Raka memenuhi syarat, tetapi Raka tidak diterima melalui jalur prestasi.\n\nKesimpulan yang PASTI benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Raka mendaftar jalur afirmasi setelah berkasnya dinyatakan tidak lengkap.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Berkas Raka tidak lengkap dan ia mendaftar jalur domisili.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Berkas Raka tidak lengkap sehingga ia tidak diterima di jalur mana pun.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Raka mendaftar jalur domisili karena nilai rapornya tidak memenuhi syarat.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Berkas Raka lengkap, tetapi ia memilih mendaftar jalur domisili.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Raka tidak diterima jalur prestasi, maka syarat gabungan premis 1 tidak terpenuhi; karena nilainya memenuhi syarat, berkasnya pasti tidak lengkap. Menurut premis 2 ia mendaftar jalur domisili atau afirmasi, dan karena tidak mendaftar afirmasi (premis 3), ia mendaftar jalur domisili. Hasil seleksi jalur domisili tidak dapat dipastikan, dan alasan nilai rapor bertentangan dengan premis 4."
+    },
+    {
+      "number": 7,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Semua petugas pemadam kebakaran di Pos Timur telah lulus pelatihan penyelamatan di air.\nPremis 2: Sebagian petugas yang lulus pelatihan penyelamatan di air memiliki lisensi penyelam.\nPremis 3: Tidak ada petugas Pos Timur yang bertugas di kantor pusat.\nPremis 4: Yoga adalah petugas pemadam kebakaran di Pos Timur.\n\nPernyataan berikut yang TIDAK dapat dipastikan kebenarannya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yoga, petugas Pos Timur, memiliki lisensi penyelam.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Yoga tidak bertugas di kantor pusat pemadam kebakaran.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Tidak ada petugas kantor pusat yang berasal dari Pos Timur.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Sebagian lulusan pelatihan penyelamatan tidak bertugas di kantor pusat.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Yoga telah lulus pelatihan penyelamatan di air.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Dari premis 4 dan 1, Yoga lulus pelatihan; dari premis 3, ia tidak bertugas di kantor pusat, sehingga ada lulusan pelatihan yang tidak di kantor pusat. Pernyataan \"tidak ada A yang B\" dapat dibalik menjadi \"tidak ada B yang A\", jadi pernyataan terakhir juga pasti benar. Premis 2 hanya menyebut \"sebagian\" lulusan yang berlisensi penyelam, sehingga lisensi Yoga tidak dapat dipastikan."
+    },
+    {
+      "number": 8,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Jika rekomendasi teknis belum terbit, izin lingkungan tidak diproses.\nPremis 2: Jika izin lingkungan tidak diproses, pembangunan pabrik tidak dapat dimulai.\nPremis 3: Pembangunan pabrik di Kawasan Industri Sekar dimulai bulan ini.\n\nKesimpulan yang PASTI benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Izin lingkungan untuk pabrik itu belum diproses sama sekali.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Rekomendasi teknis terbit setelah pembangunan pabrik dimulai.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Rekomendasi teknis untuk pabrik itu sudah terbit.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Izin lingkungan pabrik itu telah disetujui tanpa catatan apa pun.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Jika rekomendasi teknis terbit, pembangunan pabrik pasti dimulai.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Pembangunan dimulai, maka (kontraposisi premis 2) izin lingkungan sudah diproses; lalu (kontraposisi premis 1) rekomendasi teknis sudah terbit. \"Diproses\" tidak sama dengan \"disetujui tanpa catatan\", urutan waktu terbitnya rekomendasi tidak disebut, dan \"jika rekomendasi terbit, pembangunan pasti dimulai\" adalah kesalahan menegaskan konsekuen."
+    },
+    {
+      "number": 9,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Setiap pemohon paspor melampirkan KTP elektronik atau akta kelahiran.\nPremis 2: Semua pemohon yang melampirkan akta kelahiran juga menyerahkan kartu keluarga.\nPremis 3: Bu Ratna, pemohon paspor, melampirkan KTP elektronik.\nPremis 4: Bu Ratna tidak menyerahkan kartu keluarga.\n\nKesimpulan yang PASTI benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Semua pemohon yang melampirkan KTP elektronik tidak melampirkan akta.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Permohonan paspor Bu Ratna ditolak karena tidak ada kartu keluarga.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Semua pemohon yang menyerahkan kartu keluarga melampirkan akta kelahiran.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Bu Ratna tidak melampirkan akta kelahiran.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Bu Ratna melampirkan KTP elektronik dan akta kelahiran.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Kontraposisi premis 2: pemohon yang tidak menyerahkan kartu keluarga tidak melampirkan akta kelahiran, sehingga Bu Ratna tidak melampirkan akta. Kata \"atau\" pada premis 1 tidak eksklusif, jadi melampirkan KTP saja tidak cukup untuk menyimpulkan pemohon lain tidak melampirkan akta. Penolakan permohonan dan pembalikan premis 2 tidak dapat dipastikan."
+    },
+    {
+      "number": 10,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Jika debit Sungai Lirang naik di atas ambang batas, bendungan membuka pintu pelimpah.\nPremis 2: Bendungan membuka pintu pelimpah hanya jika sirene peringatan dibunyikan lebih dulu.\nPremis 3: Pagi ini sirene peringatan tidak dibunyikan atau jalur evakuasi ditutup.\nPremis 4: Pagi ini jalur evakuasi tidak ditutup.\n\nPernyataan berikut yang PASTI SALAH adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Jika sirene dibunyikan, bendungan pasti membuka pintu pelimpah.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Pagi ini warga di hilir bendungan tidak perlu mengungsi.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Pagi ini sirene tidak dibunyikan dan jalur evakuasi dibuka.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Pagi ini debit Sungai Lirang naik di atas ambang batas.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Pagi ini bendungan tidak membuka pintu pelimpah.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Premis 3 dan 4 (silogisme disjungtif): sirene tidak dibunyikan. Premis 2: tanpa sirene, pintu pelimpah tidak dibuka. Premis 1 (modus tollens): debit tidak naik di atas ambang, sehingga pernyataan bahwa debit naik pasti salah. \"Jika sirene dibunyikan, pintu pasti dibuka\" membalik premis 2, dan soal pengungsian tidak dibahas, jadi keduanya tidak pasti salah."
+    },
+    {
+      "number": 11,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Semua kendaraan listrik dinas diisi daya di stasiun pengisian kantor.\nPremis 2: Tidak ada kendaraan operasional lapangan yang diisi daya di stasiun pengisian kantor.\nPremis 3: Sebagian kendaraan di Bagian Perlengkapan adalah kendaraan listrik dinas.\n\nKesimpulan yang PASTI benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Semua kendaraan yang diisi daya di stasiun pengisian kantor adalah kendaraan listrik dinas.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Sebagian kendaraan operasional lapangan adalah kendaraan listrik dinas kantor.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Semua kendaraan di Bagian Perlengkapan diisi daya di stasiun pengisian kantor.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Sebagian kendaraan di Bagian Perlengkapan adalah kendaraan operasional lapangan.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Sebagian kendaraan di Bagian Perlengkapan bukan kendaraan operasional lapangan.",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Kendaraan listrik dinas diisi di stasiun kantor (premis 1), sedangkan kendaraan operasional lapangan tidak pernah diisi di sana (premis 2), jadi tidak ada kendaraan listrik dinas yang merupakan kendaraan operasional lapangan. Sebagian kendaraan Bagian Perlengkapan adalah kendaraan listrik dinas, sehingga sebagian kendaraan itu bukan kendaraan operasional lapangan. Kendaraan lain di bagian itu tidak diketahui."
+    },
+    {
+      "number": 12,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Sertifikat tanah elektronik diterbitkan jika dan hanya jika pengukuran ulang bidang tanah telah selesai.\nPremis 2: Semua bidang tanah di Desa Ranu telah selesai diukur ulang.\nPremis 3: Sebagian pemilik bidang tanah di Desa Ranu belum mengambil sertifikatnya.\n\nPernyataan berikut yang TIDAK dapat dipastikan kebenarannya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sertifikat elektronik untuk semua bidang tanah di Desa Ranu sudah diterbitkan.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Sebagian pemilik bidang tanah di Desa Ranu sudah mengambil sertifikatnya.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Bidang tanah yang sertifikatnya belum terbit belum selesai diukur ulang.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Tidak ada bidang tanah di Desa Ranu yang belum selesai diukur ulang.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Sebagian sertifikat elektronik yang sudah terbit belum diambil pemiliknya.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Biimplikasi premis 1 dan premis 2 memastikan semua sertifikat di Desa Ranu sudah terbit, dan sertifikat yang belum terbit pasti belum selesai diukur. Premis 3 memastikan sebagian sertifikat yang terbit belum diambil. Namun, \"sebagian belum mengambil\" tidak menjamin ada pemilik yang sudah mengambil, karena bisa saja semua pemilik belum mengambil."
+    },
+    {
+      "number": 13,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Bantuan sosial pangan disalurkan kepada sebuah keluarga hanya jika keluarga itu tercatat dalam basis data sosial daerah.\nPremis 2: Semua keluarga yang tercatat dalam basis data sosial daerah telah diverifikasi oleh pendamping.\nPremis 3: Keluarga Pak Somad telah diverifikasi oleh pendamping.\nPremis 4: Keluarga Bu Ijah menerima bantuan sosial pangan.\n\nKesimpulan yang PALING tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Keluarga Bu Ijah belum tentu tercatat dalam basis data sosial daerah meski menerima bantuan.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Keluarga Pak Somad pasti tercatat dalam basis data sosial daerah tahun ini.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Keluarga Pak Somad pasti menerima bantuan sosial pangan dari pemerintah daerah setempat.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Semua keluarga yang telah diverifikasi pendamping menerima bantuan sosial pangan.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Keluarga Bu Ijah pasti sudah diverifikasi, sedangkan status Pak Somad belum pasti.",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Bu Ijah menerima bantuan, maka keluarganya pasti tercatat (premis 1) dan pasti sudah diverifikasi (premis 2). Keluarga Pak Somad sudah diverifikasi, tetapi menyimpulkan ia pasti tercatat atau pasti menerima bantuan adalah kesalahan menegaskan konsekuen. Pernyataan bahwa Bu Ijah belum tentu tercatat bertentangan dengan premis 1."
+    },
+    {
+      "number": 14,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Sebagian peserta pameran UMKM digital menjual produk olahan rumput laut.\nPremis 2: Semua peserta yang menjual produk olahan rumput laut memiliki izin edar.\nPremis 3: Tidak ada peserta pemilik izin edar yang dikenai teguran panitia.\nPremis 4: Jika peserta dikenai teguran panitia, standnya ditutup lebih awal.\n\nKesimpulan yang PASTI benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Stand penjual olahan rumput laut pasti tidak ditutup lebih awal.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Sebagian peserta pameran standnya ditutup lebih awal oleh panitia.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Tidak ada stand peserta pameran yang ditutup lebih awal hari itu.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Semua peserta yang tidak dikenai teguran menjual olahan rumput laut.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Sebagian peserta pameran tidak dikenai teguran panitia.",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Penjual olahan rumput laut memiliki izin edar (premis 2) sehingga tidak dikenai teguran (premis 3); karena sebagian peserta adalah penjual tersebut, sebagian peserta tidak ditegur. Menyimpulkan stand mereka pasti tidak ditutup lebih awal adalah kesalahan mengingkari anteseden premis 4, sebab stand bisa ditutup karena alasan lain. Pernyataan lainnya tidak didukung premis."
+    },
+    {
+      "number": 15,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Setiap peserta diklat memilih tepat satu proyek perubahan: digitalisasi arsip atau penyederhanaan layanan.\nPremis 2: Semua peserta yang memilih digitalisasi arsip dibimbing oleh Pak Hendra.\nPremis 3: Tidak ada peserta bimbingan Pak Hendra yang berasal dari unit pelayanan.\nPremis 4: Melati, peserta diklat, berasal dari unit pelayanan.\n\nPernyataan berikut yang TIDAK dapat dipastikan kebenarannya adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Melati tidak termasuk peserta bimbingan Pak Hendra.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Melati tidak memilih proyek perubahan digitalisasi arsip.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Melati, peserta dari unit pelayanan, memilih proyek perubahan penyederhanaan layanan.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Tidak ada peserta diklat dari unit pelayanan yang memilih proyek digitalisasi arsip.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Semua peserta yang memilih penyederhanaan layanan berasal dari unit pelayanan.",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Premis 3 dapat dibalik: peserta dari unit pelayanan bukan bimbingan Pak Hendra. Dengan kontraposisi premis 2, mereka tidak memilih digitalisasi arsip, sehingga Melati memilih penyederhanaan layanan (premis 1). Keempat pernyataan itu pasti benar. Namun, premis tidak menyebut asal peserta lain yang memilih penyederhanaan layanan, jadi \"semuanya dari unit pelayanan\" tidak dapat dipastikan."
+    },
+    {
+      "number": 16,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Semua jembatan gantung di Kabupaten Lumbang diperiksa setiap enam bulan.\nPremis 2: Jembatan yang diperiksa setiap enam bulan tidak ditutup kecuali ditemukan kerusakan kabel.\nPremis 3: Sebagian jembatan gantung di Kabupaten Lumbang ditutup bulan ini.\n\nKesimpulan yang PASTI benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pada semua jembatan gantung di Kabupaten Lumbang ditemukan kerusakan kabel.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Jembatan gantung yang tidak ditutup pasti bebas dari kerusakan kabel.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Jembatan yang ditemukan mengalami kerusakan kabel pasti ditutup bulan ini.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Pada sebagian jembatan gantung di Lumbang ditemukan kerusakan kabel.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Sebagian jembatan gantung di Lumbang tidak diperiksa setiap enam bulan.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. \"Tidak ditutup kecuali ditemukan kerusakan kabel\" berarti jembatan yang ditutup pasti ditemukan kerusakan kabelnya. Jembatan gantung Lumbang yang ditutup bulan ini termasuk jembatan yang diperiksa enam bulanan, sehingga pada sebagian jembatan itu ditemukan kerusakan kabel. Membalik hubungan (rusak pasti ditutup, tidak ditutup pasti bebas rusak) tidak sah, dan \"tidak diperiksa\" bertentangan dengan premis 1."
+    },
+    {
+      "number": 17,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Setiap sidang mediasi sengketa konsumen digelar secara daring atau tatap muka di kantor badan penyelesaian.\nPremis 2: Jika sidang digelar tatap muka, kedua pihak menandatangani daftar hadir fisik.\nPremis 3: Jika sidang digelar daring, rekamannya disimpan di sistem arsip.\nPremis 4: Rekaman sidang mediasi perkara nomor 17 tidak tersimpan di sistem arsip.\n\nPernyataan berikut yang PASTI SALAH adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Jika rekaman tersimpan di sistem arsip, sidang pasti digelar daring.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Kedua pihak perkara nomor 17 tidak menandatangani daftar hadir fisik.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Sidang tatap muka tidak pernah direkam oleh badan penyelesaian.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Sidang mediasi perkara nomor 17 digelar tatap muka di kantor badan.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Sidang mediasi perkara nomor 17 berakhir dengan kesepakatan damai.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Rekaman tidak tersimpan, maka sidang tidak daring (modus tollens premis 3), sehingga digelar tatap muka (premis 1) dan kedua pihak menandatangani daftar hadir fisik (premis 2). Jadi pernyataan bahwa mereka tidak menandatanganinya pasti salah. Hasil mediasi, kebiasaan merekam sidang tatap muka, dan pembalikan premis 3 tidak dapat dipastikan, tetapi juga tidak pasti salah."
+    },
+    {
+      "number": 18,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Tidak semua pegawai yang mengikuti pelatihan keamanan siber lulus ujian akhir.\nPremis 2: Semua pegawai Pusat Data mengikuti pelatihan keamanan siber.\nPremis 3: Hanya pegawai yang lulus ujian akhir yang diberi hak akses administrator.\n\nKesimpulan yang PASTI benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sebagian peserta pelatihan keamanan siber tidak diberi hak akses administrator.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Semua pegawai yang lulus ujian akhir diberi hak akses administrator sistem.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Semua pegawai Pusat Data dinyatakan lulus ujian akhir pelatihan siber.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Tidak ada pegawai Pusat Data yang diberi hak akses administrator sistem.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Sebagian pegawai Pusat Data tidak diberi hak akses administrator sistem.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. \"Tidak semua peserta lulus\" berarti sebagian peserta tidak lulus, dan menurut premis 3 mereka tidak diberi hak akses administrator. Jebakannya: peserta yang tidak lulus belum tentu pegawai Pusat Data, karena pelatihan juga dapat diikuti pegawai lain; jadi pernyataan tentang pegawai Pusat Data tidak dapat dipastikan. \"Hanya yang lulus\" juga tidak berarti semua yang lulus pasti diberi akses."
+    },
+    {
+      "number": 19,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Jika suhu ruang server melebihi 27°C atau kelembapannya melebihi 60%, alarm pendingin berbunyi.\nPremis 2: Jika alarm pendingin berbunyi, teknisi jaga dipanggil ke ruang server.\nPremis 3: Malam ini teknisi jaga tidak dipanggil ke ruang server.\n\nKesimpulan yang PASTI benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Malam ini kelembapan ruang server tidak melebihi 60%.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Malam ini suhu ruang server melebihi 27°C, tetapi kelembapannya normal.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Suhu ruang server malam ini tercatat tepat 27°C sepanjang malam.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Jika teknisi jaga dipanggil, suhu ruang server pasti melebihi 27°C.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Malam ini alarm pendingin berbunyi, tetapi teknisi tidak dipanggil.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Teknisi tidak dipanggil, maka alarm tidak berbunyi (modus tollens premis 2). Alarm tidak berbunyi berarti syarat \"suhu melebihi 27°C ATAU kelembapan melebihi 60%\" tidak terpenuhi, sehingga kedua bagiannya salah: suhu tidak melebihi 27°C dan kelembapan tidak melebihi 60%. Angka suhu yang tepat tidak dapat dipastikan, dan menyimpulkan suhu dari dipanggilnya teknisi adalah kesalahan menegaskan konsekuen."
+    },
+    {
+      "number": 20,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Semua karya yang lolos kurasi festival film pelajar berdurasi kurang dari 15 menit.\nPremis 2: Sebagian karya dari SMK Kreatif Nusantara berdurasi lebih dari 20 menit.\nPremis 3: Semua karya dari SMK Kreatif Nusantara diproduksi pada tahun 2026.\n\nPernyataan berikut yang PASTI SALAH adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Semua karya dari SMK Kreatif Nusantara lolos kurasi festival film pelajar.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Tidak ada karya dari SMK Kreatif Nusantara yang lolos kurasi festival itu.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Semua karya yang berdurasi kurang dari 15 menit lolos kurasi festival itu.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Sebagian karya produksi tahun 2026 tidak lolos kurasi festival film pelajar.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Sebagian karya dari SMK Kreatif Nusantara lolos kurasi festival film pelajar.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Karya berdurasi lebih dari 20 menit tidak mungkin lolos kurasi (kontraposisi premis 1), sehingga \"semua karya SMK Kreatif Nusantara lolos\" pasti salah. Karya itu diproduksi tahun 2026, jadi \"sebagian karya produksi 2026 tidak lolos\" pasti benar. Nasib karya lain dari sekolah itu tidak diketahui, dan membalik premis 1 tidak sah, sehingga pernyataan lainnya tidak pasti salah."
+    },
+    {
+      "number": 21,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Semua penyedia katering program makan siang sekolah memiliki sertifikat laik higiene.\nPremis 2: Semua penyedia yang memiliki sertifikat laik higiene telah diperiksa dinas kesehatan.\nPremis 3: Sebagian penyedia katering di Kota Pandan belum diperiksa dinas kesehatan.\nPremis 4: Semua penyedia katering di Kota Pandan terdaftar di aplikasi pengadaan daerah.\n\nKesimpulan yang PASTI benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Penyedia yang sudah diperiksa dinas kesehatan pasti memasok makan siang sekolah.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Semua penyedia di aplikasi pengadaan daerah memiliki sertifikat laik higiene.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Tidak ada penyedia katering di Kota Pandan yang bersertifikat laik higiene.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Sebagian penyedia katering di Kota Pandan memasok program makan siang sekolah.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Sebagian penyedia di aplikasi pengadaan daerah bukan penyedia makan siang sekolah.",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Penyedia Kota Pandan yang belum diperiksa tidak memiliki sertifikat laik higiene (kontraposisi premis 2), sehingga bukan penyedia makan siang sekolah (kontraposisi premis 1). Karena semua penyedia Kota Pandan terdaftar di aplikasi pengadaan, sebagian penyedia di aplikasi itu bukan penyedia makan siang sekolah. Pernyataan \"semua penyedia di aplikasi bersertifikat\" justru pasti salah, sedangkan yang lain tidak dapat dipastikan."
+    },
+    {
+      "number": 22,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Jika jalur pendakian ditutup, pos registrasi tidak menerima pendaki baru.\nPremis 2: Jalur pendakian ditutup jika status gunung naik ke Waspada atau terjadi kebakaran hutan.\nPremis 3: Pagi ini pos registrasi menerima pendaki baru.\n\nKesimpulan yang PASTI benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Jika pos registrasi tutup, status gunung pasti sudah naik ke Waspada.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Pagi ini tidak terjadi kebakaran hutan di kawasan gunung itu.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Jika status gunung normal, jalur pendakian pasti dibuka untuk pendaki.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Jalur pendakian dibuka pagi ini karena cuaca di kawasan gunung cerah.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Pagi ini status gunung naik ke Waspada, tetapi tidak ada kebakaran hutan.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Pos menerima pendaki, maka jalur tidak ditutup (modus tollens premis 1). Karena itu syarat \"status Waspada ATAU kebakaran hutan\" tidak terpenuhi, sehingga keduanya tidak terjadi. Alasan cuaca tidak ada di premis, menyimpulkan status dari tutupnya pos adalah kesalahan menegaskan konsekuen, dan \"status normal berarti jalur pasti dibuka\" adalah kesalahan mengingkari anteseden."
+    },
+    {
+      "number": 23,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Semua dosen penerima hibah riset menerbitkan artikel di jurnal bereputasi.\nPremis 2: Sebagian dosen Fakultas Teknik menjadi pembimbing lomba robotik.\nPremis 3: Tidak ada dosen yang menerbitkan artikel di jurnal bereputasi yang masuk daftar evaluasi kinerja.\n\nAgar dapat disimpulkan bahwa \"sebagian pembimbing lomba robotik tidak masuk daftar evaluasi kinerja\", premis tambahan yang diperlukan adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Semua dosen penulis jurnal bereputasi adalah dosen Fakultas Teknik.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Semua dosen di luar daftar evaluasi kinerja adalah penerima hibah.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Semua dosen Fakultas Teknik adalah penerima hibah riset.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Semua pembimbing lomba robotik adalah dosen Fakultas Teknik.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Sebagian dosen Fakultas Teknik adalah penerima hibah riset.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Jika semua dosen Fakultas Teknik menerima hibah, dosen teknik yang menjadi pembimbing lomba robotik (premis 2) pasti menerbitkan artikel bereputasi (premis 1) sehingga tidak masuk daftar evaluasi (premis 3). Kata \"sebagian\" tidak cukup karena dosen teknik penerima hibah belum tentu sama dengan dosen pembimbing lomba. Tiga premis lainnya tidak menghubungkan pembimbing lomba dengan penerima hibah."
+    },
+    {
+      "number": 24,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Semua peserta seleksi beasiswa luar negeri memiliki skor bahasa Inggris minimal 550.\nPremis 2: Sebagian pemilik skor bahasa Inggris minimal 550 pernah tinggal di luar negeri.\nPremis 3: Tidak ada peserta seleksi beasiswa luar negeri yang sedang terikat ikatan dinas.\nPremis 4: Anisa adalah peserta seleksi beasiswa luar negeri.\n\nPernyataan tentang Anisa yang PALING tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Anisa tidak pernah tinggal di luar negeri karena masih terikat ikatan dinas.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Anisa belum pasti memiliki skor bahasa Inggris minimal 550 meski ikut seleksi.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Anisa memiliki skor bahasa Inggris minimal 550, tetapi belum pasti bebas dari ikatan dinas apa pun.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Anisa tidak sedang terikat ikatan dinas, tetapi belum pasti pernah tinggal di luar negeri.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Anisa pernah tinggal di luar negeri dan sudah memiliki skor bahasa Inggris minimal 550 sekarang.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Dari premis 4 dan 3, Anisa pasti tidak terikat ikatan dinas; dari premis 1 ia pasti memiliki skor minimal 550. Premis 2 hanya menyebut \"sebagian\" pemilik skor yang pernah tinggal di luar negeri, sehingga pengalaman Anisa tinggal di luar negeri belum pasti. Pernyataan yang meragukan skornya atau status ikatan dinasnya bertentangan dengan premis."
+    },
+    {
+      "number": 25,
+      "category": "TIU",
+      "label": "TIU – Verbal Silogisme",
+      "question": "Premis 1: Pagi ini setiap kepala seksi mengikuti rapat pimpinan atau bertugas di luar kantor.\nPremis 2: Kepala seksi yang bertugas di luar kantor tidak dapat memimpin apel pagi.\nPremis 3: Jika kepala seksi mengikuti rapat pimpinan, ia menyerahkan laporan mingguan.\nPremis 4: Pak Yusuf, kepala seksi, memimpin apel pagi ini.\n\nKesimpulan yang PASTI benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pak Yusuf bertugas di luar kantor pagi ini.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Pak Yusuf menyerahkan laporan mingguan.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Semua penyerah laporan mingguan mengikuti rapat pimpinan.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Kepala seksi yang tidak memimpin apel bertugas di luar kantor.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Pak Yusuf tidak ikut rapat pimpinan karena memimpin apel.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Pak Yusuf memimpin apel, maka ia tidak bertugas di luar kantor (kontraposisi premis 2). Menurut premis 1 ia mengikuti rapat pimpinan, sehingga menyerahkan laporan mingguan (premis 3). Pembalikan premis 3 dan anggapan bahwa yang tidak memimpin apel pasti bertugas di luar kantor tidak didukung premis."
+    }
+  ]
+}

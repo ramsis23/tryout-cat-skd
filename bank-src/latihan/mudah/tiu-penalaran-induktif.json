@@ -1,0 +1,522 @@
+{
+  "set": {
+    "slug": "tiu-penalaran-induktif",
+    "title": "TIU Verbal · Penalaran Induktif (Mudah)",
+    "description": "Menemukan pola, tren, atau prinsip umum untuk merumuskan generalisasi, penjelasan, atau perkiraan yang paling berpeluang benar.",
+    "free_count": 5,
+    "sort_order": 19,
+    "level": "mudah"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Jumlah pengguna aplikasi antrean daring di sebuah puskesmas kecamatan:\n(1) Januari: 2.000 orang.\n(2) Februari: 2.600 orang.\n(3) Maret: 3.200 orang.\n(4) April: 3.800 orang.\n\nJika kecenderungan ini berlanjut, perkiraan jumlah pengguna pada bulan Mei yang paling berpeluang benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "sekitar 4.000 orang",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "tetap sekitar 3.800 orang",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "sekitar 5.000 orang",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "sekitar 4.400 orang",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "sekitar 7.600 orang karena berlipat dua",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Pengguna bertambah tetap 600 orang setiap bulan (2.000, 2.600, 3.200, 3.800), sehingga bulan Mei diperkirakan 3.800 + 600 = 4.400 orang. Polanya pertambahan tetap, bukan pelipatan dua."
+    },
+    {
+      "number": 2,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Di tiga kelurahan yang memasang lampu penerangan jalan baru, laporan pencurian kendaraan pada malam hari turun lebih dari separuh dalam enam bulan. Di kelurahan lain yang tidak memasang lampu baru, jumlah laporan relatif tetap.\n\nSimpulan yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pencurian kendaraan pasti hilang sama sekali bila semua jalan di kota diberi lampu baru.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Penerangan jalan yang memadai cenderung menekan pencurian kendaraan pada malam hari.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Pencurian kendaraan di kelurahan itu hanya pernah terjadi pada malam hari yang gelap.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Kelurahan yang tidak memasang lampu baru pasti tidak memiliki petugas ronda malam.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Lampu jalan tidak berpengaruh pada keamanan karena pencuri tetap dapat beraksi.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Perbandingan kelurahan yang memasang dan yang tidak memasang lampu menunjukkan kecenderungan berkurangnya pencurian. Data itu tidak memastikan pencurian hilang sama sekali dan tidak menyebut apa pun tentang petugas ronda."
+    },
+    {
+      "number": 3,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Survei terhadap 1.200 pelaku UMKM di sepuluh kabupaten menunjukkan 78% pelaku usaha yang mulai berjualan secara daring mengalami kenaikan omzet dalam setahun. Bu Tari, pelaku UMKM di salah satu kabupaten tersebut, baru mulai berjualan secara daring bulan ini.\n\nPernyataan yang paling mungkin benar tentang Bu Tari adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Omzet usaha Bu Tari justru akan turun karena baru mulai.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Bu Tari pasti segera menutup toko fisiknya dalam setahun.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Bu Tari akan menjadi pelaku UMKM terbesar di kabupatennya.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Omzet usaha Bu Tari pasti naik sebesar 78% dalam setahun.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Omzet usaha Bu Tari berpeluang naik dalam setahun ke depan.",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Angka 78% menunjukkan peluang yang besar, tetapi tidak memastikan hasil bagi setiap orang. Angka itu juga menyatakan porsi pelaku usaha yang omzetnya naik, bukan besar kenaikan omzetnya."
+    },
+    {
+      "number": 4,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Dalam tiga tahun terakhir, setiap kali harga cabai di tingkat petani anjlok, sebagian besar petani di Desa K beralih menanam jagung pada musim berikutnya. Tahun ini harga cabai di tingkat petani kembali anjlok.\n\nPerkiraan yang paling berpeluang benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Harga jagung nasional pasti turun karena petani Desa K beralih menanam jagung.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Petani Desa K tidak akan pernah lagi menanam cabai untuk selama-lamanya.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Luas tanaman jagung di Desa K cenderung bertambah pada musim berikutnya.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Sebagian besar petani Desa K akan beralih profesi menjadi pedagang di pasar.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Semua petani Desa K pasti tetap menanam cabai pada musim tanam berikutnya.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Pola yang berulang selama tiga tahun menjadi dasar perkiraan bahwa kejadian serupa cenderung terulang. Perkiraan itu tidak memastikan perilaku semua petani dan tidak menyangkut harga jagung nasional."
+    },
+    {
+      "number": 5,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Pengamatan pada beberapa instansi:\n(1) Instansi yang membuka kanal pengaduan daring menerima lebih banyak masukan dari warga.\n(2) Instansi yang menanggapi pengaduan dalam tiga hari mendapat nilai kepuasan lebih tinggi.\n(3) Instansi yang mengumumkan tindak lanjut pengaduan secara terbuka lebih jarang menerima pengaduan berulang.\n\nPrinsip umum yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kanal pengaduan daring pasti menghapus seluruh keluhan warga dalam waktu singkat.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Kepuasan warga hanya ditentukan oleh kecepatan petugas menanggapi pengaduan.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Pengaduan yang mudah, cepat, dan terbuka cenderung memperbaiki mutu layanan.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Jumlah pengaduan warga sebaiknya dibatasi agar instansi tidak terlalu terbebani.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Pengaduan berulang muncul karena warga tidak membaca pengumuman tindak lanjut.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Ketiga pengamatan menunjuk pada pola yang sama: akses yang mudah, tanggapan yang cepat, dan keterbukaan tindak lanjut berkaitan dengan layanan yang lebih baik. Kata \"pasti\" dan \"hanya\" melampaui data."
+    },
+    {
+      "number": 6,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Kantor kecamatan mencatat antrean layanan administrasi kependudukan selalu memanjang setiap hari Senin. Petugas juga mencatat bahwa sebagian besar warga datang pada hari Senin karena kantor tutup pada hari Sabtu dan Minggu.\n\nPenjelasan yang paling mungkin untuk antrean panjang pada hari Senin adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Warga memang tidak suka mengurus dokumen pada hari selain hari Senin.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Panjang antrean sama sekali tidak berhubungan dengan hari pelayanan.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Blangko KTP elektronik hanya dikirim ke kantor kecamatan setiap hari Senin.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Petugas layanan di kantor kecamatan itu hanya bertugas pada hari Senin.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Kebutuhan warga yang tertunda selama akhir pekan menumpuk pada hari Senin.",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Kantor tutup pada akhir pekan sehingga kebutuhan warga terakumulasi dan banyak yang datang pada hari Senin. Penjelasan lain tidak didukung oleh catatan petugas."
+    },
+    {
+      "number": 7,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Kabupaten R dan Kabupaten S memiliki luas sawah, pola tanam, dan curah hujan yang mirip. Setelah Kabupaten R membangun embung di setiap desa, petaninya dapat menanam padi tiga kali setahun. Kabupaten S berencana membangun embung serupa.\n\nPerkiraan yang paling beralasan adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Petani Kabupaten S berpeluang menambah frekuensi tanam setelah embung dibangun.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Pembangunan embung tidak bermanfaat karena curah hujan kedua kabupaten mirip.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Embung di Kabupaten S akan mengeringkan sungai yang mengalir ke Kabupaten R.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Hasil panen Kabupaten S pasti sama persis dengan Kabupaten R pada tahun pertama.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Kabupaten R akan kekurangan air irigasi karena embung dibangun di Kabupaten S.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Kemiripan kondisi yang relevan membuat hasil di Kabupaten R dapat dijadikan dasar perkiraan (analogi induktif). Namun, analogi hanya memberi peluang, bukan jaminan hasil yang sama persis."
+    },
+    {
+      "number": 8,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Seorang peneliti mewawancarai 15 penumpang bus kota pada pukul 07.00–08.00 di satu halte di pusat kota. Dua belas orang mengaku menggunakan bus untuk berangkat kerja.\n\nSimpulan yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Semua penumpang bus kota pada jam berapa pun adalah pekerja kantoran.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Penumpang bus kota pada siang hari tidak ada yang berangkat untuk bekerja.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Sebanyak 80% dari seluruh warga kota itu bekerja di kantor setiap harinya.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Bus kota di kota itu sama sekali tidak digunakan oleh pelajar dan mahasiswa.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Sebagian besar penumpang di halte itu pada jam tersebut kemungkinan pekerja.",
+          "score": 5
+        }
+      ],
+      "explanation": "Jawaban benar: E. Sampel 15 orang pada satu halte dan satu rentang jam hanya mendukung simpulan terbatas tentang penumpang di tempat dan waktu itu. Sampel tersebut tidak cukup untuk menggeneralisasi seluruh warga kota atau seluruh jam operasi bus."
+    },
+    {
+      "number": 9,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Volume sampah yang masuk ke TPA sebuah kota:\n(1) Tahun 2022: 400 ton per hari.\n(2) Tahun 2023: 420 ton per hari.\n(3) Tahun 2024: 440 ton per hari.\n(4) Tahun 2025: 460 ton per hari.\nKapasitas maksimum TPA adalah 500 ton per hari.\n\nJika tidak ada program pengurangan sampah, perkiraan yang paling berpeluang benar adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Volume sampah turun kembali menjadi 400 ton per hari pada 2026.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Volume sampah melonjak menjadi 920 ton per hari pada tahun 2026.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Kapasitas TPA sudah terlampaui sejak tahun 2024 yang lalu.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Volume sampah mencapai batas kapasitas TPA sekitar tahun 2027.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "TPA tidak akan pernah penuh selama volume naik secara perlahan.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Volume naik 20 ton per hari setiap tahun, sehingga diperkirakan 480 ton pada 2026 dan 500 ton pada 2027. Artinya, batas kapasitas TPA tercapai sekitar tahun 2027."
+    },
+    {
+      "number": 10,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Dinas kesehatan menyimpulkan bahwa program cuci tangan pakai sabun di sekolah dasar menurunkan angka absen siswa karena sakit, sebab angka absen turun setelah program dimulai.\n\nInformasi berikut yang paling MEMPERKUAT simpulan tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sebagian siswa mengaku sudah terbiasa mencuci tangan dengan sabun di rumah.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Di sekolah serupa tanpa program, angka absen karena sakit tidak turun.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Sabun dan wastafel untuk program itu dibeli dengan dana BOS sekolah.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Program serupa juga dijalankan bagi pegawai di kantor dinas kesehatan.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Program cuci tangan pakai sabun dimulai serentak pada awal tahun ajaran.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Perbandingan dengan sekolah serupa yang tidak menjalankan program menunjukkan bahwa penurunan absen bukan karena musim atau kebetulan, sehingga simpulan bahwa program itu berpengaruh menjadi lebih kuat."
+    },
+    {
+      "number": 11,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Seorang kepala desa menyimpulkan bahwa pelatihan kewirausahaan meningkatkan pendapatan warga karena pendapatan para peserta naik setelah mengikuti pelatihan.\n\nInformasi berikut yang paling MEMPERLEMAH simpulan tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pendapatan warga yang tidak ikut pelatihan juga naik setara pada periode itu.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Materi pelatihan disusun bersama oleh dinas koperasi dan pendamping desa.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Pelatihan kewirausahaan itu diikuti oleh empat puluh warga dari lima dusun.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Setiap peserta pelatihan memperoleh sertifikat dan modul materi kewirausahaan.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Pelatihan diadakan di balai desa selama tiga hari dengan narasumber dari kota.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Jika warga yang tidak ikut pelatihan juga mengalami kenaikan pendapatan yang setara, kenaikan itu lebih mungkin disebabkan faktor lain, misalnya harga komoditas, bukan pelatihan."
+    },
+    {
+      "number": 12,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Sejak sebuah pabrik di tepi sungai beroperasi, warga di bagian hilir melaporkan air sungai berbau dan banyak ikan mati. Di bagian hulu sebelum lokasi pabrik, air tetap jernih dan ikan tetap hidup.\n\nPenjelasan yang paling mungkin adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ikan di sungai itu mati karena berusia tua secara bersamaan.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Limbah pabrik diduga mencemari aliran sungai di bagian hilir.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Air sungai berbau karena hujan deras membawa lumpur dari hulu.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Warga di hilir terlalu banyak menangkap ikan di sungai itu.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Musim kemarau membuat air di semua sungai berbau dan keruh.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: B. Masalah hanya muncul di bagian hilir pabrik dan mulai terjadi sejak pabrik beroperasi, sedangkan bagian hulu tetap baik. Perbedaan itu mengarah pada dugaan pencemaran dari pabrik."
+    },
+    {
+      "number": 13,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Rata-rata waktu tunggu layanan di sebuah rumah sakit:\n(1) Sebelum pendaftaran daring: 120 menit.\n(2) Tiga bulan setelah pendaftaran daring: 90 menit.\n(3) Enam bulan setelah pendaftaran daring: 70 menit.\n(4) Sembilan bulan setelah pendaftaran daring: 60 menit.\n\nPernyataan yang paling tepat berdasarkan data tersebut adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Waktu tunggu terus menurun, tetapi penurunannya makin kecil.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Pendaftaran daring tidak berpengaruh terhadap lama waktu tunggu.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Waktu tunggu justru naik setelah pendaftaran daring diterapkan.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Waktu tunggu akan menjadi nol pada tiga bulan berikutnya.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Waktu tunggu turun dengan besar yang sama setiap tiga bulan.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: A. Penurunannya 30, 20, lalu 10 menit, sehingga waktu tunggu tetap menurun dengan laju yang melambat. Data tidak mendukung penurunan yang tetap ataupun waktu tunggu nol."
+    },
+    {
+      "number": 14,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Kota A dan Kota B memiliki jumlah penduduk dan tingkat kemacetan pagi yang hampir sama. Kota A menerapkan jam masuk kantor yang berbeda-beda bagi instansi pemerintah, dan kemacetan pagi berkurang. Kota B ingin menerapkan kebijakan yang sama.\n\nHal yang paling perlu dipastikan Kota B agar perkiraannya kuat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sebagian besar pegawai Kota B menyukai jam kerja yang lebih fleksibel.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Wali kota Kota B pernah menjabat sebagai kepala dinas di Kota A.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Anggaran perbaikan jalan Kota B sama besar dengan anggaran jalan Kota A.",
+          "score": 0
+        },
+        {
+          "key": "D",
+          "text": "Pengguna jalan pagi di Kota B juga didominasi pegawai instansi pemerintah.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Jumlah kendaraan pribadi di Kota B terus bertambah setiap tahunnya.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: D. Analogi induktif kuat bila kedua kasus mirip pada faktor yang relevan. Kebijakan jam masuk hanya mengurai kemacetan bila sebagian besar pengguna jalan pagi memang pegawai instansi pemerintah."
+    },
+    {
+      "number": 15,
+      "category": "TIU",
+      "label": "TIU – Verbal Penalaran Induktif",
+      "question": "Hasil uji coba bibit jagung varietas baru:\n(1) Lahan di Desa P: hasil panen naik 15%.\n(2) Lahan di Desa Q: hasil panen naik 18%.\n(3) Lahan di Desa R: hasil panen naik 2%.\nDesa P dan Q memiliki irigasi teknis, sedangkan Desa R mengandalkan tadah hujan.\n\nGeneralisasi yang paling tepat adalah ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Varietas baru pasti menaikkan hasil panen 15% di semua jenis lahan pertanian.",
+          "score": 0
+        },
+        {
+          "key": "B",
+          "text": "Varietas baru tidak cocok ditanam di desa mana pun di wilayah uji coba itu.",
+          "score": 0
+        },
+        {
+          "key": "C",
+          "text": "Varietas baru cenderung menaikkan hasil panen secara nyata di lahan beririgasi.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Lahan tadah hujan pasti gagal panen bila ditanami varietas jagung yang baru.",
+          "score": 0
+        },
+        {
+          "key": "E",
+          "text": "Hasil panen jagung hanya ditentukan oleh jenis bibit yang ditanam petani.",
+          "score": 0
+        }
+      ],
+      "explanation": "Jawaban benar: C. Kenaikan besar hanya terjadi pada lahan beririgasi teknis, sedangkan lahan tadah hujan hanya naik 2%. Karena itu, generalisasi perlu dibatasi pada kondisi lahan beririgasi."
+    }
+  ]
+}
