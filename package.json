@@ -1,12 +1,12 @@
 {
   "name": "cat-skd-standalone",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "private": true,
   "scripts": {
     "bank": "node scripts/build-bank.mjs",
     "bank:sync": "node scripts/sync-bank.mjs",
     "dev": "npm run bank && next dev",
-    "build": "npm run bank && next build",
+    "build": "npm run bank && next build && node scripts/fix-export.mjs",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
     "tauri": "tauri",
