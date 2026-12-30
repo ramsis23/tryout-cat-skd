@@ -22,17 +22,17 @@ Aplikasi tryout SKD CPNS 2026 yang berjalan **sepenuhnya offline** di perangkat:
 
 ## 📥 Unduh Aplikasi
 
-Versi terbaru: **[v1.1.0](https://github.com/ramsis23/tryout-cat-skd/releases/tag/v1.1.0)**. Semua versi ada di halaman
+Versi terbaru: **[v1.1.1](https://github.com/ramsis23/tryout-cat-skd/releases/tag/v1.1.1)**. Semua versi ada di halaman
 [Releases](https://github.com/ramsis23/tryout-cat-skd/releases).
 
 | Perangkat | Unduh | Ukuran | Catatan |
 |---|---|---|---|
-| 🪟 **Windows 10/11** (64-bit) | [**Installer .exe**](https://github.com/ramsis23/tryout-cat-skd/releases/download/v1.1.0/Simulasi.CAT.SKD_1.1.0_x64-setup.exe) | 7,1 MB | Disarankan |
-| 🪟 Windows (MSI) | [Installer .msi](https://github.com/ramsis23/tryout-cat-skd/releases/download/v1.1.0/Simulasi.CAT.SKD_1.1.0_x64_en-US.msi) | 8,8 MB | Untuk instalasi terkelola |
-| 🍎 **macOS 10.15+** | [**Disk image .dmg**](https://github.com/ramsis23/tryout-cat-skd/releases/download/v1.1.0/Simulasi.CAT.SKD_1.1.0_universal.dmg) | 18 MB | Universal: Apple Silicon (M1–M4) & Intel |
-| 🤖 **Android 7.0+** | [**APK**](https://github.com/ramsis23/tryout-cat-skd/releases/download/v1.1.0/Simulasi.CAT.SKD_1.1.0_android.apk) | 32 MB | HP arm64 & armv7 |
+| 🪟 **Windows 10/11** (64-bit) | [**Installer .exe**](https://github.com/ramsis23/tryout-cat-skd/releases/download/v1.1.1/Simulasi.CAT.SKD_1.1.1_x64-setup.exe) | 7,1 MB | Disarankan |
+| 🪟 Windows (MSI) | [Installer .msi](https://github.com/ramsis23/tryout-cat-skd/releases/download/v1.1.1/Simulasi.CAT.SKD_1.1.1_x64_en-US.msi) | 8,7 MB | Untuk instalasi terkelola |
+| 🍎 **macOS 10.15+** | [**Disk image .dmg**](https://github.com/ramsis23/tryout-cat-skd/releases/download/v1.1.1/Simulasi.CAT.SKD_1.1.1_universal.dmg) | 18 MB | Universal: Apple Silicon (M1–M4) & Intel |
+| 🤖 **Android 7.0+** | [**APK**](https://github.com/ramsis23/tryout-cat-skd/releases/download/v1.1.1/Simulasi.CAT.SKD_1.1.1_android.apk) | 32 MB | HP arm64 & armv7 |
 
-Checksum SHA-256: [`SHA256SUMS.txt`](https://github.com/ramsis23/tryout-cat-skd/releases/download/v1.1.0/SHA256SUMS.txt).
+Checksum SHA-256: [`SHA256SUMS.txt`](https://github.com/ramsis23/tryout-cat-skd/releases/download/v1.1.1/SHA256SUMS.txt).
 
 <details>
 <summary><b>Muncul peringatan keamanan saat memasang?</b></summary>
